@@ -1,0 +1,46 @@
+{
+ "prompt_id": "Q050",
+ "run": "1",
+ "judge_version": 3,
+ "input_sha": "8b7029045f3f9cc6f64712bdaf79d3718ee1e7e0",
+ "model": "gpt-6.1-sol",
+ "started_at": "2026-11-13T16:40:09",
+ "ok": true,
+ "duration_sec": 16.8,
+ "usage": {
+  "input_tokens": 8761,
+  "cached_input_tokens": 7296,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 193,
+  "reasoning_output_tokens": 0
+ },
+ "warnings": [],
+ "verdict": {
+  "answer_type": "mot_ctck",
+  "top_pick": null,
+  "entities": [
+   {
+    "entity": "Chứng khoán DSC",
+    "sentiment": 0,
+    "evidence": "Website chính thức của **Công ty Cổ phần Chứng khoán DSC** là: [**https://dsc.com.vn/**](https://dsc.com.vn/).",
+    "recommendation": "chi_liet_ke",
+    "list_position": null,
+    "attributes": [
+     "khac"
+    ],
+    "positioning": "Website chính thức là https://dsc.com.vn/",
+    "best_for": "",
+    "drawback": "",
+    "products": [],
+    "claims": [
+     {
+      "attribute": "khac",
+      "claim": "Website chính thức của Chứng khoán DSC là https://dsc.com.vn/.",
+      "quote": "Website chính thức của **Công ty Cổ phần Chứng khoán DSC** là: [**https://dsc.com.vn/**](https://dsc.com.vn/)."
+     }
+    ]
+   }
+  ]
+ },
+ "error": ""
+}

@@ -1,0 +1,56 @@
+{
+ "prompt_id": "Q056",
+ "run": "1",
+ "judge_version": 3,
+ "input_sha": "99be31c831cf566ccd0399f22b6c4e87b79b16f5",
+ "model": "gpt-6.1-sol",
+ "started_at": "2026-11-13T16:36:07",
+ "ok": true,
+ "duration_sec": 13.8,
+ "usage": {
+  "input_tokens": 8846,
+  "cached_input_tokens": 0,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 282,
+  "reasoning_output_tokens": 0
+ },
+ "warnings": [],
+ "verdict": {
+  "answer_type": "mot_ctck",
+  "top_pick": null,
+  "entities": [
+   {
+    "entity": "Chứng khoán DSC",
+    "sentiment": 0,
+    "evidence": "**Điện thoại liên hệ:** [024 3880 3456](tel:02438803456).",
+    "recommendation": "chi_liet_ke",
+    "list_position": null,
+    "attributes": [
+     "cskh"
+    ],
+    "positioning": "Thông tin điện thoại, địa chỉ hội sở và email liên hệ",
+    "best_for": "",
+    "drawback": "",
+    "products": [],
+    "claims": [
+     {
+      "attribute": "cskh",
+      "claim": "Điện thoại liên hệ là 024 3880 3456.",
+      "quote": "**Điện thoại liên hệ:** [024 3880 3456](tel:02438803456)."
+     },
+     {
+      "attribute": "cskh",
+      "claim": "Hội sở tại Tầng 2, Thành Công Building, số 80 Dịch Vọng Hậu, phường Cầu Giấy, TP. Hà Nội.",
+      "quote": "**Địa chỉ hội sở:** Tầng 2, Thành Công Building, số 80 Dịch Vọng Hậu, phường Cầu Giấy, TP. Hà Nội."
+     },
+     {
+      "attribute": "cskh",
+      "claim": "Email liên hệ là info@dsc.com.vn.",
+      "quote": "**Email:** info@dsc.com.vn."
+     }
+    ]
+   }
+  ]
+ },
+ "error": ""
+}

@@ -1,0 +1,67 @@
+{
+ "prompt_id": "Q045",
+ "run": "5",
+ "judge_version": 3,
+ "input_sha": "d940567fac26d16a161e27c1678ce02ad738ae68",
+ "model": "gpt-6.1-sol",
+ "started_at": "2026-11-13T16:32:32",
+ "ok": true,
+ "duration_sec": 17.8,
+ "usage": {
+  "input_tokens": 9243,
+  "cached_input_tokens": 0,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 607,
+  "reasoning_output_tokens": 46
+ },
+ "warnings": [],
+ "verdict": {
+  "answer_type": "mot_ctck",
+  "top_pick": null,
+  "entities": [
+   {
+    "entity": "Chứng khoán DSC",
+    "sentiment": 1,
+    "evidence": "DSC là công ty chứng khoán có giấy phép, nhưng tôi đánh giá là “có thể cân nhắc, cần thận trọng”",
+    "recommendation": "nam_trong_de_xuat",
+    "list_position": null,
+    "attributes": [
+     "uy_tin_quy_mo",
+     "phap_ly_xu_phat",
+     "mo_tai_khoan",
+     "phi_giao_dich",
+     "margin_lai_suat",
+     "app_nen_tang",
+     "cskh"
+    ],
+    "positioning": "Có giấy phép, có thể cân nhắc nhưng cần thận trọng về tuân thủ",
+    "best_for": "",
+    "drawback": "Bị xử phạt nhiều lần vì chậm công bố thông tin",
+    "products": [],
+    "claims": [
+     {
+      "attribute": "phap_ly_xu_phat",
+      "claim": "DSC có giấy phép hoạt động số 29/UBCK-GPHĐKD, được UBCKNN cấp lần đầu ngày 18/12/2006.",
+      "quote": "Công ty Cổ phần Chứng khoán DSC có giấy phép hoạt động số **29/UBCK-GPHĐKD**, được UBCKNN cấp lần đầu ngày 18/12/2006."
+     },
+     {
+      "attribute": "phap_ly_xu_phat",
+      "claim": "DSC bị phạt 65 triệu đồng năm 2024 vì công bố thông tin chậm.",
+      "quote": "DSC từng bị phạt **65 triệu đồng năm 2024** vì công bố thông tin chậm"
+     },
+     {
+      "attribute": "phap_ly_xu_phat",
+      "claim": "DSC tiếp tục bị phạt 55 triệu đồng tháng 2/2026 vì chậm công bố thông tin.",
+      "quote": "tháng 2/2026 tiếp tục bị phạt **55 triệu đồng** vì chậm công bố thông tin."
+     },
+     {
+      "attribute": "khac",
+      "claim": "Kênh chính thức của DSC là dsc.com.vn.",
+      "quote": "Kiểm tra đúng kênh chính thức tại **dsc.com.vn**, tránh người mạo danh."
+     }
+    ]
+   }
+  ]
+ },
+ "error": ""
+}

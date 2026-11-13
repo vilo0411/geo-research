@@ -1,0 +1,66 @@
+{
+ "prompt_id": "Q047",
+ "run": "2",
+ "judge_version": 3,
+ "input_sha": "1d5a6046b9ed069ec5336b0fd847dd68fc3fe7cf",
+ "model": "gpt-6.1-sol",
+ "started_at": "2026-11-13T16:33:22",
+ "ok": true,
+ "duration_sec": 13.8,
+ "usage": {
+  "input_tokens": 9019,
+  "cached_input_tokens": 0,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 421,
+  "reasoning_output_tokens": 0
+ },
+ "warnings": [],
+ "verdict": {
+  "answer_type": "mot_ctck",
+  "top_pick": null,
+  "entities": [
+   {
+    "entity": "Chứng khoán DSC",
+    "sentiment": 0,
+    "evidence": "DSC là **công ty cổ phần, không thuộc riêng một người**.",
+    "recommendation": "chi_liet_ke",
+    "list_position": null,
+    "attributes": [
+     "uy_tin_quy_mo"
+    ],
+    "positioning": "CTCK thuộc hệ sinh thái Thành Công, cổ đông chủ chốt Đức Anh và NTP",
+    "best_for": "",
+    "drawback": "",
+    "products": [],
+    "claims": [
+     {
+      "attribute": "uy_tin_quy_mo",
+      "claim": "DSC gắn với hệ sinh thái Tập đoàn Thành Công (TC Group).",
+      "quote": "**Chứng khoán DSC gắn với hệ sinh thái Tập đoàn Thành Công (TC Group)**"
+     },
+     {
+      "attribute": "uy_tin_quy_mo",
+      "claim": "Nguyễn Đức Anh, sinh năm 1995, là Chủ tịch HĐQT DSC.",
+      "quote": "**ông Nguyễn Đức Anh (sinh năm 1995), Chủ tịch HĐQT DSC**"
+     },
+     {
+      "attribute": "uy_tin_quy_mo",
+      "claim": "DSC là công ty cổ phần, không thuộc riêng một người.",
+      "quote": "DSC là **công ty cổ phần, không thuộc riêng một người**."
+     },
+     {
+      "attribute": "uy_tin_quy_mo",
+      "claim": "Theo dữ liệu cập nhật ngày 30/6/2026, CTCP Đầu tư NTP sở hữu khoảng 29,41% vốn DSC.",
+      "quote": "Theo dữ liệu cổ đông cập nhật ngày **30/6/2026**:\n- **CTCP Đầu tư NTP:** khoảng **29,41% vốn**."
+     },
+     {
+      "attribute": "uy_tin_quy_mo",
+      "claim": "Theo dữ liệu cập nhật ngày 30/6/2026, ông Nguyễn Đức Anh sở hữu khoảng 23,47% vốn DSC.",
+      "quote": "- **Ông Nguyễn Đức Anh:** khoảng **23,47% vốn**."
+     }
+    ]
+   }
+  ]
+ },
+ "error": ""
+}

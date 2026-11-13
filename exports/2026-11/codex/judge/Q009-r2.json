@@ -1,0 +1,78 @@
+{
+ "prompt_id": "Q009",
+ "run": "2",
+ "judge_version": 3,
+ "input_sha": "8d3fdf073c33168d1248c1cc719d3e4caa41d475",
+ "model": "gpt-6.1-sol",
+ "started_at": "2026-11-13T16:18:40",
+ "ok": true,
+ "duration_sec": 28.3,
+ "usage": {
+  "input_tokens": 9282,
+  "cached_input_tokens": 0,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 539,
+  "reasoning_output_tokens": 49
+ },
+ "warnings": [],
+ "verdict": {
+  "answer_type": "danh_sach",
+  "top_pick": "TCBS",
+  "entities": [
+   {
+    "entity": "TCBS",
+    "sentiment": 2,
+    "evidence": "TCBS là lựa chọn khởi đầu hợp lý",
+    "recommendation": "khuyen_chon",
+    "list_position": 1,
+    "attributes": [
+     "phi_giao_dich",
+     "tu_van_moi_gioi"
+    ],
+    "positioning": "Phí thấp, phù hợp tự đầu tư và tự đặt lệnh",
+    "best_for": "Người mới tự học, không cần tư vấn",
+    "drawback": "Có Partner thì mức phí có thể khác",
+    "products": [
+     "iWealth Partner"
+    ],
+    "claims": []
+   },
+   {
+    "entity": "SSI",
+    "sentiment": 1,
+    "evidence": "Nếu muốn có môi giới tư vấn, hãy cân nhắc SSI.",
+    "recommendation": "nam_trong_de_xuat",
+    "list_position": 2,
+    "attributes": [
+     "phi_giao_dich",
+     "tu_van_moi_gioi"
+    ],
+    "positioning": "Có lựa chọn tự giao dịch hoặc môi giới tư vấn",
+    "best_for": "Người muốn có môi giới tư vấn",
+    "drawback": "Cần xác nhận chính sách áp dụng cho tài khoản lúc mở",
+    "products": [],
+    "claims": []
+   },
+   {
+    "entity": "VNDIRECT",
+    "sentiment": 1,
+    "evidence": "Muốn có người hỗ trợ → **so sánh SSI với VNDIRECT**",
+    "recommendation": "nam_trong_de_xuat",
+    "list_position": 3,
+    "attributes": [
+     "phi_giao_dich",
+     "tu_van_moi_gioi"
+    ],
+    "positioning": "Có gói tự giao dịch và gói có chuyên viên môi giới",
+    "best_for": "Người tự giao dịch hoặc cần môi giới",
+    "drawback": "Hỏi rõ phí của từng gói trước khi đăng ký",
+    "products": [
+     "DTA",
+     "DBA"
+    ],
+    "claims": []
+   }
+  ]
+ },
+ "error": ""
+}

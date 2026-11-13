@@ -1,0 +1,53 @@
+{
+ "prompt_id": "Q043",
+ "run": "1",
+ "judge_version": 3,
+ "input_sha": "b80dac96c3d7f9bed4f24904b736d8ed82437235",
+ "model": "gpt-6.1-sol",
+ "started_at": "2026-11-13T16:31:45",
+ "ok": true,
+ "duration_sec": 12.4,
+ "usage": {
+  "input_tokens": 9069,
+  "cached_input_tokens": 0,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 350,
+  "reasoning_output_tokens": 69
+ },
+ "warnings": [],
+ "verdict": {
+  "answer_type": "kien_thuc",
+  "top_pick": null,
+  "entities": [
+   {
+    "entity": "VNDIRECT",
+    "sentiment": 0,
+    "evidence": "Điều khoản VNDIRECT",
+    "recommendation": "nhac_qua",
+    "list_position": null,
+    "attributes": [],
+    "positioning": "",
+    "best_for": "",
+    "drawback": "",
+    "products": [],
+    "claims": []
+   },
+   {
+    "entity": "SSI",
+    "sentiment": 0,
+    "evidence": "biểu phí SSI đang công bố là **0,0389%/ngày, tối thiểu 50.000 đồng/lần ứng**",
+    "recommendation": "chi_liet_ke",
+    "list_position": null,
+    "attributes": [
+     "margin_lai_suat"
+    ],
+    "positioning": "Ứng trước tiền bán phí 0,0389%/ngày, tối thiểu 50.000 đồng/lần",
+    "best_for": "",
+    "drawback": "Phí tối thiểu 50.000 đồng/lần ứng",
+    "products": [],
+    "claims": []
+   }
+  ]
+ },
+ "error": ""
+}

@@ -1,0 +1,57 @@
+{
+ "prompt_id": "Q049",
+ "run": "1",
+ "judge_version": 3,
+ "input_sha": "b81397b2968a0463866bb2939718d356d7a0f17c",
+ "model": "gpt-6.1-sol",
+ "started_at": "2026-11-13T16:33:59",
+ "ok": true,
+ "duration_sec": 13.1,
+ "usage": {
+  "input_tokens": 9040,
+  "cached_input_tokens": 0,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 339,
+  "reasoning_output_tokens": 0
+ },
+ "warnings": [],
+ "verdict": {
+  "answer_type": "mot_ctck",
+  "top_pick": null,
+  "entities": [
+   {
+    "entity": "Chứng khoán DSC",
+    "sentiment": 1,
+    "evidence": "Có. Công ty Cổ phần Chứng khoán DSC được Ủy ban Chứng khoán Nhà nước cấp phép",
+    "recommendation": "chi_liet_ke",
+    "list_position": null,
+    "attributes": [
+     "phap_ly_xu_phat",
+     "uy_tin_quy_mo"
+    ],
+    "positioning": "Được Ủy ban Chứng khoán Nhà nước cấp phép hoạt động",
+    "best_for": "",
+    "drawback": "",
+    "products": [],
+    "claims": [
+     {
+      "attribute": "phap_ly_xu_phat",
+      "claim": "Được Ủy ban Chứng khoán Nhà nước cấp phép thành lập và hoạt động số 29/UBCK-GPHĐKD ngày 18/12/2006.",
+      "quote": "**Giấy phép thành lập và hoạt động số 29/UBCK-GPHĐKD**, cấp ngày **18/12/2006**"
+     },
+     {
+      "attribute": "uy_tin_quy_mo",
+      "claim": "Tên cũ là Công ty Cổ phần Chứng khoán Đà Nẵng.",
+      "quote": "tên cũ là Công ty Cổ phần Chứng khoán Đà Nẵng."
+     },
+     {
+      "attribute": "phap_ly_xu_phat",
+      "claim": "Có giấy phép điều chỉnh số 42/GPĐC-UBCK ngày 01/04/2026.",
+      "quote": "Có **giấy phép điều chỉnh số 42/GPĐC-UBCK ngày 01/04/2026**"
+     }
+    ]
+   }
+  ]
+ },
+ "error": ""
+}

@@ -1,0 +1,40 @@
+{
+ "prompt_id": "Q031",
+ "run": "2",
+ "judge_version": 3,
+ "input_sha": "abffecab2e2889ed1e41159a98f1cc800957eac4",
+ "model": "gpt-6.1-sol",
+ "started_at": "2026-11-13T16:29:20",
+ "ok": true,
+ "duration_sec": 10.2,
+ "usage": {
+  "input_tokens": 8975,
+  "cached_input_tokens": 0,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 184,
+  "reasoning_output_tokens": 78
+ },
+ "warnings": [],
+ "verdict": {
+  "answer_type": "kien_thuc",
+  "top_pick": null,
+  "entities": [
+   {
+    "entity": "VFS",
+    "sentiment": 0,
+    "evidence": "Hướng dẫn của Chứng khoán VFS",
+    "recommendation": "nhac_qua",
+    "list_position": null,
+    "attributes": [
+     "mo_tai_khoan"
+    ],
+    "positioning": "Nguồn tham khảo về mở tài khoản cho người dưới 18 tuổi",
+    "best_for": "",
+    "drawback": "",
+    "products": [],
+    "claims": []
+   }
+  ]
+ },
+ "error": ""
+}

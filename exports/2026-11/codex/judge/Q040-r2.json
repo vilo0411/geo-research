@@ -1,0 +1,78 @@
+{
+ "prompt_id": "Q040",
+ "run": "2",
+ "judge_version": 3,
+ "input_sha": "63a4446274bdcbff42ab7eb299fa2bdd1296e1eb",
+ "model": "gpt-6.1-sol",
+ "started_at": "2026-11-13T16:31:04",
+ "ok": true,
+ "duration_sec": 15.8,
+ "usage": {
+  "input_tokens": 9308,
+  "cached_input_tokens": 0,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 508,
+  "reasoning_output_tokens": 28
+ },
+ "warnings": [],
+ "verdict": {
+  "answer_type": "danh_sach",
+  "top_pick": null,
+  "entities": [
+   {
+    "entity": "VPS",
+    "sentiment": 1,
+    "evidence": "Bạn muốn một lựa chọn để trải nghiệm giao dịch phái sinh chuyên biệt.",
+    "recommendation": "nam_trong_de_xuat",
+    "list_position": 1,
+    "attributes": [
+     "san_pham",
+     "app_nen_tang",
+     "phi_giao_dich"
+    ],
+    "positioning": "Lựa chọn trải nghiệm giao dịch phái sinh chuyên biệt",
+    "best_for": "Người muốn trải nghiệm giao dịch phái sinh chuyên biệt",
+    "drawback": "",
+    "products": [],
+    "claims": []
+   },
+   {
+    "entity": "SSI",
+    "sentiment": 1,
+    "evidence": "Bạn ưu tiên công cụ đặt lệnh, theo dõi và quản lý lệnh trên iBoard.",
+    "recommendation": "nam_trong_de_xuat",
+    "list_position": 2,
+    "attributes": [
+     "app_nen_tang",
+     "san_pham",
+     "phi_giao_dich",
+     "tu_van_moi_gioi"
+    ],
+    "positioning": "Công cụ đặt lệnh, theo dõi và quản lý lệnh trên iBoard",
+    "best_for": "Người ưu tiên công cụ đặt và quản lý lệnh",
+    "drawback": "",
+    "products": [
+     "iBoard"
+    ],
+    "claims": []
+   },
+   {
+    "entity": "VNDIRECT",
+    "sentiment": 1,
+    "evidence": "Bạn giao dịch nhiều, muốn thương lượng phí.",
+    "recommendation": "nam_trong_de_xuat",
+    "list_position": 3,
+    "attributes": [
+     "phi_giao_dich",
+     "san_pham"
+    ],
+    "positioning": "Phí giao dịch có thể thương lượng cho người giao dịch nhiều",
+    "best_for": "Người giao dịch nhiều, muốn thương lượng phí",
+    "drawback": "Phí công bố chưa gồm phí trả Sở",
+    "products": [],
+    "claims": []
+   }
+  ]
+ },
+ "error": ""
+}

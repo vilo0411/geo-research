@@ -1,0 +1,83 @@
+{
+ "prompt_id": "Q017",
+ "run": "1",
+ "judge_version": 3,
+ "input_sha": "a7c6f1be3544413a91d41ea4b0e16cd76fff600e",
+ "model": "gpt-6.1-sol",
+ "started_at": "2026-11-13T16:24:10",
+ "ok": true,
+ "duration_sec": 17.7,
+ "usage": {
+  "input_tokens": 9261,
+  "cached_input_tokens": 0,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 602,
+  "reasoning_output_tokens": 74
+ },
+ "warnings": [],
+ "verdict": {
+  "answer_type": "danh_sach",
+  "top_pick": null,
+  "entities": [
+   {
+    "entity": "TCBS",
+    "sentiment": 2,
+    "evidence": "**TCBS** nếu bạn tự tìm hiểu, mua tích lũy và muốn tiết kiệm phí.",
+    "recommendation": "khuyen_chon",
+    "list_position": 1,
+    "attributes": [
+     "phi_giao_dich",
+     "tu_van_moi_gioi",
+     "mo_tai_khoan"
+    ],
+    "positioning": "Phí thấp, mở tài khoản online, hợp người tự đầu tư",
+    "best_for": "Người tự đầu tư, mua tích lũy",
+    "drawback": "Có đối tác tư vấn, phí có thể lên 0,3% theo thỏa thuận",
+    "products": [
+     "iWealth Partner"
+    ],
+    "claims": []
+   },
+   {
+    "entity": "SSI",
+    "sentiment": 1,
+    "evidence": "Có dịch vụ “Giao dịch chủ động”, kèm nhân viên chăm sóc khách hàng.",
+    "recommendation": "khuyen_chon",
+    "list_position": 2,
+    "attributes": [
+     "tu_van_moi_gioi",
+     "cskh",
+     "phi_giao_dich"
+    ],
+    "positioning": "Có nhân viên hỗ trợ cho người vẫn muốn tự đặt lệnh",
+    "best_for": "Người cần hỗ trợ nhưng tự đặt lệnh",
+    "drawback": "Cần xác nhận phí đúng gói trước khi đăng ký",
+    "products": [
+     "Giao dịch chủ động"
+    ],
+    "claims": []
+   },
+   {
+    "entity": "VNDIRECT",
+    "sentiment": 1,
+    "evidence": "Có gói DBA với chuyên viên chăm sóc riêng",
+    "recommendation": "khuyen_chon",
+    "list_position": 3,
+    "attributes": [
+     "tu_van_moi_gioi",
+     "cskh",
+     "phi_giao_dich"
+    ],
+    "positioning": "Có chuyên viên môi giới đồng hành và gói tự giao dịch",
+    "best_for": "Người cần chuyên viên môi giới đồng hành",
+    "drawback": "Chất lượng hỗ trợ phụ thuộc người phụ trách",
+    "products": [
+     "DBA",
+     "DTA"
+    ],
+    "claims": []
+   }
+  ]
+ },
+ "error": ""
+}

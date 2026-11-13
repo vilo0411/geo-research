@@ -1,0 +1,87 @@
+{
+ "prompt_id": "Q016",
+ "run": "2",
+ "judge_version": 3,
+ "input_sha": "4b08fdc1b202904fa796e7f3e8b87b3cdbd7799a",
+ "model": "gpt-6.1-sol",
+ "started_at": "2026-11-13T16:23:49",
+ "ok": true,
+ "duration_sec": 18.2,
+ "usage": {
+  "input_tokens": 9575,
+  "cached_input_tokens": 0,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 664,
+  "reasoning_output_tokens": 61
+ },
+ "warnings": [],
+ "verdict": {
+  "answer_type": "so_sanh",
+  "top_pick": null,
+  "entities": [
+   {
+    "entity": "TCBS",
+    "sentiment": 1,
+    "evidence": "Muốn phí rõ ràng, dễ tính:** cân nhắc **TCBS**.",
+    "recommendation": "nam_trong_de_xuat",
+    "list_position": 1,
+    "attributes": [
+     "phi_giao_dich",
+     "san_pham"
+    ],
+    "positioning": "Phí công bố rõ ràng, dễ dự tính chi phí",
+    "best_for": "Người muốn phí rõ ràng, dễ tính",
+    "drawback": "Vẫn thu 0,03% giá trị giao dịch mỗi chiều",
+    "products": [],
+    "claims": []
+   },
+   {
+    "entity": "DNSE",
+    "sentiment": 1,
+    "evidence": "Chỉ dùng tiền mặt, ưu tiên tối thiểu hóa phí:** đưa **DNSE** vào danh sách so sánh",
+    "recommendation": "nam_trong_de_xuat",
+    "list_position": 2,
+    "attributes": [
+     "phi_giao_dich",
+     "margin_lai_suat"
+    ],
+    "positioning": "Miễn phí công ty cho giao dịch tiền mặt",
+    "best_for": "Người dùng tiền mặt, ưu tiên phí thấp",
+    "drawback": "Chưa gồm phí Sở; cần kiểm tra gói và phí giao dịch margin",
+    "products": [],
+    "claims": []
+   },
+   {
+    "entity": "Pinetree",
+    "sentiment": -1,
+    "evidence": "Không nên hiểu quảng cáo “0 phí” là không mất tiền giao dịch; cần kiểm tra biểu phí và kênh mở tài khoản.",
+    "recommendation": "nam_trong_de_xuat",
+    "list_position": 3,
+    "attributes": [
+     "phi_giao_dich",
+     "mo_tai_khoan",
+     "san_pham"
+    ],
+    "positioning": "Biểu phí mới 0,03%, cần phân biệt với quảng cáo miễn phí",
+    "best_for": "",
+    "drawback": "Biểu phí mới ghi 0,03%, không phải giao dịch không mất tiền",
+    "products": [],
+    "claims": []
+   },
+   {
+    "entity": "VPBankS",
+    "sentiment": 0,
+    "evidence": "VPBankS — các loại thuế, phí chứng khoán",
+    "recommendation": "nhac_qua",
+    "list_position": null,
+    "attributes": [],
+    "positioning": "",
+    "best_for": "",
+    "drawback": "",
+    "products": [],
+    "claims": []
+   }
+  ]
+ },
+ "error": ""
+}

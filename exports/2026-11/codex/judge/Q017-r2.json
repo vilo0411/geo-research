@@ -1,0 +1,81 @@
+{
+ "prompt_id": "Q017",
+ "run": "2",
+ "judge_version": 3,
+ "input_sha": "88b95a4b7d7bfda7d015196b2b438e8174b43d05",
+ "model": "gpt-6.1-sol",
+ "started_at": "2026-11-13T16:24:27",
+ "ok": true,
+ "duration_sec": 16.7,
+ "usage": {
+  "input_tokens": 9270,
+  "cached_input_tokens": 0,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 561,
+  "reasoning_output_tokens": 45
+ },
+ "warnings": [],
+ "verdict": {
+  "answer_type": "danh_sach",
+  "top_pick": null,
+  "entities": [
+   {
+    "entity": "TCBS",
+    "sentiment": 2,
+    "evidence": "TCBS nếu ưu tiên phí thấp, tự đầu tư",
+    "recommendation": "khuyen_chon",
+    "list_position": 1,
+    "attributes": [
+     "phi_giao_dich",
+     "mo_tai_khoan",
+     "tu_van_moi_gioi",
+     "san_pham"
+    ],
+    "positioning": "Phí thấp, phù hợp tự đầu tư và tích lũy dài hạn",
+    "best_for": "Người tự đầu tư, không cần tư vấn riêng",
+    "drawback": "Có Partner chịu phí 0,03–0,3% theo thỏa thuận",
+    "products": [
+     "iWealth Partner"
+    ],
+    "claims": []
+   },
+   {
+    "entity": "SSI",
+    "sentiment": 2,
+    "evidence": "**SSI** nếu bạn mới hoàn toàn và muốn có người hướng dẫn",
+    "recommendation": "khuyen_chon",
+    "list_position": 2,
+    "attributes": [
+     "phi_giao_dich",
+     "tu_van_moi_gioi",
+     "khuyen_mai"
+    ],
+    "positioning": "Có lựa chọn tự giao dịch hoặc môi giới hỗ trợ người mới",
+    "best_for": "Người mới muốn có người hướng dẫn",
+    "drawback": "Cần đánh giá chất lượng người phụ trách và xác nhận ưu đãi",
+    "products": [],
+    "claims": []
+   },
+   {
+    "entity": "VNDIRECT",
+    "sentiment": 1,
+    "evidence": "VNDIRECT cũng đáng cân nhắc nếu bạn muốn chọn rõ gói tự giao dịch hoặc có tư vấn.",
+    "recommendation": "nam_trong_de_xuat",
+    "list_position": 3,
+    "attributes": [
+     "phi_giao_dich",
+     "tu_van_moi_gioi"
+    ],
+    "positioning": "Có gói tự giao dịch và gói có chuyên viên môi giới",
+    "best_for": "Người muốn chọn gói theo nhu cầu hỗ trợ",
+    "drawback": "",
+    "products": [
+     "DTA",
+     "DBA"
+    ],
+    "claims": []
+   }
+  ]
+ },
+ "error": ""
+}

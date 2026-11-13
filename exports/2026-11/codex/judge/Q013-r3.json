@@ -1,0 +1,97 @@
+{
+ "prompt_id": "Q013",
+ "run": "3",
+ "judge_version": 3,
+ "input_sha": "e0c6306e04bc375bd254a891bd01076ea2ff4616",
+ "model": "gpt-6.1-sol",
+ "started_at": "2026-11-13T16:22:31",
+ "ok": true,
+ "duration_sec": 20.4,
+ "usage": {
+  "input_tokens": 9291,
+  "cached_input_tokens": 0,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 760,
+  "reasoning_output_tokens": 61
+ },
+ "warnings": [],
+ "verdict": {
+  "answer_type": "danh_sach",
+  "top_pick": null,
+  "entities": [
+   {
+    "entity": "DNSE",
+    "sentiment": 1,
+    "evidence": "Bạn nên xem trước DNSE, TCBS và VPS",
+    "recommendation": "nam_trong_de_xuat",
+    "list_position": 1,
+    "attributes": [
+     "margin_lai_suat",
+     "khuyen_mai"
+    ],
+    "positioning": "Margin lãi từ 5,99%/năm, ưu đãi 30 ngày đầu",
+    "best_for": "người tìm margin lãi thấp",
+    "drawback": "Ưu đãi tùy danh mục/gói vay, cần kiểm tra lãi từ ngày 31",
+    "products": [],
+    "claims": []
+   },
+   {
+    "entity": "TCBS",
+    "sentiment": 1,
+    "evidence": "TCBS đáng xem nếu đủ điều kiện khách giải ngân lần đầu",
+    "recommendation": "nam_trong_de_xuat",
+    "list_position": 2,
+    "attributes": [
+     "margin_lai_suat",
+     "khuyen_mai"
+    ],
+    "positioning": "Margin 789 lãi 7,89%/năm, ưu đãi 180 ngày",
+    "best_for": "khách giải ngân margin lần đầu, vay 1–6 tháng",
+    "drawback": "Chỉ dành cho khách giải ngân margin lần đầu từ 01/01/2026",
+    "products": [
+     "Margin 789"
+    ],
+    "claims": []
+   },
+   {
+    "entity": "VPS",
+    "sentiment": 1,
+    "evidence": "Bạn nên xem trước DNSE, TCBS và VPS",
+    "recommendation": "nam_trong_de_xuat",
+    "list_position": 3,
+    "attributes": [
+     "margin_lai_suat",
+     "mo_tai_khoan",
+     "khuyen_mai"
+    ],
+    "positioning": "Margin ưu đãi 8,8%/năm, hạn mức tới 5 tỷ đồng",
+    "best_for": "người tìm margin lãi thấp",
+    "drawback": "Tài khoản mở từ 14/01/2026; cần xác nhận thời hạn và điều kiện đăng ký",
+    "products": [
+     "Ưu Đãi Phát Tài"
+    ],
+    "claims": []
+   },
+   {
+    "entity": "VNDIRECT",
+    "sentiment": 0,
+    "evidence": "Không nên hiểu 0% là miễn lãi suốt kỳ vay",
+    "recommendation": "nam_trong_de_xuat",
+    "list_position": 4,
+    "attributes": [
+     "margin_lai_suat",
+     "khuyen_mai"
+    ],
+    "positioning": "Margin ưu đãi ngắn hạn, T15 từ 6,8%/năm và T10 từ 0%",
+    "best_for": "vay ngắn hạn",
+    "drawback": "Không miễn lãi suốt kỳ vay; cần kiểm tra lãi sau ưu đãi",
+    "products": [
+     "T15",
+     "T10"
+    ],
+    "claims": []
+   }
+  ]
+ },
+ "error": ""
+}

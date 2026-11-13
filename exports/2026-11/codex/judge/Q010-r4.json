@@ -1,0 +1,77 @@
+{
+ "prompt_id": "Q010",
+ "run": "4",
+ "judge_version": 3,
+ "input_sha": "017a9f90f8c630f379c4f08bced1bbfc21d0419a",
+ "model": "gpt-6.1-sol",
+ "started_at": "2026-11-13T16:20:55",
+ "ok": true,
+ "duration_sec": 14.1,
+ "usage": {
+  "input_tokens": 9215,
+  "cached_input_tokens": 0,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 424,
+  "reasoning_output_tokens": 0
+ },
+ "warnings": [],
+ "verdict": {
+  "answer_type": "so_sanh",
+  "top_pick": null,
+  "entities": [
+   {
+    "entity": "DNSE",
+    "sentiment": 1,
+    "evidence": "nếu tự mua bán bằng tiền có sẵn, hãy so **DNSE với TCBS** trước",
+    "recommendation": "nam_trong_de_xuat",
+    "list_position": 1,
+    "attributes": [
+     "phi_giao_dich",
+     "tu_van_moi_gioi",
+     "margin_lai_suat"
+    ],
+    "positioning": "Phí công ty thu thấp, công bố miễn phí giao dịch bằng tiền mặt",
+    "best_for": "Người tự giao dịch bằng tiền có sẵn",
+    "drawback": "Chưa gồm phí Sở; cần kiểm tra nhóm tài khoản",
+    "products": [],
+    "claims": []
+   },
+   {
+    "entity": "Shinhan",
+    "sentiment": 1,
+    "evidence": "nếu sẵn dùng ngân hàng Shinhan, cân nhắc thêm **SSV**",
+    "recommendation": "nam_trong_de_xuat",
+    "list_position": 2,
+    "attributes": [
+     "phi_giao_dich",
+     "mo_tai_khoan",
+     "khuyen_mai"
+    ],
+    "positioning": "Miễn phí công ty thu trọn đời khi đáp ứng điều kiện ngân hàng",
+    "best_for": "Khách cá nhân mở mới, sẵn dùng ngân hàng Shinhan",
+    "drawback": "Phải duy trì Shinhan Bank làm tài khoản thanh toán duy nhất; chưa gồm phí Sở",
+    "products": [],
+    "claims": []
+   },
+   {
+    "entity": "TCBS",
+    "sentiment": 1,
+    "evidence": "nếu tự mua bán bằng tiền có sẵn, hãy so **DNSE với TCBS** trước",
+    "recommendation": "nam_trong_de_xuat",
+    "list_position": 3,
+    "attributes": [
+     "phi_giao_dich",
+     "tu_van_moi_gioi"
+    ],
+    "positioning": "Thu phí Sở 0,03% với khách không có iWealth Partner",
+    "best_for": "Người tự giao dịch bằng tiền có sẵn",
+    "drawback": "Có iWealth Partner thì phí có thể cao hơn",
+    "products": [
+     "iWealth Partner"
+    ],
+    "claims": []
+   }
+  ]
+ },
+ "error": ""
+}

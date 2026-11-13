@@ -1,0 +1,249 @@
+{
+ "entity": "Chứng khoán DSC",
+ "input_sha": "76a5050e59b1938020628b8049c3abae2e91afcc",
+ "ok": true,
+ "groups": [
+  {
+   "kind": "positioning",
+   "theme": "Phí giao dịch và lãi suất margin",
+   "members": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    42,
+    43,
+    44,
+    45,
+    46,
+    49,
+    50,
+    51
+   ]
+  },
+  {
+   "kind": "positioning",
+   "theme": "Pháp lý rõ ràng, có lưu ý tuân thủ",
+   "members": [
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    36,
+    37,
+    38,
+    47,
+    48
+   ]
+  },
+  {
+   "kind": "positioning",
+   "theme": "Thuộc hệ sinh thái Thành Công",
+   "members": [
+    28,
+    29,
+    30
+   ]
+  },
+  {
+   "kind": "positioning",
+   "theme": "Mở tài khoản online, ứng dụng giao dịch cơ bản",
+   "members": [
+    14,
+    15,
+    16,
+    17,
+    31,
+    32,
+    33,
+    34,
+    35
+   ]
+  },
+  {
+   "kind": "positioning",
+   "theme": "Nạp rút tiền và hỗ trợ tài khoản",
+   "members": [
+    52,
+    53,
+    54,
+    55,
+    56,
+    57,
+    58,
+    59,
+    60,
+    61,
+    62,
+    63,
+    64,
+    65,
+    66
+   ]
+  },
+  {
+   "kind": "positioning",
+   "theme": "Website chính thức",
+   "members": [
+    39,
+    40,
+    41
+   ]
+  },
+  {
+   "kind": "best_for",
+   "theme": "Người tự giao dịch ưu tiên phí thấp",
+   "members": [
+    0,
+    1,
+    3,
+    4,
+    20,
+    21
+   ]
+  },
+  {
+   "kind": "best_for",
+   "theme": "Người tự đầu tư ít hoặc không dùng margin",
+   "members": [
+    2,
+    15,
+    16,
+    17,
+    22,
+    23
+   ]
+  },
+  {
+   "kind": "best_for",
+   "theme": "Người đầu tư cơ bản, tự giao dịch cổ phiếu",
+   "members": [
+    7,
+    8,
+    9,
+    11,
+    14,
+    18
+   ]
+  },
+  {
+   "kind": "best_for",
+   "theme": "Người ít giao dịch hoặc mua và nắm giữ",
+   "members": [
+    10,
+    12,
+    13
+   ]
+  },
+  {
+   "kind": "best_for",
+   "theme": "Người muốn mở tài khoản online hoặc trải nghiệm",
+   "members": [
+    5,
+    6,
+    19
+   ]
+  },
+  {
+   "kind": "best_for",
+   "theme": "Người quên mật khẩu tài khoản",
+   "members": [
+    24,
+    25
+   ]
+  },
+  {
+   "kind": "drawback",
+   "theme": "Phí và margin phụ thuộc tài khoản, điều kiện",
+   "members": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    25,
+    26,
+    27,
+    28,
+    29,
+    33,
+    34
+   ]
+  },
+  {
+   "kind": "drawback",
+   "theme": "Vi phạm tuân thủ và bị xử phạt",
+   "members": [
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19
+   ]
+  },
+  {
+   "kind": "drawback",
+   "theme": "Ứng dụng và dịch vụ chưa được kiểm chứng",
+   "members": [
+    20,
+    21,
+    22,
+    23,
+    24,
+    30,
+    31,
+    32
+   ]
+  },
+  {
+   "kind": "drawback",
+   "theme": "Điều kiện mở và kích hoạt tài khoản",
+   "members": [
+    9,
+    10
+   ]
+  },
+  {
+   "kind": "drawback",
+   "theme": "Thời gian nạp tiền không được cam kết",
+   "members": [
+    35,
+    36,
+    37
+   ]
+  },
+  {
+   "kind": "drawback",
+   "theme": "Hạn chế giờ chuyển tiền và phí ngân hàng",
+   "members": [
+    38,
+    39
+   ]
+  }
+ ],
+ "error": ""
+}

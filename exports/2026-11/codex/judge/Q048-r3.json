@@ -1,0 +1,83 @@
+{
+ "prompt_id": "Q048",
+ "run": "3",
+ "judge_version": 3,
+ "input_sha": "ca20856b7f49f24d7f6bd1da1b674a4fde00e99a",
+ "model": "gpt-6.1-sol",
+ "started_at": "2026-11-13T16:33:43",
+ "ok": true,
+ "duration_sec": 16.6,
+ "usage": {
+  "input_tokens": 9404,
+  "cached_input_tokens": 7296,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 549,
+  "reasoning_output_tokens": 0
+ },
+ "warnings": [],
+ "verdict": {
+  "answer_type": "mot_ctck",
+  "top_pick": null,
+  "entities": [
+   {
+    "entity": "Chứng khoán DSC",
+    "sentiment": 1,
+    "evidence": "Có thể thử nếu bạn đầu tư cơ bản và được áp mức phí phù hợp.",
+    "recommendation": "nam_trong_de_xuat",
+    "list_position": null,
+    "attributes": [
+     "app_nen_tang",
+     "mo_tai_khoan",
+     "phi_giao_dich",
+     "margin_lai_suat",
+     "khuyen_mai",
+     "cskh"
+    ],
+    "positioning": "App đáp ứng giao dịch và theo dõi danh mục cơ bản",
+    "best_for": "Người đầu tư cơ bản",
+    "drawback": "Có phản hồi chữ khó nhìn; chưa kiểm chứng tốc độ và độ ổn định",
+    "products": [
+     "DSC Trading"
+    ],
+    "claims": [
+     {
+      "attribute": "mo_tai_khoan",
+      "claim": "App có chức năng mở tài khoản eKYC.",
+      "quote": "mở tài khoản eKYC"
+     },
+     {
+      "attribute": "app_nen_tang",
+      "claim": "App có chức năng đặt lệnh, quản lý sổ lệnh, theo dõi danh mục, lãi/lỗ và thông tin thị trường.",
+      "quote": "đặt lệnh, quản lý sổ lệnh, theo dõi danh mục và lãi/lỗ, xem thông tin thị trường."
+     },
+     {
+      "attribute": "app_nen_tang",
+      "claim": "Trang App Store được kiểm tra hiển thị điểm 4,6/5 từ 573 lượt đánh giá.",
+      "quote": "4,6/5 với 573 lượt đánh giá"
+     },
+     {
+      "attribute": "phi_giao_dich",
+      "claim": "Biểu phí được nêu áp dụng từ ngày 20/08/2025.",
+      "quote": "Biểu phí DSC công bố áp dụng từ 20/08/2025"
+     },
+     {
+      "attribute": "phi_giao_dich",
+      "claim": "Tài khoản do Khối Tư vấn số quản lý có phí giao dịch cổ phiếu 0,1%.",
+      "quote": "| Khối Tư vấn số quản lý | **0,1%** |"
+     },
+     {
+      "attribute": "phi_giao_dich",
+      "claim": "Tài khoản do môi giới quản lý có phí giao dịch cổ phiếu 0,15–0,3%, tùy giá trị giao dịch/ngày.",
+      "quote": "| Môi giới quản lý | **0,15–0,3%**, tùy giá trị giao dịch/ngày |"
+     },
+     {
+      "attribute": "app_nen_tang",
+      "claim": "Có phản hồi trên App Store cho rằng màu chữ xanh khó nhìn, gây mỏi mắt.",
+      "quote": "có phản hồi trên App Store cho rằng màu chữ xanh khó nhìn, gây mỏi mắt."
+     }
+    ]
+   }
+  ]
+ },
+ "error": ""
+}

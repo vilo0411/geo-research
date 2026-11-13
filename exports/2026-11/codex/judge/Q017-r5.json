@@ -1,0 +1,80 @@
+{
+ "prompt_id": "Q017",
+ "run": "5",
+ "judge_version": 3,
+ "input_sha": "7ec4ccad015ef757546eb910465f83e2c0b73df3",
+ "model": "gpt-6.1-sol",
+ "started_at": "2026-11-13T16:24:44",
+ "ok": true,
+ "duration_sec": 27.2,
+ "usage": {
+  "input_tokens": 9277,
+  "cached_input_tokens": 0,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 646,
+  "reasoning_output_tokens": 125
+ },
+ "warnings": [],
+ "verdict": {
+  "answer_type": "danh_sach",
+  "top_pick": "TCBS",
+  "entities": [
+   {
+    "entity": "TCBS",
+    "sentiment": 2,
+    "evidence": "**Vốn nhỏ, mua tích lũy, không cần tư vấn riêng:** mình chọn **TCBS**.",
+    "recommendation": "khuyen_chon",
+    "list_position": 1,
+    "attributes": [
+     "phi_giao_dich",
+     "tu_van_moi_gioi"
+    ],
+    "positioning": "Phí thấp, phù hợp tự tìm hiểu và tự giao dịch",
+    "best_for": "Vốn nhỏ, mua tích lũy, không cần tư vấn riêng",
+    "drawback": "Có đối tác hỗ trợ thì phí có thể cao hơn",
+    "products": [
+     "iWealth Partner"
+    ],
+    "claims": []
+   },
+   {
+    "entity": "SSI",
+    "sentiment": 1,
+    "evidence": "**Mới hoàn toàn, cần người hướng dẫn:** cân nhắc **SSI hoặc VNDIRECT**",
+    "recommendation": "nam_trong_de_xuat",
+    "list_position": 2,
+    "attributes": [
+     "phi_giao_dich",
+     "tu_van_moi_gioi"
+    ],
+    "positioning": "Có lựa chọn giao dịch online hoặc đặt lệnh qua nhân viên",
+    "best_for": "Người mới cần hướng dẫn",
+    "drawback": "Phí đặt lệnh qua nhân viên cao hơn online",
+    "products": [
+     "Gói giao dịch chủ động"
+    ],
+    "claims": []
+   },
+   {
+    "entity": "VNDIRECT",
+    "sentiment": 1,
+    "evidence": "**Mới hoàn toàn, cần người hướng dẫn:** cân nhắc **SSI hoặc VNDIRECT**",
+    "recommendation": "nam_trong_de_xuat",
+    "list_position": 3,
+    "attributes": [
+     "phi_giao_dich",
+     "tu_van_moi_gioi"
+    ],
+    "positioning": "Có gói tự giao dịch và gói có chuyên viên đồng hành",
+    "best_for": "Người mới cần hướng dẫn",
+    "drawback": "Cần xác nhận biểu phí đúng gói trước khi mở",
+    "products": [
+     "DTA",
+     "DBA"
+    ],
+    "claims": []
+   }
+  ]
+ },
+ "error": ""
+}

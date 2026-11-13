@@ -1,0 +1,59 @@
+{
+ "prompt_id": "Q042",
+ "run": "2",
+ "judge_version": 3,
+ "input_sha": "a634b344fbb6b7305ec77ea1ab1f0811774589fa",
+ "model": "gpt-6.1-sol",
+ "started_at": "2026-11-13T16:31:34",
+ "ok": true,
+ "duration_sec": 21.6,
+ "usage": {
+  "input_tokens": 9135,
+  "cached_input_tokens": 0,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 461,
+  "reasoning_output_tokens": 110
+ },
+ "warnings": [],
+ "verdict": {
+  "answer_type": "danh_sach",
+  "top_pick": null,
+  "entities": [
+   {
+    "entity": "VNDIRECT",
+    "sentiment": 1,
+    "evidence": "Trang chính thức đang công bố lãi thực nhận sau thuế **5%/năm**",
+    "recommendation": "nam_trong_de_xuat",
+    "list_position": 1,
+    "attributes": [
+     "san_pham"
+    ],
+    "positioning": "Có DCash Grow sinh lời 5%/năm sau thuế, rút về tài khoản chứng khoán 24/7",
+    "best_for": "",
+    "drawback": "Nộp tối thiểu 5 triệu đồng/lần; rút trừ thời gian xử lý cuối ngày",
+    "products": [
+     "DCash Grow"
+    ],
+    "claims": []
+   },
+   {
+    "entity": "TCBS",
+    "sentiment": 0,
+    "evidence": "điều khoản được thiết kế dưới dạng **khách hàng cho TCBS vay**",
+    "recommendation": "nam_trong_de_xuat",
+    "list_position": 2,
+    "attributes": [
+     "san_pham"
+    ],
+    "positioning": "Có iSave sinh lời qua hình thức khách hàng cho TCBS vay",
+    "best_for": "Người có tiền nhàn rỗi",
+    "drawback": "Không phải tiết kiệm ngân hàng; cần kiểm tra lãi và điều kiện hiện hành",
+    "products": [
+     "iSave"
+    ],
+    "claims": []
+   }
+  ]
+ },
+ "error": ""
+}

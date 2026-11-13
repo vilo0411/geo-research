@@ -1,0 +1,70 @@
+{
+ "prompt_id": "Q052",
+ "run": "5",
+ "judge_version": 3,
+ "input_sha": "8c8108c1a15c712a02c7c4b846dc9958fba75bb7",
+ "model": "gpt-6.1-sol",
+ "started_at": "2026-11-13T16:35:20",
+ "ok": true,
+ "duration_sec": 16.2,
+ "usage": {
+  "input_tokens": 9302,
+  "cached_input_tokens": 7296,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 454,
+  "reasoning_output_tokens": 0
+ },
+ "warnings": [],
+ "verdict": {
+  "answer_type": "mot_ctck",
+  "top_pick": null,
+  "entities": [
+   {
+    "entity": "Chứng khoán DSC",
+    "sentiment": 1,
+    "evidence": "Nên cân nhắc mở",
+    "recommendation": "nam_trong_de_xuat",
+    "list_position": null,
+    "attributes": [
+     "phap_ly_xu_phat",
+     "phi_giao_dich",
+     "margin_lai_suat",
+     "app_nen_tang",
+     "cskh"
+    ],
+    "positioning": "Pháp lý rõ ràng, phí khác biệt theo loại tài khoản",
+    "best_for": "Người tự đầu tư bằng tiền có sẵn",
+    "drawback": "Phí môi giới có thể cao, cần kiểm tra điều kiện margin",
+    "products": [],
+    "claims": [
+     {
+      "attribute": "phap_ly_xu_phat",
+      "claim": "DSC là thành viên lưu ký mã 024 được VSDC ghi nhận.",
+      "quote": "DSC được VSDC ghi nhận là thành viên lưu ký mã 024"
+     },
+     {
+      "attribute": "phap_ly_xu_phat",
+      "claim": "DSC có giấy phép hoạt động do Ủy ban Chứng khoán Nhà nước cấp.",
+      "quote": "có giấy phép hoạt động do Ủy ban Chứng khoán Nhà nước cấp."
+     },
+     {
+      "attribute": "phi_giao_dich",
+      "claim": "Tài khoản do khối Tư vấn số quản lý có phí giao dịch 0,1%.",
+      "quote": "0,1%/giá trị giao dịch** với tài khoản do khối Tư vấn số quản lý"
+     },
+     {
+      "attribute": "phi_giao_dich",
+      "claim": "Tài khoản do môi giới quản lý có phí 0,15–0,3%, tùy tổng giá trị giao dịch trong ngày.",
+      "quote": "tài khoản do môi giới quản lý là **0,15–0,3%**, tùy tổng giá trị giao dịch trong ngày."
+     },
+     {
+      "attribute": "margin_lai_suat",
+      "claim": "Lãi suất margin được quy định theo từng thời kỳ; lãi quá hạn bằng 150% lãi trong hạn.",
+      "quote": "chính sách DSC quy định lãi suất theo từng thời kỳ, lãi quá hạn bằng 150% lãi trong hạn."
+     }
+    ]
+   }
+  ]
+ },
+ "error": ""
+}

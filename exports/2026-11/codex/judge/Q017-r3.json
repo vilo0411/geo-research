@@ -1,0 +1,75 @@
+{
+ "prompt_id": "Q017",
+ "run": "3",
+ "judge_version": 3,
+ "input_sha": "6f74b198c264a6eaccdba06e50aab72949685346",
+ "model": "gpt-6.1-sol",
+ "started_at": "2026-11-13T16:24:28",
+ "ok": true,
+ "duration_sec": 17.1,
+ "usage": {
+  "input_tokens": 9253,
+  "cached_input_tokens": 7296,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 541,
+  "reasoning_output_tokens": 52
+ },
+ "warnings": [],
+ "verdict": {
+  "answer_type": "danh_sach",
+  "top_pick": "TCBS",
+  "entities": [
+   {
+    "entity": "TCBS",
+    "sentiment": 2,
+    "evidence": "**Tự đầu tư, không cần môi giới:** ưu tiên xem TCBS trước.",
+    "recommendation": "khuyen_chon",
+    "list_position": 1,
+    "attributes": [
+     "phi_giao_dich",
+     "app_nen_tang"
+    ],
+    "positioning": "Phí thấp, phù hợp tự giao dịch online",
+    "best_for": "Người tự đầu tư, ưu tiên tiết kiệm phí",
+    "drawback": "Vẫn thu hộ phí Sở 0,03%, không hoàn toàn miễn phí",
+    "products": [],
+    "claims": []
+   },
+   {
+    "entity": "SSI",
+    "sentiment": 1,
+    "evidence": "SSI nếu muốn có người tư vấn, hỗ trợ trực tiếp.",
+    "recommendation": "khuyen_chon",
+    "list_position": 2,
+    "attributes": [
+     "tu_van_moi_gioi",
+     "cskh",
+     "phi_giao_dich"
+    ],
+    "positioning": "Có tư vấn viên và điểm hỗ trợ trực tiếp tại Hà Nội",
+    "best_for": "Người cần tư vấn, hướng dẫn trực tiếp",
+    "drawback": "Cần hỏi rõ phí và cân nhắc chất lượng người phụ trách",
+    "products": [],
+    "claims": []
+   },
+   {
+    "entity": "VNDIRECT",
+    "sentiment": 1,
+    "evidence": "**Cần người hướng dẫn:** trao đổi thử với SSI và VNDIRECT",
+    "recommendation": "nam_trong_de_xuat",
+    "list_position": 3,
+    "attributes": [
+     "cskh",
+     "phi_giao_dich",
+     "tu_van_moi_gioi"
+    ],
+    "positioning": "Lựa chọn có điểm giao dịch tại Hà Nội",
+    "best_for": "Người cần hướng dẫn tại Hà Nội",
+    "drawback": "Phí phụ thuộc gói dịch vụ",
+    "products": [],
+    "claims": []
+   }
+  ]
+ },
+ "error": ""
+}

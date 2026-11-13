@@ -1,0 +1,75 @@
+{
+ "prompt_id": "Q010",
+ "run": "1",
+ "judge_version": 3,
+ "input_sha": "ccea451f649087e453ddf836e5a4218cd7a9b3a3",
+ "model": "gpt-6.1-sol",
+ "started_at": "2026-11-13T16:20:39",
+ "ok": true,
+ "duration_sec": 16.2,
+ "usage": {
+  "input_tokens": 9240,
+  "cached_input_tokens": 0,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 533,
+  "reasoning_output_tokens": 55
+ },
+ "warnings": [],
+ "verdict": {
+  "answer_type": "so_sanh",
+  "top_pick": "DNSE",
+  "entities": [
+   {
+    "entity": "DNSE",
+    "sentiment": 2,
+    "evidence": "Không vay margin và muốn phí thấp, bạn nên xem **DNSE** trước",
+    "recommendation": "khuyen_chon",
+    "list_position": 1,
+    "attributes": [
+     "phi_giao_dich",
+     "margin_lai_suat"
+    ],
+    "positioning": "Phí thấp cho giao dịch online bằng tiền có sẵn",
+    "best_for": "Người giao dịch tiền mặt, không vay margin",
+    "drawback": "Vẫn cộng phí Sở; dùng margin áp dụng mức khác",
+    "products": [],
+    "claims": []
+   },
+   {
+    "entity": "TCBS",
+    "sentiment": 1,
+    "evidence": "**TCBS** là lựa chọn có mức phí công bố thấp, dễ đối chiếu.",
+    "recommendation": "nam_trong_de_xuat",
+    "list_position": 2,
+    "attributes": [
+     "phi_giao_dich",
+     "tu_van_moi_gioi"
+    ],
+    "positioning": "Mức phí công bố thấp, dễ đối chiếu",
+    "best_for": "",
+    "drawback": "Có đối tác tư vấn thì phí theo thỏa thuận",
+    "products": [
+     "iWealth Partner"
+    ],
+    "claims": []
+   },
+   {
+    "entity": "Shinhan",
+    "sentiment": 1,
+    "evidence": "Có chính sách **0% phí giao dịch trọn đời cho khách mới**",
+    "recommendation": "nam_trong_de_xuat",
+    "list_position": 3,
+    "attributes": [
+     "phi_giao_dich",
+     "khuyen_mai"
+    ],
+    "positioning": "Ưu đãi phí giao dịch 0% trọn đời có điều kiện",
+    "best_for": "Khách mới",
+    "drawback": "Phải duy trì duy nhất tài khoản Shinhan; chưa rõ miễn phí Sở",
+    "products": [],
+    "claims": []
+   }
+  ]
+ },
+ "error": ""
+}

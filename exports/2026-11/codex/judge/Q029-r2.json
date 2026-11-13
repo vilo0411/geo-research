@@ -1,0 +1,55 @@
+{
+ "prompt_id": "Q029",
+ "run": "2",
+ "judge_version": 3,
+ "input_sha": "09a1b8393a686a95a219170e4a4b6b1d3780b78e",
+ "model": "gpt-6.1-sol",
+ "started_at": "2026-11-13T16:29:01",
+ "ok": true,
+ "duration_sec": 12.1,
+ "usage": {
+  "input_tokens": 9049,
+  "cached_input_tokens": 0,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 332,
+  "reasoning_output_tokens": 53
+ },
+ "warnings": [],
+ "verdict": {
+  "answer_type": "kien_thuc",
+  "top_pick": null,
+  "entities": [
+   {
+    "entity": "SSI",
+    "sentiment": 0,
+    "evidence": "Một số nơi hỗ trợ mở qua VNeID mà không cần chụp giấy tờ, như [SSI]",
+    "recommendation": "nhac_qua",
+    "list_position": null,
+    "attributes": [
+     "mo_tai_khoan"
+    ],
+    "positioning": "Hỗ trợ mở tài khoản qua VNeID không cần chụp giấy tờ",
+    "best_for": "",
+    "drawback": "",
+    "products": [],
+    "claims": []
+   },
+   {
+    "entity": "VNDIRECT",
+    "sentiment": 0,
+    "evidence": "Xem [hướng dẫn mở online của VNDIRECT]",
+    "recommendation": "nhac_qua",
+    "list_position": null,
+    "attributes": [
+     "mo_tai_khoan"
+    ],
+    "positioning": "Được dẫn nguồn hướng dẫn giấy tờ và xác thực mở tài khoản online",
+    "best_for": "",
+    "drawback": "",
+    "products": [],
+    "claims": []
+   }
+  ]
+ },
+ "error": ""
+}

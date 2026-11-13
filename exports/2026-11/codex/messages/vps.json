@@ -1,0 +1,129 @@
+{
+ "entity": "VPS",
+ "input_sha": "dc39ccb182555b4cac86b911231bf5f5939d2ae5",
+ "ok": true,
+ "groups": [
+  {
+   "kind": "positioning",
+   "theme": "Dẫn đầu thị phần môi giới HOSE",
+   "members": [
+    0,
+    3,
+    4
+   ]
+  },
+  {
+   "kind": "positioning",
+   "theme": "Top ba công ty chứng khoán uy tín",
+   "members": [
+    1,
+    2
+   ]
+  },
+  {
+   "kind": "positioning",
+   "theme": "Lãi suất và ưu đãi margin",
+   "members": [
+    5,
+    6,
+    9,
+    10,
+    11
+   ]
+  },
+  {
+   "kind": "positioning",
+   "theme": "Giao dịch phái sinh chuyên biệt",
+   "members": [
+    15,
+    16,
+    17
+   ]
+  },
+  {
+   "kind": "positioning",
+   "theme": "Mở tài khoản đồng thời nhiều công ty",
+   "members": [
+    12,
+    13,
+    14
+   ]
+  },
+  {
+   "kind": "positioning",
+   "theme": "Khác",
+   "members": [
+    7,
+    8
+   ]
+  },
+  {
+   "kind": "best_for",
+   "theme": "Khách mở tài khoản từ 14/01/2026",
+   "members": [
+    0,
+    3
+   ]
+  },
+  {
+   "kind": "best_for",
+   "theme": "Người tìm margin lãi thấp",
+   "members": [
+    1
+   ]
+  },
+  {
+   "kind": "best_for",
+   "theme": "Người cần hướng dẫn",
+   "members": [
+    2
+   ]
+  },
+  {
+   "kind": "best_for",
+   "theme": "Người tự giao dịch, ưu tiên chi phí",
+   "members": [
+    4
+   ]
+  },
+  {
+   "kind": "best_for",
+   "theme": "Người muốn giao dịch phái sinh chuyên biệt",
+   "members": [
+    5,
+    6
+   ]
+  },
+  {
+   "kind": "drawback",
+   "theme": "Cần xác nhận điều kiện và thời hạn ưu đãi",
+   "members": [
+    0,
+    1,
+    3
+   ]
+  },
+  {
+   "kind": "drawback",
+   "theme": "Ưu đãi giới hạn thời gian và hạn mức",
+   "members": [
+    2
+   ]
+  },
+  {
+   "kind": "drawback",
+   "theme": "Lãi quá hạn cao hơn lãi trong hạn",
+   "members": [
+    4
+   ]
+  },
+  {
+   "kind": "drawback",
+   "theme": "Biểu phí cũ, cần xác nhận mức hiện hành",
+   "members": [
+    5
+   ]
+  }
+ ],
+ "error": ""
+}

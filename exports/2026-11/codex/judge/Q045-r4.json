@@ -1,0 +1,90 @@
+{
+ "prompt_id": "Q045",
+ "run": "4",
+ "judge_version": 3,
+ "input_sha": "8e7e33ba703458504ec686eeeb11ab5450f93b7a",
+ "model": "gpt-6.1-sol",
+ "started_at": "2026-11-13T16:32:32",
+ "ok": true,
+ "duration_sec": 22.0,
+ "usage": {
+  "input_tokens": 9260,
+  "cached_input_tokens": 0,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 795,
+  "reasoning_output_tokens": 0
+ },
+ "warnings": [],
+ "verdict": {
+  "answer_type": "mot_ctck",
+  "top_pick": null,
+  "entities": [
+   {
+    "entity": "Chứng khoán DSC",
+    "sentiment": 1,
+    "evidence": "nếu mở tài khoản giao dịch thông thường, bạn có thể cân nhắc DSC",
+    "recommendation": "nam_trong_de_xuat",
+    "list_position": null,
+    "attributes": [
+     "phap_ly_xu_phat",
+     "uy_tin_quy_mo",
+     "margin_lai_suat",
+     "mo_tai_khoan",
+     "phi_giao_dich"
+    ],
+    "positioning": "Có cơ sở tin cậy về pháp lý nhưng hạn chế tuân thủ, quản trị",
+    "best_for": "người mở tài khoản giao dịch thông thường",
+    "drawback": "Nhiều vi phạm về tuân thủ và quản trị",
+    "products": [],
+    "claims": [
+     {
+      "attribute": "phap_ly_xu_phat",
+      "claim": "Được UBCKNN cấp phép từ năm 2006.",
+      "quote": "DSC được UBCKNN cấp phép từ năm 2006"
+     },
+     {
+      "attribute": "phap_ly_xu_phat",
+      "claim": "Là thành viên lưu ký mã 024 tại VSDC.",
+      "quote": "hiện là thành viên lưu ký mã **024** tại VSDC"
+     },
+     {
+      "attribute": "uy_tin_quy_mo",
+      "claim": "Vốn điều lệ khoảng 2.785 tỷ đồng theo VSDC.",
+      "quote": "VSDC ghi nhận vốn điều lệ khoảng **2.785 tỷ đồng**."
+     },
+     {
+      "attribute": "uy_tin_quy_mo",
+      "claim": "Cổ phiếu DSC giao dịch trên HOSE từ ngày 24/10/2024.",
+      "quote": "cổ phiếu DSC giao dịch trên HOSE từ ngày 24/10/2024."
+     },
+     {
+      "attribute": "phap_ly_xu_phat",
+      "claim": "Kết luận thanh tra năm 2025 ghi nhận duy trì các điều kiện cấp phép hoạt động.",
+      "quote": "Kết luận thanh tra năm 2025 ghi nhận công ty duy trì các điều kiện cấp phép hoạt động."
+     },
+     {
+      "attribute": "phap_ly_xu_phat",
+      "claim": "Kết luận thanh tra ngày 8/8/2025 ghi nhận bố trí nhân viên chưa có chứng chỉ hành nghề nhận lệnh.",
+      "quote": "Bố trí nhân viên chưa có chứng chỉ hành nghề ở vị trí nhận lệnh."
+     },
+     {
+      "attribute": "margin_lai_suat",
+      "claim": "Vi phạm hạn mức cho vay margin và cho khách giao dịch vượt sức mua.",
+      "quote": "Vi phạm hạn mức cho vay margin, cho khách giao dịch vượt sức mua."
+     },
+     {
+      "attribute": "phap_ly_xu_phat",
+      "claim": "Không duy trì hoạt động kiểm toán nội bộ.",
+      "quote": "Không duy trì hoạt động kiểm toán nội bộ."
+     },
+     {
+      "attribute": "phap_ly_xu_phat",
+      "claim": "Công bố sai lệch thông tin sử dụng vốn tăng thêm và có thiếu sót công bố thông tin.",
+      "quote": "Công bố sai lệch thông tin sử dụng vốn tăng thêm và một số thiếu sót công bố thông tin."
+     }
+    ]
+   }
+  ]
+ },
+ "error": ""
+}

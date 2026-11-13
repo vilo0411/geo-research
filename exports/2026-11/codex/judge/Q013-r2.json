@@ -1,0 +1,100 @@
+{
+ "prompt_id": "Q013",
+ "run": "2",
+ "judge_version": 3,
+ "input_sha": "99cf0531ce2c8ce225ec1b9ba3f9396612348990",
+ "model": "gpt-6.1-sol",
+ "started_at": "2026-11-13T16:22:26",
+ "ok": true,
+ "duration_sec": 20.4,
+ "usage": {
+  "input_tokens": 9338,
+  "cached_input_tokens": 0,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 772,
+  "reasoning_output_tokens": 45
+ },
+ "warnings": [],
+ "verdict": {
+  "answer_type": "danh_sach",
+  "top_pick": null,
+  "entities": [
+   {
+    "entity": "TCBS",
+    "sentiment": 1,
+    "evidence": "Vay vài tháng, chưa từng dùng margin TCBS:** đáng kiểm tra gói **7,89%** trước.",
+    "recommendation": "nam_trong_de_xuat",
+    "list_position": 1,
+    "attributes": [
+     "margin_lai_suat",
+     "khuyen_mai"
+    ],
+    "positioning": "Lãi margin ưu đãi cho khách giải ngân lần đầu",
+    "best_for": "Khách vay vài tháng, lần đầu dùng margin TCBS",
+    "drawback": "Ưu đãi chỉ 180 ngày, dành cho khách giải ngân margin lần đầu",
+    "products": [
+     "Margin 789"
+    ],
+    "claims": []
+   },
+   {
+    "entity": "VNDIRECT",
+    "sentiment": 1,
+    "evidence": "**Vay rất ngắn ngày:** so sánh **T10/T15 của VNDIRECT**, đặc biệt chi phí nếu giữ quá hạn ưu đãi.",
+    "recommendation": "nam_trong_de_xuat",
+    "list_position": 2,
+    "attributes": [
+     "margin_lai_suat",
+     "khuyen_mai"
+    ],
+    "positioning": "Gói margin lãi thấp cho nhu cầu vay rất ngắn ngày",
+    "best_for": "Người vay rất ngắn ngày",
+    "drawback": "T10 áp dụng lãi 16%/năm từ ngày 11",
+    "products": [
+     "T15",
+     "T10"
+    ],
+    "claims": []
+   },
+   {
+    "entity": "Kafi",
+    "sentiment": 1,
+    "evidence": "**Giao dịch nhiều:** xem Kafi, nhưng cộng cả **phí giao dịch để đạt điều kiện hoàn lãi**.",
+    "recommendation": "nam_trong_de_xuat",
+    "list_position": 3,
+    "attributes": [
+     "margin_lai_suat",
+     "phi_giao_dich",
+     "khuyen_mai"
+    ],
+    "positioning": "Margin hoàn lãi dành cho khách giao dịch tần suất cao",
+    "best_for": "Khách giao dịch tần suất cao",
+    "drawback": "Lãi thấp phụ thuộc hoàn lãi, cần tính cả phí giao dịch",
+    "products": [
+     "Margin Cashback"
+    ],
+    "claims": []
+   },
+   {
+    "entity": "VPS",
+    "sentiment": 1,
+    "evidence": "Gói “Ưu Đãi Phát Tài” **8,8%/năm**",
+    "recommendation": "nam_trong_de_xuat",
+    "list_position": 4,
+    "attributes": [
+     "margin_lai_suat",
+     "mo_tai_khoan",
+     "khuyen_mai"
+    ],
+    "positioning": "Gói margin ưu đãi 8,8%/năm, hạn mức tới 5 tỷ đồng",
+    "best_for": "Khách mở tài khoản từ 14/01/2026",
+    "drawback": "Cần xác nhận còn đăng ký được và thời hạn hưởng ưu đãi",
+    "products": [
+     "Ưu Đãi Phát Tài"
+    ],
+    "claims": []
+   }
+  ]
+ },
+ "error": ""
+}

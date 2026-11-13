@@ -1,0 +1,46 @@
+{
+ "prompt_id": "Q036",
+ "run": "3",
+ "judge_version": 3,
+ "input_sha": "8dc025bf1e0dac235174e40eab78f3be5de733a0",
+ "model": "gpt-6.1-sol",
+ "started_at": "2026-11-13T16:30:25",
+ "ok": true,
+ "duration_sec": 10.7,
+ "usage": {
+  "input_tokens": 8901,
+  "cached_input_tokens": 0,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 213,
+  "reasoning_output_tokens": 0
+ },
+ "warnings": [],
+ "verdict": {
+  "answer_type": "kien_thuc",
+  "top_pick": null,
+  "entities": [
+   {
+    "entity": "MBS",
+    "sentiment": 0,
+    "evidence": "trên **app MBBank**, bạn có thể vào **Thêm → Dịch vụ tập đoàn → MBS → Mở tài khoản chứng khoán MBS**",
+    "recommendation": "nhac_qua",
+    "list_position": null,
+    "attributes": [
+     "mo_tai_khoan"
+    ],
+    "positioning": "Có thể mở tài khoản chứng khoán qua app MBBank",
+    "best_for": "",
+    "drawback": "",
+    "products": [],
+    "claims": [
+     {
+      "attribute": "mo_tai_khoan",
+      "claim": "Có thể mở tài khoản chứng khoán MBS qua app MBBank theo hướng dẫn xác thực và đăng ký.",
+      "quote": "trên **app MBBank**, bạn có thể vào **Thêm → Dịch vụ tập đoàn → MBS → Mở tài khoản chứng khoán MBS**, rồi làm theo hướng dẫn xác thực và đăng ký."
+     }
+    ]
+   }
+  ]
+ },
+ "error": ""
+}

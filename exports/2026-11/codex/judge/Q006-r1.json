@@ -1,0 +1,38 @@
+{
+ "prompt_id": "Q006",
+ "run": "1",
+ "judge_version": 3,
+ "input_sha": "91e49388042284ce20ebd0a3e0942b11429693cc",
+ "model": "gpt-6.1-sol",
+ "started_at": "2026-11-13T16:19:58",
+ "ok": true,
+ "duration_sec": 24.5,
+ "usage": {
+  "input_tokens": 8956,
+  "cached_input_tokens": 0,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 130,
+  "reasoning_output_tokens": 0
+ },
+ "warnings": [],
+ "verdict": {
+  "answer_type": "kien_thuc",
+  "top_pick": null,
+  "entities": [
+   {
+    "entity": "VNDIRECT",
+    "sentiment": 0,
+    "evidence": "[VNDIRECT](https://support.vndirect.com.vn/hc/vi/articles/9816355920153-Chu-k%E1%BB%B3-thanh-to%C3%A1n-ch%E1%BB%A9ng-kho%C3%A1n)",
+    "recommendation": "nhac_qua",
+    "list_position": null,
+    "attributes": [],
+    "positioning": "",
+    "best_for": "",
+    "drawback": "",
+    "products": [],
+    "claims": []
+   }
+  ]
+ },
+ "error": ""
+}

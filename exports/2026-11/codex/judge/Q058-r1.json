@@ -1,0 +1,52 @@
+{
+ "prompt_id": "Q058",
+ "run": "1",
+ "judge_version": 3,
+ "input_sha": "d65de690dcc656e3ce60d837eb18164e819f1fe3",
+ "model": "gpt-6.1-sol",
+ "started_at": "2026-11-13T16:36:42",
+ "ok": true,
+ "duration_sec": 10.1,
+ "usage": {
+  "input_tokens": 9147,
+  "cached_input_tokens": 0,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 233,
+  "reasoning_output_tokens": 0
+ },
+ "warnings": [],
+ "verdict": {
+  "answer_type": "kien_thuc",
+  "top_pick": null,
+  "entities": [
+   {
+    "entity": "TCBS",
+    "sentiment": 0,
+    "evidence": "TCBS công bố phí chuyển đi 1 đồng/cổ phiếu, tối đa 1 triệu đồng, và thời gian xử lý yêu cầu trong 5 ngày làm việc.",
+    "recommendation": "nhac_qua",
+    "list_position": null,
+    "attributes": [
+     "phi_giao_dich",
+     "khac"
+    ],
+    "positioning": "Được nêu làm ví dụ về phí và thời gian chuyển chứng khoán",
+    "best_for": "",
+    "drawback": "",
+    "products": [],
+    "claims": [
+     {
+      "attribute": "phi_giao_dich",
+      "claim": "Phí chuyển chứng khoán đi là 1 đồng/cổ phiếu, tối đa 1 triệu đồng.",
+      "quote": "TCBS công bố phí chuyển đi 1 đồng/cổ phiếu, tối đa 1 triệu đồng"
+     },
+     {
+      "attribute": "khac",
+      "claim": "Thời gian xử lý yêu cầu chuyển chứng khoán trong 5 ngày làm việc.",
+      "quote": "thời gian xử lý yêu cầu trong 5 ngày làm việc."
+     }
+    ]
+   }
+  ]
+ },
+ "error": ""
+}

@@ -1,0 +1,61 @@
+{
+ "prompt_id": "Q015",
+ "run": "5",
+ "judge_version": 3,
+ "input_sha": "5cc479f505db7b936edd5ed56b610cdd7797c5e8",
+ "model": "gpt-6.1-sol",
+ "started_at": "2026-11-13T16:23:39",
+ "ok": true,
+ "duration_sec": 10.2,
+ "usage": {
+  "input_tokens": 9012,
+  "cached_input_tokens": 0,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 244,
+  "reasoning_output_tokens": 0
+ },
+ "warnings": [],
+ "verdict": {
+  "answer_type": "danh_sach",
+  "top_pick": "TCBS",
+  "entities": [
+   {
+    "entity": "TCBS",
+    "sentiment": 2,
+    "evidence": "Nếu bạn mới bắt đầu, mình nghiêng về TCBS với app TCInvest để thử trước.",
+    "recommendation": "khuyen_chon",
+    "list_position": 1,
+    "attributes": [
+     "app_nen_tang",
+     "san_pham"
+    ],
+    "positioning": "Ứng dụng quản lý cổ phiếu, quỹ, trái phiếu, được ưu tiên cho người mới",
+    "best_for": "Người mới bắt đầu",
+    "drawback": "",
+    "products": [
+     "TCInvest"
+    ],
+    "claims": []
+   },
+   {
+    "entity": "VNDIRECT",
+    "sentiment": 1,
+    "evidence": "đáng thử nếu muốn theo dõi thị trường và giao dịch nhiều loại tài sản trên điện thoại",
+    "recommendation": "nam_trong_de_xuat",
+    "list_position": 2,
+    "attributes": [
+     "app_nen_tang",
+     "san_pham"
+    ],
+    "positioning": "Ứng dụng theo dõi thị trường và giao dịch nhiều loại tài sản",
+    "best_for": "Người muốn giao dịch đa tài sản trên điện thoại",
+    "drawback": "",
+    "products": [
+     "DGO"
+    ],
+    "claims": []
+   }
+  ]
+ },
+ "error": ""
+}

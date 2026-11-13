@@ -1,0 +1,78 @@
+{
+ "prompt_id": "Q015",
+ "run": "4",
+ "judge_version": 3,
+ "input_sha": "929196c22800c450e8b53fc4c24d02daca8df950",
+ "model": "gpt-6.1-sol",
+ "started_at": "2026-11-13T16:23:36",
+ "ok": true,
+ "duration_sec": 16.0,
+ "usage": {
+  "input_tokens": 9186,
+  "cached_input_tokens": 0,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 496,
+  "reasoning_output_tokens": 35
+ },
+ "warnings": [],
+ "verdict": {
+  "answer_type": "danh_sach",
+  "top_pick": "TCBS",
+  "entities": [
+   {
+    "entity": "TCBS",
+    "sentiment": 2,
+    "evidence": "Nếu bạn mới bắt đầu, mình nghiêng về TCBS với app TCInvest để thử trước.",
+    "recommendation": "khuyen_chon",
+    "list_position": 1,
+    "attributes": [
+     "app_nen_tang"
+    ],
+    "positioning": "App tùy chỉnh trang chủ, tìm tính năng thuận tiện cho người mới",
+    "best_for": "Người mới, muốn tùy chỉnh màn hình",
+    "drawback": "",
+    "products": [
+     "TCInvest"
+    ],
+    "claims": []
+   },
+   {
+    "entity": "VNDIRECT",
+    "sentiment": 1,
+    "evidence": "Bạn muốn theo dõi tài sản và giao dịch nhiều loại sản phẩm trong cùng một ứng dụng.",
+    "recommendation": "nam_trong_de_xuat",
+    "list_position": 2,
+    "attributes": [
+     "app_nen_tang",
+     "san_pham"
+    ],
+    "positioning": "App theo dõi tài sản và giao dịch nhiều loại sản phẩm",
+    "best_for": "Người muốn giao dịch nhiều sản phẩm cùng ứng dụng",
+    "drawback": "",
+    "products": [
+     "DGO"
+    ],
+    "claims": []
+   },
+   {
+    "entity": "SSI",
+    "sentiment": 0,
+    "evidence": "Bạn muốn cân nhắc thêm một ứng dụng giao dịch trên điện thoại, đi cùng nền tảng iBoard Web.",
+    "recommendation": "nam_trong_de_xuat",
+    "list_position": 3,
+    "attributes": [
+     "app_nen_tang"
+    ],
+    "positioning": "Ứng dụng giao dịch điện thoại đi cùng nền tảng web",
+    "best_for": "Người muốn cân nhắc thêm app giao dịch điện thoại",
+    "drawback": "",
+    "products": [
+     "iBoard Pro",
+     "iBoard Web"
+    ],
+    "claims": []
+   }
+  ]
+ },
+ "error": ""
+}

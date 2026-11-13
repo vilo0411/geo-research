@@ -1,0 +1,72 @@
+{
+ "prompt_id": "Q052",
+ "run": "2",
+ "judge_version": 3,
+ "input_sha": "aa956761c184aff5cb411552a4346c464a902eba",
+ "model": "gpt-6.1-sol",
+ "started_at": "2026-11-13T16:35:03",
+ "ok": true,
+ "duration_sec": 16.8,
+ "usage": {
+  "input_tokens": 9259,
+  "cached_input_tokens": 0,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 521,
+  "reasoning_output_tokens": 0
+ },
+ "warnings": [],
+ "verdict": {
+  "answer_type": "mot_ctck",
+  "top_pick": "Chứng khoán DSC",
+  "entities": [
+   {
+    "entity": "Chứng khoán DSC",
+    "sentiment": 1,
+    "evidence": "Nếu bạn tự mua bán và được áp dụng phí 0,1%, DSC là một lựa chọn có thể cân nhắc.",
+    "recommendation": "khuyen_chon",
+    "list_position": null,
+    "attributes": [
+     "phap_ly_xu_phat",
+     "phi_giao_dich",
+     "margin_lai_suat",
+     "app_nen_tang",
+     "tu_van_moi_gioi",
+     "cskh",
+     "khuyen_mai"
+    ],
+    "positioning": "Có pháp lý rõ ràng, đáng cân nhắc cho người tự giao dịch",
+    "best_for": "Người tự giao dịch được áp dụng phí 0,1%",
+    "drawback": "Phí môi giới cao hơn; chưa đủ bằng chứng về ứng dụng và tư vấn",
+    "products": [],
+    "claims": [
+     {
+      "attribute": "phap_ly_xu_phat",
+      "claim": "DSC là thành viên lưu ký tại VSDC, mã 024.",
+      "quote": "DSC được VSDC ghi nhận là thành viên lưu ký mã 024"
+     },
+     {
+      "attribute": "phap_ly_xu_phat",
+      "claim": "DSC có thông tin giấy phép do UBCKNN cấp.",
+      "quote": "có thông tin giấy phép do UBCKNN cấp."
+     },
+     {
+      "attribute": "phi_giao_dich",
+      "claim": "Biểu phí áp dụng từ 20/08/2025 quy định phí 0,1% giá trị giao dịch cho tài khoản do khối Tư vấn số quản lý.",
+      "quote": "biểu phí công bố áp dụng từ 20/08/2025 ghi mức **0,1%/giá trị giao dịch** với tài khoản do khối Tư vấn số quản lý"
+     },
+     {
+      "attribute": "phi_giao_dich",
+      "claim": "Tài khoản do môi giới quản lý có phí 0,15–0,3%, tùy giá trị giao dịch trong ngày.",
+      "quote": "tài khoản do môi giới quản lý có mức **0,15–0,3%**, tùy giá trị giao dịch trong ngày."
+     },
+     {
+      "attribute": "margin_lai_suat",
+      "claim": "Lãi suất margin trong hạn theo công bố từng thời kỳ; lãi quá hạn bằng 150% lãi trong hạn.",
+      "quote": "chính sách DSC quy định lãi suất trong hạn theo công bố từng thời kỳ, lãi quá hạn bằng 150% lãi trong hạn."
+     }
+    ]
+   }
+  ]
+ },
+ "error": ""
+}

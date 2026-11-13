@@ -1,0 +1,175 @@
+{
+ "prompt_id": "Q012",
+ "run": "2",
+ "judge_version": 3,
+ "input_sha": "432ab6a01468e4938d7a426df57efbd11c7c7396",
+ "model": "gpt-6.1-sol",
+ "started_at": "2026-11-13T16:21:34",
+ "ok": true,
+ "duration_sec": 34.0,
+ "usage": {
+  "input_tokens": 9305,
+  "cached_input_tokens": 0,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 1371,
+  "reasoning_output_tokens": 109
+ },
+ "warnings": [],
+ "verdict": {
+  "answer_type": "danh_sach",
+  "top_pick": null,
+  "entities": [
+   {
+    "entity": "SSI",
+    "sentiment": 2,
+    "evidence": "**SSI, TCBS và VPS là 3 cái tên nổi bật nhất**",
+    "recommendation": "nam_trong_de_xuat",
+    "list_position": 1,
+    "attributes": [
+     "uy_tin_quy_mo"
+    ],
+    "positioning": "Thuộc ba CTCK nổi bật nhất, hạng nhất bảng uy tín 2025",
+    "best_for": "",
+    "drawback": "",
+    "products": [],
+    "claims": []
+   },
+   {
+    "entity": "TCBS",
+    "sentiment": 2,
+    "evidence": "**SSI, TCBS và VPS là 3 cái tên nổi bật nhất**",
+    "recommendation": "nam_trong_de_xuat",
+    "list_position": 2,
+    "attributes": [
+     "uy_tin_quy_mo"
+    ],
+    "positioning": "Thuộc ba CTCK nổi bật nhất, hạng hai bảng uy tín 2025",
+    "best_for": "",
+    "drawback": "",
+    "products": [],
+    "claims": []
+   },
+   {
+    "entity": "VPS",
+    "sentiment": 2,
+    "evidence": "**SSI, TCBS và VPS là 3 cái tên nổi bật nhất**",
+    "recommendation": "nam_trong_de_xuat",
+    "list_position": 3,
+    "attributes": [
+     "uy_tin_quy_mo"
+    ],
+    "positioning": "Thuộc ba CTCK nổi bật nhất, hạng ba bảng uy tín 2025",
+    "best_for": "",
+    "drawback": "",
+    "products": [],
+    "claims": []
+   },
+   {
+    "entity": "HSC",
+    "sentiment": 1,
+    "evidence": "| 4 | **HSC** – Chứng khoán TP.HCM |",
+    "recommendation": "nam_trong_de_xuat",
+    "list_position": 4,
+    "attributes": [
+     "uy_tin_quy_mo"
+    ],
+    "positioning": "Hạng tư bảng xếp hạng CTCK uy tín Vietnam Report 2025",
+    "best_for": "",
+    "drawback": "",
+    "products": [],
+    "claims": []
+   },
+   {
+    "entity": "VNDIRECT",
+    "sentiment": 1,
+    "evidence": "| 5 | **VNDIRECT** |",
+    "recommendation": "nam_trong_de_xuat",
+    "list_position": 5,
+    "attributes": [
+     "uy_tin_quy_mo"
+    ],
+    "positioning": "Hạng năm bảng xếp hạng CTCK uy tín Vietnam Report 2025",
+    "best_for": "",
+    "drawback": "",
+    "products": [],
+    "claims": []
+   },
+   {
+    "entity": "Vietcap",
+    "sentiment": 1,
+    "evidence": "| 6 | **Vietcap** |",
+    "recommendation": "nam_trong_de_xuat",
+    "list_position": 6,
+    "attributes": [
+     "uy_tin_quy_mo"
+    ],
+    "positioning": "Hạng sáu bảng xếp hạng CTCK uy tín Vietnam Report 2025",
+    "best_for": "",
+    "drawback": "",
+    "products": [],
+    "claims": []
+   },
+   {
+    "entity": "MBS",
+    "sentiment": 1,
+    "evidence": "| 7 | **MBS** – Chứng khoán MB |",
+    "recommendation": "nam_trong_de_xuat",
+    "list_position": 7,
+    "attributes": [
+     "uy_tin_quy_mo"
+    ],
+    "positioning": "Hạng bảy bảng xếp hạng CTCK uy tín Vietnam Report 2025",
+    "best_for": "",
+    "drawback": "",
+    "products": [],
+    "claims": []
+   },
+   {
+    "entity": "SHS",
+    "sentiment": 1,
+    "evidence": "| 8 | **SHS** – Chứng khoán Sài Gòn – Hà Nội |",
+    "recommendation": "nam_trong_de_xuat",
+    "list_position": 8,
+    "attributes": [
+     "uy_tin_quy_mo"
+    ],
+    "positioning": "Hạng tám bảng xếp hạng CTCK uy tín Vietnam Report 2025",
+    "best_for": "",
+    "drawback": "",
+    "products": [],
+    "claims": []
+   },
+   {
+    "entity": "ACBS",
+    "sentiment": 1,
+    "evidence": "| 9 | **ACBS** – Chứng khoán ACB |",
+    "recommendation": "nam_trong_de_xuat",
+    "list_position": 9,
+    "attributes": [
+     "uy_tin_quy_mo"
+    ],
+    "positioning": "Hạng chín bảng xếp hạng CTCK uy tín Vietnam Report 2025",
+    "best_for": "",
+    "drawback": "",
+    "products": [],
+    "claims": []
+   },
+   {
+    "entity": "VPBankS",
+    "sentiment": 1,
+    "evidence": "| 10 | **VPBankS** – Chứng khoán VPBank |",
+    "recommendation": "nam_trong_de_xuat",
+    "list_position": 10,
+    "attributes": [
+     "uy_tin_quy_mo"
+    ],
+    "positioning": "Hạng mười bảng xếp hạng CTCK uy tín Vietnam Report 2025",
+    "best_for": "",
+    "drawback": "",
+    "products": [],
+    "claims": []
+   }
+  ]
+ },
+ "error": ""
+}

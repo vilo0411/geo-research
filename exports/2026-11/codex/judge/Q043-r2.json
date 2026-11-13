@@ -1,0 +1,46 @@
+{
+ "prompt_id": "Q043",
+ "run": "2",
+ "judge_version": 3,
+ "input_sha": "14bef42af73448bd8d48569fd5441fd3d9d2be8e",
+ "model": "gpt-6.1-sol",
+ "started_at": "2026-11-13T16:31:47",
+ "ok": true,
+ "duration_sec": 10.0,
+ "usage": {
+  "input_tokens": 9019,
+  "cached_input_tokens": 0,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 162,
+  "reasoning_output_tokens": 0
+ },
+ "warnings": [],
+ "verdict": {
+  "answer_type": "kien_thuc",
+  "top_pick": null,
+  "entities": [
+   {
+    "entity": "HSC",
+    "sentiment": 0,
+    "evidence": "Ví dụ, HSC công bố mức **0,04%/ngày**.",
+    "recommendation": "nhac_qua",
+    "list_position": null,
+    "attributes": [
+     "margin_lai_suat"
+    ],
+    "positioning": "Được nêu làm ví dụ về phí ứng trước tiền bán",
+    "best_for": "",
+    "drawback": "",
+    "products": [],
+    "claims": [
+     {
+      "attribute": "margin_lai_suat",
+      "claim": "HSC công bố phí ứng trước tiền bán chứng khoán 0,04%/ngày.",
+      "quote": "Ví dụ, HSC công bố mức **0,04%/ngày**."
+     }
+    ]
+   }
+  ]
+ },
+ "error": ""
+}

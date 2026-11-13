@@ -11,6 +11,7 @@ GEO tracker for a Vietnamese securities company (CTCK). It measures how ChatGPT 
 - Do not use the OpenAI API for measurement. `codex-run` strips `OPENAI_API_KEY` / `CODEX_API_KEY` and uses the ChatGPT login in a dedicated `CODEX_HOME` (`~/.codex-geo`).
 - Keep the isolation flags in `codex_args()` (ephemeral, ignore user config/rules, no AGENTS.md, no shell/memories/apps/plugins, empty temp cwd, live web search).
 - Standard library only (no pandas). Keep `geo.py` a single file.
+- `geo.py judge` is the only LLM analysis step: same isolation, but `web_search="disabled"` and a strict `--output-schema` built per run. It labels existing answers; it never produces answers. Bump `JUDGE_V` whenever `config/judge_instructions.md`, `config/attributes.csv` or the schema changes.
 - Code comments in English. User-facing output and reports in Vietnamese.
 - Files written for Excel use `utf-8-sig`.
 
@@ -24,6 +25,7 @@ GEO tracker for a Vietnamese securities company (CTCK). It measures how ChatGPT 
 - `python geo.py checklist --month M [--sample 20]`
 - `python geo.py inspect <export>`, `python geo.py parse <export|codex folder> [--month M]`
 - `python geo.py report --month M [--source codex|chatgpt]`, `python geo.py calibrate --month M`
+- `python geo.py judge --month M [--only Q009] [--limit N]` (resumable, cached in `exports/M/<source>/judge/`), `python geo.py judge-check --month M`, `python geo.py messages --month M` (theme clustering of judged positioning), `python geo.py entity <name>... --month M` (per-firm drill-down)
 - Test without touching real data: set `GEO_WORKDIR` to a temp dir.
 
 ## Formats

@@ -1,0 +1,67 @@
+{
+ "prompt_id": "Q052",
+ "run": "4",
+ "judge_version": 3,
+ "input_sha": "e8b72866cd4625d7821de1d370ed5639b02fd952",
+ "model": "gpt-6.1-sol",
+ "started_at": "2026-11-13T16:35:12",
+ "ok": true,
+ "duration_sec": 19.4,
+ "usage": {
+  "input_tokens": 9357,
+  "cached_input_tokens": 0,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 689,
+  "reasoning_output_tokens": 98
+ },
+ "warnings": [],
+ "verdict": {
+  "answer_type": "mot_ctck",
+  "top_pick": null,
+  "entities": [
+   {
+    "entity": "Chứng khoán DSC",
+    "sentiment": 1,
+    "evidence": "DSC đáng đưa vào danh sách cân nhắc nếu bạn được áp dụng mức phí 0,1% và thấy ứng dụng dễ dùng.",
+    "recommendation": "nam_trong_de_xuat",
+    "list_position": null,
+    "attributes": [
+     "phi_giao_dich",
+     "margin_lai_suat",
+     "uy_tin_quy_mo",
+     "app_nen_tang",
+     "tu_van_moi_gioi",
+     "cskh",
+     "mo_tai_khoan"
+    ],
+    "positioning": "Đáng cân nhắc với phí 0,1%, nên thử nhỏ trước",
+    "best_for": "Người tự giao dịch, không vay margin",
+    "drawback": "Phí môi giới cao hơn; cần xem kỹ điều kiện margin",
+    "products": [],
+    "claims": [
+     {
+      "attribute": "phi_giao_dich",
+      "claim": "Tài khoản do khối Tư vấn số quản lý có phí giao dịch 0,1%.",
+      "quote": "Tài khoản do **khối Tư vấn số quản lý:** phí giao dịch **0,1%**."
+     },
+     {
+      "attribute": "phi_giao_dich",
+      "claim": "Tài khoản do môi giới quản lý có phí 0,15–0,3%, tùy giá trị giao dịch trong ngày.",
+      "quote": "Tài khoản do **môi giới quản lý:** **0,15–0,3%**, tùy giá trị giao dịch trong ngày."
+     },
+     {
+      "attribute": "uy_tin_quy_mo",
+      "claim": "Theo công bố tại đại hội cổ đông 2026, lợi nhuận sau thuế năm 2025 hơn 275 tỷ đồng.",
+      "quote": "Theo công bố tại đại hội cổ đông 2026, DSC ghi nhận lợi nhuận sau thuế năm 2025 hơn 275 tỷ đồng."
+     },
+     {
+      "attribute": "margin_lai_suat",
+      "claim": "Lãi suất margin thay đổi theo từng thời kỳ, lãi quá hạn bằng 150% lãi trong hạn và có điều kiện bán tài sản bảo đảm.",
+      "quote": "Chính sách DSC quy định lãi suất theo từng thời kỳ, lãi quá hạn bằng **150% lãi trong hạn**, đồng thời có các điều kiện bán tài sản bảo đảm."
+     }
+    ]
+   }
+  ]
+ },
+ "error": ""
+}

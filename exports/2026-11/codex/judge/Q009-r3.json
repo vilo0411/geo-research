@@ -1,0 +1,76 @@
+{
+ "prompt_id": "Q009",
+ "run": "3",
+ "judge_version": 3,
+ "input_sha": "6736224606b522d73b1c60cce35533f6e92717cb",
+ "model": "gpt-6.1-sol",
+ "started_at": "2026-11-13T16:20:22",
+ "ok": true,
+ "duration_sec": 16.3,
+ "usage": {
+  "input_tokens": 9210,
+  "cached_input_tokens": 0,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 550,
+  "reasoning_output_tokens": 44
+ },
+ "warnings": [],
+ "verdict": {
+  "answer_type": "danh_sach",
+  "top_pick": "TCBS",
+  "entities": [
+   {
+    "entity": "TCBS",
+    "sentiment": 2,
+    "evidence": "Nếu mới bắt đầu, tự mua cổ phiếu/ETF và không dùng tiền vay: mình nghiêng về TCBS",
+    "recommendation": "khuyen_chon",
+    "list_position": 1,
+    "attributes": [
+     "phi_giao_dich",
+     "tu_van_moi_gioi",
+     "san_pham"
+    ],
+    "positioning": "Phí môi giới thấp, phù hợp tự đầu tư",
+    "best_for": "Người mới tự mua cổ phiếu/ETF, không vay",
+    "drawback": "Tài khoản có đối tác tư vấn có thể áp dụng phí khác",
+    "products": [
+     "iWealth Partner"
+    ],
+    "claims": []
+   },
+   {
+    "entity": "SSI",
+    "sentiment": 1,
+    "evidence": "Muốn lựa chọn dịch vụ chủ động hoặc có người hỗ trợ",
+    "recommendation": "nam_trong_de_xuat",
+    "list_position": 2,
+    "attributes": [
+     "phi_giao_dich",
+     "tu_van_moi_gioi"
+    ],
+    "positioning": "Có lựa chọn dịch vụ chủ động hoặc có người hỗ trợ",
+    "best_for": "Người muốn chủ động hoặc cần hỗ trợ",
+    "drawback": "Cần yêu cầu báo phí đúng kênh và dịch vụ",
+    "products": [],
+    "claims": []
+   },
+   {
+    "entity": "VNDIRECT",
+    "sentiment": 1,
+    "evidence": "Muốn chọn gói tài khoản theo nhu cầu",
+    "recommendation": "nam_trong_de_xuat",
+    "list_position": 3,
+    "attributes": [
+     "phi_giao_dich",
+     "tu_van_moi_gioi"
+    ],
+    "positioning": "Gói tài khoản theo nhu cầu tự giao dịch hoặc có tư vấn",
+    "best_for": "Người muốn chọn gói tài khoản theo nhu cầu",
+    "drawback": "Phí phụ thuộc gói tài khoản, cần xác nhận trước",
+    "products": [],
+    "claims": []
+   }
+  ]
+ },
+ "error": ""
+}

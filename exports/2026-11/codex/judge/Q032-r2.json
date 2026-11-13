@@ -1,0 +1,55 @@
+{
+ "prompt_id": "Q032",
+ "run": "2",
+ "judge_version": 3,
+ "input_sha": "482a2c59468fee855904408bd685bf636f72cc14",
+ "model": "gpt-6.1-sol",
+ "started_at": "2026-11-13T16:29:30",
+ "ok": true,
+ "duration_sec": 12.7,
+ "usage": {
+  "input_tokens": 9380,
+  "cached_input_tokens": 0,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 348,
+  "reasoning_output_tokens": 58
+ },
+ "warnings": [],
+ "verdict": {
+  "answer_type": "kien_thuc",
+  "top_pick": null,
+  "entities": [
+   {
+    "entity": "Vietcap",
+    "sentiment": 0,
+    "evidence": "[Hướng dẫn của Vietcap]",
+    "recommendation": "nhac_qua",
+    "list_position": null,
+    "attributes": [
+     "mo_tai_khoan"
+    ],
+    "positioning": "Nguồn hướng dẫn hồ sơ mở tài khoản cho người nước ngoài",
+    "best_for": "",
+    "drawback": "",
+    "products": [],
+    "claims": []
+   },
+   {
+    "entity": "TCBS",
+    "sentiment": 0,
+    "evidence": "có nơi cho khai báo online nhưng vẫn yêu cầu gửi hộ chiếu đã chứng thực để hoàn tất thủ tục. [Ví dụ tại TCBS]",
+    "recommendation": "nhac_qua",
+    "list_position": null,
+    "attributes": [
+     "mo_tai_khoan"
+    ],
+    "positioning": "Ví dụ mở tài khoản online cần gửi hộ chiếu chứng thực",
+    "best_for": "",
+    "drawback": "Vẫn yêu cầu gửi hộ chiếu đã chứng thực để hoàn tất thủ tục",
+    "products": [],
+    "claims": []
+   }
+  ]
+ },
+ "error": ""
+}

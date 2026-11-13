@@ -1,0 +1,85 @@
+{
+ "prompt_id": "Q012",
+ "run": "3",
+ "judge_version": 3,
+ "input_sha": "be46341e5a3067b1c39c9b42175f95464c4ef62b",
+ "model": "gpt-6.1-sol",
+ "started_at": "2026-11-13T16:21:43",
+ "ok": true,
+ "duration_sec": 17.6,
+ "usage": {
+  "input_tokens": 9239,
+  "cached_input_tokens": 0,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 587,
+  "reasoning_output_tokens": 41
+ },
+ "warnings": [],
+ "verdict": {
+  "answer_type": "danh_sach",
+  "top_pick": null,
+  "entities": [
+   {
+    "entity": "SSI",
+    "sentiment": 1,
+    "evidence": "Có thể bắt đầu so sánh **SSI, TCBS và VPS**.",
+    "recommendation": "nam_trong_de_xuat",
+    "list_position": 1,
+    "attributes": [
+     "uy_tin_quy_mo"
+    ],
+    "positioning": "Đứng đầu bảng xếp hạng CTCK uy tín năm 2026 của Vietnam Report",
+    "best_for": "",
+    "drawback": "",
+    "products": [],
+    "claims": []
+   },
+   {
+    "entity": "TCBS",
+    "sentiment": 1,
+    "evidence": "Có thể bắt đầu so sánh **SSI, TCBS và VPS**.",
+    "recommendation": "nam_trong_de_xuat",
+    "list_position": 2,
+    "attributes": [
+     "uy_tin_quy_mo"
+    ],
+    "positioning": "Đứng thứ hai bảng xếp hạng CTCK uy tín năm 2026 của Vietnam Report",
+    "best_for": "",
+    "drawback": "",
+    "products": [],
+    "claims": []
+   },
+   {
+    "entity": "VPS",
+    "sentiment": 1,
+    "evidence": "Có thể bắt đầu so sánh **SSI, TCBS và VPS**.",
+    "recommendation": "nam_trong_de_xuat",
+    "list_position": 3,
+    "attributes": [
+     "uy_tin_quy_mo"
+    ],
+    "positioning": "Đứng thứ ba bảng xếp hạng CTCK uy tín năm 2026 của Vietnam Report",
+    "best_for": "",
+    "drawback": "",
+    "products": [],
+    "claims": []
+   },
+   {
+    "entity": "ACBS",
+    "sentiment": 1,
+    "evidence": "cũng được xác nhận thuộc Top 10 năm 2026, đánh dấu năm thứ ba liên tiếp có mặt trong danh sách.",
+    "recommendation": "nam_trong_de_xuat",
+    "list_position": null,
+    "attributes": [
+     "uy_tin_quy_mo"
+    ],
+    "positioning": "Thuộc Top 10 CTCK uy tín năm 2026, năm thứ ba liên tiếp",
+    "best_for": "",
+    "drawback": "",
+    "products": [],
+    "claims": []
+   }
+  ]
+ },
+ "error": ""
+}

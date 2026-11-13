@@ -1,0 +1,63 @@
+{
+ "prompt_id": "Q014",
+ "run": "4",
+ "judge_version": 3,
+ "input_sha": "8ed93548eba0ee5dfed1078381dc56dd3014fcaa",
+ "model": "gpt-6.1-sol",
+ "started_at": "2026-11-13T16:23:07",
+ "ok": true,
+ "duration_sec": 14.7,
+ "usage": {
+  "input_tokens": 9129,
+  "cached_input_tokens": 0,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 417,
+  "reasoning_output_tokens": 68
+ },
+ "warnings": [],
+ "verdict": {
+  "answer_type": "so_sanh",
+  "top_pick": "TCBS",
+  "entities": [
+   {
+    "entity": "TCBS",
+    "sentiment": 2,
+    "evidence": "**Nếu bạn là sinh viên, vốn nhỏ và muốn tự đầu tư, mình nghiêng về TCBS** vì phí giao dịch thấp.",
+    "recommendation": "khuyen_chon",
+    "list_position": 1,
+    "attributes": [
+     "phi_giao_dich",
+     "app_nen_tang",
+     "tu_van_moi_gioi"
+    ],
+    "positioning": "Phí thấp, phù hợp sinh viên vốn nhỏ tự đầu tư",
+    "best_for": "Sinh viên vốn nhỏ, tự đầu tư",
+    "drawback": "Có đối tác tư vấn, phí có thể tăng đến 0,3%",
+    "products": [
+     "TCInvest",
+     "iWealth Partner"
+    ],
+    "claims": []
+   },
+   {
+    "entity": "SSI",
+    "sentiment": 0,
+    "evidence": "Muốn một lựa chọn khác để trải nghiệm nền tảng trước khi quyết định",
+    "recommendation": "nam_trong_de_xuat",
+    "list_position": 2,
+    "attributes": [
+     "phi_giao_dich",
+     "app_nen_tang"
+    ],
+    "positioning": "Lựa chọn thay thế để trải nghiệm nền tảng",
+    "best_for": "Người muốn trải nghiệm nền tảng",
+    "drawback": "",
+    "products": [
+     "iBoard"
+    ],
+    "claims": []
+   }
+  ]
+ },
+ "error": ""
+}

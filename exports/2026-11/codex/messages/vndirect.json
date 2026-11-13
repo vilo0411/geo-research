@@ -1,0 +1,233 @@
+{
+ "entity": "VNDIRECT",
+ "input_sha": "afa5146d8a0f942196448661415dac7cad15b521",
+ "ok": true,
+ "groups": [
+  {
+   "kind": "positioning",
+   "theme": "Chọn tự giao dịch hoặc chuyên viên hỗ trợ",
+   "members": [
+    1,
+    2,
+    3,
+    4,
+    20,
+    21,
+    23,
+    24,
+    25,
+    26,
+    27,
+    29,
+    30,
+    31,
+    32
+   ]
+  },
+  {
+   "kind": "positioning",
+   "theme": "Ứng dụng đa tài sản, dữ liệu và phân tích",
+   "members": [
+    5,
+    6,
+    7,
+    8,
+    9,
+    16,
+    17,
+    18,
+    19,
+    50,
+    51
+   ]
+  },
+  {
+   "kind": "positioning",
+   "theme": "Margin và ưu đãi lãi vay ngắn hạn",
+   "members": [
+    14,
+    15,
+    33,
+    34,
+    35
+   ]
+  },
+  {
+   "kind": "positioning",
+   "theme": "Mở tài khoản và chính sách phí",
+   "members": [
+    28,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    42,
+    44,
+    45,
+    46
+   ]
+  },
+  {
+   "kind": "positioning",
+   "theme": "Sản phẩm sinh lời và kế hoạch đầu tư",
+   "members": [
+    43,
+    47,
+    48,
+    52
+   ]
+  },
+  {
+   "kind": "positioning",
+   "theme": "Khác",
+   "members": [
+    0,
+    10,
+    11,
+    12,
+    13,
+    22,
+    49
+   ]
+  },
+  {
+   "kind": "best_for",
+   "theme": "Người muốn chọn gói hoặc được chuyên viên hỗ trợ",
+   "members": [
+    0,
+    1,
+    2,
+    3,
+    15,
+    16,
+    18,
+    19,
+    20,
+    21,
+    22,
+    24,
+    25,
+    26,
+    27
+   ]
+  },
+  {
+   "kind": "best_for",
+   "theme": "Người muốn quản lý, giao dịch đa tài sản",
+   "members": [
+    4,
+    6,
+    7,
+    11,
+    13,
+    14
+   ]
+  },
+  {
+   "kind": "best_for",
+   "theme": "Người cần dữ liệu, phân tích và AI",
+   "members": [
+    5,
+    8,
+    12,
+    33
+   ]
+  },
+  {
+   "kind": "best_for",
+   "theme": "Người vay ngắn hạn",
+   "members": [
+    9,
+    10
+   ]
+  },
+  {
+   "kind": "best_for",
+   "theme": "Người quan tâm chi phí và thương lượng phí",
+   "members": [
+    29,
+    30,
+    31
+   ]
+  },
+  {
+   "kind": "best_for",
+   "theme": "Khác",
+   "members": [
+    17,
+    23,
+    28,
+    32,
+    34
+   ]
+  },
+  {
+   "kind": "drawback",
+   "theme": "Phí tùy gói, cần xác nhận và tính đủ",
+   "members": [
+    0,
+    1,
+    2,
+    4,
+    5,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    21,
+    22,
+    23
+   ]
+  },
+  {
+   "kind": "drawback",
+   "theme": "Nhiều tính năng cần làm quen, phí tùy dịch vụ",
+   "members": [
+    3,
+    6
+   ]
+  },
+  {
+   "kind": "drawback",
+   "theme": "Lãi vay tăng sau thời gian ưu đãi",
+   "members": [
+    7,
+    8,
+    16,
+    17,
+    18
+   ]
+  },
+  {
+   "kind": "drawback",
+   "theme": "Giới hạn thời gian, hạn mức và xử lý tiền",
+   "members": [
+    19,
+    24,
+    25
+   ]
+  },
+  {
+   "kind": "drawback",
+   "theme": "AI không phải khuyến nghị hay chọn cổ phiếu",
+   "members": [
+    26,
+    27,
+    28
+   ]
+  },
+  {
+   "kind": "drawback",
+   "theme": "Khác",
+   "members": [
+    9,
+    20
+   ]
+  }
+ ],
+ "error": ""
+}

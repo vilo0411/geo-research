@@ -1,0 +1,53 @@
+{
+ "prompt_id": "Q026",
+ "run": "2",
+ "judge_version": 3,
+ "input_sha": "51305c70302fac5c83364a802f644733e0d3028d",
+ "model": "gpt-6.1-sol",
+ "started_at": "2026-11-13T16:28:18",
+ "ok": true,
+ "duration_sec": 8.2,
+ "usage": {
+  "input_tokens": 9059,
+  "cached_input_tokens": 0,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 159,
+  "reasoning_output_tokens": 0
+ },
+ "warnings": [],
+ "verdict": {
+  "answer_type": "kien_thuc",
+  "top_pick": null,
+  "entities": [
+   {
+    "entity": "MBS",
+    "sentiment": 0,
+    "evidence": "Ví dụ biểu phí MBS",
+    "recommendation": "nhac_qua",
+    "list_position": null,
+    "attributes": [
+     "phi_giao_dich"
+    ],
+    "positioning": "Được dẫn làm ví dụ về biểu phí giao dịch",
+    "best_for": "",
+    "drawback": "",
+    "products": [],
+    "claims": []
+   },
+   {
+    "entity": "HSC",
+    "sentiment": 0,
+    "evidence": "Thông báo HSC",
+    "recommendation": "nhac_qua",
+    "list_position": null,
+    "attributes": [],
+    "positioning": "Nguồn thông báo thuế cổ phiếu thưởng và ESOP",
+    "best_for": "",
+    "drawback": "",
+    "products": [],
+    "claims": []
+   }
+  ]
+ },
+ "error": ""
+}

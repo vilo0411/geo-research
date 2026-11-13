@@ -1,0 +1,82 @@
+{
+ "prompt_id": "Q048",
+ "run": "1",
+ "judge_version": 3,
+ "input_sha": "9c064500c7c6e386041b778a1f789d69b44b7795",
+ "model": "gpt-6.1-sol",
+ "started_at": "2026-11-13T16:33:33",
+ "ok": true,
+ "duration_sec": 17.4,
+ "usage": {
+  "input_tokens": 9360,
+  "cached_input_tokens": 0,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 554,
+  "reasoning_output_tokens": 0
+ },
+ "warnings": [],
+ "verdict": {
+  "answer_type": "mot_ctck",
+  "top_pick": null,
+  "entities": [
+   {
+    "entity": "Chứng khoán DSC",
+    "sentiment": 1,
+    "evidence": "Có thể thử nếu bạn đầu tư cơ bản và được áp dụng mức phí phù hợp.",
+    "recommendation": "nam_trong_de_xuat",
+    "list_position": null,
+    "attributes": [
+     "app_nen_tang",
+     "mo_tai_khoan",
+     "phi_giao_dich",
+     "cskh"
+    ],
+    "positioning": "App đủ nghiệp vụ cơ bản, phí phù hợp tùy nhóm tài khoản",
+    "best_for": "người đầu tư cơ bản, tự giao dịch",
+    "drawback": "Phí khác theo nhóm; chưa kiểm chứng tốc độ và độ ổn định",
+    "products": [
+     "DSC Trading",
+     "DSC-OTP"
+    ],
+    "claims": [
+     {
+      "attribute": "mo_tai_khoan",
+      "claim": "App hỗ trợ mở tài khoản eKYC.",
+      "quote": "mở tài khoản eKYC"
+     },
+     {
+      "attribute": "app_nen_tang",
+      "claim": "App hỗ trợ đặt, hủy, sửa lệnh và các nghiệp vụ quản lý tài khoản.",
+      "quote": "đặt/hủy/sửa lệnh, theo dõi danh mục và lãi/lỗ, chuyển tiền, sao kê, đăng ký quyền mua"
+     },
+     {
+      "attribute": "cskh",
+      "claim": "Có hướng dẫn sử dụng tương đối chi tiết.",
+      "quote": "Có hướng dẫn sử dụng tương đối chi tiết."
+     },
+     {
+      "attribute": "app_nen_tang",
+      "claim": "Có DSC-OTP và đăng nhập bằng vân tay hoặc khuôn mặt.",
+      "quote": "DSC-OTP và đăng nhập bằng vân tay/khuôn mặt."
+     },
+     {
+      "attribute": "phi_giao_dich",
+      "claim": "Biểu phí công khai áp dụng mức 0,1% giá trị giao dịch cho tài khoản thuộc khối Tư vấn số.",
+      "quote": "biểu phí công khai ghi mức **0,1% giá trị giao dịch** cho tài khoản thuộc khối Tư vấn số."
+     },
+     {
+      "attribute": "phi_giao_dich",
+      "claim": "Tài khoản do môi giới quản lý giao dịch dưới 100 triệu đồng/ngày có mức phí công bố 0,3%.",
+      "quote": "tài khoản do môi giới quản lý, giao dịch dưới 100 triệu đồng/ngày có mức công bố **0,3%**."
+     },
+     {
+      "attribute": "app_nen_tang",
+      "claim": "Các mô tả nhanh và thân thiện trên kho ứng dụng là thông tin từ nhà phát triển, không phải kiểm thử độc lập.",
+      "quote": "Các mô tả “nhanh”, “thân thiện” trên kho ứng dụng là thông tin từ nhà phát triển, không phải kết quả kiểm thử độc lập."
+     }
+    ]
+   }
+  ]
+ },
+ "error": ""
+}

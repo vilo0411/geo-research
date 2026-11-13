@@ -1,0 +1,75 @@
+{
+ "prompt_id": "Q020",
+ "run": "4",
+ "judge_version": 3,
+ "input_sha": "442eafd73c595753a6a6dc947d516c0d0bedd812",
+ "model": "gpt-6.1-sol",
+ "started_at": "2026-11-13T16:26:12",
+ "ok": true,
+ "duration_sec": 17.9,
+ "usage": {
+  "input_tokens": 9148,
+  "cached_input_tokens": 0,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 576,
+  "reasoning_output_tokens": 0
+ },
+ "warnings": [],
+ "verdict": {
+  "answer_type": "so_sanh",
+  "top_pick": "Chứng khoán DSC",
+  "entities": [
+   {
+    "entity": "Chứng khoán DSC",
+    "sentiment": 1,
+    "evidence": "DSC nếu bạn tự chọn cổ phiếu, ưu tiên phí thấp",
+    "recommendation": "khuyen_chon",
+    "list_position": 1,
+    "attributes": [
+     "phi_giao_dich",
+     "tu_van_moi_gioi",
+     "margin_lai_suat"
+    ],
+    "positioning": "Phí thấp, phù hợp người tự chọn cổ phiếu",
+    "best_for": "Người tự giao dịch, ưu tiên phí thấp",
+    "drawback": "Có môi giới hỗ trợ áp dụng biểu phí khác, cần xác nhận",
+    "products": [],
+    "claims": [
+     {
+      "attribute": "phi_giao_dich",
+      "claim": "Phí tự giao dịch là 0,10% với tài khoản do khối Tư vấn số quản lý.",
+      "quote": "**0,10%** với tài khoản do khối Tư vấn số quản lý"
+     },
+     {
+      "attribute": "phi_giao_dich",
+      "claim": "Giao dịch mua 100 triệu đồng có phí 100.000 đồng, chưa tính thuế và phí khác.",
+      "quote": "| Ví dụ mua 100 triệu đồng | 100.000 đồng phí | 150.000 đồng phí |"
+     },
+     {
+      "attribute": "phi_giao_dich",
+      "claim": "Tài khoản có môi giới hỗ trợ áp dụng biểu phí khác, cần xác nhận theo tài khoản.",
+      "quote": "| Nếu có môi giới hỗ trợ | Biểu phí khác; cần xác nhận theo tài khoản | Biểu phí khác; cần xác nhận theo tài khoản |"
+     }
+    ]
+   },
+   {
+    "entity": "SSI",
+    "sentiment": 0,
+    "evidence": "**0,15%** với dịch vụ giao dịch chủ động, đặt lệnh online",
+    "recommendation": "chi_liet_ke",
+    "list_position": 2,
+    "attributes": [
+     "phi_giao_dich",
+     "tu_van_moi_gioi",
+     "margin_lai_suat"
+    ],
+    "positioning": "Phí giao dịch online cao hơn DSC trong bảng so sánh",
+    "best_for": "",
+    "drawback": "Phí tự giao dịch cao hơn DSC trong bảng so sánh",
+    "products": [],
+    "claims": []
+   }
+  ]
+ },
+ "error": ""
+}

@@ -1,0 +1,303 @@
+{
+ "entity": "TCBS",
+ "input_sha": "2724460135c198bb5f3c658a9efa40fcf32a1360",
+ "ok": true,
+ "groups": [
+  {
+   "kind": "positioning",
+   "theme": "Phí thấp, minh bạch, phù hợp tự đầu tư",
+   "members": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    23,
+    24,
+    25,
+    26,
+    27,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49,
+    53,
+    54,
+    55
+   ]
+  },
+  {
+   "kind": "positioning",
+   "theme": "Thứ hạng uy tín và thị phần cao",
+   "members": [
+    15,
+    16,
+    17,
+    18,
+    19
+   ]
+  },
+  {
+   "kind": "positioning",
+   "theme": "Ưu đãi lãi vay margin có điều kiện",
+   "members": [
+    20,
+    21,
+    22,
+    50,
+    51,
+    52
+   ]
+  },
+  {
+   "kind": "positioning",
+   "theme": "Ứng dụng tiện ích và tư vấn AI",
+   "members": [
+    28,
+    29,
+    30,
+    31,
+    32,
+    70,
+    71,
+    72
+   ]
+  },
+  {
+   "kind": "positioning",
+   "theme": "Trái phiếu, quỹ định kỳ và iSave",
+   "members": [
+    61,
+    62,
+    63,
+    64,
+    65,
+    66,
+    67,
+    68,
+    69
+   ]
+  },
+  {
+   "kind": "positioning",
+   "theme": "Khác",
+   "members": [
+    56,
+    57,
+    58,
+    59,
+    60,
+    73,
+    74
+   ]
+  },
+  {
+   "kind": "best_for",
+   "theme": "Người tự đầu tư, ưu tiên chi phí",
+   "members": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    36,
+    37,
+    38,
+    39,
+    40,
+    43,
+    44,
+    45
+   ]
+  },
+  {
+   "kind": "best_for",
+   "theme": "Khách vay margin hoặc chuyển cổ phiếu",
+   "members": [
+    13,
+    14,
+    15,
+    41,
+    42
+   ]
+  },
+  {
+   "kind": "best_for",
+   "theme": "Sinh viên và người vốn nhỏ tự đầu tư",
+   "members": [
+    16,
+    17,
+    18,
+    19,
+    20,
+    35
+   ]
+  },
+  {
+   "kind": "best_for",
+   "theme": "Người mới hoặc muốn tùy chỉnh, quản lý app",
+   "members": [
+    21,
+    22,
+    23,
+    24,
+    25
+   ]
+  },
+  {
+   "kind": "best_for",
+   "theme": "Người đầu tư trái phiếu, quỹ, tích lũy, tài sản",
+   "members": [
+    47,
+    48,
+    49,
+    50,
+    51,
+    52,
+    53,
+    54,
+    55,
+    56,
+    57
+   ]
+  },
+  {
+   "kind": "best_for",
+   "theme": "Khác",
+   "members": [
+    46
+   ]
+  },
+  {
+   "kind": "drawback",
+   "theme": "Vẫn thu phí Sở 0,03%",
+   "members": [
+    0,
+    3,
+    6,
+    10,
+    11,
+    12,
+    13,
+    14,
+    20,
+    22,
+    24,
+    25,
+    26,
+    28,
+    31,
+    38
+   ]
+  },
+  {
+   "kind": "drawback",
+   "theme": "Phí thay đổi khi có đối tác tư vấn",
+   "members": [
+    1,
+    2,
+    4,
+    5,
+    7,
+    8,
+    9,
+    18,
+    19,
+    21,
+    27,
+    29,
+    30,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    39,
+    40
+   ]
+  },
+  {
+   "kind": "drawback",
+   "theme": "Ưu đãi margin giới hạn, cần kiểm tra điều kiện",
+   "members": [
+    15,
+    16,
+    17,
+    41,
+    42,
+    43,
+    44
+   ]
+  },
+  {
+   "kind": "drawback",
+   "theme": "Thanh khoản bán lại trái phiếu không đảm bảo",
+   "members": [
+    46,
+    47,
+    48
+   ]
+  },
+  {
+   "kind": "drawback",
+   "theme": "iSave không phải tiết kiệm, cần kiểm tra điều kiện",
+   "members": [
+    51,
+    52,
+    53
+   ]
+  },
+  {
+   "kind": "drawback",
+   "theme": "Khác",
+   "members": [
+    23,
+    45,
+    49,
+    50
+   ]
+  }
+ ],
+ "error": ""
+}

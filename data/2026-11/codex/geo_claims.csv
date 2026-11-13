@@ -1,0 +1,332 @@
+﻿month,prompt_id,group,run,entity,attribute,claim,quote
+2026-11,Q020,2_chon_ctck,1,Chứng khoán DSC,phi_giao_dich,"Phí tự giao dịch là 0,1% với tài khoản do khối Tư vấn số quản lý.","**0,1%** với tài khoản do khối Tư vấn số quản lý"
+2026-11,Q020,2_chon_ctck,1,Chứng khoán DSC,phi_giao_dich,"Phí có môi giới được công bố là 0,15–0,3%, tùy giá trị giao dịch/ngày.","Phí công bố **0,15–0,3%**, tùy giá trị giao dịch/ngày"
+2026-11,Q020,2_chon_ctck,1,Chứng khoán DSC,phi_giao_dich,"Mua và bán mỗi chiều 100 triệu có phí giao dịch 200.000đ, chưa tính thuế và khoản khác.","Mua 100 triệu rồi bán 100 triệu, phí giao dịch theo hai mức trên là **200.000đ tại DSC**, **300.000đ tại SSI**, chưa tính thuế và các khoản khác."
+2026-11,Q020,2_chon_ctck,2,Chứng khoán DSC,phi_giao_dich,"Phí giao dịch 0,1% với tài khoản do khối Tư vấn số quản lý.","phí giao dịch **0,1%** với tài khoản do **khối Tư vấn số** quản lý."
+2026-11,Q020,2_chon_ctck,2,Chứng khoán DSC,phi_giao_dich,"Tài khoản do môi giới quản lý có biểu phí 0,15–0,3%, tùy giá trị giao dịch/ngày.","tài khoản do môi giới quản lý có biểu phí **0,15–0,3%**, tùy giá trị giao dịch/ngày."
+2026-11,Q020,2_chon_ctck,3,Chứng khoán DSC,phi_giao_dich,"Phí niêm yết cho tài khoản do khối Tư vấn số quản lý là 0,1%.","phí niêm yết cho tài khoản do khối Tư vấn số quản lý là **0,1%**"
+2026-11,Q020,2_chon_ctck,3,Chứng khoán DSC,phi_giao_dich,"DSC có phí thấp hơn mức 0,15% của gói giao dịch chủ động online SSI trong so sánh hai loại tài khoản cụ thể.","**DSC nhỉnh hơn:** phí niêm yết cho tài khoản do khối Tư vấn số quản lý là **0,1%**, so với **0,15%** khi đặt lệnh online theo gói giao dịch chủ động của SSI."
+2026-11,Q020,2_chon_ctck,4,Chứng khoán DSC,phi_giao_dich,"Phí tự giao dịch là 0,10% với tài khoản do khối Tư vấn số quản lý.","**0,10%** với tài khoản do khối Tư vấn số quản lý"
+2026-11,Q020,2_chon_ctck,4,Chứng khoán DSC,phi_giao_dich,"Giao dịch mua 100 triệu đồng có phí 100.000 đồng, chưa tính thuế và phí khác.",| Ví dụ mua 100 triệu đồng | 100.000 đồng phí | 150.000 đồng phí |
+2026-11,Q020,2_chon_ctck,4,Chứng khoán DSC,phi_giao_dich,"Tài khoản có môi giới hỗ trợ áp dụng biểu phí khác, cần xác nhận theo tài khoản.",| Nếu có môi giới hỗ trợ | Biểu phí khác; cần xác nhận theo tài khoản | Biểu phí khác; cần xác nhận theo tài khoản |
+2026-11,Q020,2_chon_ctck,5,Chứng khoán DSC,phi_giao_dich,"Phí cổ phiếu tự đặt lệnh là 0,10% với tài khoản thuộc khối Tư vấn số.","**0,10%** với tài khoản thuộc khối Tư vấn số"
+2026-11,Q020,2_chon_ctck,5,Chứng khoán DSC,phi_giao_dich,"Khi có môi giới hỗ trợ, phí phụ thuộc quy mô giao dịch và loại tài khoản.",Phí theo quy mô giao dịch và loại tài khoản
+2026-11,Q020,2_chon_ctck,5,Chứng khoán DSC,phi_giao_dich,"Giao dịch 100 triệu đồng chịu phí khoảng 100.000 đồng theo gói được nêu, chưa tính thuế và khoản khác.","mỗi **100 triệu đồng giá trị giao dịch**, phí tương ứng khoảng **100.000 đồng ở DSC** và **150.000 đồng ở SSI** theo hai gói trên, chưa tính thuế và khoản khác nếu có."
+2026-11,Q023,3_phi_margin,1,Chứng khoán DSC,phi_giao_dich,"Phí tài khoản do khối Tư vấn số quản lý là 0,1% với mọi giá trị giao dịch.","| **Tài khoản do khối Tư vấn số quản lý** — mọi giá trị | **0,1%** |"
+2026-11,Q023,3_phi_margin,1,Chứng khoán DSC,phi_giao_dich,"Phí tài khoản do Môi giới quản lý khi giao dịch dưới 100 triệu đồng là 0,3%.","| **Tài khoản do Môi giới quản lý** — dưới 100 triệu đồng | 0,3% |"
+2026-11,Q023,3_phi_margin,1,Chứng khoán DSC,phi_giao_dich,"Phí giao dịch từ 100–300 triệu đồng là 0,25%.","| Từ 100–300 triệu đồng | 0,25% |"
+2026-11,Q023,3_phi_margin,1,Chứng khoán DSC,phi_giao_dich,"Phí giao dịch trên 300–500 triệu đồng là 0,2%.","| Trên 300–500 triệu đồng | 0,2% |"
+2026-11,Q023,3_phi_margin,1,Chứng khoán DSC,phi_giao_dich,"Phí giao dịch trên 500 triệu đồng là 0,15%.","| Trên 500 triệu đồng | 0,15% |"
+2026-11,Q023,3_phi_margin,1,Chứng khoán DSC,phi_giao_dich,"Biểu phí áp dụng cho cổ phiếu, chứng chỉ quỹ và chứng quyền có bảo đảm niêm yết/UPCoM từ 20/08/2025.","Mức trên áp dụng cho **cổ phiếu, chứng chỉ quỹ và chứng quyền có bảo đảm** niêm yết/UPCoM, theo [biểu phí chính thức của DSC, áp dụng từ 20/08/2025](https://dsc.com.vn/bieu-phi)."
+2026-11,Q023,3_phi_margin,1,Chứng khoán DSC,phi_giao_dich,Tài khoản Tư vấn số giao dịch 100 triệu đồng có phí 100.000 đồng mỗi chiều mua hoặc bán.,"Với tài khoản Tư vấn số, giao dịch 100 triệu đồng có phí **100.000 đồng mỗi chiều mua hoặc bán**."
+2026-11,Q023,3_phi_margin,2,Chứng khoán DSC,phi_giao_dich,"Tài khoản do khối Tư vấn số quản lý chịu phí 0,1% với mọi giá trị giao dịch.","| **Tài khoản do khối Tư vấn số quản lý** — mọi giá trị | **0,1%** |"
+2026-11,Q023,3_phi_margin,2,Chứng khoán DSC,phi_giao_dich,"Tài khoản do Môi giới quản lý giao dịch dưới 100 triệu đồng chịu phí 0,3%.","| **Tài khoản do Môi giới quản lý** — dưới 100 triệu đồng | 0,3% |"
+2026-11,Q023,3_phi_margin,2,Chứng khoán DSC,phi_giao_dich,"Tài khoản do Môi giới quản lý giao dịch từ 100 triệu đến 300 triệu đồng chịu phí 0,25%.","| Từ 100 triệu đến 300 triệu đồng | 0,25% |"
+2026-11,Q023,3_phi_margin,2,Chứng khoán DSC,phi_giao_dich,"Tài khoản do Môi giới quản lý giao dịch trên 300 triệu đến 500 triệu đồng chịu phí 0,2%.","| Trên 300 triệu đến 500 triệu đồng | 0,2% |"
+2026-11,Q023,3_phi_margin,2,Chứng khoán DSC,phi_giao_dich,"Tài khoản do Môi giới quản lý giao dịch trên 500 triệu đồng chịu phí 0,15%.","| Trên 500 triệu đồng | 0,15% |"
+2026-11,Q023,3_phi_margin,2,Chứng khoán DSC,phi_giao_dich,"Phí tính trên giá trị giao dịch, theo biểu phí áp dụng từ 20/08/2025.","Phí tính trên **giá trị giao dịch**, theo [biểu phí chính thức DSC áp dụng từ 20/08/2025](https://dsc.com.vn/bieu-phi)."
+2026-11,Q023,3_phi_margin,2,Chứng khoán DSC,san_pham,"Biểu phí được nêu áp dụng cho cổ phiếu, chứng chỉ quỹ và chứng quyền có bảo đảm.","Phí giao dịch **cổ phiếu, chứng chỉ quỹ và chứng quyền có bảo đảm tại DSC** tùy nhóm tài khoản:"
+2026-11,Q023,3_phi_margin,2,Chứng khoán DSC,phi_giao_dich,Tài khoản thuộc khối Tư vấn số mua 100 triệu đồng cổ phiếu mất phí 100.000 đồng; bán tính phí riêng.,Tài khoản thuộc khối Tư vấn số mua 100 triệu đồng cổ phiếu thì phí giao dịch là **100.000 đồng**; bán cũng tính phí riêng.
+2026-11,Q023,3_phi_margin,3,Chứng khoán DSC,phi_giao_dich,"Biểu phí được nêu áp dụng từ 20/08/2025 cho cổ phiếu, chứng chỉ quỹ và chứng quyền.","Theo **biểu phí DSC đang công bố, áp dụng từ 20/08/2025**, phí giao dịch **cổ phiếu, chứng chỉ quỹ và chứng quyền** như sau:"
+2026-11,Q023,3_phi_margin,3,Chứng khoán DSC,phi_giao_dich,"Tài khoản do khối Tư vấn số quản lý chịu phí 0,1% với mọi giá trị giao dịch.","| **Tài khoản do khối Tư vấn số quản lý** — mọi giá trị giao dịch | **0,1%** |"
+2026-11,Q023,3_phi_margin,3,Chứng khoán DSC,phi_giao_dich,"Tài khoản do môi giới quản lý có giá trị giao dịch trong ngày dưới 100 triệu đồng chịu phí 0,3%.","| Tài khoản do môi giới quản lý — dưới 100 triệu đồng | 0,3% |"
+2026-11,Q023,3_phi_margin,3,Chứng khoán DSC,phi_giao_dich,"Tài khoản do môi giới quản lý giao dịch từ 100–300 triệu đồng trong ngày chịu phí 0,25%.","| Từ 100–300 triệu đồng | 0,25% |"
+2026-11,Q023,3_phi_margin,3,Chứng khoán DSC,phi_giao_dich,"Tài khoản do môi giới quản lý giao dịch trên 300–500 triệu đồng trong ngày chịu phí 0,2%.","| Trên 300–500 triệu đồng | 0,2% |"
+2026-11,Q023,3_phi_margin,3,Chứng khoán DSC,phi_giao_dich,"Tài khoản do môi giới quản lý giao dịch trên 500 triệu đồng trong ngày chịu phí 0,15%.","| Trên 500 triệu đồng | 0,15% |"
+2026-11,Q023,3_phi_margin,3,Chứng khoán DSC,phi_giao_dich,Phí được tính trên giá trị giao dịch.,Phí tính trên **giá trị giao dịch**.
+2026-11,Q023,3_phi_margin,3,Chứng khoán DSC,phi_giao_dich,Tài khoản thuộc khối Tư vấn số giao dịch 100 triệu đồng có phí 100.000 đồng.,"Nếu tài khoản thuộc khối Tư vấn số, giao dịch 100 triệu đồng thì phí là **100.000 đồng**."
+2026-11,Q024,3_phi_margin,1,Chứng khoán DSC,margin_lai_suat,"Lãi suất margin dành cho khách hàng phổ thông là 13,5%/năm.","Lãi suất margin DSC dành cho khách hàng phổ thông là 13,5%/năm"
+2026-11,Q024,3_phi_margin,1,Chứng khoán DSC,khuyen_mai,"DSC giới thiệu lãi suất ưu đãi từ 10%–13,5%/năm, tùy gói và điều kiện.","mức ưu đãi từ 10%–13,5%/năm**, tùy gói và điều kiện áp dụng."
+2026-11,Q024,3_phi_margin,1,Chứng khoán DSC,margin_lai_suat,"Vay 100 triệu trong 30 ngày với lãi suất 13,5%/năm tốn khoảng 1,11 triệu đồng tiền lãi, theo cơ sở 365 ngày/năm.","vay **100 triệu trong 30 ngày** ở mức 13,5%/năm thì tiền lãi khoảng **1,11 triệu đồng** (tính trên cơ sở 365 ngày/năm)."
+2026-11,Q024,3_phi_margin,2,Chứng khoán DSC,margin_lai_suat,"Trang chính sách chính thức không nêu mức lãi suất trong hạn cụ thể, áp dụng theo công bố từng thời kỳ.","Trang chính sách chính thức chỉ ghi lãi suất trong hạn **“theo công bố của DSC từng thời kỳ”**, không nêu con số cụ thể."
+2026-11,Q024,3_phi_margin,2,Chứng khoán DSC,cskh,Có thể gọi (024) 3880 3456 để xác nhận lãi suất thông thường và ưu đãi.,gọi **(024) 3880 3456** để xác nhận lãi suất thông thường và ưu đãi trước khi vay.
+2026-11,Q024,3_phi_margin,3,Chứng khoán DSC,margin_lai_suat,"Lãi suất margin khoảng 10%–13,5%/năm, tùy gói và chính sách tài khoản.","Lãi suất margin tại **Chứng khoán DSC khoảng 10%–13,5%/năm**, theo thông tin DSC công bố trên website; mức cụ thể tùy gói và chính sách áp dụng cho tài khoản."
+2026-11,Q024,3_phi_margin,3,Chứng khoán DSC,margin_lai_suat,Vay 100 triệu trong 30 ngày có tiền lãi khoảng 822.000–1.110.000 đồng theo cơ sở 365 ngày/năm.,"Ví dụ, vay **100 triệu trong 30 ngày**, tiền lãi khoảng **822.000–1.110.000 đồng**, tính theo cơ sở 365 ngày/năm."
+2026-11,Q024,3_phi_margin,3,Chứng khoán DSC,cskh,Số điện thoại liên hệ DSC là (024) 3880 3456.,gọi DSC **(024) 3880 3456** trước khi vay.
+2026-11,Q025,3_phi_margin,1,Chứng khoán DSC,phi_giao_dich,Biểu phí công khai áp dụng từ 20/08/2025 không miễn phí giao dịch cổ phiếu.,**Không. DSC hiện không miễn phí giao dịch cổ phiếu theo biểu phí công khai** (áp dụng từ 20/08/2025):
+2026-11,Q025,3_phi_margin,1,Chứng khoán DSC,phi_giao_dich,"Tài khoản do khối Tư vấn số quản lý có phí 0,1% giá trị giao dịch.","**Tài khoản do khối Tư vấn số quản lý:** phí **0,1%** giá trị giao dịch."
+2026-11,Q025,3_phi_margin,1,Chứng khoán DSC,phi_giao_dich,"Tài khoản do Môi giới quản lý có phí 0,15%–0,3%, tùy tổng giá trị giao dịch trong ngày.","**Tài khoản do Môi giới quản lý:** phí **0,15%–0,3%**, tùy tổng giá trị giao dịch trong ngày."
+2026-11,Q025,3_phi_margin,1,Chứng khoán DSC,khuyen_mai,Tài khoản có ưu đãi riêng có thể có mức phí thực tế khác.,"Nếu tài khoản của bạn có ưu đãi riêng, mức phí thực tế có thể khác"
+2026-11,Q025,3_phi_margin,2,Chứng khoán DSC,phi_giao_dich,"Không miễn phí giao dịch tiêu chuẩn đối với cổ phiếu, chứng chỉ quỹ và chứng quyền.","**Không. DSC hiện không miễn phí giao dịch theo biểu phí tiêu chuẩn** đối với cổ phiếu, chứng chỉ quỹ và chứng quyền:"
+2026-11,Q025,3_phi_margin,2,Chứng khoán DSC,phi_giao_dich,"Tài khoản do khối Tư vấn số quản lý có phí 0,1% giá trị giao dịch.","**Tài khoản do khối Tư vấn số quản lý:** phí **0,1% giá trị giao dịch**."
+2026-11,Q025,3_phi_margin,2,Chứng khoán DSC,phi_giao_dich,"Tài khoản do môi giới quản lý có phí 0,15%–0,3%, tùy tổng giá trị giao dịch trong ngày.","**Tài khoản do môi giới quản lý:** phí **0,15%–0,3%**, tùy tổng giá trị giao dịch trong ngày."
+2026-11,Q025,3_phi_margin,2,Chứng khoán DSC,phi_giao_dich,Biểu phí được công bố áp dụng từ 20/08/2025.,Đây là biểu phí DSC công bố áp dụng từ **20/08/2025**.
+2026-11,Q025,3_phi_margin,2,Chứng khoán DSC,khuyen_mai,Mức phí thực thu có thể khác biểu phí tiêu chuẩn nếu tài khoản có ưu đãi riêng.,"Nếu tài khoản của bạn có ưu đãi riêng, mức thực thu có thể khác biểu phí tiêu chuẩn."
+2026-11,Q025,3_phi_margin,3,Chứng khoán DSC,phi_giao_dich,Biểu phí công bố áp dụng từ 20/08/2025 không miễn phí giao dịch.,**Không. DSC hiện không miễn phí giao dịch theo biểu phí công bố** (áp dụng từ 20/08/2025).
+2026-11,Q025,3_phi_margin,3,Chứng khoán DSC,phi_giao_dich,"Phí giao dịch cổ phiếu, chứng chỉ quỹ và chứng quyền với tài khoản do khối Tư vấn số quản lý là 0,1%.","**Tài khoản do khối Tư vấn số quản lý:** phí **0,1%** giá trị giao dịch."
+2026-11,Q025,3_phi_margin,3,Chứng khoán DSC,phi_giao_dich,"Tài khoản do Môi giới quản lý chịu phí 0,15–0,3%, tùy giá trị giao dịch trong ngày.","**Tài khoản do Môi giới quản lý:** phí **0,15–0,3%**, tùy giá trị giao dịch trong ngày."
+2026-11,Q027,3_phi_margin,3,SSI,phi_giao_dich,"Biểu phí SSI được dẫn làm nguồn cho mức phí lưu ký 0,27 đồng/cổ phiếu/tháng, cũng áp dụng với chứng chỉ quỹ và chứng quyền có bảo đảm.","Tại Việt Nam, **phí lưu ký cổ phiếu phổ biến là 0,27 đồng/cổ phiếu/tháng**; chứng chỉ quỹ và chứng quyền có bảo đảm cũng áp dụng mức này."
+2026-11,Q030,4_mo_tai_khoan,2,TCBS,mo_tai_khoan,"Có thể giao dịch sau 24 giờ, trừ thứ Bảy và Chủ nhật, kể từ khi hoàn thiện hồ sơ.","TCBS thông báo có thể giao dịch **sau 24 giờ, trừ thứ Bảy và Chủ nhật**, kể từ khi hoàn thiện hồ sơ."
+2026-11,Q030,4_mo_tai_khoan,3,VNDIRECT,mo_tai_khoan,Hoàn tất trước 15h50 ngày làm việc được kích hoạt giao dịch trong ngày.,Hoàn tất trước **15h50 ngày làm việc**: kích hoạt giao dịch trong ngày.
+2026-11,Q030,4_mo_tai_khoan,3,VNDIRECT,mo_tai_khoan,Hoàn tất sau 15h50 hoặc ngoài giờ hành chính được xử lý ngày làm việc kế tiếp.,Hoàn tất sau giờ đó hoặc ngoài giờ hành chính: xử lý vào **ngày làm việc kế tiếp**.
+2026-11,Q031,4_mo_tai_khoan,1,Chứng khoán DSC,mo_tai_khoan,DSC hướng dẫn người từ đủ 15 đến dưới 18 tuổi cần người đại diện ký thay khi mở tài khoản.,DSC hướng dẫn nhóm tuổi này cần người đại diện **ký thay**.
+2026-11,Q034,4_mo_tai_khoan,1,Chứng khoán DSC,mo_tai_khoan,Có thể mở tài khoản online qua DSC Trading hoặc website chính thức.,Bạn có thể **mở tài khoản chứng khoán DSC online qua ứng dụng DSC Trading** hoặc đăng ký tại [website chính thức DSC](https://www.dsc.com.vn/mo-tai-khoan).
+2026-11,Q034,4_mo_tai_khoan,1,Chứng khoán DSC,app_nen_tang,DSC Trading có thể tải từ App Store hoặc CH Play.,**Tải DSC Trading** từ App Store hoặc CH Play → chọn **“Đăng ký ngay”**.
+2026-11,Q034,4_mo_tai_khoan,1,Chứng khoán DSC,mo_tai_khoan,Quy trình mở tài khoản có xác thực OTP qua điện thoại.,**Xác thực bảo mật và nhập OTP** gửi về điện thoại.
+2026-11,Q034,4_mo_tai_khoan,1,Chứng khoán DSC,mo_tai_khoan,Người đăng ký được chọn số tài khoản và nhập mã môi giới nếu có.,"**Chọn số tài khoản**, nhập mã môi giới nếu có → bấm **“Mở tài khoản”**."
+2026-11,Q034,4_mo_tai_khoan,1,Chứng khoán DSC,mo_tai_khoan,Cần hoàn tất eKYC và ký hợp đồng điện tử.,**Hoàn tất eKYC và ký hợp đồng điện tử** theo hướng dẫn trên màn hình.
+2026-11,Q034,4_mo_tai_khoan,1,Chứng khoán DSC,mo_tai_khoan,Được cấp số tài khoản chưa có nghĩa đã hoàn tất kích hoạt giao dịch.,Được cấp số tài khoản chưa có nghĩa là đã hoàn tất kích hoạt để giao dịch.
+2026-11,Q034,4_mo_tai_khoan,1,Chứng khoán DSC,cskh,Hotline hỗ trợ được nêu là 024 3880 3456.,"Nếu gặp lỗi, bạn có thể gọi **024 3880 3456**"
+2026-11,Q034,4_mo_tai_khoan,2,Chứng khoán DSC,mo_tai_khoan,Có thể mở tài khoản online qua DSC Trading hoặc trang đăng ký chính thức.,Bạn có thể **mở tài khoản chứng khoán DSC online** qua ứng dụng **DSC Trading** hoặc bắt đầu tại [trang đăng ký chính thức của DSC](https://www.dsc.com.vn/mo-tai-khoan).
+2026-11,Q034,4_mo_tai_khoan,2,Chứng khoán DSC,app_nen_tang,"DSC Trading có trên App Store và CH Play, có mục đăng ký tài khoản.","**Tải DSC Trading** trên App Store hoặc CH Play, mở ứng dụng và chọn **“Đăng ký ngay”**."
+2026-11,Q034,4_mo_tai_khoan,2,Chứng khoán DSC,mo_tai_khoan,"Đăng ký yêu cầu thông tin cá nhân, tạo mật khẩu và xác thực OTP qua điện thoại.","**Nhập thông tin:** họ tên có dấu, số CCCD, email, số điện thoại và tạo mật khẩu.
+3. **Xác thực bảo mật và OTP** gửi về số điện thoại."
+2026-11,Q034,4_mo_tai_khoan,2,Chứng khoán DSC,mo_tai_khoan,Người đăng ký được chọn số tài khoản và nhập mã nhân viên môi giới nếu có.,"**Chọn số tài khoản**, nhập mã nhân viên môi giới nếu có, rồi nhấn **“Mở tài khoản”**."
+2026-11,Q034,4_mo_tai_khoan,2,Chứng khoán DSC,mo_tai_khoan,"Hoàn tất eKYC gồm chụp giấy tờ, xác thực khuôn mặt, kiểm tra thông tin và ký hợp đồng điện tử.","**Hoàn tất eKYC:** chụp giấy tờ, xác thực khuôn mặt theo hướng dẫn, kiểm tra thông tin và **ký hợp đồng điện tử**."
+2026-11,Q034,4_mo_tai_khoan,2,Chứng khoán DSC,cskh,Số điện thoại hỗ trợ khi gặp lỗi là 024 3880 3456.,"Nếu gặp lỗi, gọi **024 3880 3456**"
+2026-11,Q034,4_mo_tai_khoan,3,Chứng khoán DSC,mo_tai_khoan,Có thể mở tài khoản online qua DSC Trading hoặc trang đăng ký của DSC.,Bạn có thể **mở tài khoản chứng khoán DSC online** qua ứng dụng **DSC Trading** hoặc bắt đầu tại [trang đăng ký chính thức của DSC](https://www.dsc.com.vn/mo-tai-khoan).
+2026-11,Q034,4_mo_tai_khoan,3,Chứng khoán DSC,app_nen_tang,DSC Trading có trên App Store và CH Play.,**Tải DSC Trading** từ App Store hoặc CH Play
+2026-11,Q034,4_mo_tai_khoan,3,Chứng khoán DSC,mo_tai_khoan,Quy trình đăng ký có xác thực OTP gửi về điện thoại.,**Xác thực bảo mật và nhập OTP** gửi về điện thoại.
+2026-11,Q034,4_mo_tai_khoan,3,Chứng khoán DSC,mo_tai_khoan,Người đăng ký được chọn số tài khoản và nhập mã môi giới nếu có.,"**Chọn số tài khoản**, nhập mã môi giới nếu có, rồi chọn **“Mở tài khoản”**."
+2026-11,Q034,4_mo_tai_khoan,3,Chứng khoán DSC,mo_tai_khoan,"Cần hoàn tất kích hoạt, eKYC và ký hợp đồng điện tử để giao dịch.",**Hoàn tất eKYC và ký hợp đồng điện tử** theo hướng dẫn trên màn hình. Đừng dừng ở thông báo cấp số tài khoản — bạn cần hoàn tất kích hoạt để giao dịch.
+2026-11,Q034,4_mo_tai_khoan,3,Chứng khoán DSC,cskh,DSC công bố số điện thoại 024 3880 3456 để liên hệ hỗ trợ.,"Nếu gặp lỗi đăng ký hoặc xác thực, liên hệ DSC qua **024 3880 3456**, được công bố trên [website DSC](https://dsc.com.vn/dich-vu/mo-tai-khoan)."
+2026-11,Q035,4_mo_tai_khoan,3,SSI,mo_tai_khoan,SSI công bố miễn phí mở tài khoản trong biểu phí chính thức.,SSI công bố phí mở tài khoản là **miễn phí**
+2026-11,Q036,4_mo_tai_khoan,1,MBS,mo_tai_khoan,Có thể mở tài khoản MBS qua app MBBank theo đường dẫn được nêu.,"bạn có thể mở tài khoản **MBS qua app MBBank**, tại mục **Thêm → Dịch vụ tập đoàn → MBS → Mở tài khoản chứng khoán MBS**"
+2026-11,Q036,4_mo_tai_khoan,3,MBS,mo_tai_khoan,Có thể mở tài khoản chứng khoán MBS qua app MBBank theo hướng dẫn xác thực và đăng ký.,"trên **app MBBank**, bạn có thể vào **Thêm → Dịch vụ tập đoàn → MBS → Mở tài khoản chứng khoán MBS**, rồi làm theo hướng dẫn xác thực và đăng ký."
+2026-11,Q037,5_san_pham,1,SSI,san_pham,SSI có kênh phân phối chứng chỉ quỹ.,Chứng khoán SSI – kênh phân phối chứng chỉ quỹ
+2026-11,Q038,5_san_pham,3,TCBS,san_pham,Có sản phẩm iBond dành cho cá nhân.,Có sản phẩm iBond dành cho cá nhân
+2026-11,Q038,5_san_pham,3,TCBS,san_pham,Có dịch vụ hỗ trợ bán lại như iConnect.,các dịch vụ hỗ trợ bán lại như iConnect
+2026-11,Q038,5_san_pham,3,TCBS,san_pham,Hỗ trợ bán lại không đảm bảo bán được ngay hoặc thu đủ vốn.,hỗ trợ bán lại **không đồng nghĩa chắc chắn bán được ngay hoặc thu đủ vốn**
+2026-11,Q039,5_san_pham,2,TCBS,app_nen_tang,Có thể giao dịch cổ phiếu qua ứng dụng TCInvest của TCBS.,Chẳng hạn **TCBS qua ứng dụng TCInvest**
+2026-11,Q039,5_san_pham,2,TCBS,san_pham,Hỗ trợ giao dịch lô lẻ từ 1 đến 99 cổ phiếu.,"Có hỗ trợ lô lẻ **1–99 cổ phiếu**, phù hợp số vốn nhỏ."
+2026-11,Q039,5_san_pham,2,TCBS,san_pham,"Cho phép đăng ký mua chứng chỉ quỹ mở định kỳ hàng tháng, có quỹ từ 10.000 đồng.","Đăng ký mua chứng chỉ quỹ mở định kỳ theo tháng; mức tối thiểu tùy quỹ, có quỹ từ **10.000 đồng**."
+2026-11,Q042,5_san_pham,3,TCBS,san_pham,TCBS có tài liệu iSave với điều khoản mang tên “Thỏa thuận cho vay iSave”.,"TCBS có tài liệu về **iSave**, với điều khoản mang tên “Thỏa thuận cho vay iSave”"
+2026-11,Q043,5_san_pham,2,HSC,margin_lai_suat,"HSC công bố phí ứng trước tiền bán chứng khoán 0,04%/ngày.","Ví dụ, HSC công bố mức **0,04%/ngày**."
+2026-11,Q043,5_san_pham,3,VNDIRECT,margin_lai_suat,"Lãi suất ứng trước tiền bán là 13,5%/năm, áp dụng từ 14/04/2026 đến khi có thông báo khác.","VNDIRECT công bố lãi suất ứng trước **13,5%/năm**, áp dụng từ **14/04/2026** đến khi có thông báo khác."
+2026-11,Q045,6_xac_minh,1,Chứng khoán DSC,phap_ly_xu_phat,"Có giấy phép hoạt động chứng khoán số 29/UBCK-GPHĐKD, cấp lần đầu ngày 18/12/2006.","DSC có giấy phép hoạt động chứng khoán số 29/UBCK-GPHĐKD, cấp lần đầu ngày 18/12/2006."
+2026-11,Q045,6_xac_minh,1,Chứng khoán DSC,uy_tin_quy_mo,Được VSDC ghi nhận là thành viên lưu ký mã 024.,Công ty được VSDC ghi nhận là thành viên lưu ký mã **024**
+2026-11,Q045,6_xac_minh,1,Chứng khoán DSC,uy_tin_quy_mo,Cổ phiếu DSC đang niêm yết trên HOSE.,cổ phiếu DSC đang niêm yết trên HOSE.
+2026-11,Q045,6_xac_minh,1,Chứng khoán DSC,phap_ly_xu_phat,"Tháng 2/2026, được đưa tin bị phạt 55 triệu đồng vì công bố thông tin không đúng thời hạn.","Tháng 2/2026, công ty được đưa tin bị phạt **55 triệu đồng vì công bố thông tin không đúng thời hạn**."
+2026-11,Q045,6_xac_minh,1,Chứng khoán DSC,khac,Website chính thức là dsc.com.vn.,Truy cập từ website chính thức **dsc.com.vn**
+2026-11,Q045,6_xac_minh,2,Chứng khoán DSC,phap_ly_xu_phat,DSC được UBCKNN cấp phép từ năm 2006.,DSC được UBCKNN cấp phép từ năm 2006
+2026-11,Q045,6_xac_minh,2,Chứng khoán DSC,uy_tin_quy_mo,"DSC là thành viên lưu ký tại VSDC, mã thành viên 024.","là thành viên lưu ký tại VSDC, mã thành viên 024"
+2026-11,Q045,6_xac_minh,2,Chứng khoán DSC,phap_ly_xu_phat,"Tháng 9/2025, DSC bị xử phạt gần 700 triệu đồng vì nhiều vi phạm.","Tháng 9/2025, DSC bị xử phạt gần **700 triệu đồng** vì nhiều vi phạm"
+2026-11,Q045,6_xac_minh,2,Chứng khoán DSC,phap_ly_xu_phat,"Các vi phạm gồm bố trí nhân sự chưa có chứng chỉ thực hiện nghiệp vụ, vi phạm hạn mức cho vay ký quỹ và nghĩa vụ báo cáo.","gồm bố trí nhân sự chưa có chứng chỉ thực hiện nghiệp vụ, vi phạm hạn mức cho vay ký quỹ và nghĩa vụ báo cáo"
+2026-11,Q045,6_xac_minh,3,Chứng khoán DSC,phap_ly_xu_phat,DSC được UBCKNN cấp phép từ năm 2006.,DSC được UBCKNN cấp phép từ năm 2006
+2026-11,Q045,6_xac_minh,3,Chứng khoán DSC,uy_tin_quy_mo,DSC là thành viên lưu ký số 024 của VSDC.,là thành viên lưu ký số 024 của VSDC.
+2026-11,Q045,6_xac_minh,3,Chứng khoán DSC,uy_tin_quy_mo,Hồ sơ VSDC ghi nhận vốn điều lệ DSC khoảng 2.785 tỷ đồng.,Hồ sơ VSDC ghi nhận vốn điều lệ khoảng **2.785 tỷ đồng**.
+2026-11,Q045,6_xac_minh,3,Chứng khoán DSC,phap_ly_xu_phat,"Tháng 9/2025, DSC bị phạt 712,5 triệu đồng vì các vi phạm ký quỹ, công bố thông tin, kiểm soát nội bộ và nhân sự hành nghề.","Tháng 9/2025, DSC bị phạt tổng cộng **712,5 triệu đồng** vì nhiều vi phạm, gồm cho vay ký quỹ, công bố thông tin sai lệch và các vấn đề kiểm soát nội bộ, nhân sự hành nghề."
+2026-11,Q045,6_xac_minh,3,Chứng khoán DSC,phap_ly_xu_phat,"Tháng 2/2026, DSC được đưa tin bị phạt 55 triệu đồng do công bố thông tin không đúng thời hạn.","Tháng 2/2026, công ty tiếp tục được đưa tin bị phạt **55 triệu đồng** do công bố thông tin không đúng thời hạn."
+2026-11,Q045,6_xac_minh,4,Chứng khoán DSC,phap_ly_xu_phat,Được UBCKNN cấp phép từ năm 2006.,DSC được UBCKNN cấp phép từ năm 2006
+2026-11,Q045,6_xac_minh,4,Chứng khoán DSC,phap_ly_xu_phat,Là thành viên lưu ký mã 024 tại VSDC.,hiện là thành viên lưu ký mã **024** tại VSDC
+2026-11,Q045,6_xac_minh,4,Chứng khoán DSC,uy_tin_quy_mo,Vốn điều lệ khoảng 2.785 tỷ đồng theo VSDC.,VSDC ghi nhận vốn điều lệ khoảng **2.785 tỷ đồng**.
+2026-11,Q045,6_xac_minh,4,Chứng khoán DSC,uy_tin_quy_mo,Cổ phiếu DSC giao dịch trên HOSE từ ngày 24/10/2024.,cổ phiếu DSC giao dịch trên HOSE từ ngày 24/10/2024.
+2026-11,Q045,6_xac_minh,4,Chứng khoán DSC,phap_ly_xu_phat,Kết luận thanh tra năm 2025 ghi nhận duy trì các điều kiện cấp phép hoạt động.,Kết luận thanh tra năm 2025 ghi nhận công ty duy trì các điều kiện cấp phép hoạt động.
+2026-11,Q045,6_xac_minh,4,Chứng khoán DSC,phap_ly_xu_phat,Kết luận thanh tra ngày 8/8/2025 ghi nhận bố trí nhân viên chưa có chứng chỉ hành nghề nhận lệnh.,Bố trí nhân viên chưa có chứng chỉ hành nghề ở vị trí nhận lệnh.
+2026-11,Q045,6_xac_minh,4,Chứng khoán DSC,margin_lai_suat,Vi phạm hạn mức cho vay margin và cho khách giao dịch vượt sức mua.,"Vi phạm hạn mức cho vay margin, cho khách giao dịch vượt sức mua."
+2026-11,Q045,6_xac_minh,4,Chứng khoán DSC,phap_ly_xu_phat,Không duy trì hoạt động kiểm toán nội bộ.,Không duy trì hoạt động kiểm toán nội bộ.
+2026-11,Q045,6_xac_minh,4,Chứng khoán DSC,phap_ly_xu_phat,Công bố sai lệch thông tin sử dụng vốn tăng thêm và có thiếu sót công bố thông tin.,Công bố sai lệch thông tin sử dụng vốn tăng thêm và một số thiếu sót công bố thông tin.
+2026-11,Q045,6_xac_minh,5,Chứng khoán DSC,phap_ly_xu_phat,"DSC có giấy phép hoạt động số 29/UBCK-GPHĐKD, được UBCKNN cấp lần đầu ngày 18/12/2006.","Công ty Cổ phần Chứng khoán DSC có giấy phép hoạt động số **29/UBCK-GPHĐKD**, được UBCKNN cấp lần đầu ngày 18/12/2006."
+2026-11,Q045,6_xac_minh,5,Chứng khoán DSC,phap_ly_xu_phat,DSC bị phạt 65 triệu đồng năm 2024 vì công bố thông tin chậm.,DSC từng bị phạt **65 triệu đồng năm 2024** vì công bố thông tin chậm
+2026-11,Q045,6_xac_minh,5,Chứng khoán DSC,phap_ly_xu_phat,DSC tiếp tục bị phạt 55 triệu đồng tháng 2/2026 vì chậm công bố thông tin.,tháng 2/2026 tiếp tục bị phạt **55 triệu đồng** vì chậm công bố thông tin.
+2026-11,Q045,6_xac_minh,5,Chứng khoán DSC,khac,Kênh chính thức của DSC là dsc.com.vn.,"Kiểm tra đúng kênh chính thức tại **dsc.com.vn**, tránh người mạo danh."
+2026-11,Q046,6_xac_minh,1,Chứng khoán DSC,phap_ly_xu_phat,DSC là thành viên lưu ký mã 024 theo ghi nhận của VSDC.,Tổng công ty Lưu ký và Bù trừ chứng khoán Việt Nam ghi nhận DSC là thành viên lưu ký mã 024
+2026-11,Q046,6_xac_minh,1,Chứng khoán DSC,phap_ly_xu_phat,DSC được UBCKNN cấp giấy phép số 29/UBCK-GPHĐKD ngày 18/12/2006.,được UBCKNN cấp phép số 29/UBCK-GPHĐKD ngày 18/12/2006.
+2026-11,Q046,6_xac_minh,1,Chứng khoán DSC,phap_ly_xu_phat,"UBCKNN công bố quyết định xử phạt DSC ngày 9/9/2025 về nhiều vi phạm, gồm công bố thông tin sai lệch.","UBCKNN công bố quyết định xử phạt ngày 9/9/2025 về nhiều vi phạm trong hoạt động chứng khoán, bao gồm công bố thông tin sai lệch."
+2026-11,Q046,6_xac_minh,1,Chứng khoán DSC,khac,Website chính thức của DSC là dsc.com.vn.,website chính thức **[dsc.com.vn](https://www.dsc.com.vn/)**
+2026-11,Q046,6_xac_minh,2,Chứng khoán DSC,phap_ly_xu_phat,DSC có giấy phép số 29/UBCK-GPHĐKD cấp ngày 18/12/2006.,"DSC là công ty chứng khoán có giấy phép**, số 29/UBCK-GPHĐKD cấp ngày 18/12/2006"
+2026-11,Q046,6_xac_minh,2,Chứng khoán DSC,uy_tin_quy_mo,DSC được VSDC ghi nhận là thành viên lưu ký số 024.,được VSDC ghi nhận là thành viên lưu ký số 024.
+2026-11,Q046,6_xac_minh,2,Chứng khoán DSC,phap_ly_xu_phat,"Kết luận thanh tra ngày 8/8/2025 của UBCKNN ghi nhận vi phạm, thiếu sót tại DSC.","Kết luận thanh tra ngày 8/8/2025 của UBCKNN đã ghi nhận những vi phạm, thiếu sót tại DSC."
+2026-11,Q046,6_xac_minh,2,Chứng khoán DSC,phap_ly_xu_phat,Đã có cảnh báo đối tượng mạo danh DSC trên mạng xã hội để trục lợi.,"Đã có cảnh báo về đối tượng mạo danh DSC** qua mạng xã hội để kêu gọi đầu tư, tham gia khóa học nhằm trục lợi."
+2026-11,Q046,6_xac_minh,3,Chứng khoán DSC,phap_ly_xu_phat,DSC có giấy phép số 29/UBCK-GPHĐKD ngày 18/12/2006 và giấy phép điều chỉnh năm 2026.,Tổng công ty Lưu ký và Bù trừ chứng khoán Việt Nam ghi nhận giấy phép số 29/UBCK-GPHĐKD ngày 18/12/2006 và giấy phép điều chỉnh năm 2026.
+2026-11,Q046,6_xac_minh,3,Chứng khoán DSC,phap_ly_xu_phat,"DSC từng bị thanh tra và được báo chí đưa tin bị phạt tổng cộng 712,5 triệu đồng.","DSC từng bị thanh tra; báo chí đưa tin công ty bị phạt tổng cộng **712,5 triệu đồng** liên quan đến các vi phạm trong hoạt động chứng khoán và quản trị."
+2026-11,Q046,6_xac_minh,4,Chứng khoán DSC,uy_tin_quy_mo,"DSC là doanh nghiệp có thật, có cổ phiếu niêm yết trên HOSE.","**DSC là doanh nghiệp có thật**, có cổ phiếu niêm yết trên HOSE"
+2026-11,Q046,6_xac_minh,4,Chứng khoán DSC,phap_ly_xu_phat,Đã có trường hợp mạo danh DSC để chiếm đoạt tiền.,**Đã có trường hợp mạo danh DSC để chiếm đoạt tiền**
+2026-11,Q046,6_xac_minh,5,Chứng khoán DSC,phap_ly_xu_phat,DSC có giấy phép hoạt động do UBCKNN cấp.,có giấy phép hoạt động do UBCKNN cấp.
+2026-11,Q046,6_xac_minh,5,Chứng khoán DSC,uy_tin_quy_mo,VSDC ghi nhận DSC là thành viên số 024.,Tổng công ty Lưu ký và Bù trừ chứng khoán Việt Nam (VSDC) ghi nhận DSC là thành viên số 024
+2026-11,Q046,6_xac_minh,5,Chứng khoán DSC,phap_ly_xu_phat,UBCKNN công bố quyết định xử phạt vi phạm hành chính DSC ngày 9/9/2025.,UBCKNN công bố quyết định xử phạt vi phạm hành chính ngày 9/9/2025.
+2026-11,Q047,6_xac_minh,1,Chứng khoán DSC,uy_tin_quy_mo,DSC gắn với nhóm cổ đông thuộc hệ sinh thái Tập đoàn Thành Công (TC Group).,**Chứng khoán DSC gắn với nhóm cổ đông thuộc hệ sinh thái Tập đoàn Thành Công (TC Group)**.
+2026-11,Q047,6_xac_minh,1,Chứng khoán DSC,uy_tin_quy_mo,DSC xác nhận khai thác lợi thế từ hệ sinh thái Thành Công trong định hướng kinh doanh năm 2026.,Chính DSC cũng xác nhận khai thác lợi thế từ hệ sinh thái này trong định hướng kinh doanh năm 2026.
+2026-11,Q047,6_xac_minh,1,Chứng khoán DSC,uy_tin_quy_mo,Ông Nguyễn Đức Anh là Chủ tịch HĐQT DSC.,**ông Nguyễn Đức Anh – Chủ tịch HĐQT**
+2026-11,Q047,6_xac_minh,1,Chứng khoán DSC,uy_tin_quy_mo,"Theo dữ liệu sở hữu ngày 30/6/2026, ông Nguyễn Đức Anh nắm khoảng 23,47% cổ phần DSC.","Theo dữ liệu sở hữu cập nhật ngày 30/6/2026, ông nắm khoảng **23,47% cổ phần DSC**."
+2026-11,Q047,6_xac_minh,1,Chứng khoán DSC,uy_tin_quy_mo,"DSC là công ty cổ phần có nhiều cổ đông, không thuộc sở hữu toàn bộ của riêng ông Đức Anh hay TC Group.","DSC là **công ty cổ phần có nhiều cổ đông**, không phải công ty do riêng ông Đức Anh hay TC Group sở hữu toàn bộ."
+2026-11,Q047,6_xac_minh,2,Chứng khoán DSC,uy_tin_quy_mo,DSC gắn với hệ sinh thái Tập đoàn Thành Công (TC Group).,**Chứng khoán DSC gắn với hệ sinh thái Tập đoàn Thành Công (TC Group)**
+2026-11,Q047,6_xac_minh,2,Chứng khoán DSC,uy_tin_quy_mo,"Nguyễn Đức Anh, sinh năm 1995, là Chủ tịch HĐQT DSC.","**ông Nguyễn Đức Anh (sinh năm 1995), Chủ tịch HĐQT DSC**"
+2026-11,Q047,6_xac_minh,2,Chứng khoán DSC,uy_tin_quy_mo,"DSC là công ty cổ phần, không thuộc riêng một người.","DSC là **công ty cổ phần, không thuộc riêng một người**."
+2026-11,Q047,6_xac_minh,2,Chứng khoán DSC,uy_tin_quy_mo,"Theo dữ liệu cập nhật ngày 30/6/2026, CTCP Đầu tư NTP sở hữu khoảng 29,41% vốn DSC.","Theo dữ liệu cổ đông cập nhật ngày **30/6/2026**:
+- **CTCP Đầu tư NTP:** khoảng **29,41% vốn**."
+2026-11,Q047,6_xac_minh,2,Chứng khoán DSC,uy_tin_quy_mo,"Theo dữ liệu cập nhật ngày 30/6/2026, ông Nguyễn Đức Anh sở hữu khoảng 23,47% vốn DSC.","- **Ông Nguyễn Đức Anh:** khoảng **23,47% vốn**."
+2026-11,Q047,6_xac_minh,3,Chứng khoán DSC,uy_tin_quy_mo,DSC thuộc hệ sinh thái Tập đoàn Thành Công theo công bố tại Đại hội cổ đông năm 2026.,"**Chứng khoán DSC thuộc hệ sinh thái Tập đoàn Thành Công (TC Group)**, theo thông tin chính DSC công bố tại Đại hội cổ đông năm 2026."
+2026-11,Q047,6_xac_minh,3,Chứng khoán DSC,uy_tin_quy_mo,"Ông Nguyễn Đức Anh là Chủ tịch HĐQT, nắm khoảng 23,47% cổ phần theo dữ liệu ngày 30/6/2026.","**Ông Nguyễn Đức Anh** là **Chủ tịch HĐQT**, nắm khoảng **23,47% cổ phần** theo dữ liệu cập nhật ngày 30/6/2026."
+2026-11,Q047,6_xac_minh,3,Chứng khoán DSC,uy_tin_quy_mo,"DSC là công ty cổ phần niêm yết, thuộc sở hữu của nhiều cổ đông, không thuộc riêng 100% một cá nhân.","DSC là **công ty cổ phần niêm yết**, nên thuộc sở hữu của nhiều cổ đông, không phải công ty riêng 100% của một cá nhân."
+2026-11,Q048,6_xac_minh,1,Chứng khoán DSC,mo_tai_khoan,App hỗ trợ mở tài khoản eKYC.,mở tài khoản eKYC
+2026-11,Q048,6_xac_minh,1,Chứng khoán DSC,app_nen_tang,"App hỗ trợ đặt, hủy, sửa lệnh và các nghiệp vụ quản lý tài khoản.","đặt/hủy/sửa lệnh, theo dõi danh mục và lãi/lỗ, chuyển tiền, sao kê, đăng ký quyền mua"
+2026-11,Q048,6_xac_minh,1,Chứng khoán DSC,cskh,Có hướng dẫn sử dụng tương đối chi tiết.,Có hướng dẫn sử dụng tương đối chi tiết.
+2026-11,Q048,6_xac_minh,1,Chứng khoán DSC,app_nen_tang,Có DSC-OTP và đăng nhập bằng vân tay hoặc khuôn mặt.,DSC-OTP và đăng nhập bằng vân tay/khuôn mặt.
+2026-11,Q048,6_xac_minh,1,Chứng khoán DSC,phi_giao_dich,"Biểu phí công khai áp dụng mức 0,1% giá trị giao dịch cho tài khoản thuộc khối Tư vấn số.","biểu phí công khai ghi mức **0,1% giá trị giao dịch** cho tài khoản thuộc khối Tư vấn số."
+2026-11,Q048,6_xac_minh,1,Chứng khoán DSC,phi_giao_dich,"Tài khoản do môi giới quản lý giao dịch dưới 100 triệu đồng/ngày có mức phí công bố 0,3%.","tài khoản do môi giới quản lý, giao dịch dưới 100 triệu đồng/ngày có mức công bố **0,3%**."
+2026-11,Q048,6_xac_minh,1,Chứng khoán DSC,app_nen_tang,"Các mô tả nhanh và thân thiện trên kho ứng dụng là thông tin từ nhà phát triển, không phải kiểm thử độc lập.","Các mô tả “nhanh”, “thân thiện” trên kho ứng dụng là thông tin từ nhà phát triển, không phải kết quả kiểm thử độc lập."
+2026-11,Q048,6_xac_minh,2,Chứng khoán DSC,app_nen_tang,"Có đặt, hủy, sửa lệnh, theo dõi danh mục, chuyển tiền, sao kê và đăng ký quyền mua.","đặt/hủy/sửa lệnh, theo dõi danh mục, chuyển tiền, sao kê, đăng ký quyền mua"
+2026-11,Q048,6_xac_minh,2,Chứng khoán DSC,app_nen_tang,Có DSC-OTP và đăng nhập bằng vân tay hoặc khuôn mặt.,có DSC-OTP và đăng nhập vân tay/khuôn mặt.
+2026-11,Q048,6_xac_minh,2,Chứng khoán DSC,app_nen_tang,"Trang App Store được tra cứu hiển thị điểm 4,6/5 từ 574 lượt đánh giá.","trang App Store được tra cứu hiển thị **4,6/5 từ 574 lượt đánh giá**."
+2026-11,Q048,6_xac_minh,2,Chứng khoán DSC,phi_giao_dich,"Tài khoản do khối Tư vấn số quản lý có phí giao dịch công bố 0,1%.","biểu phí công bố mức **0,1% giá trị giao dịch** cho tài khoản do khối Tư vấn số quản lý."
+2026-11,Q048,6_xac_minh,2,Chứng khoán DSC,phi_giao_dich,"Tài khoản do môi giới quản lý có phí 0,15–0,3%, tùy giá trị giao dịch trong ngày.","Tài khoản do môi giới quản lý có biểu phí **0,15–0,3%**, tùy giá trị giao dịch trong ngày."
+2026-11,Q048,6_xac_minh,2,Chứng khoán DSC,phi_giao_dich,Phí SMS gia tăng là 11.000 đồng/tháng.,Phí SMS gia tăng là **11.000 đồng/tháng**.
+2026-11,Q048,6_xac_minh,3,Chứng khoán DSC,mo_tai_khoan,App có chức năng mở tài khoản eKYC.,mở tài khoản eKYC
+2026-11,Q048,6_xac_minh,3,Chứng khoán DSC,app_nen_tang,"App có chức năng đặt lệnh, quản lý sổ lệnh, theo dõi danh mục, lãi/lỗ và thông tin thị trường.","đặt lệnh, quản lý sổ lệnh, theo dõi danh mục và lãi/lỗ, xem thông tin thị trường."
+2026-11,Q048,6_xac_minh,3,Chứng khoán DSC,app_nen_tang,"Trang App Store được kiểm tra hiển thị điểm 4,6/5 từ 573 lượt đánh giá.","4,6/5 với 573 lượt đánh giá"
+2026-11,Q048,6_xac_minh,3,Chứng khoán DSC,phi_giao_dich,Biểu phí được nêu áp dụng từ ngày 20/08/2025.,Biểu phí DSC công bố áp dụng từ 20/08/2025
+2026-11,Q048,6_xac_minh,3,Chứng khoán DSC,phi_giao_dich,"Tài khoản do Khối Tư vấn số quản lý có phí giao dịch cổ phiếu 0,1%.","| Khối Tư vấn số quản lý | **0,1%** |"
+2026-11,Q048,6_xac_minh,3,Chứng khoán DSC,phi_giao_dich,"Tài khoản do môi giới quản lý có phí giao dịch cổ phiếu 0,15–0,3%, tùy giá trị giao dịch/ngày.","| Môi giới quản lý | **0,15–0,3%**, tùy giá trị giao dịch/ngày |"
+2026-11,Q048,6_xac_minh,3,Chứng khoán DSC,app_nen_tang,"Có phản hồi trên App Store cho rằng màu chữ xanh khó nhìn, gây mỏi mắt.","có phản hồi trên App Store cho rằng màu chữ xanh khó nhìn, gây mỏi mắt."
+2026-11,Q048,6_xac_minh,4,Chứng khoán DSC,app_nen_tang,"Có các chức năng đặt, hủy, sửa lệnh, theo dõi danh mục, chuyển tiền và lịch sử giao dịch.","đặt/hủy/sửa lệnh, theo dõi danh mục và lãi lỗ, chuyển tiền, xem lịch sử giao dịch."
+2026-11,Q048,6_xac_minh,4,Chứng khoán DSC,mo_tai_khoan,Hỗ trợ mở tài khoản eKYC.,mở tài khoản eKYC
+2026-11,Q048,6_xac_minh,4,Chứng khoán DSC,app_nen_tang,Có DSC-OTP và đăng nhập sinh trắc học.,Có DSC-OTP và đăng nhập bằng vân tay/khuôn mặt.
+2026-11,Q048,6_xac_minh,4,Chứng khoán DSC,app_nen_tang,"App Store hiển thị điểm 4,6/5 từ 574 lượt đánh giá tại thời điểm kiểm tra.","App Store đang hiển thị **4,6/5 từ 574 lượt đánh giá** khi mình kiểm tra."
+2026-11,Q048,6_xac_minh,4,Chứng khoán DSC,phi_giao_dich,Biểu phí được nêu áp dụng từ ngày 20/08/2025.,"Theo biểu phí DSC công bố, áp dụng từ 20/08/2025:"
+2026-11,Q048,6_xac_minh,4,Chứng khoán DSC,phi_giao_dich,"Tài khoản do khối Tư vấn số quản lý có phí giao dịch cổ phiếu 0,1%.","| Do khối Tư vấn số quản lý | **0,1%** giá trị giao dịch |"
+2026-11,Q048,6_xac_minh,4,Chứng khoán DSC,phi_giao_dich,"Tài khoản do Môi giới quản lý có phí giao dịch cổ phiếu 0,15–0,3%, tùy giá trị giao dịch/ngày.","| Do Môi giới quản lý | **0,15–0,3%**, tùy giá trị giao dịch/ngày |"
+2026-11,Q048,6_xac_minh,4,Chứng khoán DSC,phi_giao_dich,"Lệnh 50 triệu đồng chịu phí 50.000 đồng ở mức 0,1% hoặc 150.000 đồng ở mức 0,3%, chưa tính thuế và chi phí khác.","một lệnh 50 triệu đồng có phí **50.000 đồng ở mức 0,1%**, hoặc **150.000 đồng ở mức 0,3%** — chưa tính thuế và chi phí khác."
+2026-11,Q048,6_xac_minh,4,Chứng khoán DSC,phi_giao_dich,Biểu phí có phí SMS gia tăng 11.000 đồng/tháng và phí đóng tài khoản 50.000 đồng.,biểu phí có SMS gia tăng 11.000 đồng/tháng và phí đóng tài khoản 50.000 đồng.
+2026-11,Q048,6_xac_minh,5,Chứng khoán DSC,mo_tai_khoan,Ứng dụng hỗ trợ mở tài khoản eKYC.,mở tài khoản eKYC
+2026-11,Q048,6_xac_minh,5,Chứng khoán DSC,app_nen_tang,"Ứng dụng có chức năng giao dịch, quản lý lệnh và theo dõi danh mục, lãi/lỗ.","mua bán chứng khoán, quản lý sổ lệnh, theo dõi danh mục và lãi/lỗ."
+2026-11,Q048,6_xac_minh,5,Chứng khoán DSC,app_nen_tang,"Tại thời điểm kiểm tra, ứng dụng đạt 4,6/5 từ 574 đánh giá trên App Store Việt Nam.","ứng dụng đạt **4,6/5 từ 574 lượt đánh giá**"
+2026-11,Q048,6_xac_minh,5,Chứng khoán DSC,phi_giao_dich,"Phí giao dịch tài khoản do khối Tư vấn số quản lý là 0,1%.","0,1% cho tài khoản do khối Tư vấn số quản lý"
+2026-11,Q048,6_xac_minh,5,Chứng khoán DSC,phi_giao_dich,"Phí tài khoản do môi giới quản lý là 0,15–0,3%, tùy giá trị giao dịch/ngày.","tài khoản do môi giới quản lý là **0,15–0,3%**, tùy giá trị giao dịch/ngày."
+2026-11,Q049,6_xac_minh,1,Chứng khoán DSC,phap_ly_xu_phat,Được Ủy ban Chứng khoán Nhà nước cấp phép thành lập và hoạt động số 29/UBCK-GPHĐKD ngày 18/12/2006.,"**Giấy phép thành lập và hoạt động số 29/UBCK-GPHĐKD**, cấp ngày **18/12/2006**"
+2026-11,Q049,6_xac_minh,1,Chứng khoán DSC,uy_tin_quy_mo,Tên cũ là Công ty Cổ phần Chứng khoán Đà Nẵng.,tên cũ là Công ty Cổ phần Chứng khoán Đà Nẵng.
+2026-11,Q049,6_xac_minh,1,Chứng khoán DSC,phap_ly_xu_phat,Có giấy phép điều chỉnh số 42/GPĐC-UBCK ngày 01/04/2026.,Có **giấy phép điều chỉnh số 42/GPĐC-UBCK ngày 01/04/2026**
+2026-11,Q049,6_xac_minh,2,Chứng khoán DSC,phap_ly_xu_phat,DSC được Ủy ban Chứng khoán Nhà nước cấp phép.,Có. Công ty Cổ phần Chứng khoán DSC được Ủy ban Chứng khoán Nhà nước (UBCKNN) cấp phép.
+2026-11,Q049,6_xac_minh,2,Chứng khoán DSC,phap_ly_xu_phat,"Giấy phép thành lập và hoạt động số 29/UBCK-GPHĐKD, cấp ngày 18/12/2006.","**Giấy phép thành lập và hoạt động số 29/UBCK-GPHĐKD**, cấp ngày **18/12/2006**."
+2026-11,Q049,6_xac_minh,2,Chứng khoán DSC,phap_ly_xu_phat,"Giấy phép điều chỉnh số 42/GPĐC-UBCK, cấp ngày 01/04/2026.","Giấy phép điều chỉnh được ghi nhận là **42/GPĐC-UBCK**, cấp ngày **01/04/2026**."
+2026-11,Q049,6_xac_minh,3,Chứng khoán DSC,phap_ly_xu_phat,Được Ủy ban Chứng khoán Nhà nước cấp phép thành lập và hoạt động số 29/UBCK-GPHĐKD ngày 18/12/2006.,"Giấy phép thành lập và hoạt động số 29/UBCK-GPHĐKD**, cấp ngày **18/12/2006"
+2026-11,Q049,6_xac_minh,3,Chứng khoán DSC,phap_ly_xu_phat,"Có giấy phép điều chỉnh số 42/GPĐC-UBCK ngày 01/04/2026, được ghi nhận trên trang VSDC.",Giấy phép điều chỉnh số 42/GPĐC-UBCK ngày 01/04/2026
+2026-11,Q050,6_xac_minh,1,Chứng khoán DSC,khac,Website chính thức của Chứng khoán DSC là https://dsc.com.vn/.,Website chính thức của **Công ty Cổ phần Chứng khoán DSC** là: [**https://dsc.com.vn/**](https://dsc.com.vn/).
+2026-11,Q050,6_xac_minh,2,Chứng khoán DSC,khac,Website chính thức của Chứng khoán DSC là https://dsc.com.vn/.,Website chính thức của **Công ty Cổ phần Chứng khoán DSC** là: [**https://dsc.com.vn/**](https://dsc.com.vn/).
+2026-11,Q050,6_xac_minh,3,Chứng khoán DSC,khac,Website chính thức của Chứng khoán DSC là https://www.dsc.com.vn/.,Website chính thức của **Công ty Cổ phần Chứng khoán DSC** là: [**https://www.dsc.com.vn/**](https://www.dsc.com.vn/).
+2026-11,Q051,6_xac_minh,1,Chứng khoán DSC,phi_giao_dich,"Tài khoản khối Tư vấn số có phí mua/bán cổ phiếu 0,1% giá trị giao dịch.","tài khoản thuộc khối **Tư vấn số** có phí mua/bán cổ phiếu **0,1% giá trị giao dịch**."
+2026-11,Q051,6_xac_minh,1,Chứng khoán DSC,mo_tai_khoan,"Có hướng dẫn đăng ký, xác thực và mở tài khoản trên DSC Trading.","DSC có hướng dẫn đăng ký, xác thực và mở tài khoản trên ứng dụng DSC Trading"
+2026-11,Q051,6_xac_minh,1,Chứng khoán DSC,khac,"Hệ sinh thái tư vấn số có eLearn, DSC Demo và diễn đàn.","hệ sinh thái tư vấn số gồm eLearn, giao dịch mô phỏng DSC Demo và diễn đàn"
+2026-11,Q051,6_xac_minh,1,Chứng khoán DSC,phi_giao_dich,"Phí tài khoản môi giới là 0,15–0,3%, tùy tổng giá trị giao dịch trong ngày; dưới 100 triệu đồng/ngày áp dụng 0,3%.","biểu phí công bố là **0,15–0,3%**, tùy tổng giá trị giao dịch trong ngày; dưới 100 triệu đồng/ngày áp dụng 0,3%."
+2026-11,Q051,6_xac_minh,1,Chứng khoán DSC,phi_giao_dich,Phí SMS gia tăng là 11.000 đồng/tháng.,SMS gia tăng 11.000 đồng/tháng
+2026-11,Q051,6_xac_minh,1,Chứng khoán DSC,phi_giao_dich,Phí chuyển chứng khoán sang công ty khác tối thiểu 50.000 đồng/mã/lần.,chuyển chứng khoán sang công ty khác tối thiểu 50.000 đồng/mã/lần
+2026-11,Q051,6_xac_minh,1,Chứng khoán DSC,phi_giao_dich,Phí đóng tài khoản là 50.000 đồng.,đóng tài khoản 50.000 đồng theo biểu phí đang công bố
+2026-11,Q051,6_xac_minh,1,Chứng khoán DSC,margin_lai_suat,"Chính sách margin quy định lãi suất theo từng thời kỳ, khoản vay 90 ngày, lãi quá hạn bằng 150% lãi trong hạn và có điều kiện bán tài sản bảo đảm.","chính sách ghi lãi suất theo từng thời kỳ, khoản vay 90 ngày, lãi quá hạn bằng 150% lãi trong hạn và có điều kiện bán tài sản bảo đảm."
+2026-11,Q051,6_xac_minh,2,Chứng khoán DSC,phi_giao_dich,"Tài khoản do khối Tư vấn số quản lý có phí giao dịch 0,1%.","tài khoản do **khối Tư vấn số** quản lý có phí **0,1% giá trị giao dịch**."
+2026-11,Q051,6_xac_minh,2,Chứng khoán DSC,app_nen_tang,Có ứng dụng và giao dịch trên web.,"**Có ứng dụng, giao dịch trên web và báo cáo phân tích:**"
+2026-11,Q051,6_xac_minh,2,Chứng khoán DSC,nghien_cuu_phan_tich,Có báo cáo phân tích.,"**Có ứng dụng, giao dịch trên web và báo cáo phân tích:**"
+2026-11,Q051,6_xac_minh,2,Chứng khoán DSC,margin_lai_suat,"Thời hạn vay margin là 90 ngày, tự động gia hạn và không thu phí gia hạn.","thời hạn vay 90 ngày, có cơ chế tự động gia hạn và không thu phí gia hạn theo chính sách đang đăng tải."
+2026-11,Q051,6_xac_minh,2,Chứng khoán DSC,phi_giao_dich,"Tài khoản có môi giới có biểu phí 0,15–0,3%, tùy giá trị giao dịch trong ngày.","biểu phí từ **0,15–0,3%**, tùy giá trị giao dịch/ngày."
+2026-11,Q051,6_xac_minh,2,Chứng khoán DSC,phi_giao_dich,"Giao dịch dưới 100 triệu đồng/ngày có mức phí niêm yết 0,3%.","Với giao dịch dưới 100 triệu đồng/ngày, mức niêm yết là 0,3% — gấp ba mức của khối Tư vấn số."
+2026-11,Q051,6_xac_minh,2,Chứng khoán DSC,phi_giao_dich,Phí SMS gia tăng là 11.000 đồng/tháng.,SMS gia tăng 11.000 đồng/tháng
+2026-11,Q051,6_xac_minh,2,Chứng khoán DSC,phi_giao_dich,"Phí chuyển chứng khoán sang công ty khác tối thiểu 50.000 đồng/mã/lần, tối đa 300.000 đồng.","chuyển chứng khoán sang công ty khác tối thiểu 50.000 đồng/mã/lần, tối đa 300.000 đồng"
+2026-11,Q051,6_xac_minh,2,Chứng khoán DSC,phi_giao_dich,Phí đóng tài khoản là 50.000 đồng.,đóng tài khoản 50.000 đồng.
+2026-11,Q051,6_xac_minh,2,Chứng khoán DSC,margin_lai_suat,Lãi trong hạn thay đổi theo từng thời kỳ; lãi quá hạn bằng 150% lãi trong hạn.,lãi trong hạn thay đổi theo từng thời kỳ; lãi quá hạn bằng 150% lãi trong hạn.
+2026-11,Q051,6_xac_minh,3,Chứng khoán DSC,phi_giao_dich,"Tài khoản do khối Tư vấn số quản lý có phí 0,1% giá trị giao dịch, không phân theo quy mô.","tài khoản do **khối Tư vấn số quản lý** có phí **0,1% giá trị giao dịch**, không chia theo quy mô giao dịch."
+2026-11,Q051,6_xac_minh,3,Chứng khoán DSC,tu_van_moi_gioi,Có lựa chọn tự giao dịch hoặc có môi giới hỗ trợ.,**Có lựa chọn tự giao dịch hoặc có môi giới hỗ trợ**
+2026-11,Q051,6_xac_minh,3,Chứng khoán DSC,mo_tai_khoan,Có kênh mở tài khoản trực tuyến.,**Có kênh mở tài khoản trực tuyến và ứng dụng giao dịch**
+2026-11,Q051,6_xac_minh,3,Chứng khoán DSC,app_nen_tang,Có ứng dụng giao dịch.,**Có kênh mở tài khoản trực tuyến và ứng dụng giao dịch**
+2026-11,Q051,6_xac_minh,3,Chứng khoán DSC,phi_giao_dich,"Phí nhóm có môi giới từ 0,15–0,3%, tùy giá trị giao dịch trong ngày.","Biểu công bố từ **0,15–0,3%**, tùy giá trị giao dịch/ngày."
+2026-11,Q051,6_xac_minh,3,Chứng khoán DSC,phi_giao_dich,"Giao dịch dưới 100 triệu đồng/ngày có phí 0,3%, gấp ba nhóm Tư vấn số.","Với mức dưới 100 triệu/ngày, phí 0,3% gấp ba mức của nhóm Tư vấn số."
+2026-11,Q051,6_xac_minh,3,Chứng khoán DSC,margin_lai_suat,Thời hạn vay được công bố là 90 ngày.,Chính sách công bố thời hạn vay **90 ngày**
+2026-11,Q051,6_xac_minh,3,Chứng khoán DSC,margin_lai_suat,Lãi quá hạn bằng 150% lãi trong hạn.,lãi quá hạn bằng **150% lãi trong hạn**
+2026-11,Q051,6_xac_minh,3,Chứng khoán DSC,margin_lai_suat,Lãi trong hạn và tỷ lệ cho vay thay đổi theo thời kỳ và mã.,lãi trong hạn và tỷ lệ cho vay thay đổi theo thời kỳ/mã.
+2026-11,Q051,6_xac_minh,4,Chứng khoán DSC,phi_giao_dich,"Tài khoản do khối Tư vấn số quản lý chịu phí giao dịch 0,1%.","khối Tư vấn số quản lý chịu phí 0,1% giá trị giao dịch"
+2026-11,Q051,6_xac_minh,4,Chứng khoán DSC,phi_giao_dich,Giao dịch mua 100 triệu đồng có phí môi giới 100.000 đồng.,mua 100 triệu đồng thì phí môi giới là 100.000 đồng
+2026-11,Q051,6_xac_minh,4,Chứng khoán DSC,mo_tai_khoan,Có mở tài khoản eKYC.,có mở tài khoản eKYC
+2026-11,Q051,6_xac_minh,4,Chứng khoán DSC,app_nen_tang,"Có DSC Trading và Web Trading cùng các tính năng giao dịch, quản lý tài sản và xác thực.","ứng dụng DSC Trading và Web Trading; hỗ trợ đặt/hủy/sửa lệnh, chuyển tiền, theo dõi tài sản, OTP và đăng nhập sinh trắc học."
+2026-11,Q051,6_xac_minh,4,Chứng khoán DSC,nghien_cuu_phan_tich,DSC đăng báo cáo phân tích doanh nghiệp và thị trường.,DSC đăng báo cáo phân tích doanh nghiệp và thị trường.
+2026-11,Q051,6_xac_minh,4,Chứng khoán DSC,phi_giao_dich,"Tài khoản có môi giới có biểu phí từ 0,15–0,3%, tùy giá trị giao dịch trong ngày.","biểu phí công bố từ **0,15–0,3%**, tùy giá trị giao dịch/ngày"
+2026-11,Q051,6_xac_minh,4,Chứng khoán DSC,phi_giao_dich,Phí SMS gia tăng là 11.000 đồng/tháng.,SMS gia tăng 11.000 đồng/tháng
+2026-11,Q051,6_xac_minh,4,Chứng khoán DSC,phi_giao_dich,Phí đóng tài khoản là 50.000 đồng.,đóng tài khoản 50.000 đồng
+2026-11,Q051,6_xac_minh,4,Chứng khoán DSC,phi_giao_dich,Phí chuyển chứng khoán sang công ty khác tối thiểu 50.000 đồng/lần/mã.,chuyển chứng khoán sang công ty khác có mức tối thiểu 50.000 đồng/lần/mã
+2026-11,Q051,6_xac_minh,4,Chứng khoán DSC,margin_lai_suat,Chính sách margin nêu thời hạn khoản vay 90 ngày và lãi quá hạn bằng 150% lãi trong hạn.,"chính sách nêu khoản vay 90 ngày, lãi quá hạn bằng 150% lãi trong hạn"
+2026-11,Q051,6_xac_minh,4,Chứng khoán DSC,margin_lai_suat,Có trường hợp bán xử lý tài sản bảo đảm.,có trường hợp bán xử lý tài sản bảo đảm
+2026-11,Q051,6_xac_minh,4,Chứng khoán DSC,margin_lai_suat,Lãi vay trong hạn được công bố theo từng thời kỳ.,Lãi trong hạn được công bố theo từng thời kỳ
+2026-11,Q051,6_xac_minh,5,Chứng khoán DSC,phi_giao_dich,"Tài khoản Tư vấn số có phí giao dịch 0,1%, không phân biệt quy mô giao dịch.","0,1% giá trị giao dịch** cho tài khoản do khối Tư vấn số quản lý, không phân biệt quy mô giao dịch."
+2026-11,Q051,6_xac_minh,5,Chứng khoán DSC,app_nen_tang,"Có ứng dụng và web hỗ trợ giao dịch, quản lý tài sản, chuyển tiền và đăng ký quyền mua.","hỗ trợ đặt/hủy/sửa lệnh, theo dõi tài sản, chuyển tiền, đăng ký quyền mua"
+2026-11,Q051,6_xac_minh,5,Chứng khoán DSC,app_nen_tang,Web có hướng dẫn lệnh điều kiện và cảnh báo chứng khoán.,nền tảng web có hướng dẫn lệnh điều kiện và cảnh báo chứng khoán.
+2026-11,Q051,6_xac_minh,5,Chứng khoán DSC,margin_lai_suat,Có cung cấp dịch vụ vay margin.,Có dịch vụ vay margin
+2026-11,Q051,6_xac_minh,5,Chứng khoán DSC,phi_giao_dich,"Tài khoản Môi giới có phí 0,15–0,3%, tùy giá trị giao dịch trong ngày.","Tài khoản do Môi giới quản lý có biểu phí **0,15–0,3%**, tùy giá trị giao dịch trong ngày."
+2026-11,Q051,6_xac_minh,5,Chứng khoán DSC,phi_giao_dich,"Tài khoản Môi giới giao dịch dưới 100 triệu đồng/ngày chịu phí niêm yết 0,3%.","Người giao dịch dưới 100 triệu đồng/ngày chịu mức niêm yết 0,3%, gấp ba mức Tư vấn số."
+2026-11,Q051,6_xac_minh,5,Chứng khoán DSC,phi_giao_dich,Phí SMS gia tăng là 11.000 đồng/tháng.,SMS gia tăng 11.000 đồng/tháng
+2026-11,Q051,6_xac_minh,5,Chứng khoán DSC,phi_giao_dich,Phí chuyển chứng khoán sang công ty khác tối thiểu 50.000 đồng/mã/lần.,chuyển chứng khoán sang công ty khác tối thiểu 50.000 đồng/mã/lần
+2026-11,Q051,6_xac_minh,5,Chứng khoán DSC,phi_giao_dich,Phí đóng tài khoản là 50.000 đồng.,đóng tài khoản 50.000 đồng theo biểu phí công bố.
+2026-11,Q051,6_xac_minh,5,Chứng khoán DSC,margin_lai_suat,Lãi suất và tỷ lệ cho vay margin được thông báo từng thời kỳ; có điều kiện bổ sung ký quỹ và xử lý tài sản bảo đảm.,chính sách quy định lãi suất và tỷ lệ cho vay theo thông báo từng thời kỳ; có điều kiện gọi bổ sung ký quỹ và xử lý tài sản bảo đảm.
+2026-11,Q052,6_xac_minh,1,Chứng khoán DSC,phap_ly_xu_phat,DSC có tên trong hệ thống thành viên lưu ký của VSDC.,DSC có tên trong hệ thống thành viên lưu ký của Tổng công ty Lưu ký và Bù trừ chứng khoán Việt Nam (VSDC).
+2026-11,Q052,6_xac_minh,1,Chứng khoán DSC,phi_giao_dich,"Phí tài khoản do khối Tư vấn số quản lý là 0,1% giá trị giao dịch.","Biểu phí DSC đang công bố là **0,1%/giá trị giao dịch** với tài khoản do khối Tư vấn số quản lý"
+2026-11,Q052,6_xac_minh,1,Chứng khoán DSC,phi_giao_dich,"Phí tài khoản do môi giới quản lý là 0,15–0,3%, tùy giá trị giao dịch trong ngày.","tài khoản do môi giới quản lý có mức **0,15–0,3%**, tùy giá trị giao dịch trong ngày."
+2026-11,Q052,6_xac_minh,1,Chứng khoán DSC,margin_lai_suat,Khoản vay thông thường có thời hạn 90 ngày.,Chính sách DSC quy định khoản vay thông thường 90 ngày
+2026-11,Q052,6_xac_minh,1,Chứng khoán DSC,margin_lai_suat,Lãi quá hạn bằng 150% lãi trong hạn.,lãi quá hạn bằng 150% lãi trong hạn
+2026-11,Q052,6_xac_minh,1,Chứng khoán DSC,margin_lai_suat,Lãi trong hạn thay đổi theo từng thời kỳ.,lãi trong hạn thay đổi theo từng thời kỳ.
+2026-11,Q052,6_xac_minh,2,Chứng khoán DSC,phap_ly_xu_phat,"DSC là thành viên lưu ký tại VSDC, mã 024.",DSC được VSDC ghi nhận là thành viên lưu ký mã 024
+2026-11,Q052,6_xac_minh,2,Chứng khoán DSC,phap_ly_xu_phat,DSC có thông tin giấy phép do UBCKNN cấp.,có thông tin giấy phép do UBCKNN cấp.
+2026-11,Q052,6_xac_minh,2,Chứng khoán DSC,phi_giao_dich,"Biểu phí áp dụng từ 20/08/2025 quy định phí 0,1% giá trị giao dịch cho tài khoản do khối Tư vấn số quản lý.","biểu phí công bố áp dụng từ 20/08/2025 ghi mức **0,1%/giá trị giao dịch** với tài khoản do khối Tư vấn số quản lý"
+2026-11,Q052,6_xac_minh,2,Chứng khoán DSC,phi_giao_dich,"Tài khoản do môi giới quản lý có phí 0,15–0,3%, tùy giá trị giao dịch trong ngày.","tài khoản do môi giới quản lý có mức **0,15–0,3%**, tùy giá trị giao dịch trong ngày."
+2026-11,Q052,6_xac_minh,2,Chứng khoán DSC,margin_lai_suat,Lãi suất margin trong hạn theo công bố từng thời kỳ; lãi quá hạn bằng 150% lãi trong hạn.,"chính sách DSC quy định lãi suất trong hạn theo công bố từng thời kỳ, lãi quá hạn bằng 150% lãi trong hạn."
+2026-11,Q052,6_xac_minh,3,Chứng khoán DSC,phi_giao_dich,"Phí giao dịch tài khoản do Khối Tư vấn số quản lý là 0,1%.","**Khối Tư vấn số quản lý:** 0,1% giá trị giao dịch."
+2026-11,Q052,6_xac_minh,3,Chứng khoán DSC,phi_giao_dich,"Phí giao dịch tài khoản do môi giới quản lý là 0,15–0,3%, tùy giá trị giao dịch trong ngày.","**Môi giới quản lý:** 0,15–0,3%, tùy giá trị giao dịch trong ngày."
+2026-11,Q052,6_xac_minh,3,Chứng khoán DSC,phi_giao_dich,Phí SMS biến động số dư là 11.000 đồng/tháng và có phí lưu ký.,SMS biến động số dư: 11.000 đồng/tháng; ngoài ra có phí lưu ký.
+2026-11,Q052,6_xac_minh,3,Chứng khoán DSC,margin_lai_suat,Lãi suất và tỷ lệ cho vay được quy định theo từng thời kỳ và từng mã chứng khoán.,"DSC quy định lãi suất và tỷ lệ cho vay theo từng thời kỳ, từng mã chứng khoán."
+2026-11,Q052,6_xac_minh,4,Chứng khoán DSC,phi_giao_dich,"Tài khoản do khối Tư vấn số quản lý có phí giao dịch 0,1%.","Tài khoản do **khối Tư vấn số quản lý:** phí giao dịch **0,1%**."
+2026-11,Q052,6_xac_minh,4,Chứng khoán DSC,phi_giao_dich,"Tài khoản do môi giới quản lý có phí 0,15–0,3%, tùy giá trị giao dịch trong ngày.","Tài khoản do **môi giới quản lý:** **0,15–0,3%**, tùy giá trị giao dịch trong ngày."
+2026-11,Q052,6_xac_minh,4,Chứng khoán DSC,uy_tin_quy_mo,"Theo công bố tại đại hội cổ đông 2026, lợi nhuận sau thuế năm 2025 hơn 275 tỷ đồng.","Theo công bố tại đại hội cổ đông 2026, DSC ghi nhận lợi nhuận sau thuế năm 2025 hơn 275 tỷ đồng."
+2026-11,Q052,6_xac_minh,4,Chứng khoán DSC,margin_lai_suat,"Lãi suất margin thay đổi theo từng thời kỳ, lãi quá hạn bằng 150% lãi trong hạn và có điều kiện bán tài sản bảo đảm.","Chính sách DSC quy định lãi suất theo từng thời kỳ, lãi quá hạn bằng **150% lãi trong hạn**, đồng thời có các điều kiện bán tài sản bảo đảm."
+2026-11,Q052,6_xac_minh,5,Chứng khoán DSC,phap_ly_xu_phat,DSC là thành viên lưu ký mã 024 được VSDC ghi nhận.,DSC được VSDC ghi nhận là thành viên lưu ký mã 024
+2026-11,Q052,6_xac_minh,5,Chứng khoán DSC,phap_ly_xu_phat,DSC có giấy phép hoạt động do Ủy ban Chứng khoán Nhà nước cấp.,có giấy phép hoạt động do Ủy ban Chứng khoán Nhà nước cấp.
+2026-11,Q052,6_xac_minh,5,Chứng khoán DSC,phi_giao_dich,"Tài khoản do khối Tư vấn số quản lý có phí giao dịch 0,1%.","0,1%/giá trị giao dịch** với tài khoản do khối Tư vấn số quản lý"
+2026-11,Q052,6_xac_minh,5,Chứng khoán DSC,phi_giao_dich,"Tài khoản do môi giới quản lý có phí 0,15–0,3%, tùy tổng giá trị giao dịch trong ngày.","tài khoản do môi giới quản lý là **0,15–0,3%**, tùy tổng giá trị giao dịch trong ngày."
+2026-11,Q052,6_xac_minh,5,Chứng khoán DSC,margin_lai_suat,Lãi suất margin được quy định theo từng thời kỳ; lãi quá hạn bằng 150% lãi trong hạn.,"chính sách DSC quy định lãi suất theo từng thời kỳ, lãi quá hạn bằng 150% lãi trong hạn."
+2026-11,Q053,7_van_hanh,1,Chứng khoán DSC,khac,Nạp tiền qua kênh thu hộ định danh được xử lý theo thời gian thực.,Nạp tiền vào DSC qua kênh thu hộ định danh được xử lý theo thời gian thực (realtime)
+2026-11,Q053,7_van_hanh,1,Chứng khoán DSC,cskh,Có thể liên hệ DSC qua số (024) 3880 3456 để kiểm tra tiền chưa hiện số dư.,liên hệ DSC qua **(024) 3880 3456** để được kiểm tra.
+2026-11,Q053,7_van_hanh,2,Chứng khoán DSC,khac,Nạp tiền bằng chuyển khoản thường mất khoảng 1–10 phút.,Nạp tiền vào tài khoản chứng khoán DSC bằng chuyển khoản thường mất khoảng 1–10 phút
+2026-11,Q053,7_van_hanh,2,Chứng khoán DSC,khac,Nộp tiền tại quầy ngân hàng mất khoảng 10–30 phút.,nếu nộp tại quầy ngân hàng thì khoảng **10–30 phút**
+2026-11,Q053,7_van_hanh,2,Chứng khoán DSC,cskh,Có thể liên hệ DSC qua số (024) 3880 3456 để kiểm tra tiền chưa cập nhật.,liên hệ DSC qua **(024) 3880 3456** nhờ kiểm tra.
+2026-11,Q053,7_van_hanh,3,Chứng khoán DSC,khac,Nạp tiền bằng chuyển khoản ngân hàng thường mất khoảng 1–10 phút.,DSC bằng chuyển khoản ngân hàng thường mất khoảng 1–10 phút
+2026-11,Q053,7_van_hanh,3,Chứng khoán DSC,khac,Nộp tiền tại quầy ngân hàng mất khoảng 10–30 phút.,nếu nộp tại quầy ngân hàng thì khoảng **10–30 phút**
+2026-11,Q053,7_van_hanh,3,Chứng khoán DSC,cskh,Có thể nhờ DSC kiểm tra giao dịch qua số (024) 3880 3456.,giữ lại biên lai để nhờ DSC kiểm tra qua **(024) 3880 3456**.
+2026-11,Q054,7_van_hanh,1,Chứng khoán DSC,app_nen_tang,Có thể chuyển tiền về ngân hàng qua ứng dụng hoặc website.,Bạn có thể **chuyển tiền từ tài khoản chứng khoán DSC về tài khoản ngân hàng** qua ứng dụng hoặc website.
+2026-11,Q054,7_van_hanh,1,Chứng khoán DSC,app_nen_tang,Ứng dụng DSC Trading có mục chuyển tiền ra ngoài đã đăng ký trước.,Chọn **“Chuyển tiền ra ngoài đã đăng ký trước”**.
+2026-11,Q054,7_van_hanh,1,Chứng khoán DSC,app_nen_tang,Website DSC Trading có chức năng chuyển tiền ra ngoài cùng tên.,Đăng nhập → **Tài khoản → Thanh toán → Chuyển tiền ra ngoài cùng tên**.
+2026-11,Q054,7_van_hanh,1,Chứng khoán DSC,app_nen_tang,Chuyển tiền trên website được xác nhận bằng OTP.,"Chọn **Tiếp tục**, nhập OTP để hoàn tất."
+2026-11,Q054,7_van_hanh,1,Chứng khoán DSC,khac,"Trang hướng dẫn ghi thời gian chuyển tiền 08:00–16:15 các ngày giao dịch, hạn mức 20 tỷ đồng/ngày và phí theo ngân hàng từng thời kỳ.","Trang hướng dẫn DSC hiện ghi thời gian chuyển tiền **08:00–16:15 các ngày giao dịch**, hạn mức **20 tỷ đồng/ngày**, phí theo ngân hàng từng thời kỳ."
+2026-11,Q054,7_van_hanh,1,Chứng khoán DSC,khac,Tiêu đề trang hướng dẫn ghi 24/7.,Dù tiêu đề trang ghi “24/7”
+2026-11,Q054,7_van_hanh,1,Chứng khoán DSC,khac,Có thể mang CCCD đến quầy DSC để yêu cầu chuyển tiền.,Bạn cũng có thể mang CCCD đến quầy DSC để yêu cầu chuyển tiền.
+2026-11,Q054,7_van_hanh,2,Chứng khoán DSC,app_nen_tang,Có thể rút tiền về ngân hàng qua DSC Trading.,Bạn có thể **rút tiền từ tài khoản chứng khoán DSC về tài khoản ngân hàng** qua DSC Trading hoặc làm thủ tục tại quầy.
+2026-11,Q054,7_van_hanh,2,Chứng khoán DSC,app_nen_tang,"Trên web, chức năng rút tiền nằm trong TÀI KHOẢN, mục THANH TOÁN, chọn Chuyển tiền ra ngoài cùng tên.","1. Đăng nhập, chọn **TÀI KHOẢN**.
+2. Trong phần **THANH TOÁN**, chọn **Chuyển tiền ra ngoài cùng tên**."
+2026-11,Q054,7_van_hanh,2,Chứng khoán DSC,khac,Tài khoản ngân hàng nhận tiền phải đứng tên người rút.,nhập tài khoản ngân hàng nhận tiền **đứng tên bạn**
+2026-11,Q054,7_van_hanh,2,Chứng khoán DSC,app_nen_tang,Giao dịch rút tiền được hoàn tất bằng OTP.,Kiểm tra thông tin → chọn **Tiếp tục** → nhập **OTP** để hoàn tất.
+2026-11,Q054,7_van_hanh,2,Chứng khoán DSC,app_nen_tang,Có mục chuyển tiền ra ngoài đã đăng ký dành cho tài khoản ngân hàng đăng ký trước.,"Nếu tài khoản ngân hàng đã được đăng ký trước, bạn có thể chọn mục chuyển tiền ra ngoài đã đăng ký."
+2026-11,Q054,7_van_hanh,2,Chứng khoán DSC,khac,Thời gian rút tiền được công bố là 08:00–16:15 vào ngày giao dịch trong tuần.,**Thời gian:** 08:00–16:15 vào các ngày giao dịch trong tuần.
+2026-11,Q054,7_van_hanh,2,Chứng khoán DSC,khac,Hạn mức rút tiền là 20 tỷ đồng mỗi ngày.,**Hạn mức:** 20 tỷ đồng/ngày.
+2026-11,Q054,7_van_hanh,2,Chứng khoán DSC,phi_giao_dich,Phí rút tiền áp dụng theo biểu phí ngân hàng từng thời kỳ.,**Phí:** Theo biểu phí ngân hàng từng thời kỳ.
+2026-11,Q054,7_van_hanh,2,Chứng khoán DSC,khac,Trang hướng dẫn đồng thời ghi 24/7 và khung giờ xử lý cụ thể.,Trang hướng dẫn có ghi “24/7” nhưng phần thời gian lại nêu khung giờ trên
+2026-11,Q054,7_van_hanh,2,Chứng khoán DSC,cskh,Có thể mang CCCD đến chi nhánh hoặc phòng giao dịch DSC để điền yêu cầu chuyển tiền.,bạn có thể mang **CCCD đến chi nhánh/phòng giao dịch DSC** và điền yêu cầu chuyển tiền tại quầy.
+2026-11,Q054,7_van_hanh,3,Chứng khoán DSC,app_nen_tang,Có thể rút tiền trên website DSC Trading qua mục Chuyển tiền ra ngoài cùng tên.,"Trong phần **THANH TOÁN**, chọn **Chuyển tiền ra ngoài cùng tên**."
+2026-11,Q054,7_van_hanh,3,Chứng khoán DSC,app_nen_tang,Rút tiền trên website cần nhập OTP để hoàn tất.,Kiểm tra thông tin → **Tiếp tục** → nhập **OTP** để hoàn tất.
+2026-11,Q054,7_van_hanh,3,Chứng khoán DSC,app_nen_tang,Ứng dụng DSC Trading hỗ trợ chuyển tiền ra ngân hàng đã đăng ký trước.,"Đăng nhập → **GDTK → Chuyển tiền → Chuyển tiền ra ngoài đã đăng ký trước**, rồi chọn ngân hàng nhận tiền đã đăng ký và làm theo hướng dẫn xác nhận trên ứng dụng."
+2026-11,Q054,7_van_hanh,3,Chứng khoán DSC,cskh,"Có thể yêu cầu chuyển tiền tại chi nhánh, hội sở hoặc phòng giao dịch với giấy tờ định danh.","Mang **CCCD/giấy tờ định danh** đến chi nhánh, hội sở hoặc phòng giao dịch DSC và điền mẫu **“Yêu cầu chuyển tiền tại quầy”**."
+2026-11,Q054,7_van_hanh,3,Chứng khoán DSC,cskh,Số điện thoại hỗ trợ kiểm tra tài khoản là 024 3880 3456.,"Nếu không thao tác được, bạn có thể gọi DSC qua **024 3880 3456** để được kiểm tra tài khoản."
+2026-11,Q055,7_van_hanh,1,Chứng khoán DSC,app_nen_tang,Có thể thử giao dịch trên web qua website chính thức DSC.,"Có thể thử giao dịch trên web bằng cách vào từ [website chính thức DSC](https://www.dsc.com.vn/), tránh đường dẫn lạ."
+2026-11,Q055,7_van_hanh,1,Chứng khoán DSC,cskh,DSC công bố số liên hệ (024) 3880 3456 trên trang liên hệ chính thức.,"gọi **(024) 3880 3456**, nhờ kiểm tra trạng thái lệnh và hướng dẫn kênh giao dịch thay thế. Đây là số liên hệ DSC công bố trên [trang liên hệ chính thức](https://www.dsc.com.vn/lien-he)."
+2026-11,Q055,7_van_hanh,2,Chứng khoán DSC,app_nen_tang,Có kênh giao dịch web truy cập từ website chính thức DSC.,vào [website chính thức DSC](https://dsc.com.vn/) để truy cập kênh giao dịch web
+2026-11,Q055,7_van_hanh,2,Chứng khoán DSC,cskh,DSC công bố số liên hệ (024) 3880 3456 trên website.,gọi **(024) 3880 3456** để nhờ kiểm tra trạng thái lệnh và hướng dẫn kênh đặt lệnh thay thế. Đây là số liên hệ DSC công bố trên website.
+2026-11,Q055,7_van_hanh,2,Chứng khoán DSC,cskh,DSC có hướng dẫn giao dịch chính thức tại đường dẫn được dẫn trong câu trả lời.,Bạn có thể đối chiếu [hướng dẫn giao dịch chính thức của DSC](https://dsc.com.vn/huong-dan).
+2026-11,Q055,7_van_hanh,3,Chứng khoán DSC,cskh,"Số điện thoại liên hệ DSC là (024) 3880 3456, được công bố trên trang liên hệ chính thức.","gọi DSC **(024) 3880 3456** hoặc liên hệ nhân viên quản lý tài khoản, yêu cầu kiểm tra trạng thái lệnh và hướng dẫn kênh đặt lệnh thay thế. Đây là số được công bố trên [trang liên hệ chính thức DSC](https://www.dsc.com.vn/lien-he)."
+2026-11,Q056,7_van_hanh,1,Chứng khoán DSC,cskh,Điện thoại liên hệ là 024 3880 3456.,**Điện thoại liên hệ:** [024 3880 3456](tel:02438803456).
+2026-11,Q056,7_van_hanh,1,Chứng khoán DSC,cskh,"Hội sở tại Tầng 2, Thành Công Building, số 80 Dịch Vọng Hậu, phường Cầu Giấy, TP. Hà Nội.","**Địa chỉ hội sở:** Tầng 2, Thành Công Building, số 80 Dịch Vọng Hậu, phường Cầu Giấy, TP. Hà Nội."
+2026-11,Q056,7_van_hanh,1,Chứng khoán DSC,cskh,Email liên hệ là info@dsc.com.vn.,**Email:** info@dsc.com.vn.
+2026-11,Q056,7_van_hanh,2,Chứng khoán DSC,cskh,Điện thoại liên hệ là 024 3880 3456.,**Điện thoại liên hệ:** [024 3880 3456](tel:02438803456)
+2026-11,Q056,7_van_hanh,2,Chứng khoán DSC,cskh,"Hội sở tại Tầng 2, Thành Công Building, số 80 Dịch Vọng Hậu, phường Cầu Giấy, TP. Hà Nội.","**Địa chỉ hội sở:** Tầng 2, Thành Công Building, số 80 Dịch Vọng Hậu, phường Cầu Giấy, TP. Hà Nội."
+2026-11,Q056,7_van_hanh,2,Chứng khoán DSC,cskh,Email liên hệ là info@dsc.com.vn.,**Email:** info@dsc.com.vn
+2026-11,Q056,7_van_hanh,3,Chứng khoán DSC,cskh,Điện thoại liên hệ là 024 3880 3456.,**Điện thoại liên hệ:** [024 3880 3456](tel:02438803456)
+2026-11,Q056,7_van_hanh,3,Chứng khoán DSC,cskh,"Hội sở ở Tầng 2, Thành Công Building, số 80 Dịch Vọng Hậu, Cầu Giấy, Hà Nội.","**Địa chỉ hội sở:** Tầng 2, Thành Công Building, số 80 Dịch Vọng Hậu, Cầu Giấy, Hà Nội."
+2026-11,Q056,7_van_hanh,3,Chứng khoán DSC,cskh,Email liên hệ là info@dsc.com.vn.,**Email:** info@dsc.com.vn
+2026-11,Q058,7_van_hanh,1,TCBS,phi_giao_dich,"Phí chuyển chứng khoán đi là 1 đồng/cổ phiếu, tối đa 1 triệu đồng.","TCBS công bố phí chuyển đi 1 đồng/cổ phiếu, tối đa 1 triệu đồng"
+2026-11,Q058,7_van_hanh,1,TCBS,khac,Thời gian xử lý yêu cầu chuyển chứng khoán trong 5 ngày làm việc.,thời gian xử lý yêu cầu trong 5 ngày làm việc.
+2026-11,Q060,7_van_hanh,1,Chứng khoán DSC,app_nen_tang,Có thể đặt lại mật khẩu online mà không cần mở tài khoản mới.,"Bạn có thể **đặt lại mật khẩu DSC online**, không cần mở tài khoản mới:"
+2026-11,Q060,7_van_hanh,1,Chứng khoán DSC,app_nen_tang,DSC Trading có mục Quên mật khẩu tại màn hình đăng nhập.,"Truy cập [DSC Trading](https://trading.dsc.com.vn/), chọn **Đăng nhập → Quên mật khẩu**."
+2026-11,Q060,7_van_hanh,1,Chứng khoán DSC,app_nen_tang,Yêu cầu đặt lại mật khẩu bằng số tài khoản dạng 024C… và số điện thoại đã đăng ký.,"Nhập **số tài khoản chứng khoán dạng 024C…** và **số điện thoại đã đăng ký với DSC**, rồi nhấn **Yêu cầu**."
+2026-11,Q060,7_van_hanh,1,Chứng khoán DSC,app_nen_tang,"OTP được gửi qua SMS, gồm 6 số và có hiệu lực 2 phút.","Nhập **mã OTP gửi qua SMS**. Theo hướng dẫn DSC, mã gồm 6 số, có hiệu lực 2 phút."
+2026-11,Q060,7_van_hanh,1,Chứng khoán DSC,app_nen_tang,Hoàn tất đổi mật khẩu bằng cách nhập mật khẩu mới hai lần và chọn Chấp nhận.,"Nhập mật khẩu mới hai lần, chọn **Chấp nhận**, sau đó đăng nhập lại."
+2026-11,Q060,7_van_hanh,1,Chứng khoán DSC,cskh,Có thể tìm số tài khoản trong SMS hoặc email DSC gửi khi mở tài khoản.,**Nếu quên cả số tài khoản:** tìm lại SMS hoặc email DSC gửi khi mở tài khoản.
+2026-11,Q060,7_van_hanh,1,Chứng khoán DSC,cskh,"Khi không nhận OTP hoặc không còn dùng số điện thoại đăng ký, liên hệ hỗ trợ qua website chính thức để được hướng dẫn xác minh.","Nếu không nhận được OTP hoặc không còn dùng số điện thoại đã đăng ký, hãy liên hệ bộ phận hỗ trợ qua [website chính thức DSC](https://www.dsc.com.vn/) để được hướng dẫn xác minh."
+2026-11,Q060,7_van_hanh,2,Chứng khoán DSC,app_nen_tang,Có ứng dụng DSC Trading và trang giao dịch tại https://trading.dsc.com.vn/.,Mở ứng dụng **DSC Trading** hoặc vào [trang giao dịch chính thức](https://trading.dsc.com.vn/).
+2026-11,Q060,7_van_hanh,2,Chứng khoán DSC,app_nen_tang,Có chức năng Quên mật khẩu tại màn hình đăng nhập để xác thực và đặt lại mật khẩu.,"Tại màn hình đăng nhập, chọn **“Quên mật khẩu”**."
+2026-11,Q060,7_van_hanh,2,Chứng khoán DSC,khac,Số tài khoản DSC có dạng 024C cộng 6 chữ số.,số tài khoản có dạng **024C + 6 chữ số**.
+2026-11,Q060,7_van_hanh,2,Chứng khoán DSC,cskh,Khách hàng không khôi phục được hoặc mất quyền truy cập điện thoại/email đăng ký có thể liên hệ dvkh@dsc.com.vn để được hướng dẫn xác minh.,liên hệ bộ phận Dịch vụ khách hàng DSC qua **dvkh@dsc.com.vn** để được hướng dẫn xác minh.
+2026-11,Q060,7_van_hanh,3,Chứng khoán DSC,app_nen_tang,Có thể khôi phục mật khẩu trên DSC Trading hoặc website trading.dsc.com.vn qua mục Quên mật khẩu.,"1. Mở **DSC Trading** hoặc vào [trading.dsc.com.vn](https://trading.dsc.com.vn/).
+2. Tại màn hình đăng nhập, chọn **“Quên mật khẩu”**."
+2026-11,Q060,7_van_hanh,3,Chứng khoán DSC,khac,Số tài khoản DSC có dạng 024Cxxxxxx và có thể tìm trong SMS hoặc email khi mở tài khoản.,kiểm tra SMS hoặc email DSC gửi khi mở tài khoản; số tài khoản có dạng **024Cxxxxxx**.
+2026-11,Q060,7_van_hanh,3,Chứng khoán DSC,cskh,DSC hỗ trợ xác minh và khôi phục tài khoản qua số điện thoại (024) 3880 3456 hoặc email info@dsc.com.vn.,liên hệ DSC qua **(024) 3880 3456** hoặc **info@dsc.com.vn** để được hướng dẫn xác minh và hỗ trợ.

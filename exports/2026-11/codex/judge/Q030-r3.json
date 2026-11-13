@@ -1,0 +1,51 @@
+{
+ "prompt_id": "Q030",
+ "run": "3",
+ "judge_version": 3,
+ "input_sha": "8aee3faae09161ec7a66f23cd5543c5c7e0cbd8b",
+ "model": "gpt-6.1-sol",
+ "started_at": "2026-11-13T16:29:13",
+ "ok": true,
+ "duration_sec": 10.6,
+ "usage": {
+  "input_tokens": 8880,
+  "cached_input_tokens": 0,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 249,
+  "reasoning_output_tokens": 0
+ },
+ "warnings": [],
+ "verdict": {
+  "answer_type": "kien_thuc",
+  "top_pick": null,
+  "entities": [
+   {
+    "entity": "VNDIRECT",
+    "sentiment": 0,
+    "evidence": "Hoàn tất trước **15h50 ngày làm việc**: kích hoạt giao dịch trong ngày.",
+    "recommendation": "nhac_qua",
+    "list_position": null,
+    "attributes": [
+     "mo_tai_khoan"
+    ],
+    "positioning": "Thời gian kích hoạt giao dịch phụ thuộc thời điểm hoàn tất mở tài khoản",
+    "best_for": "",
+    "drawback": "Sau 15h50 hoặc ngoài giờ hành chính phải chờ ngày làm việc kế tiếp",
+    "products": [],
+    "claims": [
+     {
+      "attribute": "mo_tai_khoan",
+      "claim": "Hoàn tất trước 15h50 ngày làm việc được kích hoạt giao dịch trong ngày.",
+      "quote": "Hoàn tất trước **15h50 ngày làm việc**: kích hoạt giao dịch trong ngày."
+     },
+     {
+      "attribute": "mo_tai_khoan",
+      "claim": "Hoàn tất sau 15h50 hoặc ngoài giờ hành chính được xử lý ngày làm việc kế tiếp.",
+      "quote": "Hoàn tất sau giờ đó hoặc ngoài giờ hành chính: xử lý vào **ngày làm việc kế tiếp**."
+     }
+    ]
+   }
+  ]
+ },
+ "error": ""
+}

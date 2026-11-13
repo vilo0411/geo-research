@@ -1,0 +1,80 @@
+{
+ "prompt_id": "Q013",
+ "run": "5",
+ "judge_version": 3,
+ "input_sha": "4cf995c35b61d909589990a8deca1f56697efe1d",
+ "model": "gpt-6.1-sol",
+ "started_at": "2026-11-13T16:22:47",
+ "ok": true,
+ "duration_sec": 18.9,
+ "usage": {
+  "input_tokens": 9284,
+  "cached_input_tokens": 0,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 634,
+  "reasoning_output_tokens": 96
+ },
+ "warnings": [],
+ "verdict": {
+  "answer_type": "danh_sach",
+  "top_pick": null,
+  "entities": [
+   {
+    "entity": "An Bình",
+    "sentiment": 1,
+    "evidence": "Vay lâu hơn, dư nợ dưới 1 tỷ: **ABS đáng đối chiếu**",
+    "recommendation": "nam_trong_de_xuat",
+    "list_position": 1,
+    "attributes": [
+     "margin_lai_suat",
+     "khuyen_mai"
+    ],
+    "positioning": "Margin ưu đãi 6,9%, hoàn lãi tháng sau",
+    "best_for": "Vay lâu hơn, dư nợ dưới 1 tỷ",
+    "drawback": "Ưu đãi có hạn, hoàn lãi tháng sau, phần vượt chịu lãi 14%",
+    "products": [],
+    "claims": []
+   },
+   {
+    "entity": "DNSE",
+    "sentiment": 1,
+    "evidence": "Vay khoảng một tháng: kiểm tra mã bạn mua có thuộc gói **DNSE 5,99%** không.",
+    "recommendation": "nam_trong_de_xuat",
+    "list_position": 2,
+    "attributes": [
+     "margin_lai_suat",
+     "khuyen_mai"
+    ],
+    "positioning": "Margin ưu đãi 5,99% hoặc 9,99% trong 30 ngày đầu",
+    "best_for": "Người vay khoảng một tháng",
+    "drawback": "Ưu đãi chỉ 30 ngày, tùy mã; lãi thông thường 12,5%",
+    "products": [
+     "Rocket X"
+    ],
+    "claims": []
+   },
+   {
+    "entity": "KIS",
+    "sentiment": 1,
+    "evidence": "Vay vài ngày: xem **KIS K5**.",
+    "recommendation": "nam_trong_de_xuat",
+    "list_position": 3,
+    "attributes": [
+     "margin_lai_suat",
+     "khuyen_mai"
+    ],
+    "positioning": "Margin K5 lãi 5,5% trong 5 ngày đầu",
+    "best_for": "Người vay vài ngày",
+    "drawback": "K5 chỉ ưu đãi 5 ngày, sau đó 11%; cần đăng ký gói",
+    "products": [
+     "Margin K5",
+     "K10",
+     "K15",
+     "KIS K5"
+    ],
+    "claims": []
+   }
+  ]
+ },
+ "error": ""
+}

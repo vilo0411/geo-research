@@ -1,0 +1,76 @@
+{
+ "prompt_id": "Q052",
+ "run": "1",
+ "judge_version": 3,
+ "input_sha": "9f46f8589a21425d0fedbcb84588233ee3d00b46",
+ "model": "gpt-6.1-sol",
+ "started_at": "2026-11-13T16:34:55",
+ "ok": true,
+ "duration_sec": 15.3,
+ "usage": {
+  "input_tokens": 9295,
+  "cached_input_tokens": 7296,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 507,
+  "reasoning_output_tokens": 0
+ },
+ "warnings": [],
+ "verdict": {
+  "answer_type": "mot_ctck",
+  "top_pick": null,
+  "entities": [
+   {
+    "entity": "Chứng khoán DSC",
+    "sentiment": 1,
+    "evidence": "Có thể mở tài khoản DSC, nhưng mình nghiêng về “mở để trải nghiệm trước”, chưa nên chuyển toàn bộ tiền ngay.",
+    "recommendation": "nam_trong_de_xuat",
+    "list_position": null,
+    "attributes": [
+     "phap_ly_xu_phat",
+     "phi_giao_dich",
+     "margin_lai_suat",
+     "app_nen_tang",
+     "tu_van_moi_gioi",
+     "cskh"
+    ],
+    "positioning": "Đơn vị chính thức, có thể cân nhắc trải nghiệm sau khi xác nhận phí",
+    "best_for": "người muốn mở để trải nghiệm trước",
+    "drawback": "Phí khác nhau theo tài khoản; chưa đủ bằng chứng về ứng dụng, tư vấn",
+    "products": [],
+    "claims": [
+     {
+      "attribute": "phap_ly_xu_phat",
+      "claim": "DSC có tên trong hệ thống thành viên lưu ký của VSDC.",
+      "quote": "DSC có tên trong hệ thống thành viên lưu ký của Tổng công ty Lưu ký và Bù trừ chứng khoán Việt Nam (VSDC)."
+     },
+     {
+      "attribute": "phi_giao_dich",
+      "claim": "Phí tài khoản do khối Tư vấn số quản lý là 0,1% giá trị giao dịch.",
+      "quote": "Biểu phí DSC đang công bố là **0,1%/giá trị giao dịch** với tài khoản do khối Tư vấn số quản lý"
+     },
+     {
+      "attribute": "phi_giao_dich",
+      "claim": "Phí tài khoản do môi giới quản lý là 0,15–0,3%, tùy giá trị giao dịch trong ngày.",
+      "quote": "tài khoản do môi giới quản lý có mức **0,15–0,3%**, tùy giá trị giao dịch trong ngày."
+     },
+     {
+      "attribute": "margin_lai_suat",
+      "claim": "Khoản vay thông thường có thời hạn 90 ngày.",
+      "quote": "Chính sách DSC quy định khoản vay thông thường 90 ngày"
+     },
+     {
+      "attribute": "margin_lai_suat",
+      "claim": "Lãi quá hạn bằng 150% lãi trong hạn.",
+      "quote": "lãi quá hạn bằng 150% lãi trong hạn"
+     },
+     {
+      "attribute": "margin_lai_suat",
+      "claim": "Lãi trong hạn thay đổi theo từng thời kỳ.",
+      "quote": "lãi trong hạn thay đổi theo từng thời kỳ."
+     }
+    ]
+   }
+  ]
+ },
+ "error": ""
+}

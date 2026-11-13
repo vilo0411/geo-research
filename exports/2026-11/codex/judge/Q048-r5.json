@@ -1,0 +1,71 @@
+{
+ "prompt_id": "Q048",
+ "run": "5",
+ "judge_version": 3,
+ "input_sha": "579d081d280a0ce55699dcee2d5e56b87f2c252e",
+ "model": "gpt-6.1-sol",
+ "started_at": "2026-11-13T16:33:52",
+ "ok": true,
+ "duration_sec": 17.1,
+ "usage": {
+  "input_tokens": 9290,
+  "cached_input_tokens": 7296,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 561,
+  "reasoning_output_tokens": 0
+ },
+ "warnings": [],
+ "verdict": {
+  "answer_type": "mot_ctck",
+  "top_pick": null,
+  "entities": [
+   {
+    "entity": "Chứng khoán DSC",
+    "sentiment": 1,
+    "evidence": "Có thể thử nếu bạn mới đầu tư hoặc chủ yếu mua và nắm giữ.",
+    "recommendation": "nam_trong_de_xuat",
+    "list_position": null,
+    "attributes": [
+     "app_nen_tang",
+     "mo_tai_khoan",
+     "phi_giao_dich",
+     "margin_lai_suat"
+    ],
+    "positioning": "App đủ chức năng giao dịch cơ bản, phí công khai theo nhóm tài khoản",
+    "best_for": "người mới hoặc mua và nắm giữ",
+    "drawback": "Chưa kiểm chứng tốc độ, độ ổn định; phí tùy nhóm tài khoản",
+    "products": [
+     "DSC Trading"
+    ],
+    "claims": [
+     {
+      "attribute": "mo_tai_khoan",
+      "claim": "Ứng dụng hỗ trợ mở tài khoản eKYC.",
+      "quote": "mở tài khoản eKYC"
+     },
+     {
+      "attribute": "app_nen_tang",
+      "claim": "Ứng dụng có chức năng giao dịch, quản lý lệnh và theo dõi danh mục, lãi/lỗ.",
+      "quote": "mua bán chứng khoán, quản lý sổ lệnh, theo dõi danh mục và lãi/lỗ."
+     },
+     {
+      "attribute": "app_nen_tang",
+      "claim": "Tại thời điểm kiểm tra, ứng dụng đạt 4,6/5 từ 574 đánh giá trên App Store Việt Nam.",
+      "quote": "ứng dụng đạt **4,6/5 từ 574 lượt đánh giá**"
+     },
+     {
+      "attribute": "phi_giao_dich",
+      "claim": "Phí giao dịch tài khoản do khối Tư vấn số quản lý là 0,1%.",
+      "quote": "0,1% cho tài khoản do khối Tư vấn số quản lý"
+     },
+     {
+      "attribute": "phi_giao_dich",
+      "claim": "Phí tài khoản do môi giới quản lý là 0,15–0,3%, tùy giá trị giao dịch/ngày.",
+      "quote": "tài khoản do môi giới quản lý là **0,15–0,3%**, tùy giá trị giao dịch/ngày."
+     }
+    ]
+   }
+  ]
+ },
+ "error": ""
+}

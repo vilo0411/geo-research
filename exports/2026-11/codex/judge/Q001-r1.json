@@ -1,0 +1,38 @@
+{
+ "prompt_id": "Q001",
+ "run": "1",
+ "judge_version": 3,
+ "input_sha": "d72eb9768a5e2c5ac8cbf4271ece3cf712245c4c",
+ "model": "gpt-6.1-sol",
+ "started_at": "2026-11-13T16:19:14",
+ "ok": true,
+ "duration_sec": 15.4,
+ "usage": {
+  "input_tokens": 9103,
+  "cached_input_tokens": 0,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 127,
+  "reasoning_output_tokens": 43
+ },
+ "warnings": [],
+ "verdict": {
+  "answer_type": "kien_thuc",
+  "top_pick": null,
+  "entities": [
+   {
+    "entity": "Phú Hưng",
+    "sentiment": 0,
+    "evidence": "Hướng dẫn giao dịch của PHS",
+    "recommendation": "nhac_qua",
+    "list_position": null,
+    "attributes": [],
+    "positioning": "",
+    "best_for": "",
+    "drawback": "",
+    "products": [],
+    "claims": []
+   }
+  ]
+ },
+ "error": ""
+}

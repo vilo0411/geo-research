@@ -1,0 +1,38 @@
+{
+ "prompt_id": "Q003",
+ "run": "2",
+ "judge_version": 3,
+ "input_sha": "f6c4b2de561d175dd40654622a9cde46530fc5e9",
+ "model": "gpt-6.1-sol",
+ "started_at": "2026-11-13T16:19:30",
+ "ok": true,
+ "duration_sec": 8.2,
+ "usage": {
+  "input_tokens": 9078,
+  "cached_input_tokens": 0,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 122,
+  "reasoning_output_tokens": 41
+ },
+ "warnings": [],
+ "verdict": {
+  "answer_type": "kien_thuc",
+  "top_pick": null,
+  "entities": [
+   {
+    "entity": "SSI",
+    "sentiment": 0,
+    "evidence": "[Quy định giao dịch SSI]",
+    "recommendation": "nhac_qua",
+    "list_position": null,
+    "attributes": [],
+    "positioning": "",
+    "best_for": "",
+    "drawback": "",
+    "products": [],
+    "claims": []
+   }
+  ]
+ },
+ "error": ""
+}

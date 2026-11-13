@@ -1,0 +1,79 @@
+{
+ "prompt_id": "Q018",
+ "run": "5",
+ "judge_version": 3,
+ "input_sha": "36c8f746588ff78181020bd54c4386f82ffc8771",
+ "model": "gpt-6.1-sol",
+ "started_at": "2026-11-13T16:25:13",
+ "ok": true,
+ "duration_sec": 19.1,
+ "usage": {
+  "input_tokens": 9247,
+  "cached_input_tokens": 0,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 682,
+  "reasoning_output_tokens": 111
+ },
+ "warnings": [],
+ "verdict": {
+  "answer_type": "danh_sach",
+  "top_pick": null,
+  "entities": [
+   {
+    "entity": "SSI",
+    "sentiment": 2,
+    "evidence": "**Chưa biết gì, muốn có người hướng dẫn:** nghiêng về **SSI**, nhưng hãy trao đổi thử với chuyên viên trước.",
+    "recommendation": "khuyen_chon",
+    "list_position": 1,
+    "attributes": [
+     "mo_tai_khoan",
+     "cskh",
+     "tu_van_moi_gioi",
+     "phi_giao_dich"
+    ],
+    "positioning": "Mở online, có điểm hỗ trợ và chuyên viên tư vấn tại TP.HCM",
+    "best_for": "Người mới muốn có người hướng dẫn",
+    "drawback": "Cần hỏi rõ phí và kiểm tra địa điểm quầy trước khi đến",
+    "products": [],
+    "claims": []
+   },
+   {
+    "entity": "TCBS",
+    "sentiment": 2,
+    "evidence": "**Tự đầu tư, không cần môi giới:** nghiêng về **TCBS**.",
+    "recommendation": "khuyen_chon",
+    "list_position": 2,
+    "attributes": [
+     "app_nen_tang",
+     "phi_giao_dich"
+    ],
+    "positioning": "Giao dịch online, miễn phí môi giới cổ phiếu, hợp người tự đầu tư",
+    "best_for": "Người tự đầu tư, ưu tiên tiết kiệm phí",
+    "drawback": "Vẫn thu hộ phí Sở 0,03% giá trị giao dịch",
+    "products": [],
+    "claims": []
+   },
+   {
+    "entity": "HSC",
+    "sentiment": 1,
+    "evidence": "**Muốn học bài bản hơn:** đưa **HSC** vào danh sách so sánh.",
+    "recommendation": "nam_trong_de_xuat",
+    "list_position": 3,
+    "attributes": [
+     "khac",
+     "app_nen_tang",
+     "tu_van_moi_gioi",
+     "phi_giao_dich"
+    ],
+    "positioning": "Có nền tảng học chứng khoán miễn phí, phù hợp nhu cầu học và hỗ trợ",
+    "best_for": "Người muốn học bài bản và được hỗ trợ",
+    "drawback": "Cần hỏi trước phạm vi tư vấn và biểu phí áp dụng",
+    "products": [
+     "HSCEdu"
+    ],
+    "claims": []
+   }
+  ]
+ },
+ "error": ""
+}

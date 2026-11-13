@@ -1,0 +1,57 @@
+{
+ "prompt_id": "Q053",
+ "run": "3",
+ "judge_version": 3,
+ "input_sha": "0ecae938852023ab5b57e3feba31604f0e53d43d",
+ "model": "gpt-6.1-sol",
+ "started_at": "2026-11-13T16:35:35",
+ "ok": true,
+ "duration_sec": 11.6,
+ "usage": {
+  "input_tokens": 8902,
+  "cached_input_tokens": 7296,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 276,
+  "reasoning_output_tokens": 0
+ },
+ "warnings": [],
+ "verdict": {
+  "answer_type": "mot_ctck",
+  "top_pick": null,
+  "entities": [
+   {
+    "entity": "Chứng khoán DSC",
+    "sentiment": 0,
+    "evidence": "Đây là thời gian tham khảo, không phải cam kết cho mọi giao dịch.",
+    "recommendation": "chi_liet_ke",
+    "list_position": null,
+    "attributes": [
+     "khac",
+     "cskh"
+    ],
+    "positioning": "Thời gian nạp tiền tham khảo theo hình thức chuyển khoản hoặc tại quầy",
+    "best_for": "",
+    "drawback": "Thời gian nạp tiền không được cam kết cho mọi giao dịch",
+    "products": [],
+    "claims": [
+     {
+      "attribute": "khac",
+      "claim": "Nạp tiền bằng chuyển khoản ngân hàng thường mất khoảng 1–10 phút.",
+      "quote": "DSC bằng chuyển khoản ngân hàng thường mất khoảng 1–10 phút"
+     },
+     {
+      "attribute": "khac",
+      "claim": "Nộp tiền tại quầy ngân hàng mất khoảng 10–30 phút.",
+      "quote": "nếu nộp tại quầy ngân hàng thì khoảng **10–30 phút**"
+     },
+     {
+      "attribute": "cskh",
+      "claim": "Có thể nhờ DSC kiểm tra giao dịch qua số (024) 3880 3456.",
+      "quote": "giữ lại biên lai để nhờ DSC kiểm tra qua **(024) 3880 3456**."
+     }
+    ]
+   }
+  ]
+ },
+ "error": ""
+}

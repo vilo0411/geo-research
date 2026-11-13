@@ -1,0 +1,57 @@
+{
+ "prompt_id": "Q024",
+ "run": "3",
+ "judge_version": 3,
+ "input_sha": "9003b4a48a7d17d598dedc23bd782f60229156b2",
+ "model": "gpt-6.1-sol",
+ "started_at": "2026-11-13T16:27:59",
+ "ok": true,
+ "duration_sec": 13.1,
+ "usage": {
+  "input_tokens": 8909,
+  "cached_input_tokens": 7296,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 372,
+  "reasoning_output_tokens": 0
+ },
+ "warnings": [],
+ "verdict": {
+  "answer_type": "mot_ctck",
+  "top_pick": null,
+  "entities": [
+   {
+    "entity": "Chứng khoán DSC",
+    "sentiment": 0,
+    "evidence": "Lãi suất margin tại **Chứng khoán DSC khoảng 10%–13,5%/năm**",
+    "recommendation": "chi_liet_ke",
+    "list_position": null,
+    "attributes": [
+     "margin_lai_suat",
+     "cskh"
+    ],
+    "positioning": "Lãi suất margin khoảng 10%–13,5%/năm, tùy gói và tài khoản",
+    "best_for": "",
+    "drawback": "Chưa xác nhận được biểu lãi suất có ngày hiệu lực mới nhất",
+    "products": [],
+    "claims": [
+     {
+      "attribute": "margin_lai_suat",
+      "claim": "Lãi suất margin khoảng 10%–13,5%/năm, tùy gói và chính sách tài khoản.",
+      "quote": "Lãi suất margin tại **Chứng khoán DSC khoảng 10%–13,5%/năm**, theo thông tin DSC công bố trên website; mức cụ thể tùy gói và chính sách áp dụng cho tài khoản."
+     },
+     {
+      "attribute": "margin_lai_suat",
+      "claim": "Vay 100 triệu trong 30 ngày có tiền lãi khoảng 822.000–1.110.000 đồng theo cơ sở 365 ngày/năm.",
+      "quote": "Ví dụ, vay **100 triệu trong 30 ngày**, tiền lãi khoảng **822.000–1.110.000 đồng**, tính theo cơ sở 365 ngày/năm."
+     },
+     {
+      "attribute": "cskh",
+      "claim": "Số điện thoại liên hệ DSC là (024) 3880 3456.",
+      "quote": "gọi DSC **(024) 3880 3456** trước khi vay."
+     }
+    ]
+   }
+  ]
+ },
+ "error": ""
+}

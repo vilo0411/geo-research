@@ -1,0 +1,60 @@
+{
+ "prompt_id": "Q042",
+ "run": "1",
+ "judge_version": 3,
+ "input_sha": "30b0b5fc88169c93fb90ff4b82e971f84e1a3511",
+ "model": "gpt-6.1-sol",
+ "started_at": "2026-11-13T16:31:29",
+ "ok": true,
+ "duration_sec": 16.0,
+ "usage": {
+  "input_tokens": 9100,
+  "cached_input_tokens": 7296,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 414,
+  "reasoning_output_tokens": 92
+ },
+ "warnings": [],
+ "verdict": {
+  "answer_type": "kien_thuc",
+  "top_pick": null,
+  "entities": [
+   {
+    "entity": "TCBS",
+    "sentiment": 0,
+    "evidence": "Theo thỏa thuận, bạn **cho TCBS vay tiền** và nhận lãi; không phải tiền gửi tiết kiệm ngân hàng.",
+    "recommendation": "chi_liet_ke",
+    "list_position": 1,
+    "attributes": [
+     "san_pham"
+    ],
+    "positioning": "Có iSave, cho công ty vay tiền để nhận lãi",
+    "best_for": "người có tiền nhàn rỗi",
+    "drawback": "Không phải tiền gửi tiết kiệm ngân hàng",
+    "products": [
+     "iSave"
+    ],
+    "claims": []
+   },
+   {
+    "entity": "VNDIRECT",
+    "sentiment": 0,
+    "evidence": "Giúp số dư tiền nhàn rỗi sinh lời.",
+    "recommendation": "chi_liet_ke",
+    "list_position": 2,
+    "attributes": [
+     "san_pham"
+    ],
+    "positioning": "Có sản phẩm giúp tiền nhàn rỗi sinh lời",
+    "best_for": "người có tiền nhàn rỗi",
+    "drawback": "Rút tiền có quy định về thời gian và hạn mức",
+    "products": [
+     "DCash Grow",
+     "DCash Fund"
+    ],
+    "claims": []
+   }
+  ]
+ },
+ "error": ""
+}

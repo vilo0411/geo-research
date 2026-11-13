@@ -1,0 +1,87 @@
+{
+ "prompt_id": "Q019",
+ "run": "5",
+ "judge_version": 3,
+ "input_sha": "788e1ebd280211cadd4cccfc6a47ec9668c54e4f",
+ "model": "gpt-6.1-sol",
+ "started_at": "2026-11-13T16:25:47",
+ "ok": true,
+ "duration_sec": 19.3,
+ "usage": {
+  "input_tokens": 9247,
+  "cached_input_tokens": 0,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 643,
+  "reasoning_output_tokens": 31
+ },
+ "warnings": [],
+ "verdict": {
+  "answer_type": "danh_sach",
+  "top_pick": null,
+  "entities": [
+   {
+    "entity": "SSI",
+    "sentiment": 1,
+    "evidence": "đáng xem nếu bạn muốn tư vấn có luận cứ nghiên cứu.",
+    "recommendation": "nam_trong_de_xuat",
+    "list_position": 1,
+    "attributes": [
+     "nghien_cuu_phan_tich",
+     "tu_van_moi_gioi"
+    ],
+    "positioning": "Tư vấn có luận cứ từ báo cáo nghiên cứu",
+    "best_for": "người muốn tư vấn có luận cứ nghiên cứu",
+    "drawback": "",
+    "products": [],
+    "claims": []
+   },
+   {
+    "entity": "HSC",
+    "sentiment": 1,
+    "evidence": "Công bố có hơn 300 nhân viên môi giới có chứng chỉ hành nghề, kết hợp nền tảng nghiên cứu và tư vấn cho khách hàng cá nhân.",
+    "recommendation": "nam_trong_de_xuat",
+    "list_position": 2,
+    "attributes": [
+     "tu_van_moi_gioi",
+     "nghien_cuu_phan_tich"
+    ],
+    "positioning": "Đội ngũ môi giới có chứng chỉ, kết hợp nghiên cứu và tư vấn",
+    "best_for": "khách hàng cá nhân",
+    "drawback": "",
+    "products": [],
+    "claims": []
+   },
+   {
+    "entity": "Vietcap",
+    "sentiment": 1,
+    "evidence": "Có dịch vụ tư vấn cá nhân, hướng đến giải pháp phù hợp với hoàn cảnh và mức chịu rủi ro của khách hàng.",
+    "recommendation": "nam_trong_de_xuat",
+    "list_position": 3,
+    "attributes": [
+     "tu_van_moi_gioi"
+    ],
+    "positioning": "Tư vấn cá nhân theo hoàn cảnh và mức chịu rủi ro",
+    "best_for": "người cần tư vấn cá nhân",
+    "drawback": "",
+    "products": [],
+    "claims": []
+   },
+   {
+    "entity": "VNDIRECT",
+    "sentiment": 1,
+    "evidence": "Có dịch vụ cho phép lựa chọn chuyên gia môi giới theo khẩu vị và cách tiếp cận đầu tư của khách hàng.",
+    "recommendation": "nam_trong_de_xuat",
+    "list_position": 4,
+    "attributes": [
+     "tu_van_moi_gioi"
+    ],
+    "positioning": "Cho phép chọn chuyên gia môi giới theo khẩu vị đầu tư",
+    "best_for": "người muốn tự chọn chuyên gia môi giới",
+    "drawback": "",
+    "products": [],
+    "claims": []
+   }
+  ]
+ },
+ "error": ""
+}

@@ -1,0 +1,79 @@
+{
+ "prompt_id": "Q018",
+ "run": "3",
+ "judge_version": 3,
+ "input_sha": "943a96876e6cd5d45a960e7476ca10ff25dca97b",
+ "model": "gpt-6.1-sol",
+ "started_at": "2026-11-13T16:25:11",
+ "ok": true,
+ "duration_sec": 17.5,
+ "usage": {
+  "input_tokens": 9318,
+  "cached_input_tokens": 0,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 575,
+  "reasoning_output_tokens": 66
+ },
+ "warnings": [],
+ "verdict": {
+  "answer_type": "danh_sach",
+  "top_pick": "TCBS",
+  "entities": [
+   {
+    "entity": "TCBS",
+    "sentiment": 2,
+    "evidence": "mình nghiêng về **TCBS không có iWealth Partner**.",
+    "recommendation": "khuyen_chon",
+    "list_position": 1,
+    "attributes": [
+     "phi_giao_dich",
+     "tu_van_moi_gioi",
+     "san_pham"
+    ],
+    "positioning": "Phí thấp, phù hợp tự đầu tư và tự đặt lệnh",
+    "best_for": "Người tự đầu tư, mua tích lũy cổ phiếu/ETF",
+    "drawback": "Có iWealth Partner thì phí có thể cao hơn",
+    "products": [
+     "iWealth Partner"
+    ],
+    "claims": []
+   },
+   {
+    "entity": "SSI",
+    "sentiment": 1,
+    "evidence": "**Mới bắt đầu, cần người hướng dẫn:** cân nhắc **SSI**",
+    "recommendation": "khuyen_chon",
+    "list_position": 2,
+    "attributes": [
+     "phi_giao_dich",
+     "tu_van_moi_gioi"
+    ],
+    "positioning": "Có lựa chọn tự giao dịch hoặc giao dịch qua nhân viên",
+    "best_for": "Người mới cần hướng dẫn",
+    "drawback": "Chất lượng hỗ trợ phụ thuộc người phụ trách cụ thể",
+    "products": [],
+    "claims": []
+   },
+   {
+    "entity": "VNDIRECT",
+    "sentiment": 1,
+    "evidence": "Muốn chọn rõ gói tự giao dịch hoặc gói có chuyên viên đồng hành",
+    "recommendation": "nam_trong_de_xuat",
+    "list_position": 3,
+    "attributes": [
+     "phi_giao_dich",
+     "tu_van_moi_gioi"
+    ],
+    "positioning": "Có gói tự giao dịch và gói có chuyên viên đồng hành",
+    "best_for": "Người muốn chọn gói theo nhu cầu tư vấn",
+    "drawback": "Cần xác nhận phí đúng gói trước khi mở",
+    "products": [
+     "DTA",
+     "DBA"
+    ],
+    "claims": []
+   }
+  ]
+ },
+ "error": ""
+}

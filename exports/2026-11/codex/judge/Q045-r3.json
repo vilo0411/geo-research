@@ -1,0 +1,69 @@
+{
+ "prompt_id": "Q045",
+ "run": "3",
+ "judge_version": 3,
+ "input_sha": "a8888d51d21145fbb332e8b2ce6f01a5e8db83a9",
+ "model": "gpt-6.1-sol",
+ "started_at": "2026-11-13T16:32:22",
+ "ok": true,
+ "duration_sec": 22.6,
+ "usage": {
+  "input_tokens": 9217,
+  "cached_input_tokens": 7296,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 715,
+  "reasoning_output_tokens": 82
+ },
+ "warnings": [],
+ "verdict": {
+  "answer_type": "mot_ctck",
+  "top_pick": null,
+  "entities": [
+   {
+    "entity": "Chứng khoán DSC",
+    "sentiment": 0,
+    "evidence": "Có thể cân nhắc DSC để giao dịch, nhưng chưa đủ cơ sở để khẳng định mức độ an toàn tài chính hoặc chất lượng dịch vụ chỉ từ giấy phép và quy mô vốn.",
+    "recommendation": "nam_trong_de_xuat",
+    "list_position": null,
+    "attributes": [
+     "phap_ly_xu_phat",
+     "uy_tin_quy_mo",
+     "phi_giao_dich",
+     "margin_lai_suat"
+    ],
+    "positioning": "CTCK hoạt động chính thức nhưng có nhiều vấn đề tuân thủ đáng lưu ý",
+    "best_for": "",
+    "drawback": "Nhiều vi phạm tuân thủ, chưa đủ cơ sở khẳng định an toàn tài chính",
+    "products": [],
+    "claims": [
+     {
+      "attribute": "phap_ly_xu_phat",
+      "claim": "DSC được UBCKNN cấp phép từ năm 2006.",
+      "quote": "DSC được UBCKNN cấp phép từ năm 2006"
+     },
+     {
+      "attribute": "uy_tin_quy_mo",
+      "claim": "DSC là thành viên lưu ký số 024 của VSDC.",
+      "quote": "là thành viên lưu ký số 024 của VSDC."
+     },
+     {
+      "attribute": "uy_tin_quy_mo",
+      "claim": "Hồ sơ VSDC ghi nhận vốn điều lệ DSC khoảng 2.785 tỷ đồng.",
+      "quote": "Hồ sơ VSDC ghi nhận vốn điều lệ khoảng **2.785 tỷ đồng**."
+     },
+     {
+      "attribute": "phap_ly_xu_phat",
+      "claim": "Tháng 9/2025, DSC bị phạt 712,5 triệu đồng vì các vi phạm ký quỹ, công bố thông tin, kiểm soát nội bộ và nhân sự hành nghề.",
+      "quote": "Tháng 9/2025, DSC bị phạt tổng cộng **712,5 triệu đồng** vì nhiều vi phạm, gồm cho vay ký quỹ, công bố thông tin sai lệch và các vấn đề kiểm soát nội bộ, nhân sự hành nghề."
+     },
+     {
+      "attribute": "phap_ly_xu_phat",
+      "claim": "Tháng 2/2026, DSC được đưa tin bị phạt 55 triệu đồng do công bố thông tin không đúng thời hạn.",
+      "quote": "Tháng 2/2026, công ty tiếp tục được đưa tin bị phạt **55 triệu đồng** do công bố thông tin không đúng thời hạn."
+     }
+    ]
+   }
+  ]
+ },
+ "error": ""
+}

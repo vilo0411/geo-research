@@ -1,0 +1,51 @@
+{
+ "prompt_id": "Q005",
+ "run": "2",
+ "judge_version": 3,
+ "input_sha": "a77bed99bf2e6a1f0f11a8e66e4af6a7cfc2b25b",
+ "model": "gpt-6.1-sol",
+ "started_at": "2026-11-13T16:19:51",
+ "ok": true,
+ "duration_sec": 17.2,
+ "usage": {
+  "input_tokens": 9270,
+  "cached_input_tokens": 0,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 178,
+  "reasoning_output_tokens": 49
+ },
+ "warnings": [],
+ "verdict": {
+  "answer_type": "kien_thuc",
+  "top_pick": null,
+  "entities": [
+   {
+    "entity": "SSI",
+    "sentiment": 0,
+    "evidence": "Giải thích của SSI",
+    "recommendation": "nhac_qua",
+    "list_position": null,
+    "attributes": [],
+    "positioning": "",
+    "best_for": "",
+    "drawback": "",
+    "products": [],
+    "claims": []
+   },
+   {
+    "entity": "VNDIRECT",
+    "sentiment": 0,
+    "evidence": "FAQ của VNDIRECT",
+    "recommendation": "nhac_qua",
+    "list_position": null,
+    "attributes": [],
+    "positioning": "",
+    "best_for": "",
+    "drawback": "",
+    "products": [],
+    "claims": []
+   }
+  ]
+ },
+ "error": ""
+}

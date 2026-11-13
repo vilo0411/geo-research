@@ -1,0 +1,70 @@
+{
+ "prompt_id": "Q026",
+ "run": "3",
+ "judge_version": 3,
+ "input_sha": "9365a89f9c553364ac94fd625be9f51a738832e4",
+ "model": "gpt-6.1-sol",
+ "started_at": "2026-11-13T16:28:24",
+ "ok": true,
+ "duration_sec": 19.6,
+ "usage": {
+  "input_tokens": 9232,
+  "cached_input_tokens": 0,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 400,
+  "reasoning_output_tokens": 62
+ },
+ "warnings": [],
+ "verdict": {
+  "answer_type": "kien_thuc",
+  "top_pick": null,
+  "entities": [
+   {
+    "entity": "SSI",
+    "sentiment": 0,
+    "evidence": "biểu phí SSI",
+    "recommendation": "nhac_qua",
+    "list_position": null,
+    "attributes": [
+     "phi_giao_dich"
+    ],
+    "positioning": "Nguồn tham khảo biểu phí giao dịch",
+    "best_for": "",
+    "drawback": "",
+    "products": [],
+    "claims": []
+   },
+   {
+    "entity": "Phú Hưng",
+    "sentiment": 0,
+    "evidence": "phí ứng tiền bán PHS",
+    "recommendation": "nhac_qua",
+    "list_position": null,
+    "attributes": [
+     "margin_lai_suat"
+    ],
+    "positioning": "Nguồn tham khảo phí ứng trước tiền bán",
+    "best_for": "",
+    "drawback": "",
+    "products": [],
+    "claims": []
+   },
+   {
+    "entity": "Vietcap",
+    "sentiment": 0,
+    "evidence": "Thông tin từ Vietcap",
+    "recommendation": "nhac_qua",
+    "list_position": null,
+    "attributes": [
+     "khac"
+    ],
+    "positioning": "Nguồn thông tin thuế cổ phiếu thưởng và cổ tức",
+    "best_for": "",
+    "drawback": "",
+    "products": [],
+    "claims": []
+   }
+  ]
+ },
+ "error": ""
+}

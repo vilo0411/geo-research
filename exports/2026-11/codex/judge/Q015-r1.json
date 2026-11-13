@@ -1,0 +1,77 @@
+{
+ "prompt_id": "Q015",
+ "run": "1",
+ "judge_version": 3,
+ "input_sha": "b32aa1c38bb5be92fa7c55fedca02a34675ab00f",
+ "model": "gpt-6.1-sol",
+ "started_at": "2026-11-13T16:23:21",
+ "ok": true,
+ "duration_sec": 15.6,
+ "usage": {
+  "input_tokens": 9128,
+  "cached_input_tokens": 0,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 494,
+  "reasoning_output_tokens": 39
+ },
+ "warnings": [],
+ "verdict": {
+  "answer_type": "danh_sach",
+  "top_pick": "SSI",
+  "entities": [
+   {
+    "entity": "SSI",
+    "sentiment": 2,
+    "evidence": "Nếu bạn mới bắt đầu, mình nghiêng về SSI với app iBoard Pro để thử trước.",
+    "recommendation": "khuyen_chon",
+    "list_position": 1,
+    "attributes": [
+     "app_nen_tang"
+    ],
+    "positioning": "App giao dịch, quản lý tài sản và cảnh báo thị trường",
+    "best_for": "Người mới, chủ yếu giao dịch cổ phiếu",
+    "drawback": "",
+    "products": [
+     "iBoard Pro"
+    ],
+    "claims": []
+   },
+   {
+    "entity": "TCBS",
+    "sentiment": 1,
+    "evidence": "đáng cân nhắc nếu muốn quản lý nhiều loại sản phẩm đầu tư trên cùng một nền tảng.",
+    "recommendation": "nam_trong_de_xuat",
+    "list_position": 2,
+    "attributes": [
+     "app_nen_tang",
+     "san_pham"
+    ],
+    "positioning": "Quản lý nhiều loại sản phẩm đầu tư trên cùng nền tảng",
+    "best_for": "Người muốn quản lý nhiều loại sản phẩm đầu tư",
+    "drawback": "Nhiều tính năng khiến người mới cần thời gian làm quen",
+    "products": [
+     "TCInvest"
+    ],
+    "claims": []
+   },
+   {
+    "entity": "VPS",
+    "sentiment": 0,
+    "evidence": "một lựa chọn khác để so sánh thao tác giao dịch; có cả ứng dụng và nền tảng web.",
+    "recommendation": "nam_trong_de_xuat",
+    "list_position": 3,
+    "attributes": [
+     "app_nen_tang"
+    ],
+    "positioning": "Có ứng dụng và nền tảng web để giao dịch",
+    "best_for": "",
+    "drawback": "",
+    "products": [
+     "SmartOne"
+    ],
+    "claims": []
+   }
+  ]
+ },
+ "error": ""
+}

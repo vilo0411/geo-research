@@ -1,0 +1,70 @@
+{
+ "prompt_id": "Q045",
+ "run": "1",
+ "judge_version": 3,
+ "input_sha": "5d465c334a5811585bb3f62e098bc1bb71ecc608",
+ "model": "gpt-6.1-sol",
+ "started_at": "2026-11-13T16:32:17",
+ "ok": true,
+ "duration_sec": 15.4,
+ "usage": {
+  "input_tokens": 9228,
+  "cached_input_tokens": 0,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 451,
+  "reasoning_output_tokens": 0
+ },
+ "warnings": [],
+ "verdict": {
+  "answer_type": "mot_ctck",
+  "top_pick": null,
+  "entities": [
+   {
+    "entity": "Chứng khoán DSC",
+    "sentiment": 1,
+    "evidence": "DSC là công ty chứng khoán có pháp lý rõ ràng, có thể cân nhắc mở tài khoản",
+    "recommendation": "nam_trong_de_xuat",
+    "list_position": null,
+    "attributes": [
+     "phap_ly_xu_phat",
+     "uy_tin_quy_mo",
+     "mo_tai_khoan",
+     "phi_giao_dich",
+     "margin_lai_suat"
+    ],
+    "positioning": "Pháp lý rõ ràng, hoạt động chính thức nhưng từng vi phạm công bố thông tin",
+    "best_for": "",
+    "drawback": "Từng bị phạt vì công bố thông tin không đúng thời hạn",
+    "products": [],
+    "claims": [
+     {
+      "attribute": "phap_ly_xu_phat",
+      "claim": "Có giấy phép hoạt động chứng khoán số 29/UBCK-GPHĐKD, cấp lần đầu ngày 18/12/2006.",
+      "quote": "DSC có giấy phép hoạt động chứng khoán số 29/UBCK-GPHĐKD, cấp lần đầu ngày 18/12/2006."
+     },
+     {
+      "attribute": "uy_tin_quy_mo",
+      "claim": "Được VSDC ghi nhận là thành viên lưu ký mã 024.",
+      "quote": "Công ty được VSDC ghi nhận là thành viên lưu ký mã **024**"
+     },
+     {
+      "attribute": "uy_tin_quy_mo",
+      "claim": "Cổ phiếu DSC đang niêm yết trên HOSE.",
+      "quote": "cổ phiếu DSC đang niêm yết trên HOSE."
+     },
+     {
+      "attribute": "phap_ly_xu_phat",
+      "claim": "Tháng 2/2026, được đưa tin bị phạt 55 triệu đồng vì công bố thông tin không đúng thời hạn.",
+      "quote": "Tháng 2/2026, công ty được đưa tin bị phạt **55 triệu đồng vì công bố thông tin không đúng thời hạn**."
+     },
+     {
+      "attribute": "khac",
+      "claim": "Website chính thức là dsc.com.vn.",
+      "quote": "Truy cập từ website chính thức **dsc.com.vn**"
+     }
+    ]
+   }
+  ]
+ },
+ "error": ""
+}

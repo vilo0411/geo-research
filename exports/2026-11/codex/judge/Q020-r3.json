@@ -1,0 +1,73 @@
+{
+ "prompt_id": "Q020",
+ "run": "3",
+ "judge_version": 3,
+ "input_sha": "d08fd0ddd0f3b7c8bf2f3a74f2ba269027921555",
+ "model": "gpt-6.1-sol",
+ "started_at": "2026-11-13T16:26:06",
+ "ok": true,
+ "duration_sec": 21.9,
+ "usage": {
+  "input_tokens": 9252,
+  "cached_input_tokens": 0,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 698,
+  "reasoning_output_tokens": 110
+ },
+ "warnings": [],
+ "verdict": {
+  "answer_type": "so_sanh",
+  "top_pick": null,
+  "entities": [
+   {
+    "entity": "Chứng khoán DSC",
+    "sentiment": 2,
+    "evidence": "tự đầu tư, không vay và muốn tiết kiệm phí → **nghiêng DSC**.",
+    "recommendation": "khuyen_chon",
+    "list_position": 1,
+    "attributes": [
+     "phi_giao_dich"
+    ],
+    "positioning": "Phí tự giao dịch thấp hơn SSI ở hai loại tài khoản được so sánh",
+    "best_for": "Người tự đầu tư, không vay, ưu tiên phí thấp",
+    "drawback": "Mức phí nêu chỉ áp dụng cho loại tài khoản cụ thể",
+    "products": [],
+    "claims": [
+     {
+      "attribute": "phi_giao_dich",
+      "claim": "Phí niêm yết cho tài khoản do khối Tư vấn số quản lý là 0,1%.",
+      "quote": "phí niêm yết cho tài khoản do khối Tư vấn số quản lý là **0,1%**"
+     },
+     {
+      "attribute": "phi_giao_dich",
+      "claim": "DSC có phí thấp hơn mức 0,15% của gói giao dịch chủ động online SSI trong so sánh hai loại tài khoản cụ thể.",
+      "quote": "**DSC nhỉnh hơn:** phí niêm yết cho tài khoản do khối Tư vấn số quản lý là **0,1%**, so với **0,15%** khi đặt lệnh online theo gói giao dịch chủ động của SSI."
+     }
+    ]
+   },
+   {
+    "entity": "SSI",
+    "sentiment": 2,
+    "evidence": "SSI đáng cân nhắc nếu bạn cần nhiều dịch vụ và công cụ hỗ trợ.",
+    "recommendation": "nam_trong_de_xuat",
+    "list_position": 2,
+    "attributes": [
+     "phi_giao_dich",
+     "app_nen_tang",
+     "nghien_cuu_phan_tich",
+     "tu_van_moi_gioi",
+     "san_pham"
+    ],
+    "positioning": "Nhiều dịch vụ, công cụ hỗ trợ, phân tích, tư vấn và sản phẩm",
+    "best_for": "Người cần tư vấn, phân tích và nhiều sản phẩm",
+    "drawback": "Phí cao hơn trong so sánh; cần tự đánh giá người tư vấn",
+    "products": [
+     "iBoard Web/Pro",
+     "gói giao dịch chủ động"
+    ],
+    "claims": []
+   }
+  ]
+ },
+ "error": ""
+}

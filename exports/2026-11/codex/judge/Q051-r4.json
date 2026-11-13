@@ -1,0 +1,110 @@
+{
+ "prompt_id": "Q051",
+ "run": "4",
+ "judge_version": 3,
+ "input_sha": "778824146582fe7c7d59a7ed3c6fa0926d5abeb7",
+ "model": "gpt-6.1-sol",
+ "started_at": "2026-11-13T16:34:43",
+ "ok": true,
+ "duration_sec": 20.7,
+ "usage": {
+  "input_tokens": 9502,
+  "cached_input_tokens": 0,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 782,
+  "reasoning_output_tokens": 0
+ },
+ "warnings": [],
+ "verdict": {
+  "answer_type": "mot_ctck",
+  "top_pick": null,
+  "entities": [
+   {
+    "entity": "Chứng khoán DSC",
+    "sentiment": 1,
+    "evidence": "DSC là lựa chọn có thể cân nhắc, ưu tiên xác nhận tài khoản được áp dụng phí 0,1%.",
+    "recommendation": "nam_trong_de_xuat",
+    "list_position": null,
+    "attributes": [
+     "phi_giao_dich",
+     "margin_lai_suat",
+     "app_nen_tang",
+     "nghien_cuu_phan_tich",
+     "tu_van_moi_gioi",
+     "mo_tai_khoan",
+     "cskh"
+    ],
+    "positioning": "Phí rõ ràng, thuận tiện giao dịch online, cần xem kỹ chi phí margin",
+    "best_for": "Người tự giao dịch, ít hoặc không vay margin",
+    "drawback": "Tài khoản môi giới phí cao hơn, có phí phụ và điều kiện margin",
+    "products": [
+     "DSC Trading",
+     "Web Trading"
+    ],
+    "claims": [
+     {
+      "attribute": "phi_giao_dich",
+      "claim": "Tài khoản do khối Tư vấn số quản lý chịu phí giao dịch 0,1%.",
+      "quote": "khối Tư vấn số quản lý chịu phí 0,1% giá trị giao dịch"
+     },
+     {
+      "attribute": "phi_giao_dich",
+      "claim": "Giao dịch mua 100 triệu đồng có phí môi giới 100.000 đồng.",
+      "quote": "mua 100 triệu đồng thì phí môi giới là 100.000 đồng"
+     },
+     {
+      "attribute": "mo_tai_khoan",
+      "claim": "Có mở tài khoản eKYC.",
+      "quote": "có mở tài khoản eKYC"
+     },
+     {
+      "attribute": "app_nen_tang",
+      "claim": "Có DSC Trading và Web Trading cùng các tính năng giao dịch, quản lý tài sản và xác thực.",
+      "quote": "ứng dụng DSC Trading và Web Trading; hỗ trợ đặt/hủy/sửa lệnh, chuyển tiền, theo dõi tài sản, OTP và đăng nhập sinh trắc học."
+     },
+     {
+      "attribute": "nghien_cuu_phan_tich",
+      "claim": "DSC đăng báo cáo phân tích doanh nghiệp và thị trường.",
+      "quote": "DSC đăng báo cáo phân tích doanh nghiệp và thị trường."
+     },
+     {
+      "attribute": "phi_giao_dich",
+      "claim": "Tài khoản có môi giới có biểu phí từ 0,15–0,3%, tùy giá trị giao dịch trong ngày.",
+      "quote": "biểu phí công bố từ **0,15–0,3%**, tùy giá trị giao dịch/ngày"
+     },
+     {
+      "attribute": "phi_giao_dich",
+      "claim": "Phí SMS gia tăng là 11.000 đồng/tháng.",
+      "quote": "SMS gia tăng 11.000 đồng/tháng"
+     },
+     {
+      "attribute": "phi_giao_dich",
+      "claim": "Phí đóng tài khoản là 50.000 đồng.",
+      "quote": "đóng tài khoản 50.000 đồng"
+     },
+     {
+      "attribute": "phi_giao_dich",
+      "claim": "Phí chuyển chứng khoán sang công ty khác tối thiểu 50.000 đồng/lần/mã.",
+      "quote": "chuyển chứng khoán sang công ty khác có mức tối thiểu 50.000 đồng/lần/mã"
+     },
+     {
+      "attribute": "margin_lai_suat",
+      "claim": "Chính sách margin nêu thời hạn khoản vay 90 ngày và lãi quá hạn bằng 150% lãi trong hạn.",
+      "quote": "chính sách nêu khoản vay 90 ngày, lãi quá hạn bằng 150% lãi trong hạn"
+     },
+     {
+      "attribute": "margin_lai_suat",
+      "claim": "Có trường hợp bán xử lý tài sản bảo đảm.",
+      "quote": "có trường hợp bán xử lý tài sản bảo đảm"
+     },
+     {
+      "attribute": "margin_lai_suat",
+      "claim": "Lãi vay trong hạn được công bố theo từng thời kỳ.",
+      "quote": "Lãi trong hạn được công bố theo từng thời kỳ"
+     }
+    ]
+   }
+  ]
+ },
+ "error": ""
+}

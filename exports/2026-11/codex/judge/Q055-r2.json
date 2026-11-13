@@ -1,0 +1,57 @@
+{
+ "prompt_id": "Q055",
+ "run": "2",
+ "judge_version": 3,
+ "input_sha": "7e98e63bdba0416d358060bee4c8a8639eb0f52a",
+ "model": "gpt-6.1-sol",
+ "started_at": "2026-11-13T16:36:02",
+ "ok": true,
+ "duration_sec": 11.5,
+ "usage": {
+  "input_tokens": 9083,
+  "cached_input_tokens": 7296,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 313,
+  "reasoning_output_tokens": 0
+ },
+ "warnings": [],
+ "verdict": {
+  "answer_type": "mot_ctck",
+  "top_pick": null,
+  "entities": [
+   {
+    "entity": "Chứng khoán DSC",
+    "sentiment": 0,
+    "evidence": "vào [website chính thức DSC](https://dsc.com.vn/) để truy cập kênh giao dịch web",
+    "recommendation": "chi_liet_ke",
+    "list_position": null,
+    "attributes": [
+     "app_nen_tang",
+     "cskh"
+    ],
+    "positioning": "Có kênh giao dịch web và hỗ trợ kiểm tra trạng thái lệnh",
+    "best_for": "",
+    "drawback": "",
+    "products": [],
+    "claims": [
+     {
+      "attribute": "app_nen_tang",
+      "claim": "Có kênh giao dịch web truy cập từ website chính thức DSC.",
+      "quote": "vào [website chính thức DSC](https://dsc.com.vn/) để truy cập kênh giao dịch web"
+     },
+     {
+      "attribute": "cskh",
+      "claim": "DSC công bố số liên hệ (024) 3880 3456 trên website.",
+      "quote": "gọi **(024) 3880 3456** để nhờ kiểm tra trạng thái lệnh và hướng dẫn kênh đặt lệnh thay thế. Đây là số liên hệ DSC công bố trên website."
+     },
+     {
+      "attribute": "cskh",
+      "claim": "DSC có hướng dẫn giao dịch chính thức tại đường dẫn được dẫn trong câu trả lời.",
+      "quote": "Bạn có thể đối chiếu [hướng dẫn giao dịch chính thức của DSC](https://dsc.com.vn/huong-dan)."
+     }
+    ]
+   }
+  ]
+ },
+ "error": ""
+}

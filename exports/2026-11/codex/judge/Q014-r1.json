@@ -1,0 +1,60 @@
+{
+ "prompt_id": "Q014",
+ "run": "1",
+ "judge_version": 3,
+ "input_sha": "e31e845e15663099919d8bbd38d5e1db9da16118",
+ "model": "gpt-6.1-sol",
+ "started_at": "2026-11-13T16:22:52",
+ "ok": true,
+ "duration_sec": 15.2,
+ "usage": {
+  "input_tokens": 9249,
+  "cached_input_tokens": 0,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 441,
+  "reasoning_output_tokens": 84
+ },
+ "warnings": [],
+ "verdict": {
+  "answer_type": "so_sanh",
+  "top_pick": "TCBS",
+  "entities": [
+   {
+    "entity": "TCBS",
+    "sentiment": 2,
+    "evidence": "TCBS không gắn iWealth Partner là phương án hợp lý để bắt đầu vì phí thấp",
+    "recommendation": "khuyen_chon",
+    "list_position": 1,
+    "attributes": [
+     "phi_giao_dich",
+     "tu_van_moi_gioi"
+    ],
+    "positioning": "Phí thấp, phù hợp sinh viên vốn nhỏ tự đầu tư",
+    "best_for": "Sinh viên vốn nhỏ, không cần tư vấn riêng",
+    "drawback": "Có đối tác chăm sóc, phí có thể từ 0,03–0,3%",
+    "products": [
+     "iWealth Partner"
+    ],
+    "claims": []
+   },
+   {
+    "entity": "SSI",
+    "sentiment": 1,
+    "evidence": "SSI là lựa chọn khác đáng cân nhắc.",
+    "recommendation": "nam_trong_de_xuat",
+    "list_position": 2,
+    "attributes": [
+     "phi_giao_dich",
+     "app_nen_tang",
+     "tu_van_moi_gioi"
+    ],
+    "positioning": "Có lựa chọn tự đặt lệnh hoặc giao dịch qua nhân viên",
+    "best_for": "Người cân nhắc tự giao dịch hoặc qua nhân viên",
+    "drawback": "Phí online cao hơn TCBS theo mức được so sánh",
+    "products": [],
+    "claims": []
+   }
+  ]
+ },
+ "error": ""
+}

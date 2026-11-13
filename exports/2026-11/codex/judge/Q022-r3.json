@@ -1,0 +1,129 @@
+{
+ "prompt_id": "Q022",
+ "run": "3",
+ "judge_version": 3,
+ "input_sha": "22f1a1944882dd6a67507d987b854490c2a8f533",
+ "model": "gpt-6.1-sol",
+ "started_at": "2026-11-13T16:26:56",
+ "ok": true,
+ "duration_sec": 27.2,
+ "usage": {
+  "input_tokens": 9672,
+  "cached_input_tokens": 0,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 1093,
+  "reasoning_output_tokens": 62
+ },
+ "warnings": [],
+ "verdict": {
+  "answer_type": "danh_sach",
+  "top_pick": null,
+  "entities": [
+   {
+    "entity": "SSI",
+    "sentiment": 0,
+    "evidence": "Gói Nhập Cuộc **7,99%/năm trong 90 ngày**, hạn mức 3 tỷ đồng",
+    "recommendation": "chi_liet_ke",
+    "list_position": 1,
+    "attributes": [
+     "margin_lai_suat",
+     "khuyen_mai",
+     "tu_van_moi_gioi",
+     "mo_tai_khoan"
+    ],
+    "positioning": "Lãi thông thường 13,5%, có gói Nhập Cuộc ưu đãi có điều kiện",
+    "best_for": "Khách mới hoặc không dư nợ margin 180 ngày",
+    "drawback": "Ưu đãi giới hạn 90 ngày, yêu cầu có chuyên viên tư vấn",
+    "products": [
+     "Gói Nhập Cuộc"
+    ],
+    "claims": []
+   },
+   {
+    "entity": "VPS",
+    "sentiment": 0,
+    "evidence": "**14%/năm** | Lãi quá hạn bằng 150% lãi trong hạn.",
+    "recommendation": "chi_liet_ke",
+    "list_position": 2,
+    "attributes": [
+     "margin_lai_suat"
+    ],
+    "positioning": "Lãi margin 14%/năm, lãi quá hạn bằng 150% lãi trong hạn",
+    "best_for": "",
+    "drawback": "Lãi quá hạn bằng 150% lãi trong hạn",
+    "products": [],
+    "claims": []
+   },
+   {
+    "entity": "HSC",
+    "sentiment": 0,
+    "evidence": "**14%/năm** | Mức lãi suất hiện hành công bố trên website.",
+    "recommendation": "chi_liet_ke",
+    "list_position": 3,
+    "attributes": [
+     "margin_lai_suat"
+    ],
+    "positioning": "Lãi margin hiện hành 14%/năm",
+    "best_for": "",
+    "drawback": "",
+    "products": [],
+    "claims": []
+   },
+   {
+    "entity": "VNDIRECT",
+    "sentiment": 0,
+    "evidence": "T10: **0% trong 10 ngày đầu**, sau đó 16%/năm. T15: **6,8%/năm trong 15 ngày đầu**, sau đó 15%/năm.",
+    "recommendation": "chi_liet_ke",
+    "list_position": 4,
+    "attributes": [
+     "margin_lai_suat",
+     "khuyen_mai"
+    ],
+    "positioning": "DMargin lãi 13,5%, T10 và T15 ưu đãi lãi suất thời gian đầu",
+    "best_for": "",
+    "drawback": "Sau ưu đãi, T10 lãi 16%/năm, T15 lãi 15%/năm",
+    "products": [
+     "DMargin",
+     "T10",
+     "T15"
+    ],
+    "claims": []
+   },
+   {
+    "entity": "Vietcap",
+    "sentiment": 0,
+    "evidence": "Gói V89: **9,5%/năm**, dư nợ tối đa 500 triệu đồng, dành cho khách mới hoặc ngừng giao dịch đủ điều kiện.",
+    "recommendation": "chi_liet_ke",
+    "list_position": 5,
+    "attributes": [
+     "margin_lai_suat",
+     "khuyen_mai"
+    ],
+    "positioning": "Lãi tiêu chuẩn 13,5%, gói V89 ưu đãi 9,5% có điều kiện",
+    "best_for": "Khách mới hoặc ngừng giao dịch đủ điều kiện",
+    "drawback": "V89 giới hạn dư nợ 500 triệu đồng, có điều kiện khách hàng",
+    "products": [
+     "V89"
+    ],
+    "claims": []
+   },
+   {
+    "entity": "TCBS",
+    "sentiment": 0,
+    "evidence": "**12–13,5%/năm tùy mã**",
+    "recommendation": "chi_liet_ke",
+    "list_position": 6,
+    "attributes": [
+     "margin_lai_suat",
+     "khuyen_mai"
+    ],
+    "positioning": "Lãi tùy mã, giảm lãi có điều kiện theo dư nợ bình quân",
+    "best_for": "Khách có dư nợ bình quân từ 2 tỷ",
+    "drawback": "Cần xác nhận lãi theo mã và tài khoản; ưu đãi áp dụng 30 ngày",
+    "products": [],
+    "claims": []
+   }
+  ]
+ },
+ "error": ""
+}

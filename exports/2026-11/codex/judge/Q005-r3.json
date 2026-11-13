@@ -1,0 +1,51 @@
+{
+ "prompt_id": "Q005",
+ "run": "3",
+ "judge_version": 3,
+ "input_sha": "f506d2dfc30c25407a926b2aaa8b003027047b62",
+ "model": "gpt-6.1-sol",
+ "started_at": "2026-11-13T16:19:56",
+ "ok": true,
+ "duration_sec": 11.7,
+ "usage": {
+  "input_tokens": 9243,
+  "cached_input_tokens": 0,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 232,
+  "reasoning_output_tokens": 30
+ },
+ "warnings": [],
+ "verdict": {
+  "answer_type": "kien_thuc",
+  "top_pick": null,
+  "entities": [
+   {
+    "entity": "SSI",
+    "sentiment": 0,
+    "evidence": "[Nguồn: SSI]",
+    "recommendation": "nhac_qua",
+    "list_position": null,
+    "attributes": [],
+    "positioning": "",
+    "best_for": "",
+    "drawback": "",
+    "products": [],
+    "claims": []
+   },
+   {
+    "entity": "TCBS",
+    "sentiment": 0,
+    "evidence": "[Nguồn: TCBS]",
+    "recommendation": "nhac_qua",
+    "list_position": null,
+    "attributes": [],
+    "positioning": "",
+    "best_for": "",
+    "drawback": "",
+    "products": [],
+    "claims": []
+   }
+  ]
+ },
+ "error": ""
+}

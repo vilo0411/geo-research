@@ -1,0 +1,61 @@
+{
+ "prompt_id": "Q039",
+ "run": "1",
+ "judge_version": 3,
+ "input_sha": "49b752b96df297469975b4e43a3348b40ad449e7",
+ "model": "gpt-6.1-sol",
+ "started_at": "2026-11-13T16:30:49",
+ "ok": true,
+ "duration_sec": 14.5,
+ "usage": {
+  "input_tokens": 9094,
+  "cached_input_tokens": 0,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 433,
+  "reasoning_output_tokens": 84
+ },
+ "warnings": [],
+ "verdict": {
+  "answer_type": "danh_sach",
+  "top_pick": null,
+  "entities": [
+   {
+    "entity": "TCBS",
+    "sentiment": 1,
+    "evidence": "TCInvest có đầu tư định kỳ chứng chỉ quỹ",
+    "recommendation": "nam_trong_de_xuat",
+    "list_position": 1,
+    "attributes": [
+     "mo_tai_khoan",
+     "app_nen_tang",
+     "san_pham"
+    ],
+    "positioning": "Có thể tự mua cổ phiếu hoặc đầu tư định kỳ chứng chỉ quỹ",
+    "best_for": "người đầu tư hàng tháng",
+    "drawback": "Đầu tư tự động là chứng chỉ quỹ, không trực tiếp mua cổ phiếu",
+    "products": [
+     "TCInvest"
+    ],
+    "claims": []
+   },
+   {
+    "entity": "FPTS",
+    "sentiment": 1,
+    "evidence": "FPTS có hướng dẫn giao dịch này.",
+    "recommendation": "nam_trong_de_xuat",
+    "list_position": 2,
+    "attributes": [
+     "mo_tai_khoan",
+     "app_nen_tang",
+     "cskh"
+    ],
+    "positioning": "Tự mua cổ phiếu hàng tháng, có hướng dẫn giao dịch lô lẻ",
+    "best_for": "người vốn ít, tự chọn cổ phiếu",
+    "drawback": "Không mặc nhiên có dịch vụ tự động mua cổ phiếu định kỳ",
+    "products": [],
+    "claims": []
+   }
+  ]
+ },
+ "error": ""
+}

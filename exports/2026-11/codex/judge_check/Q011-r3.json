@@ -1,0 +1,80 @@
+{
+ "prompt_id": "Q011",
+ "run": "3",
+ "judge_version": 3,
+ "input_sha": "ca3a9b2a52fa02753af10c6c4ffb7240ecea76f5",
+ "model": "gpt-6.1-sol",
+ "started_at": "2026-11-13T16:39:03",
+ "ok": true,
+ "duration_sec": 19.3,
+ "usage": {
+  "input_tokens": 9268,
+  "cached_input_tokens": 0,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 513,
+  "reasoning_output_tokens": 39
+ },
+ "warnings": [],
+ "verdict": {
+  "answer_type": "danh_sach",
+  "top_pick": null,
+  "entities": [
+   {
+    "entity": "TCBS",
+    "sentiment": 1,
+    "evidence": "mình nghiêng về **TCInvest nếu bạn ưu tiên phí**",
+    "recommendation": "nam_trong_de_xuat",
+    "list_position": 1,
+    "attributes": [
+     "phi_giao_dich",
+     "app_nen_tang"
+    ],
+    "positioning": "Tiết kiệm phí, phù hợp người tự tìm hiểu đầu tư",
+    "best_for": "Người ưu tiên phí, tự tìm hiểu đầu tư",
+    "drawback": "Vẫn thu hộ phí sở 0,03%",
+    "products": [
+     "TCInvest"
+    ],
+    "claims": []
+   },
+   {
+    "entity": "SSI",
+    "sentiment": 1,
+    "evidence": "**SSI iBoard Pro nếu bạn muốn đọc thêm phân tích**",
+    "recommendation": "nam_trong_de_xuat",
+    "list_position": 2,
+    "attributes": [
+     "app_nen_tang",
+     "nghien_cuu_phan_tich",
+     "tu_van_moi_gioi"
+    ],
+    "positioning": "Cung cấp thông tin thị trường, báo cáo và khuyến nghị phân tích",
+    "best_for": "Người muốn tham khảo phân tích khi học đầu tư",
+    "drawback": "",
+    "products": [
+     "SSI iBoard Pro"
+    ],
+    "claims": []
+   },
+   {
+    "entity": "VNDIRECT",
+    "sentiment": 1,
+    "evidence": "Muốn quản lý nhiều loại tài sản cùng một nơi",
+    "recommendation": "nam_trong_de_xuat",
+    "list_position": 3,
+    "attributes": [
+     "app_nen_tang",
+     "san_pham"
+    ],
+    "positioning": "Hỗ trợ giao dịch và quản lý nhiều loại tài sản",
+    "best_for": "Người muốn quản lý nhiều loại tài sản",
+    "drawback": "",
+    "products": [
+     "VNDIRECT DGO"
+    ],
+    "claims": []
+   }
+  ]
+ },
+ "error": ""
+}

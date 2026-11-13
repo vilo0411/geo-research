@@ -1,0 +1,56 @@
+{
+ "prompt_id": "Q035",
+ "run": "1",
+ "judge_version": 3,
+ "input_sha": "d7795a9e3c79567ecac04d7b400adbdf46dae9e9",
+ "model": "gpt-6.1-sol",
+ "started_at": "2026-11-13T16:30:09",
+ "ok": true,
+ "duration_sec": 12.2,
+ "usage": {
+  "input_tokens": 8885,
+  "cached_input_tokens": 0,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 317,
+  "reasoning_output_tokens": 64
+ },
+ "warnings": [],
+ "verdict": {
+  "answer_type": "kien_thuc",
+  "top_pick": null,
+  "entities": [
+   {
+    "entity": "SSI",
+    "sentiment": 0,
+    "evidence": "đều công bố miễn phí mở tài khoản.",
+    "recommendation": "nhac_qua",
+    "list_position": null,
+    "attributes": [
+     "mo_tai_khoan"
+    ],
+    "positioning": "Miễn phí mở tài khoản chứng khoán",
+    "best_for": "",
+    "drawback": "",
+    "products": [],
+    "claims": []
+   },
+   {
+    "entity": "VNDIRECT",
+    "sentiment": 0,
+    "evidence": "đều công bố miễn phí mở tài khoản.",
+    "recommendation": "nhac_qua",
+    "list_position": null,
+    "attributes": [
+     "mo_tai_khoan",
+     "phi_giao_dich"
+    ],
+    "positioning": "Miễn phí mở tài khoản chứng khoán",
+    "best_for": "",
+    "drawback": "",
+    "products": [],
+    "claims": []
+   }
+  ]
+ },
+ "error": ""
+}

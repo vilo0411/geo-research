@@ -1,0 +1,97 @@
+{
+ "prompt_id": "Q051",
+ "run": "5",
+ "judge_version": 3,
+ "input_sha": "2fdb7b8a53d587577123678c44a74f1f86215333",
+ "model": "gpt-6.1-sol",
+ "started_at": "2026-11-13T16:34:52",
+ "ok": true,
+ "duration_sec": 20.2,
+ "usage": {
+  "input_tokens": 9528,
+  "cached_input_tokens": 0,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 748,
+  "reasoning_output_tokens": 0
+ },
+ "warnings": [],
+ "verdict": {
+  "answer_type": "mot_ctck",
+  "top_pick": null,
+  "entities": [
+   {
+    "entity": "Chứng khoán DSC",
+    "sentiment": 1,
+    "evidence": "DSC đáng cân nhắc nếu bạn tự giao dịch cổ phiếu, nhưng cần xác nhận đúng nhóm tài khoản và chi phí margin trước khi mở.",
+    "recommendation": "nam_trong_de_xuat",
+    "list_position": null,
+    "attributes": [
+     "phi_giao_dich",
+     "margin_lai_suat",
+     "app_nen_tang",
+     "tu_van_moi_gioi",
+     "cskh"
+    ],
+    "positioning": "Phí Tư vấn số thuận lợi cho người tự giao dịch, có app và web",
+    "best_for": "Người tự giao dịch cổ phiếu",
+    "drawback": "Phí khác nhau theo nhóm tài khoản, có phí phụ; margin cần xác nhận",
+    "products": [
+     "Tư vấn số"
+    ],
+    "claims": [
+     {
+      "attribute": "phi_giao_dich",
+      "claim": "Tài khoản Tư vấn số có phí giao dịch 0,1%, không phân biệt quy mô giao dịch.",
+      "quote": "0,1% giá trị giao dịch** cho tài khoản do khối Tư vấn số quản lý, không phân biệt quy mô giao dịch."
+     },
+     {
+      "attribute": "app_nen_tang",
+      "claim": "Có ứng dụng và web hỗ trợ giao dịch, quản lý tài sản, chuyển tiền và đăng ký quyền mua.",
+      "quote": "hỗ trợ đặt/hủy/sửa lệnh, theo dõi tài sản, chuyển tiền, đăng ký quyền mua"
+     },
+     {
+      "attribute": "app_nen_tang",
+      "claim": "Web có hướng dẫn lệnh điều kiện và cảnh báo chứng khoán.",
+      "quote": "nền tảng web có hướng dẫn lệnh điều kiện và cảnh báo chứng khoán."
+     },
+     {
+      "attribute": "margin_lai_suat",
+      "claim": "Có cung cấp dịch vụ vay margin.",
+      "quote": "Có dịch vụ vay margin"
+     },
+     {
+      "attribute": "phi_giao_dich",
+      "claim": "Tài khoản Môi giới có phí 0,15–0,3%, tùy giá trị giao dịch trong ngày.",
+      "quote": "Tài khoản do Môi giới quản lý có biểu phí **0,15–0,3%**, tùy giá trị giao dịch trong ngày."
+     },
+     {
+      "attribute": "phi_giao_dich",
+      "claim": "Tài khoản Môi giới giao dịch dưới 100 triệu đồng/ngày chịu phí niêm yết 0,3%.",
+      "quote": "Người giao dịch dưới 100 triệu đồng/ngày chịu mức niêm yết 0,3%, gấp ba mức Tư vấn số."
+     },
+     {
+      "attribute": "phi_giao_dich",
+      "claim": "Phí SMS gia tăng là 11.000 đồng/tháng.",
+      "quote": "SMS gia tăng 11.000 đồng/tháng"
+     },
+     {
+      "attribute": "phi_giao_dich",
+      "claim": "Phí chuyển chứng khoán sang công ty khác tối thiểu 50.000 đồng/mã/lần.",
+      "quote": "chuyển chứng khoán sang công ty khác tối thiểu 50.000 đồng/mã/lần"
+     },
+     {
+      "attribute": "phi_giao_dich",
+      "claim": "Phí đóng tài khoản là 50.000 đồng.",
+      "quote": "đóng tài khoản 50.000 đồng theo biểu phí công bố."
+     },
+     {
+      "attribute": "margin_lai_suat",
+      "claim": "Lãi suất và tỷ lệ cho vay margin được thông báo từng thời kỳ; có điều kiện bổ sung ký quỹ và xử lý tài sản bảo đảm.",
+      "quote": "chính sách quy định lãi suất và tỷ lệ cho vay theo thông báo từng thời kỳ; có điều kiện gọi bổ sung ký quỹ và xử lý tài sản bảo đảm."
+     }
+    ]
+   }
+  ]
+ },
+ "error": ""
+}

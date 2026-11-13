@@ -1,0 +1,59 @@
+{
+ "prompt_id": "Q060",
+ "run": "3",
+ "judge_version": 3,
+ "input_sha": "1cc44c7cd9d1584a46996f60768b789c49c5b9b7",
+ "model": "gpt-6.1-sol",
+ "started_at": "2026-11-13T16:36:54",
+ "ok": true,
+ "duration_sec": 12.6,
+ "usage": {
+  "input_tokens": 9041,
+  "cached_input_tokens": 0,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 360,
+  "reasoning_output_tokens": 0
+ },
+ "warnings": [],
+ "verdict": {
+  "answer_type": "mot_ctck",
+  "top_pick": null,
+  "entities": [
+   {
+    "entity": "Chứng khoán DSC",
+    "sentiment": 0,
+    "evidence": "Bạn có thể lấy lại mật khẩu tài khoản chứng khoán DSC như sau:",
+    "recommendation": "chi_liet_ke",
+    "list_position": null,
+    "attributes": [
+     "app_nen_tang",
+     "cskh"
+    ],
+    "positioning": "Hỗ trợ khôi phục mật khẩu qua nền tảng và kênh liên hệ",
+    "best_for": "người quên mật khẩu tài khoản",
+    "drawback": "",
+    "products": [
+     "DSC Trading"
+    ],
+    "claims": [
+     {
+      "attribute": "app_nen_tang",
+      "claim": "Có thể khôi phục mật khẩu trên DSC Trading hoặc website trading.dsc.com.vn qua mục Quên mật khẩu.",
+      "quote": "1. Mở **DSC Trading** hoặc vào [trading.dsc.com.vn](https://trading.dsc.com.vn/).\n2. Tại màn hình đăng nhập, chọn **“Quên mật khẩu”**."
+     },
+     {
+      "attribute": "khac",
+      "claim": "Số tài khoản DSC có dạng 024Cxxxxxx và có thể tìm trong SMS hoặc email khi mở tài khoản.",
+      "quote": "kiểm tra SMS hoặc email DSC gửi khi mở tài khoản; số tài khoản có dạng **024Cxxxxxx**."
+     },
+     {
+      "attribute": "cskh",
+      "claim": "DSC hỗ trợ xác minh và khôi phục tài khoản qua số điện thoại (024) 3880 3456 hoặc email info@dsc.com.vn.",
+      "quote": "liên hệ DSC qua **(024) 3880 3456** hoặc **info@dsc.com.vn** để được hướng dẫn xác minh và hỗ trợ."
+     }
+    ]
+   }
+  ]
+ },
+ "error": ""
+}

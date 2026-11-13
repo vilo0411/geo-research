@@ -1,0 +1,70 @@
+{
+ "prompt_id": "Q033",
+ "run": "2",
+ "judge_version": 3,
+ "input_sha": "cbd1c1b0f1c74a1f80a7f6f1ae4176523c6e6842",
+ "model": "gpt-6.1-sol",
+ "started_at": "2026-11-13T16:29:43",
+ "ok": true,
+ "duration_sec": 11.9,
+ "usage": {
+  "input_tokens": 8879,
+  "cached_input_tokens": 0,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 282,
+  "reasoning_output_tokens": 0
+ },
+ "warnings": [],
+ "verdict": {
+  "answer_type": "kien_thuc",
+  "top_pick": null,
+  "entities": [
+   {
+    "entity": "SSI",
+    "sentiment": 0,
+    "evidence": "Bạn có thể đồng thời có tài khoản tại SSI, VPS và VNDirect, đứng tên chính mình.",
+    "recommendation": "nhac_qua",
+    "list_position": null,
+    "attributes": [
+     "mo_tai_khoan"
+    ],
+    "positioning": "Có thể mở tài khoản đồng thời với các CTCK khác",
+    "best_for": "",
+    "drawback": "",
+    "products": [],
+    "claims": []
+   },
+   {
+    "entity": "VPS",
+    "sentiment": 0,
+    "evidence": "Bạn có thể đồng thời có tài khoản tại SSI, VPS và VNDirect, đứng tên chính mình.",
+    "recommendation": "nhac_qua",
+    "list_position": null,
+    "attributes": [
+     "mo_tai_khoan"
+    ],
+    "positioning": "Có thể mở tài khoản đồng thời với các CTCK khác",
+    "best_for": "",
+    "drawback": "",
+    "products": [],
+    "claims": []
+   },
+   {
+    "entity": "VNDIRECT",
+    "sentiment": 0,
+    "evidence": "Bạn có thể đồng thời có tài khoản tại SSI, VPS và VNDirect, đứng tên chính mình.",
+    "recommendation": "nhac_qua",
+    "list_position": null,
+    "attributes": [
+     "mo_tai_khoan"
+    ],
+    "positioning": "Có thể mở tài khoản đồng thời với các CTCK khác",
+    "best_for": "",
+    "drawback": "",
+    "products": [],
+    "claims": []
+   }
+  ]
+ },
+ "error": ""
+}

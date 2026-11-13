@@ -1,0 +1,67 @@
+{
+ "prompt_id": "Q041",
+ "run": "1",
+ "judge_version": 3,
+ "input_sha": "f26e06e1602d434dd585dd6e35eb8c17a2073374",
+ "model": "gpt-6.1-sol",
+ "started_at": "2026-11-13T16:31:19",
+ "ok": true,
+ "duration_sec": 14.3,
+ "usage": {
+  "input_tokens": 9006,
+  "cached_input_tokens": 0,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 428,
+  "reasoning_output_tokens": 98
+ },
+ "warnings": [],
+ "verdict": {
+  "answer_type": "kien_thuc",
+  "top_pick": null,
+  "entities": [
+   {
+    "entity": "VNDIRECT",
+    "sentiment": 0,
+    "evidence": "[Hướng dẫn VNDIRECT]",
+    "recommendation": "nhac_qua",
+    "list_position": null,
+    "attributes": [],
+    "positioning": "",
+    "best_for": "",
+    "drawback": "",
+    "products": [],
+    "claims": []
+   },
+   {
+    "entity": "Vietcap",
+    "sentiment": 0,
+    "evidence": "chẳng hạn qua ứng dụng Vietcap.",
+    "recommendation": "nhac_qua",
+    "list_position": null,
+    "attributes": [
+     "app_nen_tang",
+     "san_pham"
+    ],
+    "positioning": "Có ứng dụng đăng ký mua chứng quyền đợt phát hành mới",
+    "best_for": "",
+    "drawback": "",
+    "products": [],
+    "claims": []
+   },
+   {
+    "entity": "Phú Hưng",
+    "sentiment": 0,
+    "evidence": "[Thông tin rủi ro từ PHS]",
+    "recommendation": "nhac_qua",
+    "list_position": null,
+    "attributes": [],
+    "positioning": "",
+    "best_for": "",
+    "drawback": "",
+    "products": [],
+    "claims": []
+   }
+  ]
+ },
+ "error": ""
+}

@@ -1,0 +1,77 @@
+{
+ "prompt_id": "Q010",
+ "run": "3",
+ "judge_version": 3,
+ "input_sha": "1907706017b86ca2b53b1074a8ee7e0851e306d3",
+ "model": "gpt-6.1-sol",
+ "started_at": "2026-11-13T16:20:45",
+ "ok": true,
+ "duration_sec": 19.9,
+ "usage": {
+  "input_tokens": 9243,
+  "cached_input_tokens": 0,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 511,
+  "reasoning_output_tokens": 0
+ },
+ "warnings": [],
+ "verdict": {
+  "answer_type": "so_sanh",
+  "top_pick": "DNSE",
+  "entities": [
+   {
+    "entity": "DNSE",
+    "sentiment": 2,
+    "evidence": "Nếu chỉ ưu tiên phí và dùng tiền sẵn có, bạn nên xem **DNSE trước**",
+    "recommendation": "khuyen_chon",
+    "list_position": 1,
+    "attributes": [
+     "phi_giao_dich",
+     "margin_lai_suat",
+     "tu_van_moi_gioi"
+    ],
+    "positioning": "Phí thấp nhất nhóm, ưu tiên khi tự giao dịch bằng tiền mặt",
+    "best_for": "Người tự giao dịch bằng tiền sẵn có",
+    "drawback": "Giao dịch margin hoặc có người chăm sóc áp dụng mức phí khác",
+    "products": [],
+    "claims": []
+   },
+   {
+    "entity": "Shinhan",
+    "sentiment": 1,
+    "evidence": "nếu đang dùng Shinhan Bank, cân nhắc **SSV**",
+    "recommendation": "nam_trong_de_xuat",
+    "list_position": 2,
+    "attributes": [
+     "phi_giao_dich",
+     "mo_tai_khoan",
+     "khuyen_mai"
+    ],
+    "positioning": "Miễn phí công ty trọn đời cho khách mở mới đủ điều kiện",
+    "best_for": "Người đang dùng Shinhan Bank",
+    "drawback": "Phải liên kết và duy trì duy nhất tài khoản thanh toán Shinhan Bank",
+    "products": [],
+    "claims": []
+   },
+   {
+    "entity": "TCBS",
+    "sentiment": 1,
+    "evidence": "**TCBS cũng rất sát nhóm rẻ nhất**",
+    "recommendation": "nam_trong_de_xuat",
+    "list_position": 3,
+    "attributes": [
+     "phi_giao_dich",
+     "tu_van_moi_gioi"
+    ],
+    "positioning": "Phí giao dịch rất sát nhóm rẻ nhất, đã gồm phí Sở",
+    "best_for": "Khách không có iWealth Partner",
+    "drawback": "Có đối tác tư vấn thì mức phí có thể cao hơn",
+    "products": [
+     "iWealth Partner"
+    ],
+    "claims": []
+   }
+  ]
+ },
+ "error": ""
+}

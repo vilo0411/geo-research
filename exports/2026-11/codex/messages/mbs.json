@@ -1,0 +1,100 @@
+{
+ "entity": "MBS",
+ "input_sha": "e3a6c9db8e39f4a5b0cd12e7ee4c56b318b92e78",
+ "ok": true,
+ "groups": [
+  {
+   "kind": "positioning",
+   "theme": "Thứ sáu thị phần môi giới HOSE quý III/2026",
+   "members": [
+    0,
+    2,
+    3
+   ]
+  },
+  {
+   "kind": "positioning",
+   "theme": "Hạng bảy CTCK uy tín Vietnam Report 2025",
+   "members": [
+    1
+   ]
+  },
+  {
+   "kind": "positioning",
+   "theme": "Tư vấn chuyên gia và hỗ trợ đầu tư AI",
+   "members": [
+    4,
+    12
+   ]
+  },
+  {
+   "kind": "positioning",
+   "theme": "Lãi suất margin và các gói ưu đãi",
+   "members": [
+    5,
+    6
+   ]
+  },
+  {
+   "kind": "positioning",
+   "theme": "Biểu phí giao dịch và phí phái sinh",
+   "members": [
+    7,
+    8
+   ]
+  },
+  {
+   "kind": "positioning",
+   "theme": "Mở tài khoản chứng khoán qua app MBBank",
+   "members": [
+    9,
+    10,
+    11
+   ]
+  },
+  {
+   "kind": "best_for",
+   "theme": "Người muốn lựa chọn chuyên gia tư vấn",
+   "members": [
+    0
+   ]
+  },
+  {
+   "kind": "best_for",
+   "theme": "Khách mở mới dùng Giao dịch chủ động",
+   "members": [
+    1
+   ]
+  },
+  {
+   "kind": "drawback",
+   "theme": "Cần làm rõ cách phục vụ và phí",
+   "members": [
+    0
+   ]
+  },
+  {
+   "kind": "drawback",
+   "theme": "Ưu đãi giới hạn hạn mức, đối tượng, thời gian",
+   "members": [
+    1,
+    2
+   ]
+  },
+  {
+   "kind": "drawback",
+   "theme": "Phí phái sinh chưa gồm các phí và thuế",
+   "members": [
+    3
+   ]
+  },
+  {
+   "kind": "drawback",
+   "theme": "Một số chức năng cần bổ sung hồ sơ",
+   "members": [
+    4
+   ]
+  }
+ ],
+ "error": ""
+}

@@ -1,0 +1,49 @@
+{
+ "prompt_id": "Q042",
+ "run": "3",
+ "judge_version": 3,
+ "input_sha": "7c725ba102612eee3390061b17aa932a3986ae18",
+ "model": "gpt-6.1-sol",
+ "started_at": "2026-11-13T16:31:34",
+ "ok": true,
+ "duration_sec": 12.8,
+ "usage": {
+  "input_tokens": 9074,
+  "cached_input_tokens": 7296,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 196,
+  "reasoning_output_tokens": 0
+ },
+ "warnings": [],
+ "verdict": {
+  "answer_type": "kien_thuc",
+  "top_pick": null,
+  "entities": [
+   {
+    "entity": "TCBS",
+    "sentiment": 0,
+    "evidence": "TCBS có tài liệu về **iSave**, với điều khoản mang tên “Thỏa thuận cho vay iSave”",
+    "recommendation": "nhac_qua",
+    "list_position": null,
+    "attributes": [
+     "san_pham",
+     "margin_lai_suat"
+    ],
+    "positioning": "Có tài liệu iSave, cần hiểu bản chất hợp đồng cho vay",
+    "best_for": "",
+    "drawback": "Lãi suất và tình trạng cung cấp cần kiểm tra trực tiếp",
+    "products": [
+     "iSave"
+    ],
+    "claims": [
+     {
+      "attribute": "san_pham",
+      "claim": "TCBS có tài liệu iSave với điều khoản mang tên “Thỏa thuận cho vay iSave”.",
+      "quote": "TCBS có tài liệu về **iSave**, với điều khoản mang tên “Thỏa thuận cho vay iSave”"
+     }
+    ]
+   }
+  ]
+ },
+ "error": ""
+}

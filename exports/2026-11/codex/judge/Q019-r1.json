@@ -1,0 +1,87 @@
+{
+ "prompt_id": "Q019",
+ "run": "1",
+ "judge_version": 3,
+ "input_sha": "e9c7dc0c810f5559d6d6473bb2efc7ff8cc8695b",
+ "model": "gpt-6.1-sol",
+ "started_at": "2026-11-13T16:25:28",
+ "ok": true,
+ "duration_sec": 14.9,
+ "usage": {
+  "input_tokens": 9334,
+  "cached_input_tokens": 0,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 456,
+  "reasoning_output_tokens": 0
+ },
+ "warnings": [],
+ "verdict": {
+  "answer_type": "danh_sach",
+  "top_pick": null,
+  "entities": [
+   {
+    "entity": "HSC",
+    "sentiment": 1,
+    "evidence": "Đáng tìm hiểu nếu bạn muốn môi giới đồng hành trực tiếp.",
+    "recommendation": "nam_trong_de_xuat",
+    "list_position": 1,
+    "attributes": [
+     "tu_van_moi_gioi",
+     "nghien_cuu_phan_tich"
+    ],
+    "positioning": "Môi giới đồng hành trực tiếp, có nghiên cứu hỗ trợ tư vấn",
+    "best_for": "người muốn môi giới đồng hành trực tiếp",
+    "drawback": "",
+    "products": [],
+    "claims": []
+   },
+   {
+    "entity": "SSI",
+    "sentiment": 1,
+    "evidence": "SSI giới thiệu đội ngũ tư vấn chuyên nghiệp",
+    "recommendation": "nam_trong_de_xuat",
+    "list_position": 2,
+    "attributes": [
+     "tu_van_moi_gioi",
+     "cskh"
+    ],
+    "positioning": "Đội ngũ tư vấn chuyên nghiệp, hệ thống phục vụ khách hàng cá nhân",
+    "best_for": "khách hàng cá nhân muốn dịch vụ tư vấn",
+    "drawback": "",
+    "products": [],
+    "claims": []
+   },
+   {
+    "entity": "Vietcap",
+    "sentiment": 1,
+    "evidence": "Đáng xem xét nếu bạn cần tư vấn chiến lược và kiểm soát rủi ro theo hoàn cảnh cá nhân",
+    "recommendation": "nam_trong_de_xuat",
+    "list_position": 3,
+    "attributes": [
+     "tu_van_moi_gioi"
+    ],
+    "positioning": "Tư vấn chiến lược và kiểm soát rủi ro theo hoàn cảnh cá nhân",
+    "best_for": "người cần tư vấn chiến lược, kiểm soát rủi ro",
+    "drawback": "",
+    "products": [],
+    "claims": []
+   },
+   {
+    "entity": "VNDIRECT",
+    "sentiment": 1,
+    "evidence": "Đáng tìm hiểu nếu muốn có chuyên gia môi giới riêng hỗ trợ mục tiêu giao dịch và quản lý tài khoản.",
+    "recommendation": "nam_trong_de_xuat",
+    "list_position": 4,
+    "attributes": [
+     "tu_van_moi_gioi"
+    ],
+    "positioning": "Môi giới riêng hỗ trợ mục tiêu giao dịch và quản lý tài khoản",
+    "best_for": "người muốn có chuyên gia môi giới riêng",
+    "drawback": "",
+    "products": [],
+    "claims": []
+   }
+  ]
+ },
+ "error": ""
+}

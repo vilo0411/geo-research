@@ -1,0 +1,47 @@
+{
+ "prompt_id": "Q055",
+ "run": "3",
+ "judge_version": 3,
+ "input_sha": "cf5dc529f3ca4fc2ade1e4cd535b21bab9663a55",
+ "model": "gpt-6.1-sol",
+ "started_at": "2026-11-13T16:36:07",
+ "ok": true,
+ "duration_sec": 14.0,
+ "usage": {
+  "input_tokens": 9054,
+  "cached_input_tokens": 7296,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 354,
+  "reasoning_output_tokens": 64
+ },
+ "warnings": [],
+ "verdict": {
+  "answer_type": "mot_ctck",
+  "top_pick": null,
+  "entities": [
+   {
+    "entity": "Chứng khoán DSC",
+    "sentiment": 0,
+    "evidence": "Nếu trạng thái chưa rõ, hãy xác nhận với DSC trước khi đặt lại.",
+    "recommendation": "chi_liet_ke",
+    "list_position": null,
+    "attributes": [
+     "app_nen_tang",
+     "cskh"
+    ],
+    "positioning": "Hỗ trợ kiểm tra trạng thái lệnh và hướng dẫn kênh giao dịch thay thế",
+    "best_for": "",
+    "drawback": "",
+    "products": [],
+    "claims": [
+     {
+      "attribute": "cskh",
+      "claim": "Số điện thoại liên hệ DSC là (024) 3880 3456, được công bố trên trang liên hệ chính thức.",
+      "quote": "gọi DSC **(024) 3880 3456** hoặc liên hệ nhân viên quản lý tài khoản, yêu cầu kiểm tra trạng thái lệnh và hướng dẫn kênh đặt lệnh thay thế. Đây là số được công bố trên [trang liên hệ chính thức DSC](https://www.dsc.com.vn/lien-he)."
+     }
+    ]
+   }
+  ]
+ },
+ "error": ""
+}

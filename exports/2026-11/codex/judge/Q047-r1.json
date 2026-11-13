@@ -1,0 +1,66 @@
+{
+ "prompt_id": "Q047",
+ "run": "1",
+ "judge_version": 3,
+ "input_sha": "0193ebf7669e0757c996523a7b6d2d1e1466f8dd",
+ "model": "gpt-6.1-sol",
+ "started_at": "2026-11-13T16:33:10",
+ "ok": true,
+ "duration_sec": 22.9,
+ "usage": {
+  "input_tokens": 8916,
+  "cached_input_tokens": 0,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 449,
+  "reasoning_output_tokens": 0
+ },
+ "warnings": [],
+ "verdict": {
+  "answer_type": "mot_ctck",
+  "top_pick": null,
+  "entities": [
+   {
+    "entity": "Chứng khoán DSC",
+    "sentiment": 0,
+    "evidence": "DSC là **công ty cổ phần có nhiều cổ đông**, không phải công ty do riêng ông Đức Anh hay TC Group sở hữu toàn bộ.",
+    "recommendation": "chi_liet_ke",
+    "list_position": null,
+    "attributes": [
+     "uy_tin_quy_mo"
+    ],
+    "positioning": "Gắn với nhóm cổ đông thuộc hệ sinh thái Tập đoàn Thành Công",
+    "best_for": "",
+    "drawback": "",
+    "products": [],
+    "claims": [
+     {
+      "attribute": "uy_tin_quy_mo",
+      "claim": "DSC gắn với nhóm cổ đông thuộc hệ sinh thái Tập đoàn Thành Công (TC Group).",
+      "quote": "**Chứng khoán DSC gắn với nhóm cổ đông thuộc hệ sinh thái Tập đoàn Thành Công (TC Group)**."
+     },
+     {
+      "attribute": "uy_tin_quy_mo",
+      "claim": "DSC xác nhận khai thác lợi thế từ hệ sinh thái Thành Công trong định hướng kinh doanh năm 2026.",
+      "quote": "Chính DSC cũng xác nhận khai thác lợi thế từ hệ sinh thái này trong định hướng kinh doanh năm 2026."
+     },
+     {
+      "attribute": "uy_tin_quy_mo",
+      "claim": "Ông Nguyễn Đức Anh là Chủ tịch HĐQT DSC.",
+      "quote": "**ông Nguyễn Đức Anh – Chủ tịch HĐQT**"
+     },
+     {
+      "attribute": "uy_tin_quy_mo",
+      "claim": "Theo dữ liệu sở hữu ngày 30/6/2026, ông Nguyễn Đức Anh nắm khoảng 23,47% cổ phần DSC.",
+      "quote": "Theo dữ liệu sở hữu cập nhật ngày 30/6/2026, ông nắm khoảng **23,47% cổ phần DSC**."
+     },
+     {
+      "attribute": "uy_tin_quy_mo",
+      "claim": "DSC là công ty cổ phần có nhiều cổ đông, không thuộc sở hữu toàn bộ của riêng ông Đức Anh hay TC Group.",
+      "quote": "DSC là **công ty cổ phần có nhiều cổ đông**, không phải công ty do riêng ông Đức Anh hay TC Group sở hữu toàn bộ."
+     }
+    ]
+   }
+  ]
+ },
+ "error": ""
+}

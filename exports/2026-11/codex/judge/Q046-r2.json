@@ -1,0 +1,62 @@
+{
+ "prompt_id": "Q046",
+ "run": "2",
+ "judge_version": 3,
+ "input_sha": "99a91a70cf8f59514426994a9b8fb98275ad27bc",
+ "model": "gpt-6.1-sol",
+ "started_at": "2026-11-13T16:32:50",
+ "ok": true,
+ "duration_sec": 19.5,
+ "usage": {
+  "input_tokens": 9167,
+  "cached_input_tokens": 0,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 415,
+  "reasoning_output_tokens": 0
+ },
+ "warnings": [],
+ "verdict": {
+  "answer_type": "mot_ctck",
+  "top_pick": null,
+  "entities": [
+   {
+    "entity": "Chứng khoán DSC",
+    "sentiment": 0,
+    "evidence": "Chưa có cơ sở từ các nguồn mình kiểm tra để kết luận Công ty CP Chứng khoán DSC là “lừa đảo”.",
+    "recommendation": "chi_liet_ke",
+    "list_position": null,
+    "attributes": [
+     "uy_tin_quy_mo",
+     "phap_ly_xu_phat"
+    ],
+    "positioning": "Có giấy phép, có sai phạm nhưng chưa có cơ sở kết luận lừa đảo",
+    "best_for": "",
+    "drawback": "Có vi phạm, thiếu sót được thanh tra ghi nhận",
+    "products": [],
+    "claims": [
+     {
+      "attribute": "phap_ly_xu_phat",
+      "claim": "DSC có giấy phép số 29/UBCK-GPHĐKD cấp ngày 18/12/2006.",
+      "quote": "DSC là công ty chứng khoán có giấy phép**, số 29/UBCK-GPHĐKD cấp ngày 18/12/2006"
+     },
+     {
+      "attribute": "uy_tin_quy_mo",
+      "claim": "DSC được VSDC ghi nhận là thành viên lưu ký số 024.",
+      "quote": "được VSDC ghi nhận là thành viên lưu ký số 024."
+     },
+     {
+      "attribute": "phap_ly_xu_phat",
+      "claim": "Kết luận thanh tra ngày 8/8/2025 của UBCKNN ghi nhận vi phạm, thiếu sót tại DSC.",
+      "quote": "Kết luận thanh tra ngày 8/8/2025 của UBCKNN đã ghi nhận những vi phạm, thiếu sót tại DSC."
+     },
+     {
+      "attribute": "phap_ly_xu_phat",
+      "claim": "Đã có cảnh báo đối tượng mạo danh DSC trên mạng xã hội để trục lợi.",
+      "quote": "Đã có cảnh báo về đối tượng mạo danh DSC** qua mạng xã hội để kêu gọi đầu tư, tham gia khóa học nhằm trục lợi."
+     }
+    ]
+   }
+  ]
+ },
+ "error": ""
+}

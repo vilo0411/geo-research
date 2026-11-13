@@ -1,0 +1,57 @@
+{
+ "prompt_id": "Q046",
+ "run": "5",
+ "judge_version": 3,
+ "input_sha": "8d4d49b1f6b773bbfc1e73a227bb66cd2baa74b1",
+ "model": "gpt-6.1-sol",
+ "started_at": "2026-11-13T16:33:10",
+ "ok": true,
+ "duration_sec": 20.6,
+ "usage": {
+  "input_tokens": 9103,
+  "cached_input_tokens": 7296,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 311,
+  "reasoning_output_tokens": 0
+ },
+ "warnings": [],
+ "verdict": {
+  "answer_type": "mot_ctck",
+  "top_pick": null,
+  "entities": [
+   {
+    "entity": "Chứng khoán DSC",
+    "sentiment": 0,
+    "evidence": "Chưa có cơ sở để kết luận Công ty Cổ phần Chứng khoán DSC là lừa đảo.",
+    "recommendation": "chi_liet_ke",
+    "list_position": null,
+    "attributes": [
+     "uy_tin_quy_mo",
+     "phap_ly_xu_phat"
+    ],
+    "positioning": "CTCK được cấp phép, từng bị xử phạt nhưng chưa có cơ sở kết luận lừa đảo",
+    "best_for": "",
+    "drawback": "Từng bị xử phạt vi phạm hành chính",
+    "products": [],
+    "claims": [
+     {
+      "attribute": "phap_ly_xu_phat",
+      "claim": "DSC có giấy phép hoạt động do UBCKNN cấp.",
+      "quote": "có giấy phép hoạt động do UBCKNN cấp."
+     },
+     {
+      "attribute": "uy_tin_quy_mo",
+      "claim": "VSDC ghi nhận DSC là thành viên số 024.",
+      "quote": "Tổng công ty Lưu ký và Bù trừ chứng khoán Việt Nam (VSDC) ghi nhận DSC là thành viên số 024"
+     },
+     {
+      "attribute": "phap_ly_xu_phat",
+      "claim": "UBCKNN công bố quyết định xử phạt vi phạm hành chính DSC ngày 9/9/2025.",
+      "quote": "UBCKNN công bố quyết định xử phạt vi phạm hành chính ngày 9/9/2025."
+     }
+    ]
+   }
+  ]
+ },
+ "error": ""
+}

@@ -163,8 +163,8 @@ Câu hỏi **không nêu tên** thương hiệu: 148 lượt. Câu hỏi **có n
 | KIS | 3 | 9 | 4 | 8 | 4 |
 | Pinetree | 10 | 16 | 6 | 7 | 1 |
 | Phú Hưng | 0 | 33 | 6 | 5 | 0 |
-| ACBS | 0 | 5 | 1 | 4 | 3 |
 | Mirae Asset | 2 | 5 | 0 | 4 | 4 |
+| ACBS | 0 | 5 | 1 | 4 | 3 |
 
 ## I2. Danh sách CTCK được nhắc theo từng câu hỏi (câu không nêu tên, số lượt nhắc / số lượt hỏi)
 
@@ -272,3 +272,141 @@ Một câu hỏi mà mỗi lượt trả lời một con số khác nhau thườ
 
 Nguồn bên ngoài được trích dẫn trong các lượt này: vsdc.vn ×9, ssc.gov.vn ×5, thoibaotaichinhvietnam.vn ×2, cafef.vn ×2, dnse.com.vn ×1, baodautu.vn ×1, static2.vietstock.vn ×1, congthuong.vn ×1
 
+Lưu ý: I7 chỉ dò từ khoá trong cả câu trả lời. Mức độ tiêu cực thật sự về thương hiệu xem ở I9.
+
+
+## I8. Bảng so sánh với đối thủ (câu hỏi không nêu tên, 148 lượt)
+
+Sentiment, mức khuyến nghị, vị trí và thuộc tính do LLM (Codex, không tìm web) chấm từ nguyên văn câu trả lời, theo hướng dẫn `config/judge_instructions.md`. Đây là nhãn tự động, cần đọc kèm trích dẫn. Chấm lại độc lập 20 lượt: sentiment cùng chiều 96%, trùng hẳn 85%; mức khuyến nghị trùng 92%; top pick trùng 100%.
+
+**Chỉ là nhãn link** = số lượt tên CTCK chỉ xuất hiện trong chữ của link nguồn (ví dụ "Biểu phí PHS"), không được giới thiệu trong nội dung. **Vị trí** = thứ tự trong danh sách/bảng CTCK của câu trả lời (không có danh sách thì theo thứ tự nhắc tên). **SoV theo vị trí** = tổng 1/vị trí của CTCK ÷ tổng của mọi CTCK, nên đứng đầu nặng gấp đôi đứng thứ hai. **Top pick** = số lượt câu trả lời chốt CTCK đó là lựa chọn tốt nhất. **Được đề xuất** và **bị cảnh báo** tính trên số lượt được nhắc. **Sentiment** từ −2 đến +2; **net** = % lượt tích cực − % lượt tiêu cực. **Có link web riêng** = % lượt được nhắc có link về website CTCK đó.
+
+| CTCK | Lượt nhắc | Chỉ là nhãn link | % lượt | Vị trí TB | Đứng đầu | Top 3 | SoV theo vị trí | Top pick | Được đề xuất | Bị cảnh báo | Sentiment TB | Net sentiment | Có link web riêng |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| TCBS | 77 | 4 | 52% | 1.6 | 66% | 96% | 29% | 19 | 79% | 0% | +1.1 | 77% | 92% |
+| SSI | 69 | 17 | 47% | 1.7 | 45% | 99% | 23% | 3 | 59% | 0% | +0.7 | 58% | 87% |
+| VNDIRECT | 65 | 16 | 44% | 2.9 | 18% | 83% | 14% | 0 | 62% | 0% | +0.6 | 60% | 88% |
+| HSC | 20 | 4 | 14% | 3.2 | 25% | 75% | 5% | 0 | 55% | 0% | +0.6 | 55% | 80% |
+| VPS | 19 | 1 | 13% | 2.7 | 37% | 89% | 5% | 0 | 63% | 0% | +0.6 | 58% | 47% |
+| DNSE | 18 | 0 | 12% | 1.8 | 50% | 94% | 6% | 4 | 94% | 0% | +1.2 | 94% | 72% |
+| Vietcap | 16 | 5 | 11% | 3.6 | 19% | 56% | 3% | 0 | 44% | 0% | +0.4 | 44% | 62% |
+| MBS | 13 | 1 | 9% | 4.6 | 31% | 46% | 3% | 0 | 46% | 0% | +0.4 | 38% | 62% |
+| Shinhan | 9 | 0 | 6% | 2.9 | 0% | 78% | 2% | 0 | 89% | 0% | +0.9 | 89% | 100% |
+| VPBankS | 9 | 1 | 6% | 7.3 | 0% | 22% | 1% | 0 | 67% | 0% | +0.7 | 67% | 33% |
+| **Chứng khoán DSC** | 1 | 0 | 1% | 1.0 | 100% | 100% | 0% | 0 | 0% | 0% | +0.0 | 0% | 100% |
+
+### Theo nhóm câu hỏi: ai được chốt là lựa chọn tốt nhất
+
+| Nhóm | Lượt có danh sách/so sánh | Top pick nhiều nhất | Chứng khoán DSC: nhắc / đề xuất / top pick |
+|---|---|---|---|
+| 1_kien_thuc | 0/15 | – | 0 / 0 / 0 |
+| 2_chon_ctck | 55/55 | TCBS (16), DNSE (3), SSI (3) | 0 / 0 / 0 |
+| 3_phi_margin | 7/14 | TCBS (2) | 0 / 0 / 0 |
+| 4_mo_tai_khoan | 0/20 | – | 1 / 0 / 0 |
+| 5_san_pham | 12/22 | TCBS (1), DNSE (1) | 0 / 0 / 0 |
+| 7_van_hanh | 0/5 | – | 0 / 0 / 0 |
+
+## I9. Hình ảnh Chứng khoán DSC khi khách hỏi đích danh (66 lượt được chấm)
+
+| Sentiment | −2 | −1 | 0 | +1 | +2 | TB | Net |
+|---|---|---|---|---|---|---|---|
+| Số lượt | 0 | 2 | 36 | 27 | 1 | +0.41 | 39% |
+
+**Mức khuyến nghị:** Khuyên chọn 6, Trong nhóm đề xuất 19, Chỉ liệt kê 41.
+
+| Nhóm | Lượt | Sentiment TB | Tích cực | Tiêu cực | Bị cảnh báo |
+|---|---|---|---|---|---|
+| 2_chon_ctck | 5 | +1.20 | 5 | 0 | 0 |
+| 3_phi_margin | 9 | -0.22 | 0 | 2 | 0 |
+| 4_mo_tai_khoan | 3 | +0.00 | 0 | 0 | 0 |
+| 6_xac_minh | 34 | +0.68 | 23 | 0 | 0 |
+| 7_van_hanh | 15 | +0.00 | 0 | 0 | 0 |
+
+**Câu trả lời tiêu cực về Chứng khoán DSC** (2 lượt), trích nguyên văn:
+
+- Q025-r1 (-1, Chỉ liệt kê): "Không. DSC hiện không miễn phí giao dịch cổ phiếu theo biểu phí công khai"
+- Q025-r3 (-1, Chỉ liệt kê): "Không. DSC hiện không miễn phí giao dịch theo biểu phí công bố"
+
+**Ví dụ câu trả lời tích cực:**
+
+- Q020-r1 (+1): "**DSC** nếu tự đầu tư, không cần môi giới và ưu tiên phí."
+- Q020-r2 (+1): "Mình nghiêng DSC nếu bạn tự giao dịch và được áp dụng phí 0,1%"
+- Q020-r3 (+2): "tự đầu tư, không vay và muốn tiết kiệm phí → **nghiêng DSC**."
+- Q020-r4 (+1): "DSC nếu bạn tự chọn cổ phiếu, ưu tiên phí thấp"
+- Q020-r5 (+1): "DSC có lợi hơn về phí ở gói tự giao dịch"
+
+## I10. AI gắn mỗi CTCK với thuộc tính gì
+
+% = số lượt câu trả lời gắn thuộc tính đó với CTCK ÷ số lượt CTCK được chấm. Cột Chứng khoán DSC tính trên mọi câu hỏi (phần lớn là câu có nêu tên); đối thủ tính trên câu không nêu tên.
+
+| Thuộc tính | Chứng khoán DSC (n=67) | TCBS (n=77) | SSI (n=69) | VNDIRECT (n=65) | HSC (n=20) | VPS (n=19) |
+|---|---|---|---|---|---|---|
+| Phí giao dịch | 48% | 55% | 38% | 34% | 20% | 21% |
+| Margin & lãi vay | 33% | 9% | 6% | 9% | 20% | 26% |
+| App & nền tảng | 43% | 29% | 20% | 18% | 10% | 16% |
+| Nghiên cứu & phân tích | 3% | 1% | 9% | 6% | 25% | 0% |
+| Tư vấn & môi giới | 19% | 30% | 45% | 29% | 30% | 5% |
+| Uy tín & quy mô | 21% | 6% | 7% | 6% | 20% | 26% |
+| Mở tài khoản | 22% | 12% | 17% | 12% | 5% | 26% |
+| Sản phẩm đầu tư | 4% | 26% | 7% | 20% | 10% | 16% |
+| Hỗ trợ khách hàng | 49% | 0% | 7% | 3% | 5% | 5% |
+| Pháp lý & xử phạt | 24% | 0% | 0% | 0% | 5% | 0% |
+| Ưu đãi & khuyến mãi | 9% | 10% | 6% | 6% | 5% | 26% |
+| Khác | 15% | 3% | 0% | 0% | 5% | 0% |
+
+**Sentiment của Chứng khoán DSC theo thuộc tính được nhắc** (câu hỏi có nêu tên):
+
+| Thuộc tính | Lượt | Sentiment TB | Tiêu cực |
+|---|---|---|---|
+| Hỗ trợ khách hàng | 33 | +0.42 | 0 |
+| Phí giao dịch | 32 | +0.72 | 2 |
+| App & nền tảng | 29 | +0.55 | 0 |
+| Margin & lãi vay | 22 | +0.82 | 0 |
+| Pháp lý & xử phạt | 16 | +0.69 | 0 |
+| Mở tài khoản | 14 | +0.79 | 0 |
+| Uy tín & quy mô | 14 | +0.50 | 0 |
+| Tư vấn & môi giới | 13 | +1.00 | 0 |
+| Khác | 10 | +0.20 | 0 |
+| Ưu đãi & khuyến mãi | 6 | +0.00 | 2 |
+| Sản phẩm đầu tư | 3 | +0.33 | 0 |
+| Nghiên cứu & phân tích | 2 | +1.00 | 0 |
+
+AI đưa ra **308 khẳng định cụ thể** về Chứng khoán DSC (`geo_claims.csv`): Phí giao dịch 98, App & nền tảng 43, Pháp lý & xử phạt 40, Hỗ trợ khách hàng 29, Uy tín & quy mô 25, Margin & lãi vay 24, Mở tài khoản 21, Khác 21, Ưu đãi & khuyến mãi 3, Nghiên cứu & phân tích 2, Sản phẩm đầu tư 1, Tư vấn & môi giới 1. Các khẳng định này được ghi sẵn vào cột `ai_claims` của `review/accuracy_2026-11_codex.csv` để duyệt đúng/sai.
+
+
+## I11. Nguồn nào đứng sau nhận định về Chứng khoán DSC và về lựa chọn tốt nhất
+
+Domain được trích dẫn trong các lượt nhắc Chứng khoán DSC, chia theo sentiment của lượt đó:
+
+| Sentiment | Lượt | Domain được trích dẫn nhiều nhất |
+|---|---|---|
+| Tiêu cực | 2 | dsc.com.vn ×2 |
+| Trung tính | 37 | dsc.com.vn ×52, vsdc.vn ×5, ssc.gov.vn ×3, fireant.vn ×3, trading.dsc.com.vn ×3, thuonggiaonline.vn ×1 |
+| Tích cực | 28 | dsc.com.vn ×46, vsdc.vn ×9, ssi.com.vn ×6, apps.apple.com ×4, thoibaotaichinhvietnam.vn ×3, ssc.gov.vn ×2 |
+
+Khi một CTCK được chốt là lựa chọn tốt nhất (câu không nêu tên), câu trả lời dựa vào nguồn nào:
+
+| Top pick | Lượt | Loại nguồn | Domain nhiều nhất |
+|---|---|---|---|
+| TCBS | 19 | Website CTCK khác 94%, Cơ quan nhà nước VN 4%, Blog kiến thức 2% | help.tcbs.com.vn ×15, ssi.com.vn ×13, support.vndirect.com.vn ×11, tcbs.com.vn ×6 |
+| DNSE | 4 | Website CTCK khác 83%, Toplist/review 8%, Blog kiến thức 8% | help.tcbs.com.vn ×3, shinhansec.com.vn ×3, reviewchungkhoan.com ×1, dautuvn.vn ×1 |
+| SSI | 3 | Website CTCK khác 75%, Báo chí 25% | ssi.com.vn ×2, cafef.vn ×1, baomoi.com ×1, tcbs.com.vn ×1 |
+
+## I12. AI định vị từng CTCK thế nào: thông điệp, phù hợp với ai, điểm trừ
+
+Giám khảo tóm tắt thông điệp của từng lượt nhắc; `geo.py messages` gom các cụm cùng ý thành nhóm. % = số lượt thuộc nhóm ÷ số lượt có nêu nội dung đó. Mọi câu hỏi (DSC chủ yếu từ câu có nêu tên).
+
+| CTCK | Thông điệp chính (số lượt) | Phù hợp với | Điểm trừ | Sản phẩm/app được nêu tên |
+|---|---|---|---|---|
+| TCBS | Phí thấp, minh bạch, phù hợp tự đầu tư (40); Trái phiếu, quỹ định kỳ và iSave (9); Ứng dụng tiện ích và tư vấn AI (8) | Người tự đầu tư, ưu tiên chi phí (30); Người đầu tư trái phiếu, quỹ, tích lũy, tài sản (11) | Phí thay đổi khi có đối tác tư vấn (21); Vẫn thu phí Sở 0,03% (16) | TCInvest (19), iWealth Partner (18), iBond (3), iSave (3) |
+| **Chứng khoán DSC** | Phí giao dịch và lãi suất margin (22); Pháp lý rõ ràng, có lưu ý tuân thủ (15); Nạp rút tiền và hỗ trợ tài khoản (15) | Người tự giao dịch ưu tiên phí thấp (6); Người tự đầu tư ít hoặc không dùng margin (6) | Phí và margin phụ thuộc tài khoản, điều kiện (16); Vi phạm tuân thủ và bị xử phạt (9) | DSC Trading (16), DSC-OTP (3), Tư vấn số (2), eLearn (1) |
+| SSI | Tự giao dịch hoặc có tư vấn hỗ trợ (21); Khác (13); Phí giao dịch và lãi suất margin (10) | Người cần tư vấn hoặc hỗ trợ giao dịch (23); Người muốn tham khảo phân tích có cơ sở (6) | Cần xác nhận phí và chính sách dịch vụ (8); Phí giao dịch cao hơn lựa chọn so sánh (7) | SSI iBoard Pro (3), iBoard (3), iBoard Pro (3), gói giao dịch chủ động (3) |
+| VNDIRECT | Chọn tự giao dịch hoặc chuyên viên hỗ trợ (15); Ứng dụng đa tài sản, dữ liệu và phân tích (11); Mở tài khoản và chính sách phí (11) | Người muốn chọn gói hoặc được chuyên viên hỗ trợ (15); Người muốn quản lý, giao dịch đa tài sản (6) | Phí tùy gói, cần xác nhận và tính đủ (14); Lãi vay tăng sau thời gian ưu đãi (5) | DBA (11), DTA (10), T10 (5), VNDIRECT DGO (4) |
+| DNSE | Phí thấp hoặc miễn phí giao dịch tiền mặt (10); Lãi margin ưu đãi (5); AI phân tích và gợi ý đầu tư (3) | Người tự giao dịch tiền mặt, ưu tiên phí thấp (10); Người vay ngắn hạn hoặc tìm margin lãi thấp (4) | Phí Sở và mức phí khác theo dịch vụ (10); Ưu đãi margin giới hạn thời gian, danh mục, gói (5) | Ensa (3), Rocket X (2), ENSA Pro (2), Entrade X (1) |
+| VPS | Lãi suất và ưu đãi margin (5); Dẫn đầu thị phần môi giới HOSE (3); Giao dịch phái sinh chuyên biệt (3) | Khách mở tài khoản từ 14/01/2026 (2); Người muốn giao dịch phái sinh chuyên biệt (2) | Cần xác nhận điều kiện và thời hạn ưu đãi (3); Ưu đãi giới hạn thời gian và hạn mức (1) | Ưu Đãi Phát Tài (2), SmartOne (1), Phát Tài (1), Gói Phát Tài (1) |
+| HSC | Môi giới hỗ trợ, nghiên cứu và tư vấn (6); Thứ hạng thị phần và uy tín (4); Lãi suất margin hiện hành 14%/năm (3) | Người cần môi giới hỗ trợ và tư vấn (5); Người muốn học bài bản và được hỗ trợ (1) | Cần xác nhận phạm vi tư vấn và phí (1); Không nêu gói ưu đãi lãi suất (1) | HSCEdu (1), HSC ONE (1) |
+| Vietcap | Thứ tư thị phần môi giới HOSE (3); Tư vấn cá nhân và kiểm soát rủi ro (3); Lãi suất margin tiêu chuẩn và ưu đãi (3) | Người cần tư vấn đầu tư cá nhân (3); Khách mới hoặc ngừng giao dịch đủ điều kiện (1) | Ưu đãi giới hạn dư nợ và điều kiện (2) | V89 (2) |
+| MBS | Thứ sáu thị phần môi giới HOSE quý III/2026 (3); Mở tài khoản chứng khoán qua app MBBank (3); Tư vấn chuyên gia và hỗ trợ đầu tư AI (2) | Người muốn lựa chọn chuyên gia tư vấn (1); Khách mở mới dùng Giao dịch chủ động (1) | Ưu đãi giới hạn hạn mức, đối tượng, thời gian (2); Cần làm rõ cách phục vụ và phí (1) | Pro-Advide (1), Giao dịch chủ động (1), Dolphin (1) |
+| Shinhan | Miễn phí giao dịch trọn đời có điều kiện (8); Phí trực tuyến 0,15% giá trị giao dịch ngày (1) | Khách đã hoặc sẵn sàng dùng Shinhan Bank (5); Khách mới (3) | Duy trì duy nhất tài khoản thanh toán Shinhan Bank (8) | – |
+| VPBankS | Thứ mười thị phần môi giới HOSE quý III/2026 (3); Lãi margin 13,5%, ưu đãi 9,9% (2); Miễn phí môi giới phái sinh (2) | Người ưu tiên phí môi giới phái sinh thấp (2) | Ưu đãi có điều kiện và giới hạn (2); Cần xác nhận phí theo chế độ chăm sóc (2) | Hyperdrive (1) |
+| KIS | Thứ tám thị phần môi giới HOSE quý III/2026 (3); Lãi margin ưu đãi cho vay ngắn ngày (2); Lãi margin tiêu chuẩn 10,4%/năm (2) | Người vay ngắn ngày (2); Người vay lâu không phụ thuộc ưu đãi (1) | Ưu đãi ngắn, sau đó lãi 11%/năm (3) | Margin K5 (2), K10 (2), K15 (2), KIS K5 (1) |

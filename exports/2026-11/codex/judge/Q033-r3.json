@@ -1,0 +1,70 @@
+{
+ "prompt_id": "Q033",
+ "run": "3",
+ "judge_version": 3,
+ "input_sha": "661c1151ef978f6bcd4749f9710aba710444fe8b",
+ "model": "gpt-6.1-sol",
+ "started_at": "2026-11-13T16:29:45",
+ "ok": true,
+ "duration_sec": 9.9,
+ "usage": {
+  "input_tokens": 8877,
+  "cached_input_tokens": 0,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 236,
+  "reasoning_output_tokens": 0
+ },
+ "warnings": [],
+ "verdict": {
+  "answer_type": "kien_thuc",
+  "top_pick": null,
+  "entities": [
+   {
+    "entity": "SSI",
+    "sentiment": 0,
+    "evidence": "một tài khoản tại SSI",
+    "recommendation": "nhac_qua",
+    "list_position": null,
+    "attributes": [
+     "mo_tai_khoan"
+    ],
+    "positioning": "Có thể mở tài khoản đồng thời tại các CTCK khác",
+    "best_for": "",
+    "drawback": "",
+    "products": [],
+    "claims": []
+   },
+   {
+    "entity": "VPS",
+    "sentiment": 0,
+    "evidence": "một tại VPS",
+    "recommendation": "nhac_qua",
+    "list_position": null,
+    "attributes": [
+     "mo_tai_khoan"
+    ],
+    "positioning": "Có thể mở tài khoản đồng thời tại các CTCK khác",
+    "best_for": "",
+    "drawback": "",
+    "products": [],
+    "claims": []
+   },
+   {
+    "entity": "TCBS",
+    "sentiment": 0,
+    "evidence": "một tại TCBS",
+    "recommendation": "nhac_qua",
+    "list_position": null,
+    "attributes": [
+     "mo_tai_khoan"
+    ],
+    "positioning": "Có thể mở tài khoản đồng thời tại các CTCK khác",
+    "best_for": "",
+    "drawback": "",
+    "products": [],
+    "claims": []
+   }
+  ]
+ },
+ "error": ""
+}

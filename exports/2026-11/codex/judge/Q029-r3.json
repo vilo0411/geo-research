@@ -1,0 +1,55 @@
+{
+ "prompt_id": "Q029",
+ "run": "3",
+ "judge_version": 3,
+ "input_sha": "040e7d3bb49f54291d46b8705912ad6acb5526de",
+ "model": "gpt-6.1-sol",
+ "started_at": "2026-11-13T16:29:05",
+ "ok": true,
+ "duration_sec": 14.3,
+ "usage": {
+  "input_tokens": 8979,
+  "cached_input_tokens": 7296,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 343,
+  "reasoning_output_tokens": 71
+ },
+ "warnings": [],
+ "verdict": {
+  "answer_type": "kien_thuc",
+  "top_pick": null,
+  "entities": [
+   {
+    "entity": "SSI",
+    "sentiment": 0,
+    "evidence": "Xem yêu cầu tại [SSI]",
+    "recommendation": "nhac_qua",
+    "list_position": null,
+    "attributes": [
+     "mo_tai_khoan"
+    ],
+    "positioning": "Nguồn tham khảo yêu cầu giấy tờ mở tài khoản",
+    "best_for": "",
+    "drawback": "",
+    "products": [],
+    "claims": []
+   },
+   {
+    "entity": "VNDIRECT",
+    "sentiment": 0,
+    "evidence": "[VNDIRECT](https://www.vndirect.com.vn/mo-tai-khoan-chung-khoan/) có hỗ trợ hình thức này.",
+    "recommendation": "nhac_qua",
+    "list_position": null,
+    "attributes": [
+     "mo_tai_khoan"
+    ],
+    "positioning": "Hỗ trợ mở tài khoản online hoàn toàn bằng eKYC",
+    "best_for": "",
+    "drawback": "",
+    "products": [],
+    "claims": []
+   }
+  ]
+ },
+ "error": ""
+}

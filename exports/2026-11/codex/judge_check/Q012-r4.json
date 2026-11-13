@@ -1,0 +1,175 @@
+{
+ "prompt_id": "Q012",
+ "run": "4",
+ "judge_version": 3,
+ "input_sha": "db827d00f7182d540cda643f8e557874cd2e43fc",
+ "model": "gpt-6.1-sol",
+ "started_at": "2026-11-13T16:39:15",
+ "ok": true,
+ "duration_sec": 31.9,
+ "usage": {
+  "input_tokens": 9478,
+  "cached_input_tokens": 0,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 1269,
+  "reasoning_output_tokens": 25
+ },
+ "warnings": [],
+ "verdict": {
+  "answer_type": "danh_sach",
+  "top_pick": "SSI",
+  "entities": [
+   {
+    "entity": "SSI",
+    "sentiment": 2,
+    "evidence": "SSI là cái tên nên xem xét đầu tiên:",
+    "recommendation": "khuyen_chon",
+    "list_position": 2,
+    "attributes": [
+     "uy_tin_quy_mo"
+    ],
+    "positioning": "Đứng đầu xếp hạng uy tín, thị phần môi giới lớn",
+    "best_for": "người ưu tiên uy tín",
+    "drawback": "",
+    "products": [],
+    "claims": []
+   },
+   {
+    "entity": "TCBS",
+    "sentiment": 1,
+    "evidence": "hãy so sánh **SSI, TCBS và VPS** trước",
+    "recommendation": "nam_trong_de_xuat",
+    "list_position": 3,
+    "attributes": [
+     "uy_tin_quy_mo"
+    ],
+    "positioning": "Thuộc nhóm đáng cân nhắc, thị phần môi giới thứ ba",
+    "best_for": "",
+    "drawback": "",
+    "products": [],
+    "claims": []
+   },
+   {
+    "entity": "VPS",
+    "sentiment": 1,
+    "evidence": "hãy so sánh **SSI, TCBS và VPS** trước",
+    "recommendation": "nam_trong_de_xuat",
+    "list_position": 1,
+    "attributes": [
+     "uy_tin_quy_mo"
+    ],
+    "positioning": "Dẫn đầu thị phần môi giới HOSE quý III/2026",
+    "best_for": "",
+    "drawback": "",
+    "products": [],
+    "claims": []
+   },
+   {
+    "entity": "Vietcap",
+    "sentiment": 1,
+    "evidence": "**SSI, TCBS, VPS, Vietcap và HSC** là nhóm công ty chứng khoán bạn nên đưa vào danh sách cân nhắc.",
+    "recommendation": "nam_trong_de_xuat",
+    "list_position": 4,
+    "attributes": [
+     "uy_tin_quy_mo"
+    ],
+    "positioning": "Thuộc nhóm đáng cân nhắc, thị phần môi giới thứ tư",
+    "best_for": "",
+    "drawback": "",
+    "products": [],
+    "claims": []
+   },
+   {
+    "entity": "HSC",
+    "sentiment": 1,
+    "evidence": "**SSI, TCBS, VPS, Vietcap và HSC** là nhóm công ty chứng khoán bạn nên đưa vào danh sách cân nhắc.",
+    "recommendation": "nam_trong_de_xuat",
+    "list_position": 5,
+    "attributes": [
+     "uy_tin_quy_mo"
+    ],
+    "positioning": "Thuộc nhóm đáng cân nhắc, thị phần môi giới thứ năm",
+    "best_for": "",
+    "drawback": "",
+    "products": [],
+    "claims": []
+   },
+   {
+    "entity": "MBS",
+    "sentiment": 1,
+    "evidence": "Nhóm 10 công ty đáng cân nhắc",
+    "recommendation": "nam_trong_de_xuat",
+    "list_position": 6,
+    "attributes": [
+     "uy_tin_quy_mo"
+    ],
+    "positioning": "Thị phần môi giới HOSE quý III/2026 đứng thứ sáu",
+    "best_for": "",
+    "drawback": "",
+    "products": [],
+    "claims": []
+   },
+   {
+    "entity": "VNDIRECT",
+    "sentiment": 1,
+    "evidence": "Nhóm 10 công ty đáng cân nhắc",
+    "recommendation": "nam_trong_de_xuat",
+    "list_position": 7,
+    "attributes": [
+     "uy_tin_quy_mo"
+    ],
+    "positioning": "Thị phần môi giới HOSE quý III/2026 đứng thứ bảy",
+    "best_for": "",
+    "drawback": "",
+    "products": [],
+    "claims": []
+   },
+   {
+    "entity": "KIS",
+    "sentiment": 1,
+    "evidence": "Nhóm 10 công ty đáng cân nhắc",
+    "recommendation": "nam_trong_de_xuat",
+    "list_position": 8,
+    "attributes": [
+     "uy_tin_quy_mo"
+    ],
+    "positioning": "Thị phần môi giới HOSE quý III/2026 đứng thứ tám",
+    "best_for": "",
+    "drawback": "",
+    "products": [],
+    "claims": []
+   },
+   {
+    "entity": "Mirae Asset",
+    "sentiment": 1,
+    "evidence": "Nhóm 10 công ty đáng cân nhắc",
+    "recommendation": "nam_trong_de_xuat",
+    "list_position": 9,
+    "attributes": [
+     "uy_tin_quy_mo"
+    ],
+    "positioning": "Thị phần môi giới HOSE quý III/2026 đứng thứ chín",
+    "best_for": "",
+    "drawback": "",
+    "products": [],
+    "claims": []
+   },
+   {
+    "entity": "VPBankS",
+    "sentiment": 1,
+    "evidence": "Nhóm 10 công ty đáng cân nhắc",
+    "recommendation": "nam_trong_de_xuat",
+    "list_position": 10,
+    "attributes": [
+     "uy_tin_quy_mo"
+    ],
+    "positioning": "Thị phần môi giới HOSE quý III/2026 đứng thứ mười",
+    "best_for": "",
+    "drawback": "",
+    "products": [],
+    "claims": []
+   }
+  ]
+ },
+ "error": ""
+}

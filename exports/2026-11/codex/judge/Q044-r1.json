@@ -1,0 +1,99 @@
+{
+ "prompt_id": "Q044",
+ "run": "1",
+ "judge_version": 3,
+ "input_sha": "d4b87c2cb64c05c87c279d793ec2b36df2a19450",
+ "model": "gpt-6.1-sol",
+ "started_at": "2026-11-13T16:31:57",
+ "ok": true,
+ "duration_sec": 20.5,
+ "usage": {
+  "input_tokens": 9230,
+  "cached_input_tokens": 0,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 733,
+  "reasoning_output_tokens": 91
+ },
+ "warnings": [],
+ "verdict": {
+  "answer_type": "danh_sach",
+  "top_pick": null,
+  "entities": [
+   {
+    "entity": "DNSE",
+    "sentiment": 2,
+    "evidence": "**Nếu muốn AI phân tích từng mã cổ phiếu**, bạn có thể tìm hiểu ENSA trước",
+    "recommendation": "khuyen_chon",
+    "list_position": 1,
+    "attributes": [
+     "app_nen_tang",
+     "nghien_cuu_phan_tich"
+    ],
+    "positioning": "AI phân tích cổ phiếu, đánh giá danh mục và gợi ý có lập luận",
+    "best_for": "người muốn AI phân tích từng mã cổ phiếu",
+    "drawback": "",
+    "products": [
+     "ENSA",
+     "ENSA Pro"
+    ],
+    "claims": []
+   },
+   {
+    "entity": "TCBS",
+    "sentiment": 2,
+    "evidence": "**nếu muốn lập kế hoạch tích lũy dài hạn**, TCWealth sát nhu cầu hơn.",
+    "recommendation": "khuyen_chon",
+    "list_position": 2,
+    "attributes": [
+     "app_nen_tang",
+     "tu_van_moi_gioi"
+    ],
+    "positioning": "AI tư vấn danh mục cá nhân hóa và lập kế hoạch đầu tư dài hạn",
+    "best_for": "người muốn lập kế hoạch tích lũy dài hạn",
+    "drawback": "",
+    "products": [
+     "Mập thông thái",
+     "TCWealth"
+    ],
+    "claims": []
+   },
+   {
+    "entity": "MBS",
+    "sentiment": 1,
+    "evidence": "Trợ lý AI hỗ trợ đầu tư, bên cạnh dịch vụ tư vấn chuyên gia.",
+    "recommendation": "nam_trong_de_xuat",
+    "list_position": 3,
+    "attributes": [
+     "app_nen_tang",
+     "tu_van_moi_gioi"
+    ],
+    "positioning": "Trợ lý AI hỗ trợ đầu tư kết hợp tư vấn chuyên gia",
+    "best_for": "",
+    "drawback": "",
+    "products": [
+     "Dolphin"
+    ],
+    "claims": []
+   },
+   {
+    "entity": "VNDIRECT",
+    "sentiment": 1,
+    "evidence": "Tổng hợp thông tin, phân tích thị trường và hiển thị cổ phiếu kèm điểm số AI.",
+    "recommendation": "nam_trong_de_xuat",
+    "list_position": 4,
+    "attributes": [
+     "app_nen_tang",
+     "nghien_cuu_phan_tich"
+    ],
+    "positioning": "Trợ lý tổng hợp thông tin, phân tích thị trường và chấm điểm AI cổ phiếu",
+    "best_for": "",
+    "drawback": "Nhận định AI không phải khuyến nghị mua/bán",
+    "products": [
+     "Trợ lý thông tin"
+    ],
+    "claims": []
+   }
+  ]
+ },
+ "error": ""
+}

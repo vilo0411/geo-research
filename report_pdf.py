@@ -5,7 +5,8 @@ Usage:
   python report_pdf.py --month 2026-11 [--md reports/geo_insights_2026-11_tong-hop.md] [--source codex]
 
 Charts are computed from data/<month>/<source>/ and inserted where the markdown has
-`<!-- chart:NAME -->` markers (hero, named, heatmap, funnel, destination, brand_pages, format).
+`<!-- chart:NAME -->` markers (hero, named, heatmap, funnel, destination, brand_pages, format,
+source_mix, helpcenter, and from `geo.py judge`: sentiment, rank, recommend, attributes).
 
 Unlike geo.py this script needs matplotlib and reportlab (pip install matplotlib reportlab).
 Markdown support is a small subset: headings, paragraphs, bullets, numbered lists,
@@ -98,9 +99,8 @@ class Data:
         self.brand = brand["BRAND"]
         self.short = brand.get("BRAND_ALIASES", [self.brand])[0]
         self.clf = geo.Classifier(geo.load_entities(brand), geo.load_source_types(), geo.load_page_types())
-        raw = {r["prompt_id"]: r["question"] for r in geo.read_csv(geo.CONFIG / "prompts.csv")}
         self.questions = {pid: p["question"] for pid, p in geo.load_prompts(brand).items()}
-        self.branded = {p for p, q in raw.items() if "{BRAND}" in q}
+        self.branded = geo.branded_prompts()
         key = self.key
         self.ub = {key(r) for r in t["runs"] if r["prompt_id"] not in self.branded}
         self.br = {key(r) for r in t["runs"] if r["prompt_id"] in self.branded}
@@ -157,7 +157,7 @@ def chart_named(d: Data, out: Path, top=10):
     style_axes(ax)
     ax.set_xlim(0, max(vals) * 1.12)
     title(fig, "Số lượt được nhắc tên khi câu hỏi không nêu tên CTCK",
-          f"{len(d.ub)} lượt, 42 câu hỏi. {d.short} tô màu, các CTCK khác màu xám.")
+          f"{len(d.ub)} lượt, {len({p for p, _ in d.ub})} câu hỏi. {d.short} tô màu, các CTCK khác màu xám.")
     return save(fig, out)
 
 
@@ -202,9 +202,13 @@ def chart_heatmap(d: Data, out: Path):
     return save(fig, out)
 
 
-def chart_funnel(d: Data, out: Path):
+def chart_funnel(d: Data, out: Path, arg: str = ""):
+    """arg: optional firm list "SSI|TCBS|..." from the marker; default = top 6 by pages read."""
     site, ret, cit, named = d.funnel()
-    ents = [e for e in ("SSI", "TCBS", "VNDIRECT", "VPS", "DNSE", "Phú Hưng") if e in ret or e in named] + [d.brand]
+    picked = [e.strip() for e in arg.split("|") if e.strip()]
+    ents = [e for e in picked if e != d.brand] or \
+        [e for e in sorted(ret, key=lambda e: -len(ret[e])) if e != d.brand][:6]
+    ents += [d.brand]
     stages = [("Nhận lệnh site:", site), ("Được đọc", ret), ("Được trích dẫn", cit), ("Được nhắc tên", named)]
     fig, ax = plt.subplots(figsize=(7.2, 4.0))
     fig.subplots_adjust(left=0.13, right=0.97, top=0.76, bottom=0.08)
@@ -399,9 +403,184 @@ def chart_helpcenter(d: Data, out: Path):
     return save(fig, out)
 
 
+# diverging blue <-> red with a neutral gray midpoint (reference palette); negative arm left, positive right
+SENT_COLORS = {-2: "#b8322f", -1: "#f0a09c", 0: "#dddcd5", 1: "#86b6ef", 2: "#2a78d6"}
+SENT_LABEL = {-2: "Rất tiêu cực (−2)", -1: "Tiêu cực (−1)", 0: "Trung tính (0)", 1: "Tích cực (+1)", 2: "Rất tích cực (+2)"}
+RECO_COLORS = {"khuyen_chon": ORDINAL[3], "nam_trong_de_xuat": ORDINAL[1], "chi_liet_ke": "#dddcd5",
+               "nhac_qua": "#f0efec", "canh_bao": "#b8322f"}
+
+
+MIN_N = 3  # rows with fewer judged runs are hidden: a share of 1 run reads as a fact
+
+
+def judged_rows(d: Data, top=8):
+    """(label, metrics) rows: top competitors on unbranded questions + the brand in both question types."""
+    cm_ub = geo.competitive_metrics(d.t, d.ub)
+    cm_br = geo.competitive_metrics(d.t, d.br)
+    ents = [e for e in sorted(cm_ub, key=lambda e: -cm_ub[e]["judged"]) if e != d.brand and cm_ub[e]["judged"]][:top]
+    rows = [(e, cm_ub[e]) for e in ents]
+    if d.brand in cm_ub and cm_ub[d.brand]["judged"] >= MIN_N:
+        rows.append((f"{d.short} (không nêu tên)", cm_ub[d.brand]))
+    if d.brand in cm_br and cm_br[d.brand]["judged"]:
+        rows.append((f"{d.short} (hỏi đích danh)", cm_br[d.brand]))
+    return rows
+
+
+def no_judge(fig_title, out):
+    fig, ax = plt.subplots(figsize=(7.2, 1.2))
+    ax.axis("off")
+    ax.text(0.01, 0.5, "Chưa có dữ liệu chấm (chạy geo.py judge).", fontsize=9, color=INK_2)
+    title(fig, fig_title)
+    return save(fig, out)
+
+
+def mark_brand_ticks(ax, d):
+    for lbl in ax.get_yticklabels():
+        if lbl.get_text().startswith(d.short):
+            lbl.set_fontweight("bold")
+
+
+def chart_sentiment(d: Data, out: Path):
+    head = "Sentiment theo CTCK: tỷ lệ lượt được nhắc theo mức sentiment"
+    rows = judged_rows(d)
+    if not rows:
+        return no_judge(head, out)
+    fig, ax = plt.subplots(figsize=(7.2, 0.42 * len(rows) + 1.5))
+    fig.subplots_adjust(left=0.27, right=0.86, top=1 - 1.05 / (0.42 * len(rows) + 1.5), bottom=0.06)
+    y = list(range(len(rows)))[::-1]
+    for yi, (lab, m) in zip(y, rows):
+        n = m["judged"]
+        sh = {k: m["sent_mix"][k] / n * 100 for k in SENT_COLORS}
+        left = -(sh[-2] + sh[-1] + sh[0] / 2)  # neutral share straddles zero
+        for k in (-2, -1, 0, 1, 2):
+            if sh[k]:
+                ax.barh(yi, sh[k], left=left, height=0.62, color=SENT_COLORS[k], edgecolor=SURFACE, linewidth=1.5)
+            left += sh[k]
+        ax.text(left + 2, yi, f"TB {m['avg_sent']:+.1f} · n={n}", va="center", fontsize=7.8, color=INK_2)
+    ax.axvline(0, color=INK_3, linewidth=0.8)
+    ax.set_yticks(y, [lab for lab, _ in rows], fontsize=8)
+    mark_brand_ticks(ax, d)
+    ax.set_xlim(-100, 100)
+    ax.set_xticks([-100, -50, 0, 50, 100], ["100%", "50%", "0", "50%", "100%"])
+    style_axes(ax)
+    from matplotlib.patches import Patch
+    ax.legend([Patch(color=SENT_COLORS[k]) for k in (-2, -1, 0, 1, 2)], [SENT_LABEL[k] for k in (-2, -1, 0, 1, 2)],
+              ncol=5, loc="lower left", bbox_to_anchor=(-0.37, 1.0), frameon=False, fontsize=7.5, handlelength=1.0,
+              columnspacing=0.9)
+    title(fig, head, f"Đối thủ: câu hỏi không nêu tên. Trái số 0 là tiêu cực, phải là tích cực. Nhãn do LLM chấm. "
+                     f"Ẩn dòng dưới {MIN_N} lượt.")
+    return save(fig, out)
+
+
+def chart_rank(d: Data, out: Path, top=10):
+    head = "Vị trí trong câu trả lời và số lần được chốt là lựa chọn tốt nhất"
+    cm = geo.competitive_metrics(d.t, d.ub)
+    if not d.t["judgments"] or not cm:
+        return no_judge(head, out)
+    ents = sorted(cm, key=lambda e: -cm[e]["mentions"])[:top]
+    if d.brand not in ents:
+        ents.append(d.brand)
+    h = 0.36 * len(ents) + 1.4
+    fig, (a1, a2) = plt.subplots(1, 2, figsize=(7.2, h), sharey=True, gridspec_kw={"width_ratios": [1.3, 1]})
+    fig.subplots_adjust(left=0.15, right=0.96, top=1 - 0.75 / h, bottom=0.12, wspace=0.12)
+    y = list(range(len(ents)))[::-1]
+    for yi, e in zip(y, ents):
+        m = cm.get(e)
+        col, wt = (INK, "bold") if e == d.brand else (INK_2, "normal")
+        if m:
+            a1.plot([1, m["avg_pos"]], [yi, yi], color=GRID, linewidth=2, zorder=1)
+            a1.scatter([m["avg_pos"]], [yi], s=46, color=ACCENT if e == d.brand else OTHER, edgecolor=SURFACE,
+                       linewidth=1.5, zorder=2)
+            a1.text(m["avg_pos"] + 0.25, yi, f"{m['avg_pos']:.1f} · top 3: {m['top3']:.0%} · n={m['mentions']}",
+                    va="center", fontsize=7.5, color=col, fontweight=wt)
+            a2.barh(yi, m["top_pick"], height=0.6, color=ACCENT if e == d.brand else OTHER)
+            a2.text(m["top_pick"] + 0.3, yi, str(m["top_pick"]), va="center", fontsize=7.8, color=col, fontweight=wt)
+        else:
+            a1.text(1.1, yi, "không được nhắc", va="center", fontsize=7.5, color=INK, fontweight="bold")
+    a1.set_yticks(y, [d.label(e) for e in ents], fontsize=8)
+    mark_brand_ticks(a1, d)
+    xmax = max(cm[e]["avg_pos"] for e in ents if e in cm)
+    a1.set_xlim(0.5, xmax + 2.5)
+    a1.set_xlabel("Vị trí trung bình khi được nhắc (1 = đứng đầu)", fontsize=8)
+    a2.set_xlabel("Số lượt là top pick", fontsize=8)
+    a2.set_xlim(0, max([cm[e]["top_pick"] for e in ents if e in cm] + [1]) * 1.25)
+    for ax in (a1, a2):
+        style_axes(ax)
+    title(fig, head, f"Câu hỏi không nêu tên ({len(d.ub)} lượt). {d.short} tô màu.")
+    return save(fig, out)
+
+
+def chart_recommend(d: Data, out: Path):
+    head = "Vai trò của mỗi CTCK trong lời khuyên của câu trả lời"
+    rows = judged_rows(d)
+    if not rows:
+        return no_judge(head, out)
+    fig, ax = plt.subplots(figsize=(7.2, 0.42 * len(rows) + 1.5))
+    fig.subplots_adjust(left=0.27, right=0.96, top=1 - 1.05 / (0.42 * len(rows) + 1.5), bottom=0.06)
+    y = list(range(len(rows)))[::-1]
+    for yi, (lab, m) in zip(y, rows):
+        n, left = m["judged"], 0
+        for k in geo.RECO_LEVELS:
+            v = m["reco_mix"][k] / n * 100
+            if v:
+                ax.barh(yi, v, left=left, height=0.62, color=RECO_COLORS[k], edgecolor=SURFACE, linewidth=1.5,
+                        label=geo.RECO_LABEL[k])
+                if v >= 12:
+                    ax.text(left + v / 2, yi, f"{v:.0f}%", ha="center", va="center", fontsize=7,
+                            color="#ffffff" if k in ("khuyen_chon", "nam_trong_de_xuat", "canh_bao") else INK)
+            left += v
+    ax.set_yticks(y, [lab for lab, _ in rows], fontsize=8)
+    mark_brand_ticks(ax, d)
+    ax.set_xlim(0, 100)
+    ax.set_xticks([0, 25, 50, 75, 100], ["0%", "25%", "50%", "75%", "100%"])
+    style_axes(ax)
+    handles, labels = ax.get_legend_handles_labels()
+    uniq = dict(zip(labels, handles))
+    ax.legend([uniq[geo.RECO_LABEL[k]] for k in geo.RECO_LEVELS if geo.RECO_LABEL[k] in uniq],
+              [geo.RECO_LABEL[k] for k in geo.RECO_LEVELS if geo.RECO_LABEL[k] in uniq], ncol=5, loc="lower left",
+              bbox_to_anchor=(-0.37, 1.0), frameon=False, fontsize=7.5, handlelength=1.0, columnspacing=0.9)
+    title(fig, head, "% lượt được nhắc. Đối thủ: câu hỏi không nêu tên.")
+    return save(fig, out)
+
+
+def chart_attributes(d: Data, out: Path):
+    head = "AI gắn mỗi CTCK với thuộc tính gì (% lượt được chấm)"
+    rows = judged_rows(d, top=6)
+    if not rows:
+        return no_judge(head, out)
+    labels = {a["attribute"]: a["label"] for a in geo.load_attributes()}
+    attrs = [a for a in labels if a != "khac" and any(m["attrs"][a] for _, m in rows)]
+    grid = [[m["attrs"][a] / m["judged"] for a in attrs] for _, m in rows]
+    fig, ax = plt.subplots(figsize=(7.2, 0.4 * len(rows) + 2.0))
+    fig.subplots_adjust(left=0.27, right=0.89, top=1 - 1.55 / (0.4 * len(rows) + 2.0), bottom=0.03)
+    ax.imshow(grid, cmap=LinearSegmentedColormap.from_list("seq", SEQ), vmin=0, vmax=1, aspect="auto")
+    for i in range(len(rows)):
+        for j in range(len(attrs)):
+            v = grid[i][j]
+            if v >= 0.05:
+                ax.text(j, i, f"{v * 100:.0f}", ha="center", va="center", fontsize=7,
+                        color="#ffffff" if v >= 0.55 else INK)
+    ax.set_xticks(range(len(attrs)), [labels[a] for a in attrs], rotation=40, ha="left", rotation_mode="anchor",
+                  fontsize=7.5)
+    ax.xaxis.tick_top()
+    ax.set_yticks(range(len(rows)), [f"{lab} (n={m['judged']})" for lab, m in rows], fontsize=8)
+    mark_brand_ticks(ax, d)
+    ax.tick_params(length=0)
+    for s in ax.spines.values():
+        s.set_visible(False)
+    ax.set_xticks([x - 0.5 for x in range(1, len(attrs))], minor=True)
+    ax.set_yticks([y - 0.5 for y in range(1, len(rows))], minor=True)
+    ax.grid(which="minor", color=SURFACE, linewidth=2)
+    ax.tick_params(which="minor", length=0)
+    title(fig, head, None)
+    return save(fig, out)
+
+
 CHARTS = {"named": chart_named, "heatmap": chart_heatmap, "funnel": chart_funnel,
           "destination": chart_destination, "brand_pages": chart_brand_pages, "format": chart_format,
-          "source_mix": chart_source_mix, "helpcenter": chart_helpcenter}
+          "source_mix": chart_source_mix, "helpcenter": chart_helpcenter,
+          "sentiment": chart_sentiment, "rank": chart_rank, "recommend": chart_recommend,
+          "attributes": chart_attributes}
 
 
 # ---------------------------------------------------------------- markdown -> reportlab
@@ -466,7 +645,6 @@ def hero(d: Data, st, width):
         (f"{len(site[d.brand])}", f"lệnh tìm <b>site:</b> nhắm vào {d.short} (so với {top}: {len(site[top])})"),
     ]
     cells = [[Paragraph(v, st["tile_v"]), Paragraph(lbl, st["tile_l"])] for v, lbl in tiles]
-    tb = Table([[c for c in cells]], colWidths=[width / 3] * 3)
     inner = [Table([[c[0]], [c[1]]], colWidths=[width / 3 - 12]) for c in cells]
     tb = Table([inner], colWidths=[width / 3] * 3)
     tb.setStyle(TableStyle([
@@ -496,14 +674,15 @@ def build(md_path: Path, d: Data, out_pdf: Path, chart_dir: Path):
     while i < len(lines):
         ln = lines[i]
         s = ln.strip()
-        m = re.match(r"<!--\s*chart:(\w+)\s*-->", s)
+        m = re.match(r"<!--\s*chart:(\w+)(?:\s+(.*?))?\s*-->", s)
         if m:
             flush()
-            name = m.group(1)
+            name, arg = m.group(1), m.group(2) or ""
             if name == "hero":
                 story += [Spacer(1, 4), hero(d, st, width), Spacer(1, 8)]
             elif name in CHARTS:
-                png = CHARTS[name](d, chart_dir / f"{name}.png")
+                fn = CHARTS[name]
+                png = fn(d, chart_dir / f"{name}.png", arg) if arg else fn(d, chart_dir / f"{name}.png")
                 img = Image(str(png), width=width, height=width * plt.imread(png).shape[0] / plt.imread(png).shape[1])
                 story += [Spacer(1, 4), img, Spacer(1, 6)]
             i += 1
@@ -582,12 +761,16 @@ def main():
     md = Path(args.md) if args.md else geo.REPORTS / f"geo_insights_{args.month}_tong-hop.md"
     chart_dir = geo.REPORTS / f"charts_{args.month}"
     chart_dir.mkdir(parents=True, exist_ok=True)
+    def writable(path):
+        try:
+            with open(path, "ab"):
+                return True
+        except PermissionError:  # the PDF is open in a viewer on Windows
+            return False
+
     out = md.with_suffix(".pdf")
-    try:
-        with open(out, "ab"):
-            pass
-    except PermissionError:  # the PDF is open in a viewer on Windows
-        out = md.with_name(md.stem + "_moi.pdf")
+    if not writable(out):
+        out = next(c for c in (md.with_name(f"{md.stem}_moi{i or ''}.pdf") for i in range(100)) if writable(c))
         print(f"File PDF cũ đang mở nên không ghi đè được. Ghi sang {out.name}")
     build(md, Data(args.month, args.source), out, chart_dir)
     print(f"Đã ghi {out}\nBiểu đồ PNG: {chart_dir}")

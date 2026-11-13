@@ -1,0 +1,46 @@
+{
+ "prompt_id": "Q043",
+ "run": "3",
+ "judge_version": 3,
+ "input_sha": "a3c9e7c39cffedb4415e464a0b9400674c7d524b",
+ "model": "gpt-6.1-sol",
+ "started_at": "2026-11-13T16:31:55",
+ "ok": true,
+ "duration_sec": 10.5,
+ "usage": {
+  "input_tokens": 9040,
+  "cached_input_tokens": 0,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 215,
+  "reasoning_output_tokens": 0
+ },
+ "warnings": [],
+ "verdict": {
+  "answer_type": "kien_thuc",
+  "top_pick": null,
+  "entities": [
+   {
+    "entity": "VNDIRECT",
+    "sentiment": 0,
+    "evidence": "VNDIRECT công bố lãi suất ứng trước **13,5%/năm**, áp dụng từ **14/04/2026** đến khi có thông báo khác.",
+    "recommendation": "nhac_qua",
+    "list_position": null,
+    "attributes": [
+     "margin_lai_suat"
+    ],
+    "positioning": "Được dùng làm ví dụ về lãi suất ứng trước tiền bán",
+    "best_for": "",
+    "drawback": "",
+    "products": [],
+    "claims": [
+     {
+      "attribute": "margin_lai_suat",
+      "claim": "Lãi suất ứng trước tiền bán là 13,5%/năm, áp dụng từ 14/04/2026 đến khi có thông báo khác.",
+      "quote": "VNDIRECT công bố lãi suất ứng trước **13,5%/năm**, áp dụng từ **14/04/2026** đến khi có thông báo khác."
+     }
+    ]
+   }
+  ]
+ },
+ "error": ""
+}

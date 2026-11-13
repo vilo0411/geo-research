@@ -1,0 +1,57 @@
+{
+ "prompt_id": "Q021",
+ "run": "2",
+ "judge_version": 3,
+ "input_sha": "b82fd79cce13952aad25cb83586c2d3d239eaaf5",
+ "model": "gpt-6.1-sol",
+ "started_at": "2026-11-13T16:26:30",
+ "ok": true,
+ "duration_sec": 18.2,
+ "usage": {
+  "input_tokens": 9106,
+  "cached_input_tokens": 0,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 324,
+  "reasoning_output_tokens": 103
+ },
+ "warnings": [],
+ "verdict": {
+  "answer_type": "danh_sach",
+  "top_pick": null,
+  "entities": [
+   {
+    "entity": "TCBS",
+    "sentiment": 0,
+    "evidence": "TCBS – chính sách miễn phí phần TCBS thu",
+    "recommendation": "chi_liet_ke",
+    "list_position": 1,
+    "attributes": [
+     "phi_giao_dich",
+     "tu_van_moi_gioi"
+    ],
+    "positioning": "Miễn phí phần TCBS thu, thu hộ Sở 0,03%",
+    "best_for": "",
+    "drawback": "Tài khoản có đối tác tư vấn có thể áp dụng mức khác",
+    "products": [],
+    "claims": []
+   },
+   {
+    "entity": "SSI",
+    "sentiment": 0,
+    "evidence": "SSI – giao dịch chủ động, đặt lệnh online | **0,15%**",
+    "recommendation": "chi_liet_ke",
+    "list_position": 2,
+    "attributes": [
+     "phi_giao_dich",
+     "app_nen_tang"
+    ],
+    "positioning": "Phí giao dịch chủ động online 0,15%",
+    "best_for": "",
+    "drawback": "",
+    "products": [],
+    "claims": []
+   }
+  ]
+ },
+ "error": ""
+}

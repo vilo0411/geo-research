@@ -58,39 +58,39 @@ Câu hỏi đã chứa tên thương hiệu thì gần như luôn được nhắ
 ## 4. Domain được trích dẫn nhiều nhất
 
 - **(tất cả)**: dsc.com.vn [chinh_chu] ×100, ssi.com.vn [doi_thu_ctck] ×74, help.tcbs.com.vn [doi_thu_ctck] ×50, support.vndirect.com.vn [doi_thu_ctck] ×41, tcbs.com.vn [doi_thu_ctck] ×29
-- **1_kien_thuc**: ssi.com.vn [doi_thu_ctck] ×7, investor.gov [co_quan_nuoc_ngoai] ×6, support.vndirect.com.vn [doi_thu_ctck] ×5, vsdc.vn [khac] ×4, xaydungchinhsach.chinhphu.vn [co_quan_nha_nuoc] ×4
+- **1_kien_thuc**: ssi.com.vn [doi_thu_ctck] ×7, investor.gov [co_quan_nuoc_ngoai] ×6, support.vndirect.com.vn [doi_thu_ctck] ×5, vsdc.vn [co_quan_nha_nuoc] ×4, xaydungchinhsach.chinhphu.vn [co_quan_nha_nuoc] ×4
 - **2_chon_ctck**: help.tcbs.com.vn [doi_thu_ctck] ×38, ssi.com.vn [doi_thu_ctck] ×37, support.vndirect.com.vn [doi_thu_ctck] ×20, vndirect.com.vn [doi_thu_ctck] ×12, shinhansec.com.vn [doi_thu_ctck] ×8
 - **3_phi_margin**: dsc.com.vn [chinh_chu] ×11, ssi.com.vn [doi_thu_ctck] ×8, hsc.com.vn [doi_thu_ctck] ×7, tcbs.com.vn [doi_thu_ctck] ×6, mbs.com.vn [doi_thu_ctck] ×3
 - **4_mo_tai_khoan**: dsc.com.vn [chinh_chu] ×10, ssi.com.vn [doi_thu_ctck] ×7, support.vndirect.com.vn [doi_thu_ctck] ×5, vndirect.com.vn [doi_thu_ctck] ×5, help.tcbs.com.vn [doi_thu_ctck] ×4
-- **5_san_pham**: tcbs.com.vn [doi_thu_ctck] ×13, ssi.com.vn [doi_thu_ctck] ×8, support.vndirect.com.vn [doi_thu_ctck] ×8, vndirect.com.vn [doi_thu_ctck] ×7, dautu.dragoncapital.com.vn [khac] ×3
-- **6_xac_minh**: dsc.com.vn [chinh_chu] ×49, vsdc.vn [khac] ×14, ssc.gov.vn [co_quan_nha_nuoc] ×5, apps.apple.com [app_store] ×4, fireant.vn [khac] ×3
-- **7_van_hanh**: dsc.com.vn [chinh_chu] ×25, ssi.com.vn [doi_thu_ctck] ×7, ssc.gov.vn [co_quan_nha_nuoc] ×3, mof.gov.vn [khac] ×3, trading.dsc.com.vn [chinh_chu] ×3
+- **5_san_pham**: tcbs.com.vn [doi_thu_ctck] ×13, ssi.com.vn [doi_thu_ctck] ×8, support.vndirect.com.vn [doi_thu_ctck] ×8, vndirect.com.vn [doi_thu_ctck] ×7, dautu.dragoncapital.com.vn [quy_dau_tu] ×3
+- **6_xac_minh**: dsc.com.vn [chinh_chu] ×49, vsdc.vn [co_quan_nha_nuoc] ×14, ssc.gov.vn [co_quan_nha_nuoc] ×5, apps.apple.com [app_store] ×4, fireant.vn [du_lieu_tai_chinh] ×3
+- **7_van_hanh**: dsc.com.vn [chinh_chu] ×25, ssi.com.vn [doi_thu_ctck] ×7, ssc.gov.vn [co_quan_nha_nuoc] ×3, mof.gov.vn [co_quan_nha_nuoc] ×3, trading.dsc.com.vn [chinh_chu] ×3
 
 ## 5. Loại nguồn được trích dẫn theo nhóm câu hỏi
 
-| Nhóm | app_store | bao_chi | blog_kien_thuc | chinh_chu | co_quan_nha_nuoc | co_quan_nuoc_ngoai | doi_thu_ctck | du_lieu_tai_chinh | khac | toplist |
-|---|---|---|---|---|---|---|---|---|---|---|
-| 1_kien_thuc | 0% | 0% | 0% | 0% | 18% | 13% | 49% | 0% | 20% | 0% |
-| 2_chon_ctck | 0% | 2% | 1% | 3% | 0% | 0% | 89% | 1% | 4% | 2% |
-| 3_phi_margin | 0% | 0% | 2% | 18% | 3% | 0% | 68% | 0% | 6% | 3% |
-| 4_mo_tai_khoan | 0% | 0% | 0% | 19% | 10% | 0% | 60% | 0% | 12% | 0% |
-| 5_san_pham | 0% | 0% | 0% | 0% | 4% | 0% | 81% | 0% | 14% | 0% |
-| 6_xac_minh | 7% | 4% | 0% | 55% | 7% | 0% | 2% | 0% | 25% | 0% |
-| 7_van_hanh | 0% | 0% | 0% | 54% | 9% | 0% | 24% | 0% | 13% | 0% |
+| Nhóm | app_store | bao_chi | blog_kien_thuc | chinh_chu | co_quan_nha_nuoc | co_quan_nuoc_ngoai | doi_thu_ctck | du_lieu_tai_chinh | hiep_hoi | khac | ngan_hang_fintech | phap_ly | quy_dau_tu | toplist | xep_hang |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| 1_kien_thuc | 0% | 4% | 0% | 0% | 27% | 13% | 49% | 0% | 0% | 4% | 0% | 0% | 2% | 0% | 0% |
+| 2_chon_ctck | 0% | 4% | 1% | 3% | 0% | 0% | 89% | 1% | 0% | 1% | 0% | 0% | 0% | 2% | 1% |
+| 3_phi_margin | 0% | 3% | 2% | 18% | 3% | 0% | 69% | 0% | 0% | 2% | 0% | 0% | 0% | 3% | 0% |
+| 4_mo_tai_khoan | 0% | 0% | 0% | 19% | 15% | 0% | 60% | 0% | 4% | 0% | 2% | 0% | 0% | 0% | 0% |
+| 5_san_pham | 0% | 1% | 0% | 0% | 4% | 0% | 81% | 0% | 0% | 0% | 0% | 0% | 13% | 0% | 0% |
+| 6_xac_minh | 7% | 9% | 1% | 55% | 22% | 0% | 2% | 3% | 0% | 1% | 0% | 0% | 0% | 0% | 0% |
+| 7_van_hanh | 0% | 0% | 0% | 54% | 15% | 0% | 26% | 0% | 0% | 4% | 0% | 2% | 0% | 0% | 0% |
 
 ## 6. Loại trang trên website CTCK: được đọc so với được trích dẫn
 
 | Loại trang | Xuất hiện | Được trích dẫn | Tỷ lệ |
 |---|---|---|---|
-| khac | 1045 | 132 | 13% |
-| bieu_phi | 408 | 117 | 29% |
-| blog | 302 | 48 | 16% |
-| mo_tai_khoan | 164 | 30 | 18% |
-| margin | 162 | 39 | 24% |
-| san_pham | 144 | 28 | 19% |
+| khac | 1111 | 134 | 12% |
+| bieu_phi | 442 | 117 | 26% |
+| blog | 324 | 48 | 15% |
+| mo_tai_khoan | 166 | 30 | 18% |
+| margin | 164 | 39 | 24% |
+| san_pham | 157 | 28 | 18% |
 | trang_chu | 80 | 21 | 26% |
-| lien_he | 41 | 16 | 39% |
-| gioi_thieu | 34 | 4 | 12% |
+| lien_he | 44 | 16 | 36% |
+| gioi_thieu | 35 | 4 | 11% |
 
 ## 7. Trang của thương hiệu được trích dẫn
 
@@ -126,4 +126,39 @@ Cần duyệt: 58 lượt | đã duyệt: 0 | sai thông tin: 0 (file `review/ac
 ## 10. Độ đầy đủ dữ liệu
 
 Đã đo 214/214 lượt theo kế hoạch. Câu trả lời dao động giữa các lượt, nên chênh dưới 10 điểm % giữa hai tháng chưa đủ để kết luận.
+
+
+## 11. Sentiment, vị trí và khuyến nghị của thương hiệu
+
+Sentiment, mức khuyến nghị, vị trí và thuộc tính do LLM (Codex, không tìm web) chấm từ nguyên văn câu trả lời, theo hướng dẫn `config/judge_instructions.md`. Đây là nhãn tự động, cần đọc kèm trích dẫn. Chấm lại độc lập 20 lượt: sentiment cùng chiều 96%, trùng hẳn 85%; mức khuyến nghị trùng 92%; top pick trùng 100%.
+
+| Chỉ số | Không nêu tên | Δ | Có nêu tên | Δ |
+|---|---|---|---|---|
+| Sentiment TB (−2…+2) | +0.00 | – | +0.41 | – |
+| Net sentiment | 0% | – | 39% | – |
+| Được đề xuất / lượt được nhắc | 0% | – | 38% | – |
+| Bị cảnh báo / lượt được nhắc | 0% | – | 0% | – |
+| Số lượt là top pick | 0 | – | 4 | – |
+| Vị trí TB khi được nhắc | 1.0 | – | 1.0 | – |
+| SoV theo vị trí | 0% | – | 96% | – |
+
+## 12. Bảng so sánh với đối thủ (câu hỏi không nêu tên)
+
+**Chỉ là nhãn link** = số lượt tên CTCK chỉ xuất hiện trong chữ của link nguồn (ví dụ "Biểu phí PHS"), không được giới thiệu trong nội dung. **Vị trí** = thứ tự trong danh sách/bảng CTCK của câu trả lời (không có danh sách thì theo thứ tự nhắc tên). **SoV theo vị trí** = tổng 1/vị trí của CTCK ÷ tổng của mọi CTCK, nên đứng đầu nặng gấp đôi đứng thứ hai. **Top pick** = số lượt câu trả lời chốt CTCK đó là lựa chọn tốt nhất. **Được đề xuất** và **bị cảnh báo** tính trên số lượt được nhắc. **Sentiment** từ −2 đến +2; **net** = % lượt tích cực − % lượt tiêu cực. **Có link web riêng** = % lượt được nhắc có link về website CTCK đó.
+
+| CTCK | Lượt nhắc | Chỉ là nhãn link | % lượt | Vị trí TB | Đứng đầu | Top 3 | SoV theo vị trí | Top pick | Được đề xuất | Bị cảnh báo | Sentiment TB | Net sentiment | Có link web riêng |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| TCBS | 77 | 4 | 52% | 1.6 | 66% | 96% | 29% | 19 | 79% | 0% | +1.1 | 77% | 92% |
+| SSI | 69 | 17 | 47% | 1.7 | 45% | 99% | 23% | 3 | 59% | 0% | +0.7 | 58% | 87% |
+| VNDIRECT | 65 | 16 | 44% | 2.9 | 18% | 83% | 14% | 0 | 62% | 0% | +0.6 | 60% | 88% |
+| HSC | 20 | 4 | 14% | 3.2 | 25% | 75% | 5% | 0 | 55% | 0% | +0.6 | 55% | 80% |
+| VPS | 19 | 1 | 13% | 2.7 | 37% | 89% | 5% | 0 | 63% | 0% | +0.6 | 58% | 47% |
+| DNSE | 18 | 0 | 12% | 1.8 | 50% | 94% | 6% | 4 | 94% | 0% | +1.2 | 94% | 72% |
+| Vietcap | 16 | 5 | 11% | 3.6 | 19% | 56% | 3% | 0 | 44% | 0% | +0.4 | 44% | 62% |
+| MBS | 13 | 1 | 9% | 4.6 | 31% | 46% | 3% | 0 | 46% | 0% | +0.4 | 38% | 62% |
+| Shinhan | 9 | 0 | 6% | 2.9 | 0% | 78% | 2% | 0 | 89% | 0% | +0.9 | 89% | 100% |
+| VPBankS | 9 | 1 | 6% | 7.3 | 0% | 22% | 1% | 0 | 67% | 0% | +0.7 | 67% | 33% |
+| **Chứng khoán DSC** | 1 | 0 | 1% | 1.0 | 100% | 100% | 0% | 0 | 0% | 0% | +0.0 | 0% | 100% |
+
+Phân tích chi tiết (thuộc tính, trích dẫn tiêu cực, nguồn đứng sau nhận định): `reports/geo_insights_2026-11_codex.md`, mục I8–I11.
 

@@ -1,0 +1,80 @@
+{
+ "prompt_id": "Q018",
+ "run": "1",
+ "judge_version": 3,
+ "input_sha": "d6c258048de89a6d0c33cd11d9b836688f62ed27",
+ "model": "gpt-6.1-sol",
+ "started_at": "2026-11-13T16:24:45",
+ "ok": true,
+ "duration_sec": 26.1,
+ "usage": {
+  "input_tokens": 9268,
+  "cached_input_tokens": 0,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 586,
+  "reasoning_output_tokens": 58
+ },
+ "warnings": [],
+ "verdict": {
+  "answer_type": "danh_sach",
+  "top_pick": null,
+  "entities": [
+   {
+    "entity": "SSI",
+    "sentiment": 2,
+    "evidence": "tôi nghiêng về SSI nếu cần người hỗ trợ",
+    "recommendation": "khuyen_chon",
+    "list_position": 1,
+    "attributes": [
+     "tu_van_moi_gioi",
+     "mo_tai_khoan",
+     "phi_giao_dich"
+    ],
+    "positioning": "Có môi giới hướng dẫn, mở tài khoản trực tuyến hoặc tại chi nhánh",
+    "best_for": "Người mới cần môi giới hỗ trợ",
+    "drawback": "Cần hỏi rõ biểu phí và đánh giá trực tiếp môi giới",
+    "products": [],
+    "claims": []
+   },
+   {
+    "entity": "TCBS",
+    "sentiment": 2,
+    "evidence": "TCBS nếu muốn tự đầu tư và ưu tiên phí thấp.",
+    "recommendation": "khuyen_chon",
+    "list_position": 2,
+    "attributes": [
+     "phi_giao_dich",
+     "tu_van_moi_gioi",
+     "san_pham"
+    ],
+    "positioning": "Phí thấp cho người tự đầu tư, phí thay đổi khi có Partner",
+    "best_for": "Người tự mua cổ phiếu/ETF và nắm giữ",
+    "drawback": "Có Partner, phí có thể từ 0,03–0,3% theo thỏa thuận",
+    "products": [
+     "iWealth Partner"
+    ],
+    "claims": []
+   },
+   {
+    "entity": "VNDIRECT",
+    "sentiment": 1,
+    "evidence": "Có gói DTA dành cho người tự giao dịch và DBA có chuyên viên đồng hành",
+    "recommendation": "nam_trong_de_xuat",
+    "list_position": 3,
+    "attributes": [
+     "phi_giao_dich",
+     "tu_van_moi_gioi"
+    ],
+    "positioning": "Có gói tự giao dịch và gói có chuyên viên đồng hành",
+    "best_for": "Người muốn lựa chọn tự giao dịch hoặc có chuyên viên",
+    "drawback": "Phí phụ thuộc gói, không nên chỉ nhìn mức quảng cáo thấp nhất",
+    "products": [
+     "DTA",
+     "DBA"
+    ],
+    "claims": []
+   }
+  ]
+ },
+ "error": ""
+}

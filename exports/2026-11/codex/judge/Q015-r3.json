@@ -1,0 +1,77 @@
+{
+ "prompt_id": "Q015",
+ "run": "3",
+ "judge_version": 3,
+ "input_sha": "abbb43d62eb775d2e95d58a81e99fc297e0fc0a3",
+ "model": "gpt-6.1-sol",
+ "started_at": "2026-11-13T16:23:26",
+ "ok": true,
+ "duration_sec": 12.6,
+ "usage": {
+  "input_tokens": 9057,
+  "cached_input_tokens": 0,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 318,
+  "reasoning_output_tokens": 0
+ },
+ "warnings": [],
+ "verdict": {
+  "answer_type": "danh_sach",
+  "top_pick": "TCBS",
+  "entities": [
+   {
+    "entity": "TCBS",
+    "sentiment": 2,
+    "evidence": "Nếu mới bắt đầu, mình nghiêng về TCBS – app TCInvest để bạn thử trước.",
+    "recommendation": "khuyen_chon",
+    "list_position": 1,
+    "attributes": [
+     "app_nen_tang"
+    ],
+    "positioning": "App phù hợp giao dịch cơ bản, hỗ trợ đặt lệnh lô lẻ",
+    "best_for": "Người mới, mua bán cổ phiếu cơ bản",
+    "drawback": "",
+    "products": [
+     "TCInvest"
+    ],
+    "claims": []
+   },
+   {
+    "entity": "SSI",
+    "sentiment": 1,
+    "evidence": "Ba lựa chọn đáng cân nhắc:",
+    "recommendation": "nam_trong_de_xuat",
+    "list_position": 2,
+    "attributes": [
+     "app_nen_tang"
+    ],
+    "positioning": "App có công cụ đặt và quản lý lệnh điều kiện",
+    "best_for": "Người muốn thêm công cụ giao dịch",
+    "drawback": "",
+    "products": [
+     "SSI iBoard"
+    ],
+    "claims": []
+   },
+   {
+    "entity": "VNDIRECT",
+    "sentiment": 1,
+    "evidence": "Ba lựa chọn đáng cân nhắc:",
+    "recommendation": "nam_trong_de_xuat",
+    "list_position": 3,
+    "attributes": [
+     "app_nen_tang",
+     "nghien_cuu_phan_tich"
+    ],
+    "positioning": "App cung cấp dữ liệu cổ phiếu và phân tích chuyên sâu",
+    "best_for": "Người thích dữ liệu và phân tích chuyên sâu",
+    "drawback": "",
+    "products": [
+     "DStock"
+    ],
+    "claims": []
+   }
+  ]
+ },
+ "error": ""
+}

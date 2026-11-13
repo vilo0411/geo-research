@@ -1,0 +1,60 @@
+{
+ "prompt_id": "Q028",
+ "run": "2",
+ "judge_version": 3,
+ "input_sha": "5459451fde7a8065b598ffd3adadd56bf4b00ac5",
+ "model": "gpt-6.1-sol",
+ "started_at": "2026-11-13T16:28:43",
+ "ok": true,
+ "duration_sec": 17.9,
+ "usage": {
+  "input_tokens": 9057,
+  "cached_input_tokens": 0,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 404,
+  "reasoning_output_tokens": 54
+ },
+ "warnings": [],
+ "verdict": {
+  "answer_type": "danh_sach",
+  "top_pick": "TCBS",
+  "entities": [
+   {
+    "entity": "TCBS",
+    "sentiment": 2,
+    "evidence": "nếu chỉ ưu tiên phí môi giới thấp, hãy xem **TCBS trước**",
+    "recommendation": "khuyen_chon",
+    "list_position": null,
+    "attributes": [
+     "phi_giao_dich",
+     "app_nen_tang",
+     "san_pham"
+    ],
+    "positioning": "Phí môi giới phái sinh 0 đồng, thuộc nhóm rẻ nhất",
+    "best_for": "Người ưu tiên phí môi giới phái sinh thấp",
+    "drawback": "",
+    "products": [
+     "TCInvest"
+    ],
+    "claims": []
+   },
+   {
+    "entity": "VPBankS",
+    "sentiment": 1,
+    "evidence": "Một lựa chọn khác là **VPBankS**, cũng công bố miễn phí giao dịch hợp đồng tương lai VN30/VN100",
+    "recommendation": "nam_trong_de_xuat",
+    "list_position": null,
+    "attributes": [
+     "phi_giao_dich",
+     "san_pham"
+    ],
+    "positioning": "Miễn phí giao dịch hợp đồng tương lai VN30/VN100",
+    "best_for": "Người tìm giao dịch phái sinh miễn phí môi giới",
+    "drawback": "Cần xác nhận mức phí theo tài khoản có hoặc không có nhân viên chăm sóc",
+    "products": [],
+    "claims": []
+   }
+  ]
+ },
+ "error": ""
+}

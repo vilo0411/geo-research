@@ -1,0 +1,60 @@
+{
+ "prompt_id": "Q014",
+ "run": "2",
+ "judge_version": 3,
+ "input_sha": "2b70679938e39537a6d667ed68fd344189b80368",
+ "model": "gpt-6.1-sol",
+ "started_at": "2026-11-13T16:22:52",
+ "ok": true,
+ "duration_sec": 16.0,
+ "usage": {
+  "input_tokens": 9214,
+  "cached_input_tokens": 0,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 472,
+  "reasoning_output_tokens": 122
+ },
+ "warnings": [],
+ "verdict": {
+  "answer_type": "so_sanh",
+  "top_pick": "TCBS",
+  "entities": [
+   {
+    "entity": "TCBS",
+    "sentiment": 2,
+    "evidence": "Nếu là sinh viên mới bắt đầu, vốn nhỏ và tự tìm hiểu, mình nghiêng về TCBS",
+    "recommendation": "khuyen_chon",
+    "list_position": 1,
+    "attributes": [
+     "phi_giao_dich",
+     "app_nen_tang",
+     "tu_van_moi_gioi"
+    ],
+    "positioning": "Tối ưu chi phí cho người tự đặt lệnh",
+    "best_for": "Sinh viên vốn nhỏ, tự tìm hiểu",
+    "drawback": "Có người giới thiệu/chăm sóc có thể áp dụng mức phí khác",
+    "products": [
+     "TCInvest"
+    ],
+    "claims": []
+   },
+   {
+    "entity": "SSI",
+    "sentiment": 1,
+    "evidence": "SSI là lựa chọn để bạn so sánh thêm.",
+    "recommendation": "nam_trong_de_xuat",
+    "list_position": 2,
+    "attributes": [
+     "phi_giao_dich",
+     "tu_van_moi_gioi"
+    ],
+    "positioning": "Có kênh tự giao dịch và giao dịch qua nhân viên",
+    "best_for": "Người muốn cân nhắc cả hai kênh giao dịch",
+    "drawback": "Phí online cao hơn TCBS theo hai mức được nêu",
+    "products": [],
+    "claims": []
+   }
+  ]
+ },
+ "error": ""
+}

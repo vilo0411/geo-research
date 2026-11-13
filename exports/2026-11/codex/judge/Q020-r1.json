@@ -1,0 +1,76 @@
+{
+ "prompt_id": "Q020",
+ "run": "1",
+ "judge_version": 3,
+ "input_sha": "dc344aacdf64f09dcd4d3710609dd245d47968e0",
+ "model": "gpt-6.1-sol",
+ "started_at": "2026-11-13T16:25:48",
+ "ok": true,
+ "duration_sec": 23.9,
+ "usage": {
+  "input_tokens": 9194,
+  "cached_input_tokens": 0,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 588,
+  "reasoning_output_tokens": 0
+ },
+ "warnings": [],
+ "verdict": {
+  "answer_type": "so_sanh",
+  "top_pick": null,
+  "entities": [
+   {
+    "entity": "Chứng khoán DSC",
+    "sentiment": 1,
+    "evidence": "**DSC** nếu tự đầu tư, không cần môi giới và ưu tiên phí.",
+    "recommendation": "khuyen_chon",
+    "list_position": 1,
+    "attributes": [
+     "phi_giao_dich",
+     "tu_van_moi_gioi"
+    ],
+    "positioning": "Phí tự giao dịch thấp hơn, hợp người tự đầu tư",
+    "best_for": "Người tự đầu tư, ưu tiên tiết kiệm phí",
+    "drawback": "",
+    "products": [],
+    "claims": [
+     {
+      "attribute": "phi_giao_dich",
+      "claim": "Phí tự giao dịch là 0,1% với tài khoản do khối Tư vấn số quản lý.",
+      "quote": "**0,1%** với tài khoản do khối Tư vấn số quản lý"
+     },
+     {
+      "attribute": "phi_giao_dich",
+      "claim": "Phí có môi giới được công bố là 0,15–0,3%, tùy giá trị giao dịch/ngày.",
+      "quote": "Phí công bố **0,15–0,3%**, tùy giá trị giao dịch/ngày"
+     },
+     {
+      "attribute": "phi_giao_dich",
+      "claim": "Mua và bán mỗi chiều 100 triệu có phí giao dịch 200.000đ, chưa tính thuế và khoản khác.",
+      "quote": "Mua 100 triệu rồi bán 100 triệu, phí giao dịch theo hai mức trên là **200.000đ tại DSC**, **300.000đ tại SSI**, chưa tính thuế và các khoản khác."
+     }
+    ]
+   },
+   {
+    "entity": "SSI",
+    "sentiment": 1,
+    "evidence": "SSI đáng cân nhắc nếu bạn cần hệ sinh thái dịch vụ đa dạng.",
+    "recommendation": "khuyen_chon",
+    "list_position": 2,
+    "attributes": [
+     "phi_giao_dich",
+     "nghien_cuu_phan_tich",
+     "tu_van_moi_gioi",
+     "san_pham",
+     "app_nen_tang"
+    ],
+    "positioning": "Hệ sinh thái dịch vụ đa dạng, có phân tích và tư vấn",
+    "best_for": "Người muốn sử dụng nhiều dịch vụ",
+    "drawback": "Phí tự giao dịch cao hơn DSC theo mức so sánh",
+    "products": [],
+    "claims": []
+   }
+  ]
+ },
+ "error": ""
+}

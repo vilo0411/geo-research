@@ -1,0 +1,59 @@
+{
+ "prompt_id": "Q038",
+ "run": "1",
+ "judge_version": 3,
+ "input_sha": "7ca873f97c4d30897a57c90a9a2047f4dab48f0b",
+ "model": "gpt-6.1-sol",
+ "started_at": "2026-11-13T16:30:35",
+ "ok": true,
+ "duration_sec": 15.5,
+ "usage": {
+  "input_tokens": 9140,
+  "cached_input_tokens": 0,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 357,
+  "reasoning_output_tokens": 25
+ },
+ "warnings": [],
+ "verdict": {
+  "answer_type": "so_sanh",
+  "top_pick": null,
+  "entities": [
+   {
+    "entity": "TCBS",
+    "sentiment": 1,
+    "evidence": "Bạn có thể bắt đầu so sánh TCBS và SSI",
+    "recommendation": "nam_trong_de_xuat",
+    "list_position": 1,
+    "attributes": [
+     "san_pham"
+    ],
+    "positioning": "Có iBond và giải pháp thanh khoản cho khách hàng cá nhân",
+    "best_for": "người tìm hiểu sản phẩm trái phiếu cá nhân",
+    "drawback": "Bán trước hạn tùy điều kiện, không phải luôn rút tiền được",
+    "products": [
+     "iBond"
+    ],
+    "claims": []
+   },
+   {
+    "entity": "SSI",
+    "sentiment": 1,
+    "evidence": "Muốn có thêm đầu mối tư vấn, đối chiếu mã trái phiếu và chi phí",
+    "recommendation": "nam_trong_de_xuat",
+    "list_position": 2,
+    "attributes": [
+     "tu_van_moi_gioi",
+     "san_pham",
+     "phi_giao_dich"
+    ],
+    "positioning": "Đầu mối tư vấn, đối chiếu trái phiếu và chi phí",
+    "best_for": "người cần tư vấn và đối chiếu trái phiếu",
+    "drawback": "",
+    "products": [],
+    "claims": []
+   }
+  ]
+ },
+ "error": ""
+}

@@ -1,0 +1,46 @@
+{
+ "prompt_id": "Q037",
+ "run": "1",
+ "judge_version": 3,
+ "input_sha": "9773db00c5c06a54740216296dccc45439330ed8",
+ "model": "gpt-6.1-sol",
+ "started_at": "2026-11-13T16:30:32",
+ "ok": true,
+ "duration_sec": 8.4,
+ "usage": {
+  "input_tokens": 9172,
+  "cached_input_tokens": 0,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 154,
+  "reasoning_output_tokens": 0
+ },
+ "warnings": [],
+ "verdict": {
+  "answer_type": "danh_sach",
+  "top_pick": null,
+  "entities": [
+   {
+    "entity": "SSI",
+    "sentiment": 1,
+    "evidence": "Một số kênh đáng cân nhắc:",
+    "recommendation": "nam_trong_de_xuat",
+    "list_position": 3,
+    "attributes": [
+     "san_pham"
+    ],
+    "positioning": "Kênh phân phối chứng chỉ quỹ qua công ty chứng khoán",
+    "best_for": "Khách hàng SSI muốn mua chứng chỉ quỹ",
+    "drawback": "",
+    "products": [],
+    "claims": [
+     {
+      "attribute": "san_pham",
+      "claim": "SSI có kênh phân phối chứng chỉ quỹ.",
+      "quote": "Chứng khoán SSI – kênh phân phối chứng chỉ quỹ"
+     }
+    ]
+   }
+  ]
+ },
+ "error": ""
+}

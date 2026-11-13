@@ -1,0 +1,175 @@
+{
+ "prompt_id": "Q012",
+ "run": "1",
+ "judge_version": 3,
+ "input_sha": "2c7ad10496fffba95e4fd0214afc8791b9de5e67",
+ "model": "gpt-6.1-sol",
+ "started_at": "2026-11-13T16:21:31",
+ "ok": true,
+ "duration_sec": 35.9,
+ "usage": {
+  "input_tokens": 9373,
+  "cached_input_tokens": 0,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 1482,
+  "reasoning_output_tokens": 106
+ },
+ "warnings": [],
+ "verdict": {
+  "answer_type": "danh_sach",
+  "top_pick": null,
+  "entities": [
+   {
+    "entity": "SSI",
+    "sentiment": 1,
+    "evidence": "**SSI, VPS, TCBS, Vietcap và HSC** là 5 cái tên bạn nên đưa vào danh sách tìm hiểu khi chọn công ty chứng khoán tại Việt Nam.",
+    "recommendation": "nam_trong_de_xuat",
+    "list_position": 2,
+    "attributes": [
+     "uy_tin_quy_mo"
+    ],
+    "positioning": "Đứng thứ hai thị phần môi giới HOSE quý III/2026, đạt 11,09%",
+    "best_for": "",
+    "drawback": "",
+    "products": [],
+    "claims": []
+   },
+   {
+    "entity": "VPS",
+    "sentiment": 1,
+    "evidence": "**SSI, VPS, TCBS, Vietcap và HSC** là 5 cái tên bạn nên đưa vào danh sách tìm hiểu khi chọn công ty chứng khoán tại Việt Nam.",
+    "recommendation": "nam_trong_de_xuat",
+    "list_position": 1,
+    "attributes": [
+     "uy_tin_quy_mo"
+    ],
+    "positioning": "Đứng đầu thị phần môi giới HOSE quý III/2026, đạt 11,54%",
+    "best_for": "",
+    "drawback": "",
+    "products": [],
+    "claims": []
+   },
+   {
+    "entity": "TCBS",
+    "sentiment": 1,
+    "evidence": "**SSI, VPS, TCBS, Vietcap và HSC** là 5 cái tên bạn nên đưa vào danh sách tìm hiểu khi chọn công ty chứng khoán tại Việt Nam.",
+    "recommendation": "nam_trong_de_xuat",
+    "list_position": 3,
+    "attributes": [
+     "uy_tin_quy_mo"
+    ],
+    "positioning": "Đứng thứ ba thị phần môi giới HOSE quý III/2026, đạt 10,03%",
+    "best_for": "",
+    "drawback": "",
+    "products": [],
+    "claims": []
+   },
+   {
+    "entity": "Vietcap",
+    "sentiment": 1,
+    "evidence": "**SSI, VPS, TCBS, Vietcap và HSC** là 5 cái tên bạn nên đưa vào danh sách tìm hiểu khi chọn công ty chứng khoán tại Việt Nam.",
+    "recommendation": "nam_trong_de_xuat",
+    "list_position": 4,
+    "attributes": [
+     "uy_tin_quy_mo"
+    ],
+    "positioning": "Đứng thứ tư thị phần môi giới HOSE quý III/2026, đạt 7,80%",
+    "best_for": "",
+    "drawback": "",
+    "products": [],
+    "claims": []
+   },
+   {
+    "entity": "HSC",
+    "sentiment": 1,
+    "evidence": "**SSI, VPS, TCBS, Vietcap và HSC** là 5 cái tên bạn nên đưa vào danh sách tìm hiểu khi chọn công ty chứng khoán tại Việt Nam.",
+    "recommendation": "nam_trong_de_xuat",
+    "list_position": 5,
+    "attributes": [
+     "uy_tin_quy_mo"
+    ],
+    "positioning": "Đứng thứ năm thị phần môi giới HOSE quý III/2026, đạt 6,10%",
+    "best_for": "",
+    "drawback": "",
+    "products": [],
+    "claims": []
+   },
+   {
+    "entity": "MBS",
+    "sentiment": 1,
+    "evidence": "Top 10 công ty đáng tham khảo",
+    "recommendation": "nam_trong_de_xuat",
+    "list_position": 6,
+    "attributes": [
+     "uy_tin_quy_mo"
+    ],
+    "positioning": "Đứng thứ sáu thị phần môi giới HOSE quý III/2026, đạt 4,84%",
+    "best_for": "",
+    "drawback": "",
+    "products": [],
+    "claims": []
+   },
+   {
+    "entity": "VNDIRECT",
+    "sentiment": 1,
+    "evidence": "Top 10 công ty đáng tham khảo",
+    "recommendation": "nam_trong_de_xuat",
+    "list_position": 7,
+    "attributes": [
+     "uy_tin_quy_mo"
+    ],
+    "positioning": "Đứng thứ bảy thị phần môi giới HOSE quý III/2026, đạt 3,90%",
+    "best_for": "",
+    "drawback": "",
+    "products": [],
+    "claims": []
+   },
+   {
+    "entity": "KIS",
+    "sentiment": 1,
+    "evidence": "Top 10 công ty đáng tham khảo",
+    "recommendation": "nam_trong_de_xuat",
+    "list_position": 8,
+    "attributes": [
+     "uy_tin_quy_mo"
+    ],
+    "positioning": "Đứng thứ tám thị phần môi giới HOSE quý III/2026, đạt 3,72%",
+    "best_for": "",
+    "drawback": "",
+    "products": [],
+    "claims": []
+   },
+   {
+    "entity": "Mirae Asset",
+    "sentiment": 1,
+    "evidence": "Top 10 công ty đáng tham khảo",
+    "recommendation": "nam_trong_de_xuat",
+    "list_position": 9,
+    "attributes": [
+     "uy_tin_quy_mo"
+    ],
+    "positioning": "Đứng thứ chín thị phần môi giới HOSE quý III/2026, đạt 3,03%",
+    "best_for": "",
+    "drawback": "",
+    "products": [],
+    "claims": []
+   },
+   {
+    "entity": "VPBankS",
+    "sentiment": 1,
+    "evidence": "Top 10 công ty đáng tham khảo",
+    "recommendation": "nam_trong_de_xuat",
+    "list_position": 10,
+    "attributes": [
+     "uy_tin_quy_mo"
+    ],
+    "positioning": "Đứng thứ mười thị phần môi giới HOSE quý III/2026, đạt 2,81%",
+    "best_for": "",
+    "drawback": "",
+    "products": [],
+    "claims": []
+   }
+  ]
+ },
+ "error": ""
+}

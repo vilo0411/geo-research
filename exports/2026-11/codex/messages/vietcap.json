@@ -1,0 +1,90 @@
+{
+ "entity": "Vietcap",
+ "input_sha": "518e70624fbe75654b02f9ec377476f50bb2c798",
+ "ok": true,
+ "groups": [
+  {
+   "kind": "positioning",
+   "theme": "Thứ tư thị phần môi giới HOSE",
+   "members": [
+    0,
+    2,
+    3
+   ]
+  },
+  {
+   "kind": "positioning",
+   "theme": "Hạng sáu công ty chứng khoán uy tín",
+   "members": [
+    1
+   ]
+  },
+  {
+   "kind": "positioning",
+   "theme": "Tư vấn cá nhân và kiểm soát rủi ro",
+   "members": [
+    4,
+    5,
+    6
+   ]
+  },
+  {
+   "kind": "positioning",
+   "theme": "Lãi suất margin tiêu chuẩn và ưu đãi",
+   "members": [
+    7,
+    8,
+    9
+   ]
+  },
+  {
+   "kind": "positioning",
+   "theme": "Hướng dẫn mở tài khoản cho người nước ngoài",
+   "members": [
+    11,
+    12,
+    13
+   ]
+  },
+  {
+   "kind": "positioning",
+   "theme": "Khác",
+   "members": [
+    10,
+    14
+   ]
+  },
+  {
+   "kind": "best_for",
+   "theme": "Người cần tư vấn đầu tư cá nhân",
+   "members": [
+    0,
+    1,
+    2
+   ]
+  },
+  {
+   "kind": "best_for",
+   "theme": "Khách mới hoặc ngừng giao dịch đủ điều kiện",
+   "members": [
+    3
+   ]
+  },
+  {
+   "kind": "best_for",
+   "theme": "Người nước ngoài",
+   "members": [
+    4
+   ]
+  },
+  {
+   "kind": "drawback",
+   "theme": "Ưu đãi giới hạn dư nợ và điều kiện",
+   "members": [
+    0,
+    1
+   ]
+  }
+ ],
+ "error": ""
+}

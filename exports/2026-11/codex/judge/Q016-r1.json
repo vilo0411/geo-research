@@ -1,0 +1,105 @@
+{
+ "prompt_id": "Q016",
+ "run": "1",
+ "judge_version": 3,
+ "input_sha": "8b8652d366384a7e3a6f88eaae191810528bc388",
+ "model": "gpt-6.1-sol",
+ "started_at": "2026-11-13T16:23:40",
+ "ok": true,
+ "duration_sec": 22.5,
+ "usage": {
+  "input_tokens": 9732,
+  "cached_input_tokens": 0,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 856,
+  "reasoning_output_tokens": 66
+ },
+ "warnings": [],
+ "verdict": {
+  "answer_type": "danh_sach",
+  "top_pick": null,
+  "entities": [
+   {
+    "entity": "TCBS",
+    "sentiment": 1,
+    "evidence": "Muốn mức phí dễ dự tính:** cân nhắc **TCBS hoặc Pinetree**, với mức công bố 0,03%.",
+    "recommendation": "nam_trong_de_xuat",
+    "list_position": 1,
+    "attributes": [
+     "phi_giao_dich"
+    ],
+    "positioning": "Phí dễ dự tính, miễn phần phí công ty thu",
+    "best_for": "Người muốn mức phí dễ dự tính",
+    "drawback": "Vẫn thu 0,03% giá trị giao dịch để trả Sở",
+    "products": [
+     "Zero Fee"
+    ],
+    "claims": []
+   },
+   {
+    "entity": "Pinetree",
+    "sentiment": 1,
+    "evidence": "Muốn mức phí dễ dự tính:** cân nhắc **TCBS hoặc Pinetree**, với mức công bố 0,03%.",
+    "recommendation": "nam_trong_de_xuat",
+    "list_position": 2,
+    "attributes": [
+     "phi_giao_dich",
+     "san_pham"
+    ],
+    "positioning": "Phí công bố 0,03%, dễ dự tính",
+    "best_for": "Người muốn mức phí dễ dự tính",
+    "drawback": "Biểu phí hiện hành 0,03%, cần đối chiếu quảng cáo miễn phí trước đây",
+    "products": [],
+    "claims": []
+   },
+   {
+    "entity": "DNSE",
+    "sentiment": 1,
+    "evidence": "Chỉ dùng tiền sẵn có, tự đặt lệnh:** đưa **DNSE** vào danh sách so sánh",
+    "recommendation": "nam_trong_de_xuat",
+    "list_position": 3,
+    "attributes": [
+     "phi_giao_dich",
+     "margin_lai_suat",
+     "tu_van_moi_gioi"
+    ],
+    "positioning": "Miễn phí công ty khi tự giao dịch bằng tiền mặt",
+    "best_for": "Người dùng tiền sẵn có, tự đặt lệnh",
+    "drawback": "Chưa gồm phí Sở; margin, tư vấn hoặc đối tác có mức phí khác",
+    "products": [],
+    "claims": []
+   },
+   {
+    "entity": "Shinhan",
+    "sentiment": 1,
+    "evidence": "Sẵn sàng dùng Shinhan Bank làm tài khoản thanh toán duy nhất:** cân nhắc **Shinhan**.",
+    "recommendation": "nam_trong_de_xuat",
+    "list_position": 4,
+    "attributes": [
+     "phi_giao_dich",
+     "mo_tai_khoan",
+     "khuyen_mai"
+    ],
+    "positioning": "Miễn phí công ty trọn đời có điều kiện liên kết ngân hàng",
+    "best_for": "Khách mới dùng duy nhất tài khoản Shinhan Bank",
+    "drawback": "Phải duy trì duy nhất tài khoản Shinhan Bank, hoàn tất liên kết đúng hạn",
+    "products": [],
+    "claims": []
+   },
+   {
+    "entity": "KIS",
+    "sentiment": 0,
+    "evidence": "Giải thích của KIS",
+    "recommendation": "nhac_qua",
+    "list_position": null,
+    "attributes": [],
+    "positioning": "",
+    "best_for": "",
+    "drawback": "",
+    "products": [],
+    "claims": []
+   }
+  ]
+ },
+ "error": ""
+}

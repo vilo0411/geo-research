@@ -20,6 +20,9 @@ Báo cáo này dựa trên 214 lượt hỏi (60 câu hỏi, mỗi câu 3–5 l�
    - Câu hỏi xác minh: VSDC và UBCKNN.
    - Blog, toplist, diễn đàn và văn bản luật được đọc nhiều nhưng gần như không được trích dẫn.
 8. **Trung tâm hỗ trợ của đối thủ là "máy" tạo trích dẫn.** `help.tcbs.com.vn` được chọn ở 45% số lần được đọc, còn trang chính `tcbs.com.vn` chỉ 14%. Trang dạng hỗ trợ/hướng dẫn chiếm 38% link trích dẫn về website đối thủ.
+9. **TCBS không chỉ được nhắc nhiều nhất mà còn được *chốt* nhiều nhất.** Ở câu hỏi không nêu tên, TCBS là lựa chọn tốt nhất ở 19 lượt, DNSE 4, SSI 3; các CTCK khác 0. VNDIRECT được nhắc 65 lượt nhưng chưa lần nào được chốt.
+10. **Giọng điệu về DSC trung tính đến tích cực, không tiêu cực.** Trên 66 lượt hỏi đích danh: 0 lượt rất tiêu cực, 2 lượt tiêu cực nhẹ, 36 trung tính, 28 tích cực. Kể cả câu "DSC có uy tín / lừa đảo không" có nhắc xử phạt vẫn được chấm trung tính hoặc tích cực. Nhưng 62% lượt chỉ *mô tả* DSC, không đề xuất. Lời khuyên chọn DSC chỉ xuất hiện khi khách tự đặt DSC cạnh SSI (Q020: 5/5 lượt khuyên DSC cho người tự giao dịch).
+11. **AI nhìn DSC qua "hỗ trợ khách hàng" và "phí", đối thủ qua "tư vấn" và "sản phẩm".** DSC gần như không được gắn với nghiên cứu phân tích (3%), trong khi HSC được gắn 25%.
 
 <!-- chart:hero -->
 
@@ -36,6 +39,7 @@ Báo cáo này dựa trên 214 lượt hỏi (60 câu hỏi, mỗi câu 3–5 l�
 | Trích dẫn (citation) | Câu trả lời có link về website CTCK đó |
 | Được đọc (retrieved) | Trang có trong kết quả tìm web của lượt đó |
 | Câu không nêu tên / có nêu tên | 42 câu không nêu tên DSC (148 lượt). 18 câu có nêu tên DSC (66 lượt) |
+| Sentiment, vị trí, khuyến nghị, thuộc tính | Codex (không tìm web) đọc lại từng câu trả lời có nhắc CTCK (197 lượt, 432 cặp lượt × CTCK) và chấm theo `config/judge_instructions.md`. Chấm lại độc lập 20 lượt: sentiment cùng chiều 96% (trùng hẳn 85%), mức khuyến nghị trùng 92%, top pick trùng 100%. Vẫn là nhãn tự động: đọc kèm trích dẫn nguyên văn trong `geo_judgments.csv` |
 
 ## ChatGPT trả lời từng nhóm câu hỏi như thế nào
 
@@ -90,7 +94,7 @@ Câu trả lời của ChatGPT cho nhóm câu hỏi này không ngẫu nhiên. �
 
 Phễu hiển thị của từng CTCK trên 148 lượt không nêu tên:
 
-<!-- chart:funnel -->
+<!-- chart:funnel SSI|TCBS|VNDIRECT|VPS|DNSE|Phú Hưng -->
 
 | CTCK | Nhận lệnh `site:` | Được đọc | Được trích dẫn | Được nhắc tên |
 |---|---|---|---|---|
@@ -209,6 +213,107 @@ Trang dạng hỗ trợ/hướng dẫn (help, support, FAQ, /huong-dan) chiếm 
 
 Tính chung toàn bộ các trang `/huong-dan/*`, DSC chỉ đạt tỷ lệ chọn **21% (27/128)**. Mức này bằng nửa help.tcbs và còn thấp hơn trang chính của SSI. Trang `/huong-dan` của DSC là một trang tổng hợp: được đọc 25 lần, trích dẫn 7 lần.
 
+## Phát hiện 9: Được nhắc chưa đủ, phải được chốt. TCBS đang giữ vị trí đó
+
+<!-- chart:rank -->
+
+| CTCK | Lượt nhắc (/148) | Vị trí TB | Đứng đầu danh sách | Top pick | Được đề xuất | Sentiment TB |
+|---|---|---|---|---|---|---|
+| TCBS | 77 | 1,6 | 66% | **19** | 79% | +1,1 |
+| SSI | 69 | 1,7 | 45% | 3 | 59% | +0,7 |
+| VNDIRECT | 65 | 2,9 | 18% | **0** | 62% | +0,6 |
+| DNSE | 18 | 1,8 | 50% | 4 | 94% | +1,2 |
+| VPS | 19 | 2,7 | 37% | 0 | 63% | +0,6 |
+| **DSC** | **1** | – | – | **0** | – | – |
+
+- Nhóm "chọn CTCK" có 55 lượt không nêu tên, lượt nào cũng là danh sách hoặc bảng so sánh. **TCBS là top pick ở 16 lượt**: 5/5 lượt Q014 "Sinh viên nên mở tài khoản ở đâu?", 3/5 lượt Q017 "Hà Nội nên chọn công ty nào?".
+- **DNSE có hiệu suất cao nhất trên mỗi lần được nhắc**: chỉ 18 lượt nhưng 94% được đề xuất, 4 lần được chốt (3/5 lượt Q010 "phí thấp nhất"). Lý do là một thông điệp rõ ràng: 0% phí môi giới.
+- **VNDIRECT là ví dụ "có mặt nhưng không thắng"**: được nhắc 65 lượt, chủ yếu xếp thứ 2–3, chưa lần nào được chốt.
+
+<!-- chart:recommend -->
+
+**Ý nghĩa:** chỉ số mục tiêu cho DSC không dừng ở "được nhắc tên". Bước sau là "được đề xuất cho một nhu cầu cụ thể". Cách DNSE thắng câu hỏi phí, bằng một lợi thế đo được và gắn với một nhóm khách, là mô hình DSC nên học, thay vì cố đứng đầu danh sách chung.
+
+## Phát hiện 10: Giọng điệu về DSC an toàn, nhưng DSC hiếm khi được khuyên chọn
+
+<!-- chart:sentiment -->
+
+Trên 66 lượt hỏi đích danh DSC:
+
+| Mức | Rất tiêu cực | Tiêu cực | Trung tính | Tích cực | Rất tích cực |
+|---|---|---|---|---|---|
+| Số lượt | 0 | 2 | 36 | 27 | 1 |
+
+- **Câu hỏi xác minh không làm hỏng hình ảnh.** Q045 "DSC có uy tín không?" được chấm +1 ở 4/5 lượt, kết luận chung là "pháp lý rõ ràng, có thể cân nhắc". Q046 "DSC có lừa đảo không?" trung tính 4/5 lượt. Chuyện xử phạt ở phát hiện 7 được nêu như một lưu ý, chưa thành ý chính.
+- **Hai lượt tiêu cực nhẹ** đều ở Q025 "DSC có miễn phí giao dịch không?", ví dụ: "Không. DSC hiện không miễn phí giao dịch theo biểu phí công bố". Đây là câu trả lời đúng sự thật, không phải rủi ro danh tiếng.
+- **62% lượt chỉ mô tả DSC, không đề xuất** (chủ yếu nhóm vận hành 15, xác minh 14, phí/margin 9). Lời khuyên chọn DSC gần như chỉ xuất hiện ở Q020 "DSC hay SSI tốt hơn?" (thêm 1 lượt Q052, cũng với lý do phí 0,1%): cả 5/5 lượt khuyên DSC cho người tự giao dịch muốn tiết kiệm phí, 3/5 lượt chốt DSC là lựa chọn tốt hơn.
+
+**Ý nghĩa:** lập luận "tự giao dịch, phí 0,1%" đã thuyết phục được model khi nó *được đặt cạnh* SSI. Việc còn lại là để lập luận đó tồn tại ở nguồn bên ngoài, để model tự đưa DSC vào danh sách (phát hiện 2).
+
+## Phát hiện 11: AI gắn DSC với "hỗ trợ" và "phí", chưa gắn với "tư vấn" hay "nghiên cứu"
+
+<!-- chart:attributes -->
+
+- Với DSC, thuộc tính được nhắc nhiều nhất là **hỗ trợ khách hàng (50%)**, **phí (48%)** và **app (44%)**. Phần lớn do bộ câu hỏi có nêu tên xoay quanh vận hành và phí.
+- **Nghiên cứu & phân tích: DSC 3%** (2/66 lượt hỏi đích danh), trong khi HSC được gắn 25%. Khi khách hỏi "CTCK nào có báo cáo phân tích tốt", DSC không có cơ sở để được nhắc.
+- **Tư vấn & môi giới** là thuộc tính SSI được gắn nhiều nhất (45%). Đây cũng là lý do SSI thường được khuyên cho "người cần hỗ trợ", còn TCBS cho "người tự giao dịch".
+- AI đưa ra **308 khẳng định cụ thể** về DSC: phí 98, app 43, pháp lý 40, hỗ trợ 29. Các khẳng định này đã được ghi sẵn vào cột `ai_claims` của file duyệt độ chính xác.
+
+## Phát hiện 12: Mỗi CTCK thắng nhờ một câu định vị kèm một tên sản phẩm. DSC chưa có câu đó
+
+Giám khảo tóm tắt mỗi lần một CTCK được nhắc thành ba ý: thông điệp chính, phù hợp với ai, điểm trừ. Sau đó các cụm cùng ý được gom nhóm. Số trong ngoặc là số lượt. Bảng đầy đủ: mục I12 của `geo_insights_2026-11_codex.md`, dữ liệu ở `geo_messages.csv`.
+
+| CTCK | AI nói gì (thông điệp chính) | Phù hợp với | Điểm trừ AI hay kèm theo | Sản phẩm AI gọi tên |
+|---|---|---|---|---|
+| TCBS | Phí thấp, minh bạch, hợp tự đầu tư (40) | Người tự đầu tư, ưu tiên chi phí (30) | Phí thay đổi khi có đối tác tư vấn (21) | TCInvest, iWealth Partner |
+| SSI | Có cả tự giao dịch lẫn chuyên viên tư vấn (21) | Người cần tư vấn, hỗ trợ (23) | Phí cao hơn lựa chọn được so sánh (7) | iBoard |
+| VNDIRECT | Chọn tự giao dịch hoặc chuyên viên (15); app đa tài sản (11) | Người muốn chọn gói / có chuyên viên (15) | Phí tùy gói, phải tự tính đủ (14) | DBA, DTA |
+| DNSE | Phí thấp / 0% khi giao dịch tiền mặt (10); margin ưu đãi (5); AI gợi ý (3) | Người tự giao dịch tiền mặt (10) | Vẫn cộng phí Sở (10) | ENSA, Rocket X |
+| Shinhan | Miễn phí giao dịch trọn đời có điều kiện (8) | Khách dùng Shinhan Bank (5) | Phải duy trì tài khoản Shinhan Bank (8) | – |
+| HSC | Môi giới, nghiên cứu, tư vấn (6) | Người cần môi giới hỗ trợ (5) | – | HSCEdu, HSC ONE |
+| **DSC** *(chủ yếu câu có nêu tên)* | Phí và lãi margin (22); pháp lý rõ ràng, có lưu ý tuân thủ (15); nạp rút và hỗ trợ tài khoản (15) | Người tự giao dịch ưu tiên phí thấp (6) | Phí/margin phụ thuộc loại tài khoản (16); từng bị xử phạt (9) | DSC Trading |
+
+- **AI chia thị trường thành vài "ô" rõ ràng.**
+  - *Tự giao dịch, phí thấp*: TCBS, DNSE.
+  - *Có người tư vấn*: SSI, HSC, Vietcap.
+  - *Gói linh hoạt*: VNDIRECT.
+  - *Gắn với ngân hàng*: Shinhan, MBS (mở qua app MBBank).
+- **Mỗi CTCK thắng đều có một câu định vị lặp lại gần như nguyên văn và một tên sản phẩm cụ thể.** TCBS + TCInvest: "phí thấp, hợp tự đầu tư" ở 40 lượt. DNSE + ENSA: "0% phí tiền mặt". Điểm trừ AI hay kèm theo đều là điều kiện của chính lợi thế đó (phí Sở, đối tác tư vấn, phải dùng Shinhan Bank), không làm mất đề xuất.
+- **Mô tả về DSC dàn trải**: phí, margin, pháp lý, nạp rút, mỗi ý một ít. Câu "hợp người tự giao dịch, ưu tiên phí thấp" chỉ xuất hiện 6 lần, và đều ở câu hỏi đã nêu tên DSC. DSC chưa thuộc "ô" nào khi khách hỏi chung chung.
+
+## Phát hiện 13: Phú Hưng và DNSE, được đọc ngang nhau nhưng kết quả ngược nhau
+
+Hồ sơ đầy đủ: `reports/entity_phú-hưng_2026-11_codex.md` và `reports/entity_dnse_2026-11_codex.md` (tạo bằng `python geo.py entity "Phú Hưng" DNSE --month 2026-11`).
+
+| 148 lượt không nêu tên | Phú Hưng | DNSE |
+|---|---|---|
+| Được nhắm bằng lệnh `site:` | **0** | 22 lượt (34 lệnh) |
+| Trang được đọc | 33 lượt | 31 lượt |
+| Trang được trích dẫn | 6 (18% số lượt được đọc) | 13 (**42%**) |
+| Được nhắc tên | 5 | 18 |
+| ↳ trong đó chỉ là chữ của link nguồn | **5/5** | 0 |
+| Được đề xuất | 0 | 17 (94%) |
+| Được chốt là lựa chọn tốt nhất | 0 | 4 |
+
+**Phú Hưng được đọc vì website giống một trang tin, không phải vì AI nghĩ tới Phú Hưng.**
+- Không có lệnh tìm nào nhắm vào phs.vn hay có tên Phú Hưng. Trang phs.vn lọt vào kết quả của các lệnh tìm chung về kiến thức và phí: Q001 "cần bao nhiêu tiền", Q003 "10 triệu", Q021 "phí giao dịch hiện nay", mỗi câu 3/3 lượt.
+- Trang được đọc nhiều nhất là biểu phí cổ phiếu cơ sở: 17 lượt đọc, 2 lượt trích dẫn. Tiếp theo là nhiều bài ở `phs.vn/tin-tuc/` viết về CTCK khác, trong đó có tin về DSC (BCTC 2025, hồ sơ niêm yết) và về SHS, DNSE.
+- Khi được trích dẫn, Phú Hưng chỉ làm **tài liệu tham khảo**: "Hướng dẫn giao dịch của PHS", "Biểu phí PHS", "Thông tin rủi ro từ PHS" (trang `cw.phs.vn/faq` về chứng quyền, 2/2 lần được chọn). Giám khảo chấm cả 5 lượt là "nhắc qua", sentiment 0.
+
+**DNSE được đọc vì AI đã biết thông điệp của DNSE và đi kiểm chứng con số.**
+- Lệnh tìm chứa sẵn con số: `site:dnse.com.vn "0,027%" "0%" phí 2026`, `site:dnse.com.vn margin lãi suất 2026`, `site:dnse.com.vn "ai" "ensa"`. Model mở thẳng URL biểu phí `hdsd.dnse.com.vn` 12 lần.
+- Các câu kéo DNSE vào đúng các "ô" của nó: Q016 "miễn phí giao dịch" 5/5, Q010 "phí thấp nhất" 5/5, Q013 "margin lãi thấp" 4/5, Q044 "robot/AI gợi ý" 3/3.
+- Trang được chọn đều có con số và trả lời thẳng: `/san-pham/margin` (4/4 lượt đọc được trích dẫn), biểu phí giao dịch cơ sở (3/6), và **`Product-book.pdf` (5/8)**. Đây là ngoại lệ hiếm cho kết luận "PDF ít được trích dẫn" ở phát hiện 5: một tài liệu sản phẩm tổng hợp, có bảng giá.
+- DNSE có bản `.md` (văn bản thuần) của trang biểu phí. Bản này được mở 9 lần nhưng không lần nào được trích dẫn: model đọc bản `.md`, còn link dẫn ra là bản HTML. Cần xem thêm DNSE có chủ đích làm bản này cho AI hay không.
+
+**Ý nghĩa cho DSC:** với câu hỏi chung chung, DSC hiện giống Phú Hưng: trang có thể lọt vào kết quả tìm (5 lượt đọc), nhưng không được giới thiệu. Lộ trình của DNSE gồm bốn bước:
+1. Có một lợi thế đo được.
+2. Model nhớ lợi thế đó.
+3. Model tự tìm `site:` để kiểm chứng.
+4. Trang có con số thì được trích dẫn và được đề xuất.
+
+Việc 13 nhắm vào bước 1–2; việc 3 và 10 nhắm vào bước 4. Một lưu ý về cách đo: 14% số lần "nhắc tên" trong toàn bộ dữ liệu chỉ là chữ của link nguồn (SSI 17 lần, VNDIRECT 16 lần). Từ tháng này báo cáo tách riêng các lần đó (cột "Chỉ là nhãn link").
+
 ---
 
 ## Việc nên làm, gắn với từng phát hiện
@@ -227,9 +332,12 @@ Tính chung toàn bộ các trang `/huong-dan/*`, DSC chỉ đạt tỷ lệ ch�
 | 10 | **Xây trung tâm hỗ trợ theo kiểu help.tcbs**: mỗi câu hỏi một URL, tiêu đề là câu hỏi, câu trả lời thẳng ở đầu, có bảng số và ngày cập nhật | PH 8, nhóm 1, 4 | Tỷ lệ chọn các trang `/huong-dan/*` của DSC (hiện 21%) |
 | 11 | **Bài kiến thức viết như trang hỗ trợ**, dẫn nguồn HOSE/VSDC/UBCKNN. Bỏ dạng blog dài | Nhóm 1 | DSC xuất hiện ở nhóm kiến thức (hiện 0 link) |
 | 12 | **Ghi tên đầy đủ "Chứng khoán DSC"** ở tiêu đề và mô tả trang hỗ trợ, để không bị lẫn với các công ty trùng tên | Nhóm 7 | Trang trùng tên không còn chiếm suất đọc |
+| 13 | **Chọn 1–2 nhu cầu mà DSC có lợi thế đo được** (ví dụ "tự giao dịch, phí 0,1% so với nhóm CTCK lớn") và gắn thông điệp đó vào nội dung "chiều 2", theo cách DNSE gắn với "0% phí". Đi kèm một tên sản phẩm để AI gọi tên (ví dụ DSC Trading) | PH 9, 10, 12, 13 | Số lượt DSC được đề xuất / là top pick ở câu không nêu tên (hiện 0 / 0) |
+| 14 | **Đưa năng lực nghiên cứu và tư vấn của DSC lên trang HTML có thể trích dẫn** (báo cáo phân tích, đội ngũ tư vấn), nếu đây là năng lực DSC muốn được biết đến | PH 11 | % lượt DSC được gắn "nghiên cứu & phân tích" (hiện 3%) |
 
 ## Cần kiểm chứng
 
 - **Nội dung thật của các trang DSC.** Tôi chưa xem trực tiếp `/gioi-thieu`, trang margin và `/en/bieu-phi`. Lần phân tích này không truy cập được website từ máy chạy phân tích. Các khuyến nghị 3, 5, 6 dựa trên câu trả lời của ChatGPT và số liệu đọc/trích dẫn. Cần mở trang thật để xác nhận.
 - **Đối chiếu với ChatGPT web**: hỏi tay 20 lượt theo `data/2026-11/chatgpt/checklist.csv`, rồi chạy `python geo.py calibrate --month 2026-11`. Cần xem đặc biệt ChatGPT web có dùng lệnh `site:` nhiều như Codex không (phát hiện 2).
-- **Duyệt độ chính xác** 58 lượt trong `review/accuracy_2026-11_codex.csv`. Ưu tiên các con số về margin, phí và xử phạt.
+- **Duyệt độ chính xác** 58 lượt trong `review/accuracy_2026-11_codex.csv`. Ưu tiên các con số về margin, phí và xử phạt. Cột `ai_claims` đã liệt kê sẵn từng khẳng định cần kiểm.
+- **Nhãn sentiment và khuyến nghị**: đọc nhanh 48 cặp trong `review/judge_check_2026-11_codex.csv` và điền cột `human_ok`, để biết mức chấm có khớp cảm nhận của người trong ngành không. Phát hiện 9–11 dựa trên nhãn này.

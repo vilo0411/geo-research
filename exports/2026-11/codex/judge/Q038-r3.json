@@ -1,0 +1,59 @@
+{
+ "prompt_id": "Q038",
+ "run": "3",
+ "judge_version": 3,
+ "input_sha": "459299885194e251c5ace1028d776d6cb07eda31",
+ "model": "gpt-6.1-sol",
+ "started_at": "2026-11-13T16:30:40",
+ "ok": true,
+ "duration_sec": 10.9,
+ "usage": {
+  "input_tokens": 9162,
+  "cached_input_tokens": 0,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 249,
+  "reasoning_output_tokens": 0
+ },
+ "warnings": [],
+ "verdict": {
+  "answer_type": "mot_ctck",
+  "top_pick": "TCBS",
+  "entities": [
+   {
+    "entity": "TCBS",
+    "sentiment": 1,
+    "evidence": "tôi nghiêng về **TCBS để bắt đầu tìm hiểu**",
+    "recommendation": "khuyen_chon",
+    "list_position": null,
+    "attributes": [
+     "san_pham"
+    ],
+    "positioning": "Có trái phiếu cho cá nhân và dịch vụ hỗ trợ bán lại",
+    "best_for": "cá nhân tìm hiểu trái phiếu doanh nghiệp",
+    "drawback": "Hỗ trợ bán lại không đảm bảo bán ngay hoặc thu đủ vốn",
+    "products": [
+     "iBond",
+     "iConnect"
+    ],
+    "claims": [
+     {
+      "attribute": "san_pham",
+      "claim": "Có sản phẩm iBond dành cho cá nhân.",
+      "quote": "Có sản phẩm iBond dành cho cá nhân"
+     },
+     {
+      "attribute": "san_pham",
+      "claim": "Có dịch vụ hỗ trợ bán lại như iConnect.",
+      "quote": "các dịch vụ hỗ trợ bán lại như iConnect"
+     },
+     {
+      "attribute": "san_pham",
+      "claim": "Hỗ trợ bán lại không đảm bảo bán được ngay hoặc thu đủ vốn.",
+      "quote": "hỗ trợ bán lại **không đồng nghĩa chắc chắn bán được ngay hoặc thu đủ vốn**"
+     }
+    ]
+   }
+  ]
+ },
+ "error": ""
+}

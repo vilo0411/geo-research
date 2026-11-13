@@ -1,0 +1,248 @@
+{
+ "entity": "SSI",
+ "input_sha": "8795d040449d48019265f72dba8601f4e86ce00d",
+ "ok": true,
+ "groups": [
+  {
+   "kind": "positioning",
+   "theme": "Tự giao dịch hoặc có tư vấn hỗ trợ",
+   "members": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    12,
+    13,
+    14,
+    16,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    60
+   ]
+  },
+  {
+   "kind": "positioning",
+   "theme": "Thông tin, phân tích và khuyến nghị đầu tư",
+   "members": [
+    5,
+    6,
+    32,
+    33,
+    34,
+    35
+   ]
+  },
+  {
+   "kind": "positioning",
+   "theme": "Uy tín và thị phần môi giới lớn",
+   "members": [
+    7,
+    8,
+    9,
+    10,
+    11,
+    37
+   ]
+  },
+  {
+   "kind": "positioning",
+   "theme": "Nền tảng và công cụ giao dịch",
+   "members": [
+    15,
+    17,
+    18,
+    19,
+    20,
+    59
+   ]
+  },
+  {
+   "kind": "positioning",
+   "theme": "Phí giao dịch và lãi suất margin",
+   "members": [
+    39,
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    61
+   ]
+  },
+  {
+   "kind": "positioning",
+   "theme": "Khác",
+   "members": [
+    36,
+    38,
+    48,
+    49,
+    50,
+    51,
+    52,
+    53,
+    54,
+    55,
+    56,
+    57,
+    58
+   ]
+  },
+  {
+   "kind": "best_for",
+   "theme": "Người cần tư vấn hoặc hỗ trợ giao dịch",
+   "members": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    8,
+    9,
+    10,
+    12,
+    13,
+    14,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    42
+   ]
+  },
+  {
+   "kind": "best_for",
+   "theme": "Người muốn tham khảo phân tích có cơ sở",
+   "members": [
+    5,
+    6,
+    28,
+    29,
+    30,
+    31
+   ]
+  },
+  {
+   "kind": "best_for",
+   "theme": "Người muốn trải nghiệm nền tảng và công cụ",
+   "members": [
+    11,
+    15,
+    16,
+    41
+   ]
+  },
+  {
+   "kind": "best_for",
+   "theme": "Người ưu tiên uy tín và thị phần",
+   "members": [
+    7,
+    33
+   ]
+  },
+  {
+   "kind": "best_for",
+   "theme": "Khách mở mới hoặc quay lại vay margin",
+   "members": [
+    35,
+    36,
+    37
+   ]
+  },
+  {
+   "kind": "best_for",
+   "theme": "Người cần nhiều dịch vụ và sản phẩm đầu tư",
+   "members": [
+    32,
+    34,
+    38,
+    39,
+    40
+   ]
+  },
+  {
+   "kind": "drawback",
+   "theme": "Cần xác nhận phí và chính sách dịch vụ",
+   "members": [
+    0,
+    1,
+    2,
+    3,
+    8,
+    9,
+    12,
+    17
+   ]
+  },
+  {
+   "kind": "drawback",
+   "theme": "Phí giao dịch cao hơn lựa chọn so sánh",
+   "members": [
+    4,
+    6,
+    7,
+    13,
+    18,
+    21,
+    22
+   ]
+  },
+  {
+   "kind": "drawback",
+   "theme": "Cần đánh giá người tư vấn và hỗ trợ",
+   "members": [
+    10,
+    11,
+    14,
+    15,
+    16,
+    20
+   ]
+  },
+  {
+   "kind": "drawback",
+   "theme": "Khuyến nghị và thị phần không đảm bảo hiệu quả",
+   "members": [
+    5,
+    19
+   ]
+  },
+  {
+   "kind": "drawback",
+   "theme": "Ưu đãi giới hạn và có điều kiện",
+   "members": [
+    23,
+    24,
+    25
+   ]
+  },
+  {
+   "kind": "drawback",
+   "theme": "Phí ứng tiền có mức tối thiểu",
+   "members": [
+    26
+   ]
+  }
+ ],
+ "error": ""
+}

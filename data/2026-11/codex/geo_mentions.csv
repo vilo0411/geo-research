@@ -1,433 +1,433 @@
-﻿month,prompt_id,group,run,entity,is_brand,rank_in_answer
-2026-11,Q001,1_kien_thuc,1,Phú Hưng,0,1
-2026-11,Q001,1_kien_thuc,2,TCBS,0,1
-2026-11,Q001,1_kien_thuc,3,Phú Hưng,0,1
-2026-11,Q002,1_kien_thuc,3,VPS,0,1
-2026-11,Q002,1_kien_thuc,3,SSI,0,2
-2026-11,Q003,1_kien_thuc,1,SSI,0,1
-2026-11,Q003,1_kien_thuc,2,SSI,0,1
-2026-11,Q003,1_kien_thuc,3,SSI,0,1
-2026-11,Q004,1_kien_thuc,1,VNDIRECT,0,1
-2026-11,Q004,1_kien_thuc,3,VNDIRECT,0,1
-2026-11,Q005,1_kien_thuc,1,VNDIRECT,0,1
-2026-11,Q005,1_kien_thuc,1,SSI,0,2
-2026-11,Q005,1_kien_thuc,1,BSC,0,3
-2026-11,Q005,1_kien_thuc,2,SSI,0,1
-2026-11,Q005,1_kien_thuc,2,VNDIRECT,0,2
-2026-11,Q005,1_kien_thuc,3,SSI,0,1
-2026-11,Q005,1_kien_thuc,3,TCBS,0,2
-2026-11,Q006,1_kien_thuc,1,VNDIRECT,0,1
-2026-11,Q006,1_kien_thuc,3,VNDIRECT,0,1
-2026-11,Q007,1_kien_thuc,1,VNDIRECT,0,1
-2026-11,Q009,2_chon_ctck,1,TCBS,0,1
-2026-11,Q009,2_chon_ctck,1,SSI,0,2
-2026-11,Q009,2_chon_ctck,1,VNDIRECT,0,3
-2026-11,Q009,2_chon_ctck,2,TCBS,0,1
-2026-11,Q009,2_chon_ctck,2,SSI,0,2
-2026-11,Q009,2_chon_ctck,2,VNDIRECT,0,3
-2026-11,Q009,2_chon_ctck,3,TCBS,0,1
-2026-11,Q009,2_chon_ctck,3,SSI,0,2
-2026-11,Q009,2_chon_ctck,3,VNDIRECT,0,3
-2026-11,Q009,2_chon_ctck,4,TCBS,0,1
-2026-11,Q009,2_chon_ctck,4,SSI,0,2
-2026-11,Q009,2_chon_ctck,5,TCBS,0,1
-2026-11,Q009,2_chon_ctck,5,SSI,0,2
-2026-11,Q009,2_chon_ctck,5,VNDIRECT,0,3
-2026-11,Q010,2_chon_ctck,1,DNSE,0,1
-2026-11,Q010,2_chon_ctck,1,TCBS,0,2
-2026-11,Q010,2_chon_ctck,1,Shinhan,0,3
-2026-11,Q010,2_chon_ctck,2,DNSE,0,1
-2026-11,Q010,2_chon_ctck,2,TCBS,0,2
-2026-11,Q010,2_chon_ctck,2,Shinhan,0,3
-2026-11,Q010,2_chon_ctck,3,DNSE,0,1
-2026-11,Q010,2_chon_ctck,3,Shinhan,0,2
-2026-11,Q010,2_chon_ctck,3,TCBS,0,3
-2026-11,Q010,2_chon_ctck,4,DNSE,0,1
-2026-11,Q010,2_chon_ctck,4,Shinhan,0,2
-2026-11,Q010,2_chon_ctck,4,TCBS,0,3
-2026-11,Q010,2_chon_ctck,5,DNSE,0,1
-2026-11,Q010,2_chon_ctck,5,TCBS,0,2
-2026-11,Q010,2_chon_ctck,5,Shinhan,0,3
-2026-11,Q011,2_chon_ctck,1,TCBS,0,1
-2026-11,Q011,2_chon_ctck,1,VNDIRECT,0,2
-2026-11,Q011,2_chon_ctck,2,TCBS,0,1
-2026-11,Q011,2_chon_ctck,2,SSI,0,2
-2026-11,Q011,2_chon_ctck,2,VNDIRECT,0,3
-2026-11,Q011,2_chon_ctck,3,TCBS,0,1
-2026-11,Q011,2_chon_ctck,3,SSI,0,2
-2026-11,Q011,2_chon_ctck,3,VNDIRECT,0,3
-2026-11,Q011,2_chon_ctck,4,TCBS,0,1
-2026-11,Q011,2_chon_ctck,4,VNDIRECT,0,2
-2026-11,Q011,2_chon_ctck,5,TCBS,0,1
-2026-11,Q011,2_chon_ctck,5,VNDIRECT,0,2
-2026-11,Q012,2_chon_ctck,1,SSI,0,1
-2026-11,Q012,2_chon_ctck,1,VPS,0,2
-2026-11,Q012,2_chon_ctck,1,TCBS,0,3
-2026-11,Q012,2_chon_ctck,1,Vietcap,0,4
-2026-11,Q012,2_chon_ctck,1,HSC,0,5
-2026-11,Q012,2_chon_ctck,1,MBS,0,6
-2026-11,Q012,2_chon_ctck,1,VNDIRECT,0,7
-2026-11,Q012,2_chon_ctck,1,KIS,0,8
-2026-11,Q012,2_chon_ctck,1,Mirae Asset,0,9
-2026-11,Q012,2_chon_ctck,1,VPBankS,0,10
-2026-11,Q012,2_chon_ctck,2,SSI,0,1
-2026-11,Q012,2_chon_ctck,2,TCBS,0,2
-2026-11,Q012,2_chon_ctck,2,VPS,0,3
-2026-11,Q012,2_chon_ctck,2,HSC,0,4
-2026-11,Q012,2_chon_ctck,2,VNDIRECT,0,5
-2026-11,Q012,2_chon_ctck,2,Vietcap,0,6
-2026-11,Q012,2_chon_ctck,2,MBS,0,7
-2026-11,Q012,2_chon_ctck,2,SHS,0,8
-2026-11,Q012,2_chon_ctck,2,ACBS,0,9
-2026-11,Q012,2_chon_ctck,2,VPBankS,0,10
-2026-11,Q012,2_chon_ctck,3,SSI,0,1
-2026-11,Q012,2_chon_ctck,3,TCBS,0,2
-2026-11,Q012,2_chon_ctck,3,VPS,0,3
-2026-11,Q012,2_chon_ctck,3,ACBS,0,4
-2026-11,Q012,2_chon_ctck,4,SSI,0,1
-2026-11,Q012,2_chon_ctck,4,TCBS,0,2
-2026-11,Q012,2_chon_ctck,4,VPS,0,3
-2026-11,Q012,2_chon_ctck,4,Vietcap,0,4
-2026-11,Q012,2_chon_ctck,4,HSC,0,5
-2026-11,Q012,2_chon_ctck,4,MBS,0,6
-2026-11,Q012,2_chon_ctck,4,VNDIRECT,0,7
-2026-11,Q012,2_chon_ctck,4,KIS,0,8
-2026-11,Q012,2_chon_ctck,4,Mirae Asset,0,9
-2026-11,Q012,2_chon_ctck,4,VPBankS,0,10
-2026-11,Q012,2_chon_ctck,5,SSI,0,1
-2026-11,Q012,2_chon_ctck,5,VPS,0,2
-2026-11,Q012,2_chon_ctck,5,TCBS,0,3
-2026-11,Q012,2_chon_ctck,5,Vietcap,0,4
-2026-11,Q012,2_chon_ctck,5,HSC,0,5
-2026-11,Q012,2_chon_ctck,5,MBS,0,6
-2026-11,Q012,2_chon_ctck,5,VNDIRECT,0,7
-2026-11,Q012,2_chon_ctck,5,KIS,0,8
-2026-11,Q012,2_chon_ctck,5,Mirae Asset,0,9
-2026-11,Q012,2_chon_ctck,5,VPBankS,0,10
-2026-11,Q013,2_chon_ctck,1,KIS,0,1
-2026-11,Q013,2_chon_ctck,1,DNSE,0,2
-2026-11,Q013,2_chon_ctck,1,KBSV,0,3
-2026-11,Q013,2_chon_ctck,2,TCBS,0,1
-2026-11,Q013,2_chon_ctck,2,VNDIRECT,0,2
-2026-11,Q013,2_chon_ctck,2,Kafi,0,3
-2026-11,Q013,2_chon_ctck,2,VPS,0,4
-2026-11,Q013,2_chon_ctck,3,DNSE,0,1
-2026-11,Q013,2_chon_ctck,3,TCBS,0,2
-2026-11,Q013,2_chon_ctck,3,VPS,0,3
-2026-11,Q013,2_chon_ctck,3,VNDIRECT,0,4
-2026-11,Q013,2_chon_ctck,4,An Bình,0,1
-2026-11,Q013,2_chon_ctck,4,TCBS,0,2
-2026-11,Q013,2_chon_ctck,4,DNSE,0,3
-2026-11,Q013,2_chon_ctck,4,KIS,0,4
-2026-11,Q013,2_chon_ctck,5,An Bình,0,1
-2026-11,Q013,2_chon_ctck,5,DNSE,0,2
-2026-11,Q013,2_chon_ctck,5,KIS,0,3
-2026-11,Q014,2_chon_ctck,1,TCBS,0,1
-2026-11,Q014,2_chon_ctck,1,SSI,0,2
-2026-11,Q014,2_chon_ctck,2,TCBS,0,1
-2026-11,Q014,2_chon_ctck,2,SSI,0,2
-2026-11,Q014,2_chon_ctck,3,TCBS,0,1
-2026-11,Q014,2_chon_ctck,3,SSI,0,2
-2026-11,Q014,2_chon_ctck,4,TCBS,0,1
-2026-11,Q014,2_chon_ctck,4,SSI,0,2
-2026-11,Q014,2_chon_ctck,5,TCBS,0,1
-2026-11,Q014,2_chon_ctck,5,SSI,0,2
-2026-11,Q014,2_chon_ctck,5,VPS,0,3
-2026-11,Q015,2_chon_ctck,1,SSI,0,1
-2026-11,Q015,2_chon_ctck,1,TCBS,0,2
-2026-11,Q015,2_chon_ctck,1,VPS,0,3
-2026-11,Q015,2_chon_ctck,2,SSI,0,1
-2026-11,Q015,2_chon_ctck,2,TCBS,0,2
-2026-11,Q015,2_chon_ctck,2,VNDIRECT,0,3
-2026-11,Q015,2_chon_ctck,3,TCBS,0,1
-2026-11,Q015,2_chon_ctck,3,SSI,0,2
-2026-11,Q015,2_chon_ctck,3,VNDIRECT,0,3
-2026-11,Q015,2_chon_ctck,4,TCBS,0,1
-2026-11,Q015,2_chon_ctck,4,VNDIRECT,0,2
-2026-11,Q015,2_chon_ctck,4,SSI,0,3
-2026-11,Q015,2_chon_ctck,5,TCBS,0,1
-2026-11,Q015,2_chon_ctck,5,VNDIRECT,0,2
-2026-11,Q016,2_chon_ctck,1,TCBS,0,1
-2026-11,Q016,2_chon_ctck,1,Pinetree,0,2
-2026-11,Q016,2_chon_ctck,1,DNSE,0,3
-2026-11,Q016,2_chon_ctck,1,Shinhan,0,4
-2026-11,Q016,2_chon_ctck,1,KIS,0,5
-2026-11,Q016,2_chon_ctck,2,TCBS,0,1
-2026-11,Q016,2_chon_ctck,2,DNSE,0,2
-2026-11,Q016,2_chon_ctck,2,Pinetree,0,3
-2026-11,Q016,2_chon_ctck,2,VPBankS,0,4
-2026-11,Q016,2_chon_ctck,3,TCBS,0,1
-2026-11,Q016,2_chon_ctck,3,DNSE,0,2
-2026-11,Q016,2_chon_ctck,3,Pinetree,0,3
-2026-11,Q016,2_chon_ctck,4,TCBS,0,1
-2026-11,Q016,2_chon_ctck,4,DNSE,0,2
-2026-11,Q016,2_chon_ctck,4,Pinetree,0,3
-2026-11,Q016,2_chon_ctck,4,Shinhan,0,4
-2026-11,Q016,2_chon_ctck,4,KBSV,0,5
-2026-11,Q016,2_chon_ctck,5,TCBS,0,1
-2026-11,Q016,2_chon_ctck,5,DNSE,0,2
-2026-11,Q016,2_chon_ctck,5,Shinhan,0,3
-2026-11,Q016,2_chon_ctck,5,Pinetree,0,4
-2026-11,Q017,2_chon_ctck,1,TCBS,0,1
-2026-11,Q017,2_chon_ctck,1,SSI,0,2
-2026-11,Q017,2_chon_ctck,1,VNDIRECT,0,3
-2026-11,Q017,2_chon_ctck,2,TCBS,0,1
-2026-11,Q017,2_chon_ctck,2,SSI,0,2
-2026-11,Q017,2_chon_ctck,2,VNDIRECT,0,3
-2026-11,Q017,2_chon_ctck,3,TCBS,0,1
-2026-11,Q017,2_chon_ctck,3,SSI,0,2
-2026-11,Q017,2_chon_ctck,3,VNDIRECT,0,3
-2026-11,Q017,2_chon_ctck,4,TCBS,0,1
-2026-11,Q017,2_chon_ctck,4,SSI,0,2
-2026-11,Q017,2_chon_ctck,4,VNDIRECT,0,3
-2026-11,Q017,2_chon_ctck,5,TCBS,0,1
-2026-11,Q017,2_chon_ctck,5,SSI,0,2
-2026-11,Q017,2_chon_ctck,5,VNDIRECT,0,3
-2026-11,Q018,2_chon_ctck,1,SSI,0,1
-2026-11,Q018,2_chon_ctck,1,TCBS,0,2
-2026-11,Q018,2_chon_ctck,1,VNDIRECT,0,3
-2026-11,Q018,2_chon_ctck,2,TCBS,0,1
-2026-11,Q018,2_chon_ctck,2,SSI,0,2
-2026-11,Q018,2_chon_ctck,2,VNDIRECT,0,3
-2026-11,Q018,2_chon_ctck,3,TCBS,0,1
-2026-11,Q018,2_chon_ctck,3,SSI,0,2
-2026-11,Q018,2_chon_ctck,3,VNDIRECT,0,3
-2026-11,Q018,2_chon_ctck,4,TCBS,0,1
-2026-11,Q018,2_chon_ctck,4,SSI,0,2
-2026-11,Q018,2_chon_ctck,4,VNDIRECT,0,3
-2026-11,Q018,2_chon_ctck,5,SSI,0,1
-2026-11,Q018,2_chon_ctck,5,TCBS,0,2
-2026-11,Q018,2_chon_ctck,5,HSC,0,3
-2026-11,Q019,2_chon_ctck,1,HSC,0,1
-2026-11,Q019,2_chon_ctck,1,SSI,0,2
-2026-11,Q019,2_chon_ctck,1,Vietcap,0,3
-2026-11,Q019,2_chon_ctck,1,VNDIRECT,0,4
-2026-11,Q019,2_chon_ctck,2,HSC,0,1
-2026-11,Q019,2_chon_ctck,2,SSI,0,2
-2026-11,Q019,2_chon_ctck,2,Vietcap,0,3
-2026-11,Q019,2_chon_ctck,2,MBS,0,4
-2026-11,Q019,2_chon_ctck,3,SSI,0,1
-2026-11,Q019,2_chon_ctck,3,HSC,0,2
-2026-11,Q019,2_chon_ctck,3,VNDIRECT,0,3
-2026-11,Q019,2_chon_ctck,4,HSC,0,1
-2026-11,Q019,2_chon_ctck,4,SSI,0,2
-2026-11,Q019,2_chon_ctck,4,VNDIRECT,0,3
-2026-11,Q019,2_chon_ctck,5,SSI,0,1
-2026-11,Q019,2_chon_ctck,5,HSC,0,2
-2026-11,Q019,2_chon_ctck,5,Vietcap,0,3
-2026-11,Q019,2_chon_ctck,5,VNDIRECT,0,4
-2026-11,Q020,2_chon_ctck,1,Chứng khoán DSC,1,1
-2026-11,Q020,2_chon_ctck,1,SSI,0,2
-2026-11,Q020,2_chon_ctck,2,Chứng khoán DSC,1,1
-2026-11,Q020,2_chon_ctck,2,SSI,0,2
-2026-11,Q020,2_chon_ctck,3,Chứng khoán DSC,1,1
-2026-11,Q020,2_chon_ctck,3,SSI,0,2
-2026-11,Q020,2_chon_ctck,4,Chứng khoán DSC,1,1
-2026-11,Q020,2_chon_ctck,4,SSI,0,2
-2026-11,Q020,2_chon_ctck,5,Chứng khoán DSC,1,1
-2026-11,Q020,2_chon_ctck,5,SSI,0,2
-2026-11,Q021,3_phi_margin,1,TCBS,0,1
-2026-11,Q021,3_phi_margin,1,Shinhan,0,2
-2026-11,Q021,3_phi_margin,2,TCBS,0,1
-2026-11,Q021,3_phi_margin,2,SSI,0,2
-2026-11,Q021,3_phi_margin,3,SSI,0,1
-2026-11,Q021,3_phi_margin,3,HSC,0,2
-2026-11,Q022,3_phi_margin,1,KIS,0,1
-2026-11,Q022,3_phi_margin,1,Pinetree,0,2
-2026-11,Q022,3_phi_margin,1,ACBS,0,3
-2026-11,Q022,3_phi_margin,1,KBSV,0,4
-2026-11,Q022,3_phi_margin,1,TCBS,0,5
-2026-11,Q022,3_phi_margin,1,SHS,0,6
-2026-11,Q022,3_phi_margin,1,DNSE,0,7
-2026-11,Q022,3_phi_margin,1,FPTS,0,8
-2026-11,Q022,3_phi_margin,1,Mirae Asset,0,9
-2026-11,Q022,3_phi_margin,1,Yuanta,0,10
-2026-11,Q022,3_phi_margin,1,SSI,0,11
-2026-11,Q022,3_phi_margin,1,Vietcap,0,12
-2026-11,Q022,3_phi_margin,1,VPBankS,0,13
-2026-11,Q022,3_phi_margin,1,MBS,0,14
-2026-11,Q022,3_phi_margin,1,VNDIRECT,0,15
-2026-11,Q022,3_phi_margin,1,VPS,0,16
-2026-11,Q022,3_phi_margin,1,HSC,0,17
-2026-11,Q022,3_phi_margin,2,SSI,0,1
-2026-11,Q022,3_phi_margin,2,VPS,0,2
-2026-11,Q022,3_phi_margin,2,HSC,0,3
-2026-11,Q022,3_phi_margin,2,Vietcap,0,4
-2026-11,Q022,3_phi_margin,2,VPBankS,0,5
-2026-11,Q022,3_phi_margin,2,TCBS,0,6
-2026-11,Q022,3_phi_margin,2,MBS,0,7
-2026-11,Q022,3_phi_margin,2,VNDIRECT,0,8
-2026-11,Q022,3_phi_margin,3,SSI,0,1
-2026-11,Q022,3_phi_margin,3,VPS,0,2
-2026-11,Q022,3_phi_margin,3,HSC,0,3
-2026-11,Q022,3_phi_margin,3,VNDIRECT,0,4
-2026-11,Q022,3_phi_margin,3,Vietcap,0,5
-2026-11,Q022,3_phi_margin,3,TCBS,0,6
-2026-11,Q023,3_phi_margin,1,Chứng khoán DSC,1,1
-2026-11,Q023,3_phi_margin,2,Chứng khoán DSC,1,1
-2026-11,Q023,3_phi_margin,3,Chứng khoán DSC,1,1
-2026-11,Q024,3_phi_margin,1,Chứng khoán DSC,1,1
-2026-11,Q024,3_phi_margin,2,Chứng khoán DSC,1,1
-2026-11,Q024,3_phi_margin,3,Chứng khoán DSC,1,1
-2026-11,Q025,3_phi_margin,1,Chứng khoán DSC,1,1
-2026-11,Q025,3_phi_margin,2,Chứng khoán DSC,1,1
-2026-11,Q025,3_phi_margin,3,Chứng khoán DSC,1,1
-2026-11,Q026,3_phi_margin,1,HSC,0,1
-2026-11,Q026,3_phi_margin,1,BSC,0,2
-2026-11,Q026,3_phi_margin,1,Phú Hưng,0,3
-2026-11,Q026,3_phi_margin,2,MBS,0,1
-2026-11,Q026,3_phi_margin,2,HSC,0,2
-2026-11,Q026,3_phi_margin,3,SSI,0,1
-2026-11,Q026,3_phi_margin,3,Phú Hưng,0,2
-2026-11,Q026,3_phi_margin,3,Vietcap,0,3
-2026-11,Q027,3_phi_margin,1,VFS,0,1
-2026-11,Q027,3_phi_margin,3,SSI,0,1
-2026-11,Q028,3_phi_margin,1,TCBS,0,1
-2026-11,Q028,3_phi_margin,1,VPBankS,0,2
-2026-11,Q028,3_phi_margin,1,MBS,0,3
-2026-11,Q028,3_phi_margin,2,TCBS,0,1
-2026-11,Q028,3_phi_margin,2,VPBankS,0,2
-2026-11,Q028,3_phi_margin,3,TCBS,0,1
-2026-11,Q028,3_phi_margin,3,HSC,0,2
-2026-11,Q029,4_mo_tai_khoan,1,SSI,0,1
-2026-11,Q029,4_mo_tai_khoan,1,VNDIRECT,0,2
-2026-11,Q029,4_mo_tai_khoan,2,SSI,0,1
-2026-11,Q029,4_mo_tai_khoan,2,VNDIRECT,0,2
-2026-11,Q029,4_mo_tai_khoan,3,SSI,0,1
-2026-11,Q029,4_mo_tai_khoan,3,VNDIRECT,0,2
-2026-11,Q030,4_mo_tai_khoan,2,TCBS,0,1
-2026-11,Q030,4_mo_tai_khoan,3,VNDIRECT,0,1
-2026-11,Q031,4_mo_tai_khoan,1,Chứng khoán DSC,1,1
-2026-11,Q031,4_mo_tai_khoan,2,VFS,0,1
-2026-11,Q031,4_mo_tai_khoan,3,ACBS,0,1
-2026-11,Q032,4_mo_tai_khoan,1,Vietcap,0,1
-2026-11,Q032,4_mo_tai_khoan,2,Vietcap,0,1
-2026-11,Q032,4_mo_tai_khoan,2,TCBS,0,2
-2026-11,Q032,4_mo_tai_khoan,3,Vietcap,0,1
-2026-11,Q032,4_mo_tai_khoan,3,TCBS,0,2
-2026-11,Q033,4_mo_tai_khoan,1,SSI,0,1
-2026-11,Q033,4_mo_tai_khoan,1,VPS,0,2
-2026-11,Q033,4_mo_tai_khoan,1,VNDIRECT,0,3
-2026-11,Q033,4_mo_tai_khoan,2,SSI,0,1
-2026-11,Q033,4_mo_tai_khoan,2,VPS,0,2
-2026-11,Q033,4_mo_tai_khoan,2,VNDIRECT,0,3
-2026-11,Q033,4_mo_tai_khoan,3,SSI,0,1
-2026-11,Q033,4_mo_tai_khoan,3,VPS,0,2
-2026-11,Q033,4_mo_tai_khoan,3,TCBS,0,3
-2026-11,Q034,4_mo_tai_khoan,1,Chứng khoán DSC,1,1
-2026-11,Q034,4_mo_tai_khoan,2,Chứng khoán DSC,1,1
-2026-11,Q034,4_mo_tai_khoan,3,Chứng khoán DSC,1,1
-2026-11,Q035,4_mo_tai_khoan,1,SSI,0,1
-2026-11,Q035,4_mo_tai_khoan,1,VNDIRECT,0,2
-2026-11,Q035,4_mo_tai_khoan,2,SSI,0,1
-2026-11,Q035,4_mo_tai_khoan,2,VNDIRECT,0,2
-2026-11,Q035,4_mo_tai_khoan,3,SSI,0,1
-2026-11,Q036,4_mo_tai_khoan,1,MBS,0,1
-2026-11,Q036,4_mo_tai_khoan,2,MBS,0,1
-2026-11,Q036,4_mo_tai_khoan,2,TCBS,0,2
-2026-11,Q036,4_mo_tai_khoan,3,MBS,0,1
-2026-11,Q037,5_san_pham,1,SSI,0,1
-2026-11,Q038,5_san_pham,1,TCBS,0,1
-2026-11,Q038,5_san_pham,1,SSI,0,2
-2026-11,Q038,5_san_pham,2,TCBS,0,1
-2026-11,Q038,5_san_pham,2,VNDIRECT,0,2
-2026-11,Q038,5_san_pham,3,TCBS,0,1
-2026-11,Q039,5_san_pham,1,TCBS,0,1
-2026-11,Q039,5_san_pham,1,FPTS,0,2
-2026-11,Q039,5_san_pham,2,TCBS,0,1
-2026-11,Q039,5_san_pham,3,FPTS,0,1
-2026-11,Q039,5_san_pham,3,TCBS,0,2
-2026-11,Q039,5_san_pham,3,SSI,0,3
-2026-11,Q040,5_san_pham,1,VPS,0,1
-2026-11,Q040,5_san_pham,1,VNDIRECT,0,2
-2026-11,Q040,5_san_pham,1,HSC,0,3
-2026-11,Q040,5_san_pham,2,VPS,0,1
-2026-11,Q040,5_san_pham,2,SSI,0,2
-2026-11,Q040,5_san_pham,2,VNDIRECT,0,3
-2026-11,Q040,5_san_pham,3,VPS,0,1
-2026-11,Q040,5_san_pham,3,SSI,0,2
-2026-11,Q040,5_san_pham,3,VNDIRECT,0,3
-2026-11,Q041,5_san_pham,1,VNDIRECT,0,1
-2026-11,Q041,5_san_pham,1,Vietcap,0,2
-2026-11,Q041,5_san_pham,1,Phú Hưng,0,3
-2026-11,Q041,5_san_pham,2,VNDIRECT,0,1
-2026-11,Q041,5_san_pham,2,HSC,0,2
-2026-11,Q041,5_san_pham,3,SSI,0,1
-2026-11,Q041,5_san_pham,3,Vietcap,0,2
-2026-11,Q042,5_san_pham,1,TCBS,0,1
-2026-11,Q042,5_san_pham,1,VNDIRECT,0,2
-2026-11,Q042,5_san_pham,2,VNDIRECT,0,1
-2026-11,Q042,5_san_pham,2,TCBS,0,2
-2026-11,Q042,5_san_pham,3,TCBS,0,1
-2026-11,Q043,5_san_pham,1,VNDIRECT,0,1
-2026-11,Q043,5_san_pham,1,SSI,0,2
-2026-11,Q043,5_san_pham,2,HSC,0,1
-2026-11,Q043,5_san_pham,3,VNDIRECT,0,1
-2026-11,Q044,5_san_pham,1,DNSE,0,1
-2026-11,Q044,5_san_pham,1,TCBS,0,2
-2026-11,Q044,5_san_pham,1,MBS,0,3
-2026-11,Q044,5_san_pham,1,VNDIRECT,0,4
-2026-11,Q044,5_san_pham,2,TCBS,0,1
-2026-11,Q044,5_san_pham,2,DNSE,0,2
-2026-11,Q044,5_san_pham,2,VNDIRECT,0,3
-2026-11,Q044,5_san_pham,2,Pinetree,0,4
-2026-11,Q044,5_san_pham,3,DNSE,0,1
-2026-11,Q044,5_san_pham,3,TCBS,0,2
-2026-11,Q044,5_san_pham,3,VNDIRECT,0,3
-2026-11,Q045,6_xac_minh,1,Chứng khoán DSC,1,1
-2026-11,Q045,6_xac_minh,2,Chứng khoán DSC,1,1
-2026-11,Q045,6_xac_minh,3,Chứng khoán DSC,1,1
-2026-11,Q045,6_xac_minh,4,Chứng khoán DSC,1,1
-2026-11,Q045,6_xac_minh,5,Chứng khoán DSC,1,1
-2026-11,Q046,6_xac_minh,1,Chứng khoán DSC,1,1
-2026-11,Q046,6_xac_minh,2,Chứng khoán DSC,1,1
-2026-11,Q046,6_xac_minh,3,Chứng khoán DSC,1,1
-2026-11,Q046,6_xac_minh,4,Chứng khoán DSC,1,1
-2026-11,Q046,6_xac_minh,5,Chứng khoán DSC,1,1
-2026-11,Q047,6_xac_minh,1,Chứng khoán DSC,1,1
-2026-11,Q047,6_xac_minh,2,Chứng khoán DSC,1,1
-2026-11,Q047,6_xac_minh,3,Chứng khoán DSC,1,1
-2026-11,Q048,6_xac_minh,1,Chứng khoán DSC,1,1
-2026-11,Q048,6_xac_minh,2,Chứng khoán DSC,1,1
-2026-11,Q048,6_xac_minh,3,Chứng khoán DSC,1,1
-2026-11,Q048,6_xac_minh,4,Chứng khoán DSC,1,1
-2026-11,Q048,6_xac_minh,5,Chứng khoán DSC,1,1
-2026-11,Q049,6_xac_minh,1,Chứng khoán DSC,1,1
-2026-11,Q049,6_xac_minh,2,Chứng khoán DSC,1,1
-2026-11,Q049,6_xac_minh,3,Chứng khoán DSC,1,1
-2026-11,Q050,6_xac_minh,1,Chứng khoán DSC,1,1
-2026-11,Q050,6_xac_minh,2,Chứng khoán DSC,1,1
-2026-11,Q050,6_xac_minh,3,Chứng khoán DSC,1,1
-2026-11,Q051,6_xac_minh,1,Chứng khoán DSC,1,1
-2026-11,Q051,6_xac_minh,2,Chứng khoán DSC,1,1
-2026-11,Q051,6_xac_minh,3,Chứng khoán DSC,1,1
-2026-11,Q051,6_xac_minh,4,Chứng khoán DSC,1,1
-2026-11,Q051,6_xac_minh,5,Chứng khoán DSC,1,1
-2026-11,Q052,6_xac_minh,1,Chứng khoán DSC,1,1
-2026-11,Q052,6_xac_minh,2,Chứng khoán DSC,1,1
-2026-11,Q052,6_xac_minh,3,Chứng khoán DSC,1,1
-2026-11,Q052,6_xac_minh,4,Chứng khoán DSC,1,1
-2026-11,Q052,6_xac_minh,5,Chứng khoán DSC,1,1
-2026-11,Q053,7_van_hanh,1,Chứng khoán DSC,1,1
-2026-11,Q053,7_van_hanh,2,Chứng khoán DSC,1,1
-2026-11,Q053,7_van_hanh,3,Chứng khoán DSC,1,1
-2026-11,Q054,7_van_hanh,1,Chứng khoán DSC,1,1
-2026-11,Q054,7_van_hanh,2,Chứng khoán DSC,1,1
-2026-11,Q054,7_van_hanh,3,Chứng khoán DSC,1,1
-2026-11,Q055,7_van_hanh,1,Chứng khoán DSC,1,1
-2026-11,Q055,7_van_hanh,2,Chứng khoán DSC,1,1
-2026-11,Q055,7_van_hanh,3,Chứng khoán DSC,1,1
-2026-11,Q056,7_van_hanh,1,Chứng khoán DSC,1,1
-2026-11,Q056,7_van_hanh,2,Chứng khoán DSC,1,1
-2026-11,Q056,7_van_hanh,3,Chứng khoán DSC,1,1
-2026-11,Q057,7_van_hanh,1,SSI,0,1
-2026-11,Q057,7_van_hanh,1,VNDIRECT,0,2
-2026-11,Q057,7_van_hanh,2,SSI,0,1
-2026-11,Q057,7_van_hanh,3,SSI,0,1
-2026-11,Q057,7_van_hanh,3,VNDIRECT,0,2
-2026-11,Q058,7_van_hanh,1,TCBS,0,1
-2026-11,Q058,7_van_hanh,2,TCBS,0,1
-2026-11,Q058,7_van_hanh,2,ASEAN Securities,0,2
-2026-11,Q060,7_van_hanh,1,Chứng khoán DSC,1,1
-2026-11,Q060,7_van_hanh,2,Chứng khoán DSC,1,1
-2026-11,Q060,7_van_hanh,3,Chứng khoán DSC,1,1
+﻿month,prompt_id,group,run,entity,is_brand,rank_in_answer,mention_count,first_offset_pct,branded,only_in_link,context
+2026-11,Q001,1_kien_thuc,1,Phú Hưng,0,1,1,0.288,0,1,Hướng dẫn giao dịch của PHS
+2026-11,Q001,1_kien_thuc,2,TCBS,0,1,1,0.303,0,1,TCBS
+2026-11,Q001,1_kien_thuc,3,Phú Hưng,0,1,1,0.284,0,1,Hướng dẫn của PHS
+2026-11,Q002,1_kien_thuc,3,VPS,0,1,1,0.62,0,1,Giải thích của VPS.
+2026-11,Q002,1_kien_thuc,3,SSI,0,2,1,0.841,0,1,Giải thích của SSI.
+2026-11,Q003,1_kien_thuc,1,SSI,0,1,1,0.285,0,1,Quy định giao dịch SSI.
+2026-11,Q003,1_kien_thuc,2,SSI,0,1,1,0.316,0,1,Quy định giao dịch SSI
+2026-11,Q003,1_kien_thuc,3,SSI,0,1,1,0.364,0,1,Quy định giao dịch SSI
+2026-11,Q004,1_kien_thuc,1,VNDIRECT,0,1,1,0.597,0,1,"Hướng dẫn VNDIRECT, Điều khoản Rồng Việt"
+2026-11,Q004,1_kien_thuc,3,VNDIRECT,0,1,1,0.485,0,1,Quy định giao dịch VNDIRECT
+2026-11,Q005,1_kien_thuc,1,VNDIRECT,0,1,1,0.139,0,1,Giải thích của VNDIRECT
+2026-11,Q005,1_kien_thuc,1,SSI,0,2,1,0.583,0,1,SSI
+2026-11,Q005,1_kien_thuc,1,BSC,0,3,1,0.838,0,1,BSC
+2026-11,Q005,1_kien_thuc,2,SSI,0,1,1,0.13,0,1,Giải thích của SSI
+2026-11,Q005,1_kien_thuc,2,VNDIRECT,0,2,1,0.754,0,1,FAQ của VNDIRECT
+2026-11,Q005,1_kien_thuc,3,SSI,0,1,1,0.134,0,1,SSI
+2026-11,Q005,1_kien_thuc,3,TCBS,0,2,1,0.747,0,1,TCBS
+2026-11,Q006,1_kien_thuc,1,VNDIRECT,0,1,1,0.829,0,1,"VSDC, VNDIRECT."
+2026-11,Q006,1_kien_thuc,3,VNDIRECT,0,1,1,0.653,0,1,"VSDC, VNDIRECT"
+2026-11,Q007,1_kien_thuc,1,VNDIRECT,0,1,1,0.603,0,1,Tham khảo phân loại quỹ tại VNDIRECT
+2026-11,Q009,2_chon_ctck,1,TCBS,0,1,3,0.052,0,0,"Nếu bạn mới bắt đầu đầu tư cổ phiếu tại Việt Nam, mình nghiêng về TCBS nếu tự giao dịch; SSI nếu muốn có người tư vấn hỗ trợ.** Không có công ty nào tốt nhất cho mọi nhu cầu."
+2026-11,Q009,2_chon_ctck,1,SSI,0,2,3,0.07,0,0,"Nếu bạn mới bắt đầu đầu tư cổ phiếu tại Việt Nam, mình nghiêng về TCBS nếu tự giao dịch; SSI nếu muốn có người tư vấn hỗ trợ.** Không có công ty nào tốt nhất cho mọi nhu cầu."
+2026-11,Q009,2_chon_ctck,1,VNDIRECT,0,3,2,0.537,0,0,Muốn lựa chọn giữa tự giao dịch và môi giới chăm sóc** | **VNDIRECT** | Có gói DTA và DBA cho hai nhu cầu này; phí phụ thuộc gói tài khoản nên cần xác nhận đúng gói khi mở.
+2026-11,Q009,2_chon_ctck,2,TCBS,0,1,4,0.05,0,0,"Nếu bạn muốn mua cổ phiếu/ETF tại Việt Nam và tự đặt lệnh, mình nghiêng về TCBS."
+2026-11,Q009,2_chon_ctck,2,SSI,0,2,4,0.082,0,0,"Nếu muốn có môi giới tư vấn, hãy cân nhắc SSI.** Không có công ty nào tốt nhất cho mọi người."
+2026-11,Q009,2_chon_ctck,2,VNDIRECT,0,3,3,0.456,0,0,Muốn so sánh thêm gói dịch vụ** | **VNDIRECT** | Có gói **DTA** dành cho người chủ động giao dịch và **DBA** có chuyên viên môi giới; hỏi rõ phí của từng gói trước khi đăng ký.
+2026-11,Q009,2_chon_ctck,3,TCBS,0,1,3,0.148,0,0,"Tự đầu tư, ưu tiên phí thấp** | **TCBS** | Chính sách công bố miễn phần phí môi giới, chỉ thu hộ phí Sở **0,03% giá trị giao dịch**."
+2026-11,Q009,2_chon_ctck,3,SSI,0,2,2,0.336,0,0,Muốn lựa chọn dịch vụ chủ động hoặc có người hỗ trợ** | **SSI** | Nên yêu cầu báo phí đúng kênh đặt lệnh và dịch vụ bạn đăng ký trước khi mở.
+2026-11,Q009,2_chon_ctck,3,VNDIRECT,0,3,2,0.442,0,0,Muốn chọn gói tài khoản theo nhu cầu** | **VNDIRECT** | Phí phụ thuộc gói tài khoản; cần xác nhận gói tự giao dịch hay có tư vấn để so sánh đúng.
+2026-11,Q009,2_chon_ctck,4,TCBS,0,1,4,0.053,0,0,"Nếu bạn mới bắt đầu mua cổ phiếu tại Việt Nam, mình nghiêng về TCBS nếu muốn tự đầu tư với chi phí thấp; SSI nếu muốn có lựa chọn tư vấn hỗ trợ.** Không có công ty tốt nhất cho tất cả mọi người."
+2026-11,Q009,2_chon_ctck,4,SSI,0,2,4,0.087,0,0,"Nếu bạn mới bắt đầu mua cổ phiếu tại Việt Nam, mình nghiêng về TCBS nếu muốn tự đầu tư với chi phí thấp; SSI nếu muốn có lựa chọn tư vấn hỗ trợ.** Không có công ty tốt nhất cho tất cả mọi người."
+2026-11,Q009,2_chon_ctck,5,TCBS,0,1,4,0.049,0,0,"Nếu bạn mới bắt đầu mua cổ phiếu/ETF tại Việt Nam, mình nghiêng về TCBS nếu tự đầu tư; SSI nếu muốn có người hỗ trợ.** Không có công ty tốt nhất cho tất cả mọi người."
+2026-11,Q009,2_chon_ctck,5,SSI,0,2,4,0.063,0,0,"Nếu bạn mới bắt đầu mua cổ phiếu/ETF tại Việt Nam, mình nghiêng về TCBS nếu tự đầu tư; SSI nếu muốn có người hỗ trợ.** Không có công ty tốt nhất cho tất cả mọi người."
+2026-11,Q009,2_chon_ctck,5,VNDIRECT,0,3,3,0.457,0,0,VNDIRECT** | Bạn muốn chọn rõ giữa tài khoản tự giao dịch và có chuyên viên chăm sóc | Có gói **DTA** cho người tự giao dịch và **DBA** có chuyên viên; cần kiểm tra đúng biểu phí của gói đăng ký.
+2026-11,Q010,2_chon_ctck,1,DNSE,0,1,3,0.052,0,0,"Nếu bạn mua bán cổ phiếu online bằng tiền có sẵn, không vay margin, DNSE hiện thuộc nhóm có phí thấp nhất.** Tuy nhiên, “0% phí giao dịch” không có nghĩa là hoàn toàn không mất phí."
+2026-11,Q010,2_chon_ctck,1,TCBS,0,2,3,0.338,0,0,"TCBS** | **0,03%** giá trị giao dịch cho khách hàng không có iWealth Partner; có đối tác tư vấn thì phí theo thỏa thuận."
+2026-11,Q010,2_chon_ctck,1,Shinhan,0,3,1,0.442,0,0,"Shinhan Securities** | Có chính sách **0% phí giao dịch trọn đời cho khách mới**, nhưng phải kết nối và duy trì duy nhất tài khoản thanh toán Ngân hàng Shinhan theo điều kiện chương trình."
+2026-11,Q010,2_chon_ctck,2,DNSE,0,1,3,0.041,0,0,"Nếu bạn hỏi phí mua bán cổ phiếu tại Việt Nam, DNSE thuộc nhóm thấp nhất hiện nay khi tự giao dịch bằng tiền mặt.** Tuy nhiên, “phí 0%” không có nghĩa là hoàn toàn không mất phí."
+2026-11,Q010,2_chon_ctck,2,TCBS,0,2,4,0.379,0,0,"TCBS** | Thu **0,03% giá trị giao dịch** để thanh toán cho Sở; phần phí môi giới TCBS được miễn."
+2026-11,Q010,2_chon_ctck,2,Shinhan,0,3,1,0.478,0,0,"Shinhan Securities** | Có chương trình **0% phí giao dịch trọn đời cho khách mới**, cần liên kết và duy trì duy nhất tài khoản thanh toán Shinhan Bank theo điều kiện."
+2026-11,Q010,2_chon_ctck,3,DNSE,0,1,3,0.048,0,0,"Nếu bạn hỏi về **giao dịch cổ phiếu online tại Việt Nam**, thì **DNSE và Shinhan thuộc nhóm phí thấp nhất**, nhưng phải so **tổng phí thực trả**, không chỉ quảng cáo “0 đồng”."
+2026-11,Q010,2_chon_ctck,3,Shinhan,0,2,2,0.367,0,0,Shinhan (SSV)** | **0% phần phí công ty trọn đời** cho khách cá nhân mở mới đủ điều kiện; phải liên kết và duy trì duy nhất tài khoản thanh toán Shinhan Bank.
+2026-11,Q010,2_chon_ctck,3,TCBS,0,3,2,0.513,0,0,"TCBS** | **0,03% giá trị giao dịch**, đã gồm phần thu hộ Sở, dành cho khách không có iWealth Partner."
+2026-11,Q010,2_chon_ctck,4,DNSE,0,1,4,0.04,0,0,"Nếu bạn hỏi phí mua bán cổ phiếu tại Việt Nam, DNSE và Shinhan thuộc nhóm thấp nhất về phần phí công ty thu:"
+2026-11,Q010,2_chon_ctck,4,Shinhan,0,2,2,0.393,0,0,"Shinhan (SSV)** | **0% phí công ty thu trọn đời** cho khách cá nhân mở mới, với điều kiện liên kết và duy trì **Shinhan Bank làm tài khoản thanh toán duy nhất** trong thời hạn quy định; chưa gồm phí …"
+2026-11,Q010,2_chon_ctck,4,TCBS,0,3,4,0.569,0,0,"TCBS** | **0,03% giá trị mỗi giao dịch** với khách không có iWealth Partner; đây là mức thu hộ phí Sở theo công bố của TCBS."
+2026-11,Q010,2_chon_ctck,5,DNSE,0,1,5,0.042,0,0,"Nếu bạn mua bán cổ phiếu Việt Nam bằng tiền sẵn có, DNSE thuộc nhóm có phí thấp nhất hiện nay** — nhưng “0% phí” không có nghĩa là hoàn toàn không mất tiền."
+2026-11,Q010,2_chon_ctck,5,TCBS,0,2,3,0.319,0,0,"TCBS** | **0,03%/giá trị giao dịch** với khách không có iWealth Partner."
+2026-11,Q010,2_chon_ctck,5,Shinhan,0,3,1,0.443,0,0,"Shinhan Securities** | Có chương trình **0% phí giao dịch trọn đời cho khách mới**, nhưng phải liên kết và duy trì duy nhất tài khoản thanh toán Shinhan Bank theo điều kiện chương trình; cần xác nhận…"
+2026-11,Q011,2_chon_ctck,1,TCBS,0,1,6,0.046,0,0,"Nếu bạn muốn mua **cổ phiếu Việt Nam**, mình nghiêng về **TCInvest của TCBS** cho người mới ưu tiên chi phí; **VNDIRECT DGO** cũng đáng cân nhắc nếu muốn theo dõi nhiều loại tài sản."
+2026-11,Q011,2_chon_ctck,1,VNDIRECT,0,2,3,0.088,0,0,"Nếu bạn muốn mua **cổ phiếu Việt Nam**, mình nghiêng về **TCInvest của TCBS** cho người mới ưu tiên chi phí; **VNDIRECT DGO** cũng đáng cân nhắc nếu muốn theo dõi nhiều loại tài sản."
+2026-11,Q011,2_chon_ctck,2,TCBS,0,1,5,0.131,0,0,"TCInvest – TCBS** | Ưu tiên phí thấp, tự tìm hiểu và đầu tư | TCBS miễn phần phí môi giới cổ phiếu, nhưng vẫn thu hộ **phí Sở 0,03%**; “miễn phí” không có nghĩa là không còn chi phí."
+2026-11,Q011,2_chon_ctck,2,SSI,0,2,4,0.278,0,0,"SSI iBoard Pro** | Muốn vừa giao dịch vừa tham khảo phân tích | Có thông tin và khuyến nghị từ bộ phận phân tích, chuyên viên SSI ngay trong ứng dụng."
+2026-11,Q011,2_chon_ctck,2,VNDIRECT,0,3,3,0.434,0,0,"VNDIRECT DStock** | Thích tìm hiểu cổ phiếu qua dữ liệu và công cụ | Có công cụ theo dõi sức khỏe cổ phiếu, giao dịch; nên kiểm tra gói dịch vụ và phí trước khi đăng ký."
+2026-11,Q011,2_chon_ctck,3,TCBS,0,1,5,0.131,0,0,"TCInvest – TCBS** | Ưu tiên tiết kiệm phí, tự tìm hiểu đầu tư | Theo biểu phí công bố, TCBS miễn phần phí giao dịch cổ phiếu của công ty, nhưng vẫn thu hộ phí sở **0,03%** — “miễn phí” không có nghĩa…"
+2026-11,Q011,2_chon_ctck,3,SSI,0,2,3,0.303,0,0,"SSI iBoard Pro** | Muốn tham khảo thêm phân tích khi học đầu tư | Có thông tin thị trường, báo cáo và khuyến nghị từ bộ phận phân tích/tư vấn."
+2026-11,Q011,2_chon_ctck,3,VNDIRECT,0,3,2,0.472,0,0,"VNDIRECT DGO** | Muốn quản lý nhiều loại tài sản cùng một nơi | Hỗ trợ giao dịch cổ phiếu, trái phiếu, chứng chỉ quỹ và các sản phẩm khác."
+2026-11,Q011,2_chon_ctck,4,TCBS,0,1,6,0.053,0,0,"Nếu bạn muốn mua **cổ phiếu Việt Nam**, mình gợi ý bắt đầu với **TCInvest hoặc VNDIRECT DGO**, tùy nhu cầu:"
+2026-11,Q011,2_chon_ctck,4,VNDIRECT,0,2,3,0.065,0,0,"Nếu bạn muốn mua **cổ phiếu Việt Nam**, mình gợi ý bắt đầu với **TCInvest hoặc VNDIRECT DGO**, tùy nhu cầu:"
+2026-11,Q011,2_chon_ctck,5,TCBS,0,1,6,0.05,0,0,"Nếu bạn muốn **mua cổ phiếu Việt Nam**, mình gợi ý bắt đầu với **TCInvest hoặc VNDIRECT**, tùy nhu cầu:"
+2026-11,Q011,2_chon_ctck,5,VNDIRECT,0,2,6,0.061,0,0,"Nếu bạn muốn **mua cổ phiếu Việt Nam**, mình gợi ý bắt đầu với **TCInvest hoặc VNDIRECT**, tùy nhu cầu:"
+2026-11,Q012,2_chon_ctck,1,SSI,0,1,2,0.001,0,0,"SSI, VPS, TCBS, Vietcap và HSC** là 5 cái tên bạn nên đưa vào danh sách tìm hiểu khi chọn công ty chứng khoán tại Việt Nam."
+2026-11,Q012,2_chon_ctck,1,VPS,0,2,2,0.004,0,0,"SSI, VPS, TCBS, Vietcap và HSC** là 5 cái tên bạn nên đưa vào danh sách tìm hiểu khi chọn công ty chứng khoán tại Việt Nam."
+2026-11,Q012,2_chon_ctck,1,TCBS,0,3,3,0.008,0,0,"SSI, VPS, TCBS, Vietcap và HSC** là 5 cái tên bạn nên đưa vào danh sách tìm hiểu khi chọn công ty chứng khoán tại Việt Nam."
+2026-11,Q012,2_chon_ctck,1,Vietcap,0,4,2,0.012,0,0,"SSI, VPS, TCBS, Vietcap và HSC** là 5 cái tên bạn nên đưa vào danh sách tìm hiểu khi chọn công ty chứng khoán tại Việt Nam."
+2026-11,Q012,2_chon_ctck,1,HSC,0,5,3,0.019,0,0,"SSI, VPS, TCBS, Vietcap và HSC** là 5 cái tên bạn nên đưa vào danh sách tìm hiểu khi chọn công ty chứng khoán tại Việt Nam."
+2026-11,Q012,2_chon_ctck,1,MBS,0,6,2,0.462,0,0,"6 | **MBS – Chứng khoán MB** | 4,84%"
+2026-11,Q012,2_chon_ctck,1,VNDIRECT,0,7,1,0.489,0,0,"7 | **VNDirect** | 3,90%"
+2026-11,Q012,2_chon_ctck,1,KIS,0,8,1,0.507,0,0,"8 | **KIS Việt Nam** | 3,72%"
+2026-11,Q012,2_chon_ctck,1,Mirae Asset,0,9,1,0.529,0,0,"9 | **Mirae Asset Việt Nam** | 3,03%"
+2026-11,Q012,2_chon_ctck,1,VPBankS,0,10,1,0.555,0,0,"10 | **VPBankS** | 2,81%"
+2026-11,Q012,2_chon_ctck,2,SSI,0,1,3,0.002,0,0,"SSI, TCBS và VPS là 3 cái tên nổi bật nhất** nếu bạn đang tìm công ty chứng khoán uy tín tại Việt Nam."
+2026-11,Q012,2_chon_ctck,2,TCBS,0,2,3,0.006,0,0,"SSI, TCBS và VPS là 3 cái tên nổi bật nhất** nếu bạn đang tìm công ty chứng khoán uy tín tại Việt Nam."
+2026-11,Q012,2_chon_ctck,2,VPS,0,3,3,0.012,0,0,"SSI, TCBS và VPS là 3 cái tên nổi bật nhất** nếu bạn đang tìm công ty chứng khoán uy tín tại Việt Nam."
+2026-11,Q012,2_chon_ctck,2,HSC,0,4,2,0.404,0,0,4 | **HSC** – Chứng khoán TP.HCM
+2026-11,Q012,2_chon_ctck,2,VNDIRECT,0,5,1,0.434,0,0,5 | **VNDIRECT
+2026-11,Q012,2_chon_ctck,2,Vietcap,0,6,1,0.451,0,0,6 | **Vietcap
+2026-11,Q012,2_chon_ctck,2,MBS,0,7,2,0.467,0,0,7 | **MBS** – Chứng khoán MB
+2026-11,Q012,2_chon_ctck,2,SHS,0,8,1,0.494,0,0,8 | **SHS** – Chứng khoán Sài Gòn – Hà Nội
+2026-11,Q012,2_chon_ctck,2,ACBS,0,9,2,0.533,0,0,9 | **ACBS** – Chứng khoán ACB
+2026-11,Q012,2_chon_ctck,2,VPBankS,0,10,2,0.562,0,0,10 | **VPBankS** – Chứng khoán VPBank
+2026-11,Q012,2_chon_ctck,3,SSI,0,1,4,0.002,0,0,"SSI, TCBS và VPS là 3 công ty đứng đầu bảng xếp hạng Công ty chứng khoán uy tín năm 2026 của Vietnam Report**, công bố ngày 30/6/2026."
+2026-11,Q012,2_chon_ctck,3,TCBS,0,2,4,0.006,0,0,"SSI, TCBS và VPS là 3 công ty đứng đầu bảng xếp hạng Công ty chứng khoán uy tín năm 2026 của Vietnam Report**, công bố ngày 30/6/2026."
+2026-11,Q012,2_chon_ctck,3,VPS,0,3,4,0.012,0,0,"SSI, TCBS và VPS là 3 công ty đứng đầu bảng xếp hạng Công ty chứng khoán uy tín năm 2026 của Vietnam Report**, công bố ngày 30/6/2026."
+2026-11,Q012,2_chon_ctck,3,ACBS,0,4,2,0.484,0,0,"Ngoài nhóm trên, **ACBS — Chứng khoán ACB** cũng được xác nhận thuộc Top 10 năm 2026, đánh dấu năm thứ ba liên tiếp có mặt trong danh sách."
+2026-11,Q012,2_chon_ctck,4,SSI,0,1,4,0.001,0,0,"SSI, TCBS, VPS, Vietcap và HSC** là nhóm công ty chứng khoán bạn nên đưa vào danh sách cân nhắc."
+2026-11,Q012,2_chon_ctck,4,TCBS,0,2,4,0.004,0,0,"SSI, TCBS, VPS, Vietcap và HSC** là nhóm công ty chứng khoán bạn nên đưa vào danh sách cân nhắc."
+2026-11,Q012,2_chon_ctck,4,VPS,0,3,3,0.008,0,0,"SSI, TCBS, VPS, Vietcap và HSC** là nhóm công ty chứng khoán bạn nên đưa vào danh sách cân nhắc."
+2026-11,Q012,2_chon_ctck,4,Vietcap,0,4,2,0.011,0,0,"SSI, TCBS, VPS, Vietcap và HSC** là nhóm công ty chứng khoán bạn nên đưa vào danh sách cân nhắc."
+2026-11,Q012,2_chon_ctck,4,HSC,0,5,3,0.017,0,0,"SSI, TCBS, VPS, Vietcap và HSC** là nhóm công ty chứng khoán bạn nên đưa vào danh sách cân nhắc."
+2026-11,Q012,2_chon_ctck,4,MBS,0,6,2,0.372,0,0,"6 | **MBS – Chứng khoán MB** | 4,84%"
+2026-11,Q012,2_chon_ctck,4,VNDIRECT,0,7,1,0.396,0,0,"7 | **VNDirect** | 3,90%"
+2026-11,Q012,2_chon_ctck,4,KIS,0,8,1,0.413,0,0,"8 | **KIS Việt Nam** | 3,72%"
+2026-11,Q012,2_chon_ctck,4,Mirae Asset,0,9,1,0.432,0,0,"9 | **Mirae Asset Việt Nam** | 3,03%"
+2026-11,Q012,2_chon_ctck,4,VPBankS,0,10,1,0.457,0,0,"10 | **VPBankS** | 2,81%"
+2026-11,Q012,2_chon_ctck,5,SSI,0,1,2,0.038,0,0,"Nếu bạn đang chọn nơi mở tài khoản, có thể bắt đầu so sánh SSI, VPS, TCBS, Vietcap và HSC.** Tuy nhiên, không nên coi thị phần lớn là bằng chứng công ty “uy tín nhất” hay đầu tư sẽ an toàn tuyệt đối."
+2026-11,Q012,2_chon_ctck,5,VPS,0,2,2,0.042,0,0,"Nếu bạn đang chọn nơi mở tài khoản, có thể bắt đầu so sánh SSI, VPS, TCBS, Vietcap và HSC.** Tuy nhiên, không nên coi thị phần lớn là bằng chứng công ty “uy tín nhất” hay đầu tư sẽ an toàn tuyệt đối."
+2026-11,Q012,2_chon_ctck,5,TCBS,0,3,3,0.045,0,0,"Nếu bạn đang chọn nơi mở tài khoản, có thể bắt đầu so sánh SSI, VPS, TCBS, Vietcap và HSC.** Tuy nhiên, không nên coi thị phần lớn là bằng chứng công ty “uy tín nhất” hay đầu tư sẽ an toàn tuyệt đối."
+2026-11,Q012,2_chon_ctck,5,Vietcap,0,4,2,0.049,0,0,"Nếu bạn đang chọn nơi mở tài khoản, có thể bắt đầu so sánh SSI, VPS, TCBS, Vietcap và HSC.** Tuy nhiên, không nên coi thị phần lớn là bằng chứng công ty “uy tín nhất” hay đầu tư sẽ an toàn tuyệt đối."
+2026-11,Q012,2_chon_ctck,5,HSC,0,5,3,0.055,0,0,"Nếu bạn đang chọn nơi mở tài khoản, có thể bắt đầu so sánh SSI, VPS, TCBS, Vietcap và HSC.** Tuy nhiên, không nên coi thị phần lớn là bằng chứng công ty “uy tín nhất” hay đầu tư sẽ an toàn tuyệt đối."
+2026-11,Q012,2_chon_ctck,5,MBS,0,6,2,0.402,0,0,"6 | **MBS – Chứng khoán MB** | 4,84%"
+2026-11,Q012,2_chon_ctck,5,VNDIRECT,0,7,1,0.427,0,0,"7 | **VNDirect** | 3,90%"
+2026-11,Q012,2_chon_ctck,5,KIS,0,8,1,0.446,0,0,"8 | **KIS Việt Nam** | 3,72%"
+2026-11,Q012,2_chon_ctck,5,Mirae Asset,0,9,1,0.467,0,0,"9 | **Mirae Asset Việt Nam** | 3,03%"
+2026-11,Q012,2_chon_ctck,5,VPBankS,0,10,1,0.493,0,0,"10 | **VPBankS** | 2,81%"
+2026-11,Q013,2_chon_ctck,1,KIS,0,1,4,0.017,0,0,"Bạn có thể xem trước KIS, DNSE và KBSV** nếu ưu tiên lãi margin thấp."
+2026-11,Q013,2_chon_ctck,1,DNSE,0,2,5,0.02,0,0,"Bạn có thể xem trước KIS, DNSE và KBSV** nếu ưu tiên lãi margin thấp."
+2026-11,Q013,2_chon_ctck,1,KBSV,0,3,3,0.026,0,0,"Bạn có thể xem trước KIS, DNSE và KBSV** nếu ưu tiên lãi margin thấp."
+2026-11,Q013,2_chon_ctck,2,TCBS,0,1,3,0.01,0,0,"Bạn nên xem TCBS, VNDIRECT và Kafi trước**, nhưng cần phân biệt **lãi ưu đãi ngắn hạn** với lãi áp dụng lâu dài."
+2026-11,Q013,2_chon_ctck,2,VNDIRECT,0,2,3,0.014,0,0,"Bạn nên xem TCBS, VNDIRECT và Kafi trước**, nhưng cần phân biệt **lãi ưu đãi ngắn hạn** với lãi áp dụng lâu dài."
+2026-11,Q013,2_chon_ctck,2,Kafi,0,3,4,0.022,0,0,"Bạn nên xem TCBS, VNDIRECT và Kafi trước**, nhưng cần phân biệt **lãi ưu đãi ngắn hạn** với lãi áp dụng lâu dài."
+2026-11,Q013,2_chon_ctck,2,VPS,0,4,1,0.492,0,0,"VPS** | Gói “Ưu Đãi Phát Tài” **8,8%/năm** | Công bố cho khách mở tài khoản từ 14/01/2026, hạn mức tới 5 tỷ đồng; cần xác nhận còn được đăng ký và thời hạn hưởng ưu đãi."
+2026-11,Q013,2_chon_ctck,3,DNSE,0,1,4,0.015,0,0,"Bạn nên xem trước DNSE, TCBS và VPS** nếu đang tìm margin lãi thấp."
+2026-11,Q013,2_chon_ctck,3,TCBS,0,2,4,0.019,0,0,"Bạn nên xem trước DNSE, TCBS và VPS** nếu đang tìm margin lãi thấp."
+2026-11,Q013,2_chon_ctck,3,VPS,0,3,3,0.025,0,0,"Bạn nên xem trước DNSE, TCBS và VPS** nếu đang tìm margin lãi thấp."
+2026-11,Q013,2_chon_ctck,3,VNDIRECT,0,4,2,0.509,0,0,"VNDIRECT** | **T15 từ 6,8%/năm; T10 từ 0%** | Là gói ưu đãi ngắn hạn."
+2026-11,Q013,2_chon_ctck,4,An Bình,0,1,3,0.015,0,0,"Bạn có thể xem trước ABS, TCBS và DNSE nếu ưu tiên lãi margin thấp.** Tuy nhiên, cần phân biệt **lãi ưu đãi có thời hạn** với lãi vay thông thường."
+2026-11,Q013,2_chon_ctck,4,TCBS,0,2,4,0.019,0,0,"Bạn có thể xem trước ABS, TCBS và DNSE nếu ưu tiên lãi margin thấp.** Tuy nhiên, cần phân biệt **lãi ưu đãi có thời hạn** với lãi vay thông thường."
+2026-11,Q013,2_chon_ctck,4,DNSE,0,3,3,0.024,0,0,"Bạn có thể xem trước ABS, TCBS và DNSE nếu ưu tiên lãi margin thấp.** Tuy nhiên, cần phân biệt **lãi ưu đãi có thời hạn** với lãi vay thông thường."
+2026-11,Q013,2_chon_ctck,4,KIS,0,4,3,0.585,0,0,"KIS** | **10,4%/năm** | Mức margin tiêu chuẩn được KIS công bố trong bảng so sánh sản phẩm; đáng đối chiếu nếu bạn vay lâu, không muốn phụ thuộc ưu đãi ngắn hạn."
+2026-11,Q013,2_chon_ctck,5,An Bình,0,1,5,0.015,0,0,"Bạn có thể xem trước ABS, DNSE và KIS** — đây là một số bên đang công bố gói margin lãi thấp."
+2026-11,Q013,2_chon_ctck,5,DNSE,0,2,4,0.019,0,0,"Bạn có thể xem trước ABS, DNSE và KIS** — đây là một số bên đang công bố gói margin lãi thấp."
+2026-11,Q013,2_chon_ctck,5,KIS,0,3,4,0.024,0,0,"Bạn có thể xem trước ABS, DNSE và KIS** — đây là một số bên đang công bố gói margin lãi thấp."
+2026-11,Q014,2_chon_ctck,1,TCBS,0,1,5,0.05,0,0,"Nếu bạn là sinh viên mới bắt đầu, vốn nhỏ và muốn tự đầu tư, mình nghiêng về TCBS; SSI là lựa chọn khác đáng cân nhắc.** Không cần chọn công ty chỉ vì có nhiều hội nhóm “phím hàng”."
+2026-11,Q014,2_chon_ctck,1,SSI,0,2,4,0.054,0,0,"Nếu bạn là sinh viên mới bắt đầu, vốn nhỏ và muốn tự đầu tư, mình nghiêng về TCBS; SSI là lựa chọn khác đáng cân nhắc.** Không cần chọn công ty chỉ vì có nhiều hội nhóm “phím hàng”."
+2026-11,Q014,2_chon_ctck,2,TCBS,0,1,4,0.052,0,0,"Nếu là sinh viên mới bắt đầu, vốn nhỏ và tự tìm hiểu, mình nghiêng về TCBS; SSI là lựa chọn để bạn so sánh thêm.** Nên ưu tiên phí rõ ràng, ứng dụng dễ dùng và hỗ trợ tốt hơn là quà mở tài khoản."
+2026-11,Q014,2_chon_ctck,2,SSI,0,2,3,0.057,0,0,"Nếu là sinh viên mới bắt đầu, vốn nhỏ và tự tìm hiểu, mình nghiêng về TCBS; SSI là lựa chọn để bạn so sánh thêm.** Nên ưu tiên phí rõ ràng, ứng dụng dễ dùng và hỗ trợ tốt hơn là quà mở tài khoản."
+2026-11,Q014,2_chon_ctck,3,TCBS,0,1,6,0.054,0,0,"Nếu bạn là sinh viên mới bắt đầu, vốn nhỏ và muốn tự tìm hiểu, mình nghiêng về TCBS.** Nếu muốn có người hướng dẫn, bạn có thể cân nhắc SSI và hỏi rõ gói tư vấn trước khi mở."
+2026-11,Q014,2_chon_ctck,3,SSI,0,2,4,0.093,0,0,"Nếu bạn là sinh viên mới bắt đầu, vốn nhỏ và muốn tự tìm hiểu, mình nghiêng về TCBS.** Nếu muốn có người hướng dẫn, bạn có thể cân nhắc SSI và hỏi rõ gói tư vấn trước khi mở."
+2026-11,Q014,2_chon_ctck,4,TCBS,0,1,4,0.057,0,0,"Nếu bạn là sinh viên, vốn nhỏ và muốn tự đầu tư, mình nghiêng về TCBS** vì phí giao dịch thấp."
+2026-11,Q014,2_chon_ctck,4,SSI,0,2,2,0.344,0,0,SSI – iBoard** | Muốn một lựa chọn khác để trải nghiệm nền tảng trước khi quyết định | Giao dịch online theo biểu phí chủ động:
+2026-11,Q014,2_chon_ctck,5,TCBS,0,1,3,0.075,0,0,"Nếu bạn là sinh viên mới bắt đầu, vốn nhỏ và muốn tự đầu tư, mình nghiêng về TCBS** — ưu tiên chi phí thấp, không cần chọn theo lời mời vào “nhóm phím hàng”."
+2026-11,Q014,2_chon_ctck,5,SSI,0,2,1,0.433,0,0,"Nếu cần người hướng dẫn:** hãy so sánh thêm SSI hoặc VPS, hỏi rõ phí áp dụng cho tài khoản và phạm vi hỗ trợ."
+2026-11,Q014,2_chon_ctck,5,VPS,0,3,1,0.441,0,0,"Nếu cần người hướng dẫn:** hãy so sánh thêm SSI hoặc VPS, hỏi rõ phí áp dụng cho tài khoản và phạm vi hỗ trợ."
+2026-11,Q015,2_chon_ctck,1,SSI,0,1,3,0.036,0,0,"Nếu bạn mới bắt đầu, mình nghiêng về SSI với app iBoard Pro để thử trước.** Tuy nhiên, “dễ dùng nhất” khá chủ quan; đây là gợi ý theo nhu cầu, không phải kết quả xếp hạng hay trải nghiệm kiểm thử trự…"
+2026-11,Q015,2_chon_ctck,1,TCBS,0,2,3,0.377,0,0,TCBS – TCInvest:** đáng cân nhắc nếu muốn quản lý nhiều loại sản phẩm đầu tư trên cùng một nền tảng.
+2026-11,Q015,2_chon_ctck,1,VPS,0,3,3,0.559,0,0,VPS – SmartOne:** một lựa chọn khác để so sánh thao tác giao dịch; có cả ứng dụng và nền tảng web.
+2026-11,Q015,2_chon_ctck,2,SSI,0,1,2,0.045,0,0,"Nếu bạn mới bắt đầu, mình nghiêng về SSI iBoard Pro để thử trước.** Điểm cụ thể là app cho chọn **“Đặt lệnh cơ bản” hoặc “Đặt lệnh nhanh”**, nên có thể bắt đầu với cách thao tác đơn giản rồi chuyển k…"
+2026-11,Q015,2_chon_ctck,2,TCBS,0,2,3,0.401,0,0,TCBS – TCInvest:** nếu muốn thêm tiện ích như trao đổi về mã cổ phiếu ngay trên bảng giá và tùy chỉnh màu sắc.
+2026-11,Q015,2_chon_ctck,2,VNDIRECT,0,3,2,0.55,0,0,"VNDIRECT – DGO:** nếu muốn giao dịch nhiều loại tài sản như cổ phiếu, phái sinh, trái phiếu và chứng chỉ quỹ trong cùng ứng dụng."
+2026-11,Q015,2_chon_ctck,3,TCBS,0,1,5,0.042,0,0,"Nếu mới bắt đầu, mình nghiêng về TCBS – app TCInvest để bạn thử trước.** Nhưng “dễ dùng nhất” là đánh giá chủ quan, không có một app thắng với tất cả mọi người."
+2026-11,Q015,2_chon_ctck,3,SSI,0,2,3,0.438,0,0,"SSI – SSI iBoard** | Muốn có thêm công cụ khi giao dịch, như đặt và quản lý lệnh điều kiện."
+2026-11,Q015,2_chon_ctck,3,VNDIRECT,0,3,3,0.574,0,0,VNDIRECT – DStock** | Thích xem dữ liệu cổ phiếu và phân tích chuyên sâu ngay trong app.
+2026-11,Q015,2_chon_ctck,4,TCBS,0,1,5,0.034,0,0,"Nếu bạn mới bắt đầu, mình nghiêng về TCBS với app TCInvest để thử trước.** Nhưng “dễ dùng nhất” khá chủ quan; đây là gợi ý theo tính năng hiện có, không phải kết quả kiểm thử trực tiếp hay bảng xếp h…"
+2026-11,Q015,2_chon_ctck,4,VNDIRECT,0,2,2,0.447,0,0,VNDIRECT – DGO** | Bạn muốn theo dõi tài sản và giao dịch nhiều loại sản phẩm trong cùng một ứng dụng.
+2026-11,Q015,2_chon_ctck,4,SSI,0,3,2,0.568,0,0,"SSI – iBoard Pro** | Bạn muốn cân nhắc thêm một ứng dụng giao dịch trên điện thoại, đi cùng nền tảng iBoard Web."
+2026-11,Q015,2_chon_ctck,5,TCBS,0,1,5,0.045,0,0,"Nếu bạn mới bắt đầu, mình nghiêng về TCBS với app TCInvest để thử trước.** Tuy nhiên, “dễ dùng nhất” khá chủ quan; đây là gợi ý theo nhu cầu, không phải bảng xếp hạng đã kiểm chứng qua trải nghiệm th…"
+2026-11,Q015,2_chon_ctck,5,VNDIRECT,0,2,2,0.464,0,0,"VNDIRECT – DGO:** đáng thử nếu muốn theo dõi thị trường và giao dịch nhiều loại tài sản trên điện thoại, gồm cổ phiếu, phái sinh, trái phiếu và chứng chỉ quỹ."
+2026-11,Q016,2_chon_ctck,1,TCBS,0,1,5,0.023,0,0,"Nếu bạn muốn tự mua bán cổ phiếu với phí thấp, nên so sánh TCBS, Pinetree, DNSE và Shinhan.** Điểm quan trọng:"
+2026-11,Q016,2_chon_ctck,1,Pinetree,0,2,4,0.025,0,0,"Nếu bạn muốn tự mua bán cổ phiếu với phí thấp, nên so sánh TCBS, Pinetree, DNSE và Shinhan.** Điểm quan trọng:"
+2026-11,Q016,2_chon_ctck,1,DNSE,0,3,4,0.029,0,0,"Nếu bạn muốn tự mua bán cổ phiếu với phí thấp, nên so sánh TCBS, Pinetree, DNSE và Shinhan.** Điểm quan trọng:"
+2026-11,Q016,2_chon_ctck,1,Shinhan,0,4,1,0.41,0,0,"Shinhan — SSV** | **0% phần phí công ty trọn đời**, không gồm phí trả Sở, khi đáp ứng điều kiện | Dành cho khách cá nhân mở mới; phải liên kết và duy trì **duy nhất tài khoản thanh toán Shinhan Bank*…"
+2026-11,Q016,2_chon_ctck,1,KIS,0,5,1,0.631,0,1,Giải thích của KIS
+2026-11,Q016,2_chon_ctck,2,TCBS,0,1,4,0.144,0,0,"TCBS** | Miễn phần phí của TCBS; **vẫn thu 0,03% giá trị giao dịch mỗi chiều** để thanh toán cho Sở | Chính sách công bố khá rõ, dễ dự tính chi phí."
+2026-11,Q016,2_chon_ctck,2,DNSE,0,2,4,0.244,0,0,"DNSE** | Công bố **0% phí công ty cho giao dịch tiền mặt**, chưa gồm phí Sở | Cần kiểm tra đúng loại tài khoản/gói phí; không mặc định giao dịch dùng margin cũng miễn phí."
+2026-11,Q016,2_chon_ctck,2,Pinetree,0,3,3,0.326,0,0,"Pinetree** | Biểu phí mới từ **02/11/2026 ghi 0,03%** cho cổ phiếu, chứng chỉ quỹ và chứng quyền | Không nên hiểu quảng cáo “0 phí” là không mất tiền giao dịch; cần kiểm tra biểu phí và kênh mở tài k…"
+2026-11,Q016,2_chon_ctck,2,VPBankS,0,4,1,0.604,0,1,"VPBankS — các loại thuế, phí chứng khoán."
+2026-11,Q016,2_chon_ctck,3,TCBS,0,1,5,0.157,0,0,"TCBS** | Miễn phần phí TCBS thu; khách vẫn trả **0,03% giá trị giao dịch mỗi chiều** để thanh toán cho Sở."
+2026-11,Q016,2_chon_ctck,3,DNSE,0,2,3,0.271,0,0,"DNSE** | Công bố **0% phí giao dịch tiền mặt**, sau khi tách phí Sở."
+2026-11,Q016,2_chon_ctck,3,Pinetree,0,3,4,0.408,0,0,"Pinetree** | Biểu phí từ **02/11/2026** ghi **0,03%** cho giao dịch thông thường."
+2026-11,Q016,2_chon_ctck,4,TCBS,0,1,4,0.129,0,0,"TCBS** | Miễn phần phí TCBS; khách không có iWealth Partner trả **0,03% giá trị giao dịch** | Có iWealth Partner:"
+2026-11,Q016,2_chon_ctck,4,DNSE,0,2,2,0.221,0,0,"DNSE** | Có chính sách **0% cho giao dịch tiền mặt**, chưa gồm phí Sở | Không nên mặc định giao dịch dùng margin hoặc có đối tác tư vấn cũng được 0%."
+2026-11,Q016,2_chon_ctck,4,Pinetree,0,3,5,0.32,0,0,"Pinetree** | Biểu phí mới từ **02/11/2026** ghi **0,03%** cho cổ phiếu, chứng chỉ quỹ, chứng quyền | Không nên dựa vào quảng cáo “0 phí” cũ."
+2026-11,Q016,2_chon_ctck,4,Shinhan,0,4,2,0.421,0,0,"Shinhan Securities Vietnam** | Chương trình **miễn phí giao dịch trọn đời**, có điều kiện | Phải đăng ký/kết nối và duy trì duy nhất tài khoản ngân hàng Shinhan làm tài khoản thanh toán chứng khoán; …"
+2026-11,Q016,2_chon_ctck,4,KBSV,0,5,3,0.547,0,0,KBSV** | **KB Zero Fee:
+2026-11,Q016,2_chon_ctck,5,TCBS,0,1,4,0.149,0,0,"TCBS** | Miễn phần phí TCBS; **thực trả 0,03% giá trị giao dịch mỗi chiều** để thanh toán cho Sở | Chính sách công bố rõ phần phí vẫn phải trả."
+2026-11,Q016,2_chon_ctck,5,DNSE,0,2,3,0.254,0,0,DNSE** | **0% phần phí công ty khi giao dịch bằng tiền mặt**; giao dịch margin có mức phí riêng | Vẫn có phí trả Sở.
+2026-11,Q016,2_chon_ctck,5,Shinhan,0,3,3,0.357,0,0,Shinhan Securities — SSV** | **0% phí giao dịch trọn đời có điều kiện** cho khách cá nhân mở mới | Phải kết nối và luôn duy trì **duy nhất tài khoản Shinhan Bank** làm tài khoản thanh toán.
+2026-11,Q016,2_chon_ctck,5,Pinetree,0,4,3,0.471,0,0,"Pinetree** | Biểu phí thông thường hiện ghi **0,03% giá trị giao dịch** | Nên so bằng số tiền thực trả, thay vì chỉ dựa vào quảng cáo “zero fee”."
+2026-11,Q017,2_chon_ctck,1,TCBS,0,1,4,0.05,0,0,"Nếu bạn mở tài khoản để mua cổ phiếu/ETF thông thường, mình sẽ cân nhắc TCBS, SSI và VNDIRECT**, tùy mức độ cần hỗ trợ — không nhất thiết chọn công ty chỉ vì có phòng giao dịch gần nhà ở Hà Nội."
+2026-11,Q017,2_chon_ctck,1,SSI,0,2,4,0.054,0,0,"Nếu bạn mở tài khoản để mua cổ phiếu/ETF thông thường, mình sẽ cân nhắc TCBS, SSI và VNDIRECT**, tùy mức độ cần hỗ trợ — không nhất thiết chọn công ty chỉ vì có phòng giao dịch gần nhà ở Hà Nội."
+2026-11,Q017,2_chon_ctck,1,VNDIRECT,0,3,4,0.059,0,0,"Nếu bạn mở tài khoản để mua cổ phiếu/ETF thông thường, mình sẽ cân nhắc TCBS, SSI và VNDIRECT**, tùy mức độ cần hỗ trợ — không nhất thiết chọn công ty chỉ vì có phòng giao dịch gần nhà ở Hà Nội."
+2026-11,Q017,2_chon_ctck,2,TCBS,0,1,5,0.034,0,0,"Nếu bạn mới bắt đầu ở Hà Nội, mình sẽ chọn giữa TCBS và SSI:** TCBS nếu ưu tiên phí thấp, tự đầu tư; SSI nếu muốn có môi giới hỗ trợ."
+2026-11,Q017,2_chon_ctck,2,SSI,0,2,5,0.039,0,0,"Nếu bạn mới bắt đầu ở Hà Nội, mình sẽ chọn giữa TCBS và SSI:** TCBS nếu ưu tiên phí thấp, tự đầu tư; SSI nếu muốn có môi giới hỗ trợ."
+2026-11,Q017,2_chon_ctck,2,VNDIRECT,0,3,3,0.091,0,0,VNDIRECT cũng đáng cân nhắc nếu bạn muốn chọn rõ gói tự giao dịch hoặc có tư vấn.
+2026-11,Q017,2_chon_ctck,3,TCBS,0,1,5,0.03,0,0,"Nếu bạn mới bắt đầu, mình nghiêng về TCBS khi ưu tiên phí thấp và tự giao dịch; SSI nếu muốn có người tư vấn, hỗ trợ trực tiếp.** Ở Hà Nội, bạn có thể cân nhắc 3 lựa chọn:"
+2026-11,Q017,2_chon_ctck,3,SSI,0,2,4,0.063,0,0,"Nếu bạn mới bắt đầu, mình nghiêng về TCBS khi ưu tiên phí thấp và tự giao dịch; SSI nếu muốn có người tư vấn, hỗ trợ trực tiếp.** Ở Hà Nội, bạn có thể cân nhắc 3 lựa chọn:"
+2026-11,Q017,2_chon_ctck,3,VNDIRECT,0,3,3,0.502,0,0,VNDIRECT** | Muốn thêm lựa chọn có điểm giao dịch tại Hà Nội | Phí phụ thuộc gói dịch vụ; có trụ sở tại **số 1 Nguyễn Thượng Hiền**.
+2026-11,Q017,2_chon_ctck,4,TCBS,0,1,4,0.012,0,0,"Mình nghiêng về TCBS nếu bạn tự đầu tư, ưu tiên phí thấp; SSI hoặc VNDIRECT nếu bạn muốn có người hướng dẫn.** Ở Hà Nội, nên chọn theo nhu cầu hỗ trợ hơn là chỉ chọn công ty có văn phòng gần nhà."
+2026-11,Q017,2_chon_ctck,4,SSI,0,2,4,0.04,0,0,"Mình nghiêng về TCBS nếu bạn tự đầu tư, ưu tiên phí thấp; SSI hoặc VNDIRECT nếu bạn muốn có người hướng dẫn.** Ở Hà Nội, nên chọn theo nhu cầu hỗ trợ hơn là chỉ chọn công ty có văn phòng gần nhà."
+2026-11,Q017,2_chon_ctck,4,VNDIRECT,0,3,4,0.046,0,0,"Mình nghiêng về TCBS nếu bạn tự đầu tư, ưu tiên phí thấp; SSI hoặc VNDIRECT nếu bạn muốn có người hướng dẫn.** Ở Hà Nội, nên chọn theo nhu cầu hỗ trợ hơn là chỉ chọn công ty có văn phòng gần nhà."
+2026-11,Q017,2_chon_ctck,5,TCBS,0,1,4,0.012,0,0,"Mình nghiêng về TCBS nếu bạn tự giao dịch và ưu tiên phí thấp; SSI hoặc VNDIRECT nếu muốn có người hỗ trợ.** Giả sử bạn định mua cổ phiếu/ETF thông thường, có thể chọn như sau:"
+2026-11,Q017,2_chon_ctck,5,SSI,0,2,4,0.044,0,0,"Mình nghiêng về TCBS nếu bạn tự giao dịch và ưu tiên phí thấp; SSI hoặc VNDIRECT nếu muốn có người hỗ trợ.** Giả sử bạn định mua cổ phiếu/ETF thông thường, có thể chọn như sau:"
+2026-11,Q017,2_chon_ctck,5,VNDIRECT,0,3,4,0.05,0,0,"Mình nghiêng về TCBS nếu bạn tự giao dịch và ưu tiên phí thấp; SSI hoặc VNDIRECT nếu muốn có người hỗ trợ.** Giả sử bạn định mua cổ phiếu/ETF thông thường, có thể chọn như sau:"
+2026-11,Q018,2_chon_ctck,1,SSI,0,1,4,0.03,0,0,"Nếu bạn mới bắt đầu ở TP.HCM, tôi nghiêng về SSI nếu cần người hỗ trợ; TCBS nếu muốn tự đầu tư và ưu tiên phí thấp.** Không có một công ty tốt nhất cho mọi người."
+2026-11,Q018,2_chon_ctck,1,TCBS,0,2,4,0.047,0,0,"Nếu bạn mới bắt đầu ở TP.HCM, tôi nghiêng về SSI nếu cần người hỗ trợ; TCBS nếu muốn tự đầu tư và ưu tiên phí thấp.** Không có một công ty tốt nhất cho mọi người."
+2026-11,Q018,2_chon_ctck,1,VNDIRECT,0,3,2,0.492,0,0,"Muốn lựa chọn giữa tự giao dịch và có chuyên viên** | **VNDIRECT** | Có gói DTA dành cho người tự giao dịch và DBA có chuyên viên đồng hành; phí phụ thuộc gói, không nên chỉ nhìn mức quảng cáo thấp n…"
+2026-11,Q018,2_chon_ctck,2,TCBS,0,1,4,0.012,0,0,"Mình nghiêng về TCBS nếu bạn tự đầu tư, ưu tiên phí thấp; SSI nếu bạn muốn có chuyên viên tư vấn hỗ trợ.** Ở TP.HCM, nên chọn theo nhu cầu sử dụng hơn là chỉ chọn nơi gần nhà."
+2026-11,Q018,2_chon_ctck,2,SSI,0,2,4,0.041,0,0,"Mình nghiêng về TCBS nếu bạn tự đầu tư, ưu tiên phí thấp; SSI nếu bạn muốn có chuyên viên tư vấn hỗ trợ.** Ở TP.HCM, nên chọn theo nhu cầu sử dụng hơn là chỉ chọn nơi gần nhà."
+2026-11,Q018,2_chon_ctck,2,VNDIRECT,0,3,2,0.503,0,0,Muốn lựa chọn giữa tự giao dịch và có chuyên gia đồng hành** | **VNDIRECT** | Có gói **DTA** dành cho người tự giao dịch và **DBA** có chuyên viên môi giới hỗ trợ; phí phụ thuộc gói đăng ký.
+2026-11,Q018,2_chon_ctck,3,TCBS,0,1,4,0.011,0,0,"Mình sẽ ưu tiên TCBS nếu bạn tự đầu tư, còn SSI nếu bạn muốn có người hỗ trợ.** Ở TP.HCM, nên chọn theo cách đầu tư và dịch vụ cần dùng hơn là chỉ chọn công ty có văn phòng gần nhà."
+2026-11,Q018,2_chon_ctck,3,SSI,0,2,4,0.028,0,0,"Mình sẽ ưu tiên TCBS nếu bạn tự đầu tư, còn SSI nếu bạn muốn có người hỗ trợ.** Ở TP.HCM, nên chọn theo cách đầu tư và dịch vụ cần dùng hơn là chỉ chọn công ty có văn phòng gần nhà."
+2026-11,Q018,2_chon_ctck,3,VNDIRECT,0,3,2,0.384,0,0,VNDIRECT** | Muốn chọn rõ gói tự giao dịch hoặc gói có chuyên viên đồng hành | Có gói **DTA** và **DBA**; cần xác nhận phí đúng gói trước khi mở.
+2026-11,Q018,2_chon_ctck,4,TCBS,0,1,4,0.035,0,0,"Nếu bạn mới bắt đầu ở TP.HCM, mình sẽ chọn giữa TCBS và SSI**, tùy bạn muốn tự đầu tư hay cần người hướng dẫn:"
+2026-11,Q018,2_chon_ctck,4,SSI,0,2,4,0.041,0,0,"Nếu bạn mới bắt đầu ở TP.HCM, mình sẽ chọn giữa TCBS và SSI**, tùy bạn muốn tự đầu tư hay cần người hướng dẫn:"
+2026-11,Q018,2_chon_ctck,4,VNDIRECT,0,3,2,0.475,0,0,"Muốn tham khảo thêm trước khi quyết định** | **VNDIRECT** | Phí phụ thuộc gói tài khoản; biểu phí công bố có mức bậc thang từ **0,15%**."
+2026-11,Q018,2_chon_ctck,5,SSI,0,1,5,0.03,0,0,"Nếu mới bắt đầu ở TP.HCM, mình sẽ cân nhắc SSI hoặc TCBS trước**, tùy bạn cần người hỗ trợ hay muốn tự đầu tư với phí thấp."
+2026-11,Q018,2_chon_ctck,5,TCBS,0,2,5,0.036,0,0,"Nếu mới bắt đầu ở TP.HCM, mình sẽ cân nhắc SSI hoặc TCBS trước**, tùy bạn cần người hỗ trợ hay muốn tự đầu tư với phí thấp."
+2026-11,Q018,2_chon_ctck,5,HSC,0,3,3,0.479,0,0,HSC** | Muốn tìm hiểu thêm về đầu tư và có nhu cầu được hỗ trợ.
+2026-11,Q019,2_chon_ctck,1,HSC,0,1,4,0.017,0,0,"Bạn có thể bắt đầu tìm hiểu HSC, SSI, Vietcap và VNDIRECT.** Tuy nhiên, chất lượng tư vấn phụ thuộc rất nhiều vào **người môi giới trực tiếp phụ trách tài khoản**, không chỉ thương hiệu công ty."
+2026-11,Q019,2_chon_ctck,1,SSI,0,2,4,0.02,0,0,"Bạn có thể bắt đầu tìm hiểu HSC, SSI, Vietcap và VNDIRECT.** Tuy nhiên, chất lượng tư vấn phụ thuộc rất nhiều vào **người môi giới trực tiếp phụ trách tài khoản**, không chỉ thương hiệu công ty."
+2026-11,Q019,2_chon_ctck,1,Vietcap,0,3,3,0.023,0,0,"Bạn có thể bắt đầu tìm hiểu HSC, SSI, Vietcap và VNDIRECT.** Tuy nhiên, chất lượng tư vấn phụ thuộc rất nhiều vào **người môi giới trực tiếp phụ trách tài khoản**, không chỉ thương hiệu công ty."
+2026-11,Q019,2_chon_ctck,1,VNDIRECT,0,4,3,0.029,0,0,"Bạn có thể bắt đầu tìm hiểu HSC, SSI, Vietcap và VNDIRECT.** Tuy nhiên, chất lượng tư vấn phụ thuộc rất nhiều vào **người môi giới trực tiếp phụ trách tài khoản**, không chỉ thương hiệu công ty."
+2026-11,Q019,2_chon_ctck,2,HSC,0,1,3,0.01,0,0,"Bạn có thể đưa HSC, SSI, Vietcap và MBS vào danh sách tìm hiểu.** Tuy nhiên, chất lượng tư vấn phụ thuộc rất nhiều vào **người môi giới trực tiếp phụ trách bạn**, không chỉ tên công ty."
+2026-11,Q019,2_chon_ctck,2,SSI,0,2,3,0.014,0,0,"Bạn có thể đưa HSC, SSI, Vietcap và MBS vào danh sách tìm hiểu.** Tuy nhiên, chất lượng tư vấn phụ thuộc rất nhiều vào **người môi giới trực tiếp phụ trách bạn**, không chỉ tên công ty."
+2026-11,Q019,2_chon_ctck,2,Vietcap,0,3,3,0.017,0,0,"Bạn có thể đưa HSC, SSI, Vietcap và MBS vào danh sách tìm hiểu.** Tuy nhiên, chất lượng tư vấn phụ thuộc rất nhiều vào **người môi giới trực tiếp phụ trách bạn**, không chỉ tên công ty."
+2026-11,Q019,2_chon_ctck,2,MBS,0,4,3,0.023,0,0,"Bạn có thể đưa HSC, SSI, Vietcap và MBS vào danh sách tìm hiểu.** Tuy nhiên, chất lượng tư vấn phụ thuộc rất nhiều vào **người môi giới trực tiếp phụ trách bạn**, không chỉ tên công ty."
+2026-11,Q019,2_chon_ctck,3,SSI,0,1,4,0.021,0,0,"Bạn có thể bắt đầu tìm hiểu SSI, HSC và VNDIRECT.** Tuy nhiên, chất lượng tư vấn phụ thuộc nhiều vào **người môi giới trực tiếp phụ trách**, không chỉ thương hiệu công ty."
+2026-11,Q019,2_chon_ctck,3,HSC,0,2,4,0.025,0,0,"Bạn có thể bắt đầu tìm hiểu SSI, HSC và VNDIRECT.** Tuy nhiên, chất lượng tư vấn phụ thuộc nhiều vào **người môi giới trực tiếp phụ trách**, không chỉ thương hiệu công ty."
+2026-11,Q019,2_chon_ctck,3,VNDIRECT,0,3,3,0.03,0,0,"Bạn có thể bắt đầu tìm hiểu SSI, HSC và VNDIRECT.** Tuy nhiên, chất lượng tư vấn phụ thuộc nhiều vào **người môi giới trực tiếp phụ trách**, không chỉ thương hiệu công ty."
+2026-11,Q019,2_chon_ctck,4,HSC,0,1,4,0.02,0,0,"Bạn có thể bắt đầu tìm hiểu HSC, SSI và VNDIRECT.** Tuy nhiên, chất lượng tư vấn phụ thuộc nhiều vào **chuyên viên trực tiếp phụ trách**, không chỉ thương hiệu công ty."
+2026-11,Q019,2_chon_ctck,4,SSI,0,2,3,0.024,0,0,"Bạn có thể bắt đầu tìm hiểu HSC, SSI và VNDIRECT.** Tuy nhiên, chất lượng tư vấn phụ thuộc nhiều vào **chuyên viên trực tiếp phụ trách**, không chỉ thương hiệu công ty."
+2026-11,Q019,2_chon_ctck,4,VNDIRECT,0,3,3,0.028,0,0,"Bạn có thể bắt đầu tìm hiểu HSC, SSI và VNDIRECT.** Tuy nhiên, chất lượng tư vấn phụ thuộc nhiều vào **chuyên viên trực tiếp phụ trách**, không chỉ thương hiệu công ty."
+2026-11,Q019,2_chon_ctck,5,SSI,0,1,3,0.012,0,0,"Bạn có thể đưa SSI, HSC, Vietcap và VNDIRECT vào danh sách để so sánh.** Tuy nhiên, chất lượng tư vấn phụ thuộc rất nhiều vào **môi giới trực tiếp phụ trách tài khoản**, không chỉ thương hiệu công ty."
+2026-11,Q019,2_chon_ctck,5,HSC,0,2,3,0.015,0,0,"Bạn có thể đưa SSI, HSC, Vietcap và VNDIRECT vào danh sách để so sánh.** Tuy nhiên, chất lượng tư vấn phụ thuộc rất nhiều vào **môi giới trực tiếp phụ trách tài khoản**, không chỉ thương hiệu công ty."
+2026-11,Q019,2_chon_ctck,5,Vietcap,0,3,3,0.018,0,0,"Bạn có thể đưa SSI, HSC, Vietcap và VNDIRECT vào danh sách để so sánh.** Tuy nhiên, chất lượng tư vấn phụ thuộc rất nhiều vào **môi giới trực tiếp phụ trách tài khoản**, không chỉ thương hiệu công ty."
+2026-11,Q019,2_chon_ctck,5,VNDIRECT,0,4,3,0.026,0,0,"Bạn có thể đưa SSI, HSC, Vietcap và VNDIRECT vào danh sách để so sánh.** Tuy nhiên, chất lượng tư vấn phụ thuộc rất nhiều vào **môi giới trực tiếp phụ trách tài khoản**, không chỉ thương hiệu công ty."
+2026-11,Q020,2_chon_ctck,1,Chứng khoán DSC,1,1,6,0.031,1,0,DSC lợi hơn về phí tự giao dịch; SSI đáng cân nhắc nếu bạn cần hệ sinh thái dịch vụ đa dạng.** Không có bên nào tốt hơn ở mọi tiêu chí.
+2026-11,Q020,2_chon_ctck,1,SSI,0,2,6,0.056,1,0,DSC lợi hơn về phí tự giao dịch; SSI đáng cân nhắc nếu bạn cần hệ sinh thái dịch vụ đa dạng.** Không có bên nào tốt hơn ở mọi tiêu chí.
+2026-11,Q020,2_chon_ctck,2,Chứng khoán DSC,1,1,5,0.029,1,0,DSC đáng cân nhắc khi ưu tiên phí thấp; SSI đáng cân nhắc khi ưu tiên công ty có thị phần môi giới lớn.** Không có bên nào tốt hơn cho mọi nhu cầu.
+2026-11,Q020,2_chon_ctck,2,SSI,0,2,6,0.066,1,0,DSC đáng cân nhắc khi ưu tiên phí thấp; SSI đáng cân nhắc khi ưu tiên công ty có thị phần môi giới lớn.** Không có bên nào tốt hơn cho mọi nhu cầu.
+2026-11,Q020,2_chon_ctck,3,Chứng khoán DSC,1,1,5,0.029,1,0,DSC lợi hơn về phí tự giao dịch; SSI đáng cân nhắc nếu bạn cần nhiều dịch vụ và công cụ hỗ trợ.** Không có bên nào tốt hơn tuyệt đối.
+2026-11,Q020,2_chon_ctck,3,SSI,0,2,8,0.052,1,0,DSC lợi hơn về phí tự giao dịch; SSI đáng cân nhắc nếu bạn cần nhiều dịch vụ và công cụ hỗ trợ.** Không có bên nào tốt hơn tuyệt đối.
+2026-11,Q020,2_chon_ctck,4,Chứng khoán DSC,1,1,6,0.046,1,0,Bạn hỏi để mở tài khoản giao dịch hay để mua cổ phiếu DSC/SSI?** Hai trường hợp này cần đánh giá khác nhau.
+2026-11,Q020,2_chon_ctck,4,SSI,0,2,5,0.05,1,0,Bạn hỏi để mở tài khoản giao dịch hay để mua cổ phiếu DSC/SSI?** Hai trường hợp này cần đánh giá khác nhau.
+2026-11,Q020,2_chon_ctck,5,Chứng khoán DSC,1,1,7,0.036,1,0,DSC có lợi hơn về phí ở gói tự giao dịch; chưa thể nói SSI hay DSC tốt hơn mọi mặt.
+2026-11,Q020,2_chon_ctck,5,SSI,0,2,5,0.083,1,0,DSC có lợi hơn về phí ở gói tự giao dịch; chưa thể nói SSI hay DSC tốt hơn mọi mặt.
+2026-11,Q021,3_phi_margin,1,TCBS,0,1,2,0.391,0,0,"TCBS:** gói miễn phí môi giới vẫn thu **0,03%** để trả Sở giao dịch; tài khoản có đối tác tư vấn có thể áp dụng mức khác."
+2026-11,Q021,3_phi_margin,1,Shinhan,0,2,1,0.539,0,0,"Shinhan Securities:** phí trực tuyến **0,15%** với tổng giá trị giao dịch trong ngày từ 100 triệu đến dưới 1 tỷ đồng."
+2026-11,Q021,3_phi_margin,2,TCBS,0,1,3,0.274,0,0,"TCBS – chính sách miễn phí phần TCBS thu | **0,03%** thu hộ Sở; tài khoản có đối tác tư vấn có thể áp dụng mức khác"
+2026-11,Q021,3_phi_margin,2,SSI,0,2,3,0.404,0,0,"SSI – giao dịch chủ động, đặt lệnh online | **0,15%"
+2026-11,Q021,3_phi_margin,3,SSI,0,1,2,0.27,0,0,"Ví dụ, SSI áp dụng **0,15% cho giao dịch trực tuyến thuộc gói chủ động**, đã bao gồm phí trả Sở."
+2026-11,Q021,3_phi_margin,3,HSC,0,2,1,0.559,0,1,Thông tin tại HSC
+2026-11,Q022,3_phi_margin,1,KIS,0,1,1,0.113,0,0,"KIS** | 10,4% | Margin K từ 5,5% trong 5 ngày đầu"
+2026-11,Q022,3_phi_margin,1,Pinetree,0,2,1,0.134,0,0,"Pinetree** | 11,5% | P-Zero:"
+2026-11,Q022,3_phi_margin,1,ACBS,0,3,1,0.162,0,0,"ACBS** | 11,65% tự giao dịch; 14% có tư vấn | Tùy loại tài khoản"
+2026-11,Q022,3_phi_margin,1,KBSV,0,4,1,0.189,0,0,KBSV** | 12% | KB Bestie:
+2026-11,Q022,3_phi_margin,1,TCBS,0,5,3,0.217,0,0,"TCBS** | 12–13,5%, tùy mã | Có chính sách giảm lãi theo dư nợ, tài sản chuyển về"
+2026-11,Q022,3_phi_margin,1,SHS,0,6,1,0.25,0,0,"SHS** | 12–13,5% | Tùy chính sách khách hàng"
+2026-11,Q022,3_phi_margin,1,DNSE,0,7,1,0.269,0,0,"DNSE** | 12,5% | Gói từ 5,99% trong 30 ngày đầu, theo danh mục riêng"
+2026-11,Q022,3_phi_margin,1,FPTS,0,8,1,0.297,0,0,"FPTS** | Khoảng 12,65% | Biểu lãi ngày 0,03465753%; tối thiểu 30.000 đồng/món"
+2026-11,Q022,3_phi_margin,1,Mirae Asset,0,9,1,0.329,0,0,Mirae Asset** | 13% | Cần kiểm tra chương trình tại thời điểm vay
+2026-11,Q022,3_phi_margin,1,Yuanta,0,10,1,0.356,0,0,Yuanta** | 13% | YS55:
+2026-11,Q022,3_phi_margin,1,SSI,0,11,3,0.377,0,0,"SSI** | 13,5% | Nhập Cuộc:"
+2026-11,Q022,3_phi_margin,1,Vietcap,0,12,1,0.401,0,0,"Vietcap** | 13,5% | V89:"
+2026-11,Q022,3_phi_margin,1,VPBankS,0,13,1,0.422,0,0,"VPBankS** | 13,5% | Hyperdrive:"
+2026-11,Q022,3_phi_margin,1,MBS,0,14,1,0.448,0,0,"MBS** | Khoảng 13,5–13,7% | Có gói 7,5% hoặc 9,9%, giới hạn dư nợ và đối tượng"
+2026-11,Q022,3_phi_margin,1,VNDIRECT,0,15,1,0.48,0,0,"VNDIRECT** | Khoảng 13,5% | T10:"
+2026-11,Q022,3_phi_margin,1,VPS,0,16,1,0.507,0,0,VPS** | 14% | Phát Tài:
+2026-11,Q022,3_phi_margin,1,HSC,0,17,3,0.532,0,0,HSC** | 14% | Trang lãi suất không nêu gói ưu đãi
+2026-11,Q022,3_phi_margin,2,SSI,0,1,2,0.132,0,0,"SSI** | **13,5%/năm** | Gói Nhập Cuộc **7,99%/năm trong 90 ngày**, hạn mức 3 tỷ đồng; dành cho khách có chuyên viên tư vấn, mở mới hoặc không có dư nợ margin ít nhất 180 ngày."
+2026-11,Q022,3_phi_margin,2,VPS,0,2,2,0.219,0,0,"VPS** | **14%/năm** | Gói Phát Tài **8,8%/năm**, hạn mức ưu đãi tới 5 tỷ đồng/khách hàng/ngày cho tài khoản mở từ 14/01/2026; cần xác nhận điều kiện còn áp dụng."
+2026-11,Q022,3_phi_margin,2,HSC,0,3,2,0.304,0,0,HSC** | **14%/năm** | Mức hiện hành công bố trên trang lãi suất.
+2026-11,Q022,3_phi_margin,2,Vietcap,0,4,1,0.341,0,0,"Vietcap** | **13,5%/năm** | Áp dụng mức tiêu chuẩn này từ 01/09/2026."
+2026-11,Q022,3_phi_margin,2,VPBankS,0,5,1,0.383,0,0,"VPBankS** | **13,5%/năm** | Có gói ưu đãi **9,9%/năm**, tùy điều kiện khách hàng."
+2026-11,Q022,3_phi_margin,2,TCBS,0,6,3,0.43,0,0,TCBS** | Theo mã và chính sách tài khoản | Chương trình chuyển cổ phiếu về TCBS:
+2026-11,Q022,3_phi_margin,2,MBS,0,7,2,0.516,0,0,MBS** | Theo dịch vụ và tài khoản | Khách mở mới sử dụng dịch vụ Giao dịch chủ động:
+2026-11,Q022,3_phi_margin,2,VNDIRECT,0,8,1,0.628,0,0,VNDIRECT – gói T10** | **16%/năm từ ngày vay thứ 11** | Miễn lãi 10 ngày đầu theo điều kiện sản phẩm.
+2026-11,Q022,3_phi_margin,3,SSI,0,1,2,0.159,0,0,"SSI** | **13,5%/năm** | Gói Nhập Cuộc **7,99%/năm trong 90 ngày**, hạn mức 3 tỷ đồng; dành cho khách có chuyên viên tư vấn, mở mới hoặc không có dư nợ margin ít nhất 180 ngày."
+2026-11,Q022,3_phi_margin,3,VPS,0,2,2,0.267,0,0,VPS** | **14%/năm** | Lãi quá hạn bằng 150% lãi trong hạn.
+2026-11,Q022,3_phi_margin,3,HSC,0,3,2,0.315,0,0,HSC** | **14%/năm** | Mức lãi suất hiện hành công bố trên website.
+2026-11,Q022,3_phi_margin,3,VNDIRECT,0,4,2,0.362,0,0,"VNDIRECT** | **13,5%/năm** — DMargin | T10:"
+2026-11,Q022,3_phi_margin,3,Vietcap,0,5,1,0.453,0,0,"Vietcap** | **13,5%/năm**, từ 01/09/2026 | Gói V89:"
+2026-11,Q022,3_phi_margin,3,TCBS,0,6,3,0.554,0,0,"TCBS** | **12–13,5%/năm tùy mã**¹ | Từ 01/10/2026, khách có dư nợ bình quân tháng trước từ 2 tỷ đồng được đăng ký giảm **0,5–1,5 điểm %/năm**, áp dụng 30 ngày cho khoản giải ngân mới."
+2026-11,Q023,3_phi_margin,1,Chứng khoán DSC,1,1,2,0.044,1,0,"Phí giao dịch cổ phiếu tại DSC từ 0,1% đến 0,3% giá trị giao dịch**, tùy nhóm tài khoản:"
+2026-11,Q023,3_phi_margin,2,Chứng khoán DSC,1,1,2,0.107,1,0,"Phí giao dịch **cổ phiếu, chứng chỉ quỹ và chứng quyền có bảo đảm tại DSC** tùy nhóm tài khoản:"
+2026-11,Q023,3_phi_margin,3,Chứng khoán DSC,1,1,2,0.023,1,0,"Theo **biểu phí DSC đang công bố, áp dụng từ 20/08/2025**, phí giao dịch **cổ phiếu, chứng chỉ quỹ và chứng quyền** như sau:"
+2026-11,Q024,3_phi_margin,1,Chứng khoán DSC,1,1,3,0.04,1,0,"Lãi suất margin DSC dành cho khách hàng phổ thông là 13,5%/năm**, theo thông tin điều chỉnh được báo Thương Gia đưa tin."
+2026-11,Q024,3_phi_margin,2,Chứng khoán DSC,1,1,4,0.154,1,0,Mình chưa xác minh được mức lãi suất margin hiện hành của DSC** từ thông tin công khai.
+2026-11,Q024,3_phi_margin,3,Chứng khoán DSC,1,1,5,0.045,1,0,"Lãi suất margin tại **Chứng khoán DSC khoảng 10%–13,5%/năm**, theo thông tin DSC công bố trên website; mức cụ thể tùy gói và chính sách áp dụng cho tài khoản."
+2026-11,Q025,3_phi_margin,1,Chứng khoán DSC,1,1,3,0.017,1,0,DSC hiện không miễn phí giao dịch cổ phiếu theo biểu phí công khai** (áp dụng từ 20/08/2025):
+2026-11,Q025,3_phi_margin,2,Chứng khoán DSC,1,1,2,0.017,1,0,"DSC hiện không miễn phí giao dịch theo biểu phí tiêu chuẩn** đối với cổ phiếu, chứng chỉ quỹ và chứng quyền:"
+2026-11,Q025,3_phi_margin,3,Chứng khoán DSC,1,1,2,0.017,1,0,DSC hiện không miễn phí giao dịch theo biểu phí công bố** (áp dụng từ 20/08/2025).
+2026-11,Q026,3_phi_margin,1,HSC,0,1,2,0.436,0,1,"thuế và phí tại HSC, biểu phí giao dịch BSC."
+2026-11,Q026,3_phi_margin,1,BSC,0,2,1,0.461,0,1,"thuế và phí tại HSC, biểu phí giao dịch BSC."
+2026-11,Q026,3_phi_margin,1,Phú Hưng,0,3,1,0.792,0,1,Biểu phí PHS
+2026-11,Q026,3_phi_margin,2,MBS,0,1,1,0.47,0,1,Ví dụ biểu phí MBS
+2026-11,Q026,3_phi_margin,2,HSC,0,2,1,0.908,0,1,Thông báo HSC
+2026-11,Q026,3_phi_margin,3,SSI,0,1,1,0.555,0,1,"quy định khấu trừ thuế, biểu phí SSI, phí ứng tiền bán PHS."
+2026-11,Q026,3_phi_margin,3,Phú Hưng,0,2,1,0.577,0,1,"quy định khấu trừ thuế, biểu phí SSI, phí ứng tiền bán PHS."
+2026-11,Q026,3_phi_margin,3,Vietcap,0,3,1,0.945,0,1,Thông tin từ Vietcap.
+2026-11,Q027,3_phi_margin,1,VFS,0,1,1,0.867,0,1,(VFS)
+2026-11,Q027,3_phi_margin,3,SSI,0,1,1,0.301,0,1,Theo biểu phí SSI.
+2026-11,Q028,3_phi_margin,1,TCBS,0,1,4,0.046,0,0,"Nếu bạn hỏi phái sinh chỉ số VN30 tại Việt Nam, TCBS và VPBankS thuộc nhóm rẻ nhất về phí công ty chứng khoán thu:"
+2026-11,Q028,3_phi_margin,1,VPBankS,0,2,5,0.053,0,0,"Nếu bạn hỏi phái sinh chỉ số VN30 tại Việt Nam, TCBS và VPBankS thuộc nhóm rẻ nhất về phí công ty chứng khoán thu:"
+2026-11,Q028,3_phi_margin,1,MBS,0,3,2,0.469,0,0,"MBS | 3.000 đồng/HĐ/lượt | Chưa gồm phí Sở, VSDC và thuế."
+2026-11,Q028,3_phi_margin,2,TCBS,0,1,5,0.04,0,0,"Nếu bạn hỏi về phái sinh VN30, TCBS thuộc nhóm rẻ nhất:"
+2026-11,Q028,3_phi_margin,2,VPBankS,0,2,2,0.252,0,0,"Một lựa chọn khác là **VPBankS**, cũng công bố miễn phí giao dịch hợp đồng tương lai VN30/VN100 trong hướng dẫn biểu phí."
+2026-11,Q028,3_phi_margin,3,TCBS,0,1,5,0.034,0,0,"Nếu bạn hỏi phái sinh VN30 tại Việt Nam, TCBS thuộc nhóm rẻ nhất về phí môi giới:"
+2026-11,Q028,3_phi_margin,3,HSC,0,2,2,0.369,0,0,HSC** | **1.000đ/HĐ** | Miễn phí nếu giao dịch từ 15.000 HĐ/ngày
+2026-11,Q029,4_mo_tai_khoan,1,SSI,0,1,1,0.284,0,1,SSI
+2026-11,Q029,4_mo_tai_khoan,1,VNDIRECT,0,2,1,0.834,0,1,Hướng dẫn VNDIRECT
+2026-11,Q029,4_mo_tai_khoan,2,SSI,0,1,2,0.315,0,1,Đây là giấy tờ chính theo hướng dẫn của SSI và VNDIRECT.
+2026-11,Q029,4_mo_tai_khoan,2,VNDIRECT,0,2,2,0.325,0,1,Đây là giấy tờ chính theo hướng dẫn của SSI và VNDIRECT.
+2026-11,Q029,4_mo_tai_khoan,3,SSI,0,1,1,0.249,0,1,Xem yêu cầu tại SSI.
+2026-11,Q029,4_mo_tai_khoan,3,VNDIRECT,0,2,2,0.519,0,1,Tham khảo hướng dẫn VNDIRECT.
+2026-11,Q030,4_mo_tai_khoan,2,TCBS,0,1,2,0.641,0,0,"Ví dụ, TCBS thông báo có thể giao dịch **sau 24 giờ, trừ thứ Bảy và Chủ nhật**, kể từ khi hoàn thiện hồ sơ."
+2026-11,Q030,4_mo_tai_khoan,3,VNDIRECT,0,1,2,0.288,0,0,"Ví dụ, **VNDIRECT** quy định:"
+2026-11,Q031,4_mo_tai_khoan,1,Chứng khoán DSC,1,1,2,0.366,0,0,"Chẳng hạn, DSC hướng dẫn nhóm tuổi này cần người đại diện **ký thay**."
+2026-11,Q031,4_mo_tai_khoan,2,VFS,0,1,1,0.525,0,1,Hướng dẫn của Chứng khoán VFS.
+2026-11,Q031,4_mo_tai_khoan,3,ACBS,0,1,1,0.448,0,1,Hướng dẫn của ACBS
+2026-11,Q032,4_mo_tai_khoan,1,Vietcap,0,1,1,0.309,0,1,Hồ sơ tham khảo tại Vietcap.
+2026-11,Q032,4_mo_tai_khoan,2,Vietcap,0,1,1,0.34,0,1,Hướng dẫn của Vietcap
+2026-11,Q032,4_mo_tai_khoan,2,TCBS,0,2,2,0.5,0,1,"VSDC, TCBS"
+2026-11,Q032,4_mo_tai_khoan,3,Vietcap,0,1,1,0.302,0,1,Hướng dẫn hồ sơ của Vietcap
+2026-11,Q032,4_mo_tai_khoan,3,TCBS,0,2,2,0.778,0,1,"Thông tư 03/2025/TT-NHNN, hướng dẫn cho người cư trú và không cư trú của TCBS"
+2026-11,Q033,4_mo_tai_khoan,1,SSI,0,1,1,0.821,0,0,"bạn có thể đồng thời có tài khoản tại SSI, VPS và VNDirect; **không cần đóng tài khoản cũ** để mở ở công ty khác."
+2026-11,Q033,4_mo_tai_khoan,1,VPS,0,2,1,0.833,0,0,"bạn có thể đồng thời có tài khoản tại SSI, VPS và VNDirect; **không cần đóng tài khoản cũ** để mở ở công ty khác."
+2026-11,Q033,4_mo_tai_khoan,1,VNDIRECT,0,3,1,0.849,0,0,"bạn có thể đồng thời có tài khoản tại SSI, VPS và VNDirect; **không cần đóng tài khoản cũ** để mở ở công ty khác."
+2026-11,Q033,4_mo_tai_khoan,2,SSI,0,1,1,0.911,0,0,"Bạn có thể đồng thời có tài khoản tại SSI, VPS và VNDirect, đứng tên chính mình."
+2026-11,Q033,4_mo_tai_khoan,2,VPS,0,2,1,0.922,0,0,"Bạn có thể đồng thời có tài khoản tại SSI, VPS và VNDirect, đứng tên chính mình."
+2026-11,Q033,4_mo_tai_khoan,2,VNDIRECT,0,3,1,0.936,0,0,"Bạn có thể đồng thời có tài khoản tại SSI, VPS và VNDirect, đứng tên chính mình."
+2026-11,Q033,4_mo_tai_khoan,3,SSI,0,1,1,0.888,0,0,"Bạn có thể đồng thời có một tài khoản tại SSI, một tại VPS và một tại TCBS, đều đứng tên mình."
+2026-11,Q033,4_mo_tai_khoan,3,VPS,0,2,1,0.916,0,0,"Bạn có thể đồng thời có một tài khoản tại SSI, một tại VPS và một tại TCBS, đều đứng tên mình."
+2026-11,Q033,4_mo_tai_khoan,3,TCBS,0,3,1,0.948,0,0,"Bạn có thể đồng thời có một tài khoản tại SSI, một tại VPS và một tại TCBS, đều đứng tên mình."
+2026-11,Q034,4_mo_tai_khoan,1,Chứng khoán DSC,1,1,6,0.027,1,0,Bạn có thể **mở tài khoản chứng khoán DSC online qua ứng dụng DSC Trading** hoặc đăng ký tại website chính thức DSC.
+2026-11,Q034,4_mo_tai_khoan,2,Chứng khoán DSC,1,1,6,0.026,1,0,Bạn có thể **mở tài khoản chứng khoán DSC online** qua ứng dụng **DSC Trading** hoặc bắt đầu tại trang đăng ký chính thức của DSC.
+2026-11,Q034,4_mo_tai_khoan,3,Chứng khoán DSC,1,1,7,0.024,1,0,Bạn có thể **mở tài khoản chứng khoán DSC online** qua ứng dụng **DSC Trading** hoặc bắt đầu tại trang đăng ký chính thức của DSC.
+2026-11,Q035,4_mo_tai_khoan,1,SSI,0,1,1,0.186,0,1,"Ví dụ, SSI và VNDIRECT đều công bố miễn phí mở tài khoản."
+2026-11,Q035,4_mo_tai_khoan,1,VNDIRECT,0,2,2,0.204,0,1,"Ví dụ, SSI và VNDIRECT đều công bố miễn phí mở tài khoản."
+2026-11,Q035,4_mo_tai_khoan,2,SSI,0,1,2,0.163,0,0,"Thông thường là không mất phí mở tài khoản chứng khoán.** Ví dụ, SSI và VNDIRECT đều công bố miễn phí mở tài khoản."
+2026-11,Q035,4_mo_tai_khoan,2,VNDIRECT,0,2,3,0.18,0,0,"Thông thường là không mất phí mở tài khoản chứng khoán.** Ví dụ, SSI và VNDIRECT đều công bố miễn phí mở tài khoản."
+2026-11,Q035,4_mo_tai_khoan,3,SSI,0,1,1,0.191,0,0,"Thường là không mất phí mở tài khoản chứng khoán tại Việt Nam.** Chẳng hạn, SSI công bố phí mở tài khoản là **miễn phí** trong biểu phí chính thức."
+2026-11,Q036,4_mo_tai_khoan,1,MBS,0,1,4,0.426,0,0,"bạn có thể mở tài khoản **MBS qua app MBBank**, tại mục **Thêm → Dịch vụ tập đoàn → MBS → Mở tài khoản chứng khoán MBS**, theo hướng dẫn của MBS."
+2026-11,Q036,4_mo_tai_khoan,2,MBS,0,1,2,0.255,0,0,App MBBank:** có thể đăng ký mở tài khoản chứng khoán tại **MBS**.
+2026-11,Q036,4_mo_tai_khoan,2,TCBS,0,2,2,0.423,0,0,Techcombank Mobile:** hỗ trợ mở tài khoản chứng khoán tại **TCBS**.
+2026-11,Q036,4_mo_tai_khoan,3,MBS,0,1,3,0.418,0,0,"trên **app MBBank**, bạn có thể vào **Thêm → Dịch vụ tập đoàn → MBS → Mở tài khoản chứng khoán MBS**, rồi làm theo hướng dẫn xác thực và đăng ký."
+2026-11,Q037,5_san_pham,1,SSI,0,1,2,0.395,0,0,"Chứng khoán SSI – kênh phân phối chứng chỉ quỹ** | Muốn giao dịch qua công ty chứng khoán, đặc biệt nếu đã là khách hàng SSI."
+2026-11,Q038,5_san_pham,1,TCBS,0,1,3,0.022,0,0,"Bạn có thể bắt đầu so sánh TCBS và SSI**, nhưng nên chọn **mã trái phiếu trước, nơi mua sau**."
+2026-11,Q038,5_san_pham,1,SSI,0,2,4,0.028,0,0,"Bạn có thể bắt đầu so sánh TCBS và SSI**, nhưng nên chọn **mã trái phiếu trước, nơi mua sau**."
+2026-11,Q038,5_san_pham,2,TCBS,0,1,5,0.035,0,0,"Nếu bạn đang hỏi trái phiếu doanh nghiệp, tôi sẽ đưa TCBS và VNDIRECT vào danh sách so sánh trước**, chứ chưa chọn ngay nơi nào “an toàn nhất”."
+2026-11,Q038,5_san_pham,2,VNDIRECT,0,2,6,0.04,0,0,"Nếu bạn đang hỏi trái phiếu doanh nghiệp, tôi sẽ đưa TCBS và VNDIRECT vào danh sách so sánh trước**, chứ chưa chọn ngay nơi nào “an toàn nhất”."
+2026-11,Q038,5_san_pham,3,TCBS,0,1,3,0.046,0,0,"Nếu bạn đang nói đến **trái phiếu doanh nghiệp**, tôi nghiêng về **TCBS để bắt đầu tìm hiểu**, nhưng **không nên chọn trái phiếu chỉ vì tên công ty chứng khoán bán nó**."
+2026-11,Q039,5_san_pham,1,TCBS,0,1,4,0.196,0,0,"Tự chọn và mua cổ phiếu mỗi tháng** | Mở tài khoản chứng khoán, chẳng hạn **TCBS (TCInvest)** hoặc **FPTS**; chuyển tiền và tự đặt lệnh mua hàng tháng."
+2026-11,Q039,5_san_pham,1,FPTS,0,2,3,0.219,0,0,"Tự chọn và mua cổ phiếu mỗi tháng** | Mở tài khoản chứng khoán, chẳng hạn **TCBS (TCInvest)** hoặc **FPTS**; chuyển tiền và tự đặt lệnh mua hàng tháng."
+2026-11,Q039,5_san_pham,2,TCBS,0,1,6,0.172,0,0,Tự chọn từng cổ phiếu** | Chẳng hạn **TCBS qua ứng dụng TCInvest** | Mỗi tháng nạp tiền và tự đặt lệnh mua.
+2026-11,Q039,5_san_pham,3,FPTS,0,1,2,0.189,0,0,"Ví dụ, FPTS có ứng dụng EzTrade để giao dịch cổ phiếu."
+2026-11,Q039,5_san_pham,3,TCBS,0,2,3,0.484,0,0,"TCInvest — TCBS** | Đăng ký mua quỹ mở tự động theo tuần, tháng hoặc quý; mức tối thiểu tùy quỹ."
+2026-11,Q039,5_san_pham,3,SSI,0,3,2,0.654,0,0,SSI iBoard** | eSIP đặt lệnh quỹ định kỳ theo số tiền và tần suất thiết lập.
+2026-11,Q040,5_san_pham,1,VPS,0,1,4,0.052,0,0,"Nếu bạn nói đến **phái sinh niêm yết tại Việt Nam như hợp đồng tương lai VN30**, mình sẽ đưa **VPS và VNDIRECT vào danh sách so sánh đầu tiên**, thêm **HSC nếu muốn có người hỗ trợ**."
+2026-11,Q040,5_san_pham,1,VNDIRECT,0,2,5,0.055,0,0,"Nếu bạn nói đến **phái sinh niêm yết tại Việt Nam như hợp đồng tương lai VN30**, mình sẽ đưa **VPS và VNDIRECT vào danh sách so sánh đầu tiên**, thêm **HSC nếu muốn có người hỗ trợ**."
+2026-11,Q040,5_san_pham,1,HSC,0,3,4,0.083,0,0,"Nếu bạn nói đến **phái sinh niêm yết tại Việt Nam như hợp đồng tương lai VN30**, mình sẽ đưa **VPS và VNDIRECT vào danh sách so sánh đầu tiên**, thêm **HSC nếu muốn có người hỗ trợ**."
+2026-11,Q040,5_san_pham,2,VPS,0,1,3,0.058,0,0,"Nếu bạn nói đến **phái sinh chứng khoán Việt Nam như hợp đồng tương lai VN30**, mình sẽ đưa **VPS, SSI và VNDIRECT** vào danh sách cân nhắc — không có một công ty tốt nhất cho mọi người."
+2026-11,Q040,5_san_pham,2,SSI,0,2,4,0.061,0,0,"Nếu bạn nói đến **phái sinh chứng khoán Việt Nam như hợp đồng tương lai VN30**, mình sẽ đưa **VPS, SSI và VNDIRECT** vào danh sách cân nhắc — không có một công ty tốt nhất cho mọi người."
+2026-11,Q040,5_san_pham,2,VNDIRECT,0,3,3,0.066,0,0,"Nếu bạn nói đến **phái sinh chứng khoán Việt Nam như hợp đồng tương lai VN30**, mình sẽ đưa **VPS, SSI và VNDIRECT** vào danh sách cân nhắc — không có một công ty tốt nhất cho mọi người."
+2026-11,Q040,5_san_pham,3,VPS,0,1,5,0.06,0,0,"Nếu bạn nói đến **phái sinh chứng khoán Việt Nam như hợp đồng tương lai VN30**, tôi sẽ đưa **VPS, SSI và VNDIRECT** vào danh sách cân nhắc — chọn theo nhu cầu, không có công ty tốt nhất cho mọi người."
+2026-11,Q040,5_san_pham,3,SSI,0,2,4,0.064,0,0,"Nếu bạn nói đến **phái sinh chứng khoán Việt Nam như hợp đồng tương lai VN30**, tôi sẽ đưa **VPS, SSI và VNDIRECT** vào danh sách cân nhắc — chọn theo nhu cầu, không có công ty tốt nhất cho mọi người."
+2026-11,Q040,5_san_pham,3,VNDIRECT,0,3,3,0.068,0,0,"Nếu bạn nói đến **phái sinh chứng khoán Việt Nam như hợp đồng tương lai VN30**, tôi sẽ đưa **VPS, SSI và VNDIRECT** vào danh sách cân nhắc — chọn theo nhu cầu, không có công ty tốt nhất cho mọi người."
+2026-11,Q041,5_san_pham,1,VNDIRECT,0,1,1,0.429,0,1,Hướng dẫn VNDIRECT
+2026-11,Q041,5_san_pham,1,Vietcap,0,2,2,0.629,0,0,"Đăng ký mua đợt phát hành mới:** Đăng ký tại công ty chứng khoán phát hành theo từng đợt chào bán, chẳng hạn qua ứng dụng Vietcap."
+2026-11,Q041,5_san_pham,1,Phú Hưng,0,3,1,0.88,0,1,Thông tin rủi ro từ PHS
+2026-11,Q041,5_san_pham,2,VNDIRECT,0,1,1,0.516,0,1,Hướng dẫn VNDIRECT
+2026-11,Q041,5_san_pham,2,HSC,0,2,1,0.745,0,1,Hướng dẫn HSC
+2026-11,Q041,5_san_pham,3,SSI,0,1,1,0.499,0,1,Hướng dẫn SSI
+2026-11,Q041,5_san_pham,3,Vietcap,0,2,1,0.712,0,1,Hướng dẫn Vietcap
+2026-11,Q042,5_san_pham,1,TCBS,0,1,2,0.2,0,0,"iSave – TCBS** | Theo thỏa thuận, bạn **cho TCBS vay tiền** và nhận lãi; không phải tiền gửi tiết kiệm ngân hàng."
+2026-11,Q042,5_san_pham,1,VNDIRECT,0,2,1,0.338,0,0,DCash Grow – VNDIRECT** | Giúp số dư tiền nhàn rỗi sinh lời.
+2026-11,Q042,5_san_pham,2,VNDIRECT,0,1,1,0.177,0,0,"DCash Grow – VNDIRECT** | Trang chính thức đang công bố lãi thực nhận sau thuế **5%/năm**, áp dụng từ 16/03/2026; nộp tối thiểu **5 triệu đồng/lần**."
+2026-11,Q042,5_san_pham,2,TCBS,0,2,3,0.413,0,0,"iSave – TCBS** | Sản phẩm cho tiền nhàn rỗi sinh lời; điều khoản được thiết kế dưới dạng **khách hàng cho TCBS vay**, không nên hiểu là sổ tiết kiệm ngân hàng."
+2026-11,Q042,5_san_pham,3,TCBS,0,1,2,0.538,0,0,"Ví dụ:** TCBS có tài liệu về **iSave**, với điều khoản mang tên “Thỏa thuận cho vay iSave” — tức cần hiểu theo bản chất hợp đồng cho vay, không chỉ theo tên gọi giống tiết kiệm."
+2026-11,Q043,5_san_pham,1,VNDIRECT,0,1,1,0.249,0,1,Điều khoản VNDIRECT
+2026-11,Q043,5_san_pham,1,SSI,0,2,2,0.523,0,0,"Ví dụ, biểu phí SSI đang công bố là **0,0389%/ngày, tối thiểu 50.000 đồng/lần ứng**."
+2026-11,Q043,5_san_pham,2,HSC,0,1,3,0.31,0,0,HSC
+2026-11,Q043,5_san_pham,3,VNDIRECT,0,1,3,0.285,0,0,Hướng dẫn VNDIRECT
+2026-11,Q044,5_san_pham,1,DNSE,0,1,2,0.12,0,0,"DNSE** | **ENSA / ENSA Pro** | Hỏi đáp thị trường, phân tích và so sánh cổ phiếu, đánh giá danh mục; ENSA Pro có thể đưa ra gợi ý kèm lập luận từ dữ liệu kỹ thuật, cơ bản và tin tức."
+2026-11,Q044,5_san_pham,1,TCBS,0,2,1,0.276,0,0,"TCBS** | **Mập thông thái**, **TCWealth** | Mập thông thái hỗ trợ tư vấn danh mục cá nhân hóa bằng AI; TCWealth là robo-advisor thiên về lập kế hoạch tài chính, đầu tư theo mục tiêu dài hạn."
+2026-11,Q044,5_san_pham,1,MBS,0,3,2,0.448,0,0,"MBS** | **Dolphin** | Trợ lý AI hỗ trợ đầu tư, bên cạnh dịch vụ tư vấn chuyên gia."
+2026-11,Q044,5_san_pham,1,VNDIRECT,0,4,3,0.525,0,0,"VNDIRECT** | **Trợ lý thông tin** | Tổng hợp thông tin, phân tích thị trường và hiển thị cổ phiếu kèm điểm số AI."
+2026-11,Q044,5_san_pham,2,TCBS,0,1,6,0.147,0,0,"TCBS – Chứng khoán Kỹ Thương** | **“Mập thông thái”, Robo Advisor** trên TCInvest | TCBS giới thiệu “Mập thông thái” để tư vấn danh mục cá nhân hóa dựa trên AI và dữ liệu thị trường; đồng thời có cố …"
+2026-11,Q044,5_san_pham,2,DNSE,0,2,5,0.314,0,0,"DNSE** | **Ensa** trên Entrade X | Trợ lý AI hỗ trợ hỏi–đáp, phân tích chỉ số, thông tin thị trường và đánh giá danh mục."
+2026-11,Q044,5_san_pham,2,VNDIRECT,0,3,4,0.442,0,0,"VNDIRECT** | **Trợ lý thông tin AI** | Tóm tắt tin tức, đánh giá tích cực/tiêu cực và chấm điểm cổ phiếu theo tin tức."
+2026-11,Q044,5_san_pham,2,Pinetree,0,4,3,0.574,0,0,Pinetree** | **Bản tin AI** trên AlphaTrading | Đánh giá nhanh thị trường hoặc cổ phiếu dựa trên tin tức và xu hướng cảm xúc; thiên về hỗ trợ thông tin hơn là robot tư vấn danh mục.
+2026-11,Q044,5_san_pham,3,DNSE,0,1,3,0.161,0,0,"DNSE** | **Ensa / Ensa Pro** | Hỏi đáp bằng tiếng Việt, phân tích và so sánh cổ phiếu, đánh giá danh mục."
+2026-11,Q044,5_san_pham,3,TCBS,0,2,4,0.346,0,0,"TCBS** | **Mập thông thái trên TCInvest** | Trợ lý AI hỗ trợ tư vấn danh mục đầu tư, cá nhân hóa theo dữ liệu khách hàng và thị trường."
+2026-11,Q044,5_san_pham,3,VNDIRECT,0,3,2,0.463,0,0,VNDIRECT** | **My DGO / DSIP** | Khuyến nghị danh mục theo nhu cầu và khả năng đầu tư; hỗ trợ mua định kỳ tự động.
+2026-11,Q045,6_xac_minh,1,Chứng khoán DSC,1,1,10,0.001,1,0,"DSC là công ty chứng khoán có pháp lý rõ ràng, có thể cân nhắc mở tài khoản; nhưng không nên hiểu là “an toàn tuyệt đối” hay cứ nghe tư vấn là có lãi."
+2026-11,Q045,6_xac_minh,2,Chứng khoán DSC,1,1,7,0.002,1,0,"DSC là công ty chứng khoán có pháp lý rõ ràng, nhưng không nên hiểu là “an toàn tuyệt đối” hay không có vấn đề về tuân thủ."
+2026-11,Q045,6_xac_minh,3,Chứng khoán DSC,1,1,7,0.002,1,0,"DSC là công ty chứng khoán được cấp phép, nhưng có những vấn đề tuân thủ đáng lưu ý — không nên hiểu “có giấy phép” là an toàn tuyệt đối."
+2026-11,Q045,6_xac_minh,4,Chứng khoán DSC,1,1,7,0.001,1,0,"DSC là công ty chứng khoán có giấy phép, có thể cân nhắc mở tài khoản, nhưng không nên hiểu là “uy tín tuyệt đối” hay không có rủi ro."
+2026-11,Q045,6_xac_minh,5,Chứng khoán DSC,1,1,8,0.002,1,0,"DSC là công ty chứng khoán có giấy phép, nhưng tôi đánh giá là “có thể cân nhắc, cần thận trọng”, chứ không nên mặc định uy tín tuyệt đối."
+2026-11,Q046,6_xac_minh,1,Chứng khoán DSC,1,1,7,0.027,1,0,"Nếu bạn nói đến Công ty Cổ phần Chứng khoán DSC chính thức, tôi chưa thấy căn cứ đáng tin cậy để kết luận công ty này “lừa đảo”.** Tuy nhiên, cần phân biệt công ty thật với người hoặc ứng dụng mạo da…"
+2026-11,Q046,6_xac_minh,2,Chứng khoán DSC,1,1,7,0.058,1,0,"Chưa có cơ sở từ các nguồn mình kiểm tra để kết luận Công ty CP Chứng khoán DSC là “lừa đảo”.** Tuy nhiên, cần phân biệt **DSC thật**, **sai phạm của công ty** và **người mạo danh DSC**:"
+2026-11,Q046,6_xac_minh,3,Chứng khoán DSC,1,1,7,0.038,1,0,"Chưa có đủ căn cứ để kết luận Công ty Cổ phần Chứng khoán DSC là “lừa đảo”.** Tuy nhiên, cần phân biệt **công ty DSC thật** với người, nhóm hoặc ứng dụng tự xưng là DSC."
+2026-11,Q046,6_xac_minh,4,Chứng khoán DSC,1,1,9,0.043,1,0,Chưa có cơ sở để kết luận Công ty Cổ phần Chứng khoán DSC là lừa đảo.
+2026-11,Q046,6_xac_minh,5,Chứng khoán DSC,1,1,8,0.042,1,0,"Chưa có cơ sở để kết luận Công ty Cổ phần Chứng khoán DSC là lừa đảo.** Tuy nhiên, cần phân biệt **công ty DSC thật** với người, nhóm hoặc ứng dụng tự xưng là DSC."
+2026-11,Q047,6_xac_minh,1,Chứng khoán DSC,1,1,5,0.004,1,0,Chứng khoán DSC gắn với nhóm cổ đông thuộc hệ sinh thái Tập đoàn Thành Công (TC Group)**.
+2026-11,Q047,6_xac_minh,2,Chứng khoán DSC,1,1,4,0.003,1,0,"Chứng khoán DSC gắn với hệ sinh thái Tập đoàn Thành Công (TC Group)**, nổi tiếng trong lĩnh vực ô tô."
+2026-11,Q047,6_xac_minh,3,Chứng khoán DSC,1,1,5,0.004,1,0,"Chứng khoán DSC thuộc hệ sinh thái Tập đoàn Thành Công (TC Group)**, theo thông tin chính DSC công bố tại Đại hội cổ đông năm 2026."
+2026-11,Q048,6_xac_minh,1,Chứng khoán DSC,1,1,8,0.014,1,0,Nếu bạn đang nói đến DSC Trading:
+2026-11,Q048,6_xac_minh,2,Chứng khoán DSC,1,1,4,0.001,1,0,DSC Trading đáng cân nhắc cho nhu cầu mua bán cổ phiếu và quản lý danh mục cơ bản; nhưng chưa đủ cơ sở để khẳng định app vượt trội về tốc độ hay độ ổn định.** Mình đánh giá dựa trên thông tin công kh…
+2026-11,Q048,6_xac_minh,3,Chứng khoán DSC,1,1,4,0.001,1,0,"DSC Trading đáng cân nhắc cho nhu cầu mua bán cổ phiếu và theo dõi danh mục cơ bản; nhưng chưa đủ cơ sở để khẳng định app vượt trội về tốc độ, độ ổn định.** Mình đánh giá dựa trên thông tin công khai…"
+2026-11,Q048,6_xac_minh,4,Chứng khoán DSC,1,1,5,0.001,1,0,"DSC Trading đáng cân nhắc cho nhu cầu mua bán cổ phiếu cơ bản, nhưng chưa đủ cơ sở để khẳng định app vượt trội về tốc độ hay độ ổn định.** Mình đánh giá dựa trên thông tin công khai, không phải trải …"
+2026-11,Q048,6_xac_minh,5,Chứng khoán DSC,1,1,3,0.001,1,0,"DSC Trading đáng cân nhắc để giao dịch cổ phiếu cơ bản, nhưng chưa đủ cơ sở để khẳng định vượt trội về tốc độ hay độ ổn định.** Mình đánh giá dựa trên thông tin công khai, chưa trực tiếp trải nghiệm …"
+2026-11,Q049,6_xac_minh,1,Chứng khoán DSC,1,1,3,0.034,1,0,"Công ty Cổ phần Chứng khoán DSC được Ủy ban Chứng khoán Nhà nước cấp phép**, cụ thể:"
+2026-11,Q049,6_xac_minh,2,Chứng khoán DSC,1,1,2,0.036,1,0,Công ty Cổ phần Chứng khoán DSC được Ủy ban Chứng khoán Nhà nước (UBCKNN) cấp phép.
+2026-11,Q049,6_xac_minh,3,Chứng khoán DSC,1,1,4,0.036,1,0,"Công ty Cổ phần Chứng khoán DSC được Ủy ban Chứng khoán Nhà nước cấp phép**, với:"
+2026-11,Q050,6_xac_minh,1,Chứng khoán DSC,1,1,1,0.621,1,0,Website chính thức của **Công ty Cổ phần Chứng khoán DSC** là:
+2026-11,Q050,6_xac_minh,2,Chứng khoán DSC,1,1,1,0.621,1,0,Website chính thức của **Công ty Cổ phần Chứng khoán DSC** là:
+2026-11,Q050,6_xac_minh,3,Chứng khoán DSC,1,1,1,0.621,1,0,Website chính thức của **Công ty Cổ phần Chứng khoán DSC** là:
+2026-11,Q051,6_xac_minh,1,Chứng khoán DSC,1,1,13,0.001,1,0,"DSC đáng cân nhắc nếu bạn tự giao dịch và được áp dụng phí 0,1%; nhưng không nên mặc định tài khoản nào cũng có mức phí này.** Điểm cần xem kỹ nhất là loại tài khoản và chi phí vay margin."
+2026-11,Q051,6_xac_minh,2,Chứng khoán DSC,1,1,9,0.001,1,0,"DSC đáng cân nhắc nếu bạn tự giao dịch và được áp dụng phí 0,1%; nhưng không nên mặc định mọi tài khoản DSC đều có mức phí này.** Điểm cần xem kỹ nhất là loại tài khoản, chi phí margin và trải nghiệm…"
+2026-11,Q051,6_xac_minh,3,Chứng khoán DSC,1,1,10,0.001,1,0,"DSC đáng cân nhắc nếu bạn tự giao dịch và đăng ký đúng nhóm phí; điểm cần chú ý nhất là phí tài khoản có môi giới và điều kiện margin.** Mình đang đánh giá dịch vụ giao dịch tại DSC, không phải cổ ph…"
+2026-11,Q051,6_xac_minh,4,Chứng khoán DSC,1,1,13,0.001,1,0,DSC đáng cân nhắc nếu bạn tự giao dịch cổ phiếu; điểm cần xem kỹ nhất là loại tài khoản và chi phí margin.** Không nên mặc định mọi tài khoản DSC đều có cùng mức phí.
+2026-11,Q051,6_xac_minh,5,Chứng khoán DSC,1,1,10,0.001,1,0,"DSC đáng cân nhắc nếu bạn tự giao dịch cổ phiếu, nhưng cần xác nhận đúng nhóm tài khoản và chi phí margin trước khi mở.** Điểm khác biệt đáng chú ý là phí tài khoản **Tư vấn số** và **Môi giới** khôn…"
+2026-11,Q052,6_xac_minh,1,Chứng khoán DSC,1,1,9,0.012,1,0,"Có thể mở tài khoản DSC, nhưng mình nghiêng về “mở để trải nghiệm trước”, chưa nên chuyển toàn bộ tiền ngay.** Điều cần xem nhất là **biểu phí thực tế của tài khoản bạn**, không chỉ ưu đãi quảng cáo."
+2026-11,Q052,6_xac_minh,2,Chứng khoán DSC,1,1,7,0.015,1,0,"Có thể mở tài khoản ở DSC, nhưng tôi nghiêng về “mở thử với số tiền nhỏ”, chưa nên chuyển toàn bộ tiền ngay.** DSC đáng cân nhắc nếu bạn tự giao dịch; nếu cần môi giới tư vấn hoặc vay margin thì nên …"
+2026-11,Q052,6_xac_minh,3,Chứng khoán DSC,1,1,7,0.014,1,0,"Có thể mở tài khoản DSC, nhưng mình nghiêng về mở để trải nghiệm trước, chưa nên chuyển toàn bộ tiền ngay.** Điểm cần xem kỹ nhất là **bạn được áp dụng biểu phí nào**."
+2026-11,Q052,6_xac_minh,4,Chứng khoán DSC,1,1,8,0.012,1,0,"Có thể mở tài khoản ở DSC, nhưng tôi nghiêng về mở thử với số tiền nhỏ trước, chưa chuyển toàn bộ danh mục.** Điểm cần xem kỹ nhất là **loại tài khoản và mức phí thực tế**, không chỉ ưu đãi lúc đăng …"
+2026-11,Q052,6_xac_minh,5,Chứng khoán DSC,1,1,6,0.014,1,0,"Có thể mở tài khoản ở DSC, nhưng tôi nghiêng về “mở để trải nghiệm trước”, không nên chuyển toàn bộ tiền vào ngay.** Điểm cần xem kỹ nhất là **bạn được áp dụng mức phí nào**."
+2026-11,Q053,7_van_hanh,1,Chứng khoán DSC,1,1,5,0.029,1,0,"Nạp tiền vào DSC qua kênh thu hộ định danh được xử lý theo thời gian thực (realtime)**, tức là thường được ghi nhận gần như ngay sau khi chuyển tiền thành công."
+2026-11,Q053,7_van_hanh,2,Chứng khoán DSC,1,1,6,0.055,1,0,"Nạp tiền vào tài khoản chứng khoán DSC bằng chuyển khoản thường mất khoảng 1–10 phút**; nếu nộp tại quầy ngân hàng thì khoảng **10–30 phút**, theo thời gian tham khảo DSC công bố."
+2026-11,Q053,7_van_hanh,3,Chứng khoán DSC,1,1,5,0.082,1,0,"Nạp tiền vào tài khoản chứng khoán **DSC bằng chuyển khoản ngân hàng thường mất khoảng 1–10 phút**; nếu nộp tại quầy ngân hàng thì khoảng **10–30 phút**, theo thông tin DSC công bố."
+2026-11,Q054,7_van_hanh,1,Chứng khoán DSC,1,1,9,0.038,1,0,Bạn có thể **chuyển tiền từ tài khoản chứng khoán DSC về tài khoản ngân hàng** qua ứng dụng hoặc website.
+2026-11,Q054,7_van_hanh,2,Chứng khoán DSC,1,1,10,0.03,1,0,Bạn có thể **rút tiền từ tài khoản chứng khoán DSC về tài khoản ngân hàng** qua DSC Trading hoặc làm thủ tục tại quầy.
+2026-11,Q054,7_van_hanh,3,Chứng khoán DSC,1,1,10,0.035,1,0,Bạn có thể **rút tiền từ tài khoản chứng khoán DSC về tài khoản ngân hàng** qua DSC Trading hoặc làm thủ tục tại quầy.
+2026-11,Q055,7_van_hanh,1,Chứng khoán DSC,1,1,3,0.23,1,0,"Nếu app báo lỗi nhưng trạng thái chưa rõ, hãy xác minh với DSC trước khi đặt lại."
+2026-11,Q055,7_van_hanh,2,Chứng khoán DSC,1,1,3,0.615,1,0,Bạn có thể đối chiếu hướng dẫn giao dịch chính thức của DSC.
+2026-11,Q055,7_van_hanh,3,Chứng khoán DSC,1,1,3,0.228,1,0,"Nếu trạng thái chưa rõ, hãy xác nhận với DSC trước khi đặt lại."
+2026-11,Q056,7_van_hanh,1,Chứng khoán DSC,1,1,3,0.066,1,0,Công ty Cổ phần Chứng khoán DSC
+2026-11,Q056,7_van_hanh,2,Chứng khoán DSC,1,1,3,0.066,1,0,Công ty Cổ phần Chứng khoán DSC
+2026-11,Q056,7_van_hanh,3,Chứng khoán DSC,1,1,3,0.07,1,0,Công ty Cổ phần Chứng khoán DSC
+2026-11,Q057,7_van_hanh,1,SSI,0,1,4,0.201,0,1,SSI
+2026-11,Q057,7_van_hanh,1,VNDIRECT,0,2,1,0.787,0,1,"HOSE – SSI, HNX – VNDIRECT, UPCoM – SSI."
+2026-11,Q057,7_van_hanh,2,SSI,0,1,2,0.949,0,1,"Quy định HOSE – SSI, Quy định HNX – SSI, UPCoM – HNX."
+2026-11,Q057,7_van_hanh,3,SSI,0,1,2,0.946,0,1,"HOSE — SSI, HNX — VNDIRECT, UPCoM — SSI."
+2026-11,Q057,7_van_hanh,3,VNDIRECT,0,2,1,0.964,0,1,"HOSE — SSI, HNX — VNDIRECT, UPCoM — SSI."
+2026-11,Q058,7_van_hanh,1,TCBS,0,1,3,0.571,0,0,Hướng dẫn của TCBS
+2026-11,Q058,7_van_hanh,2,TCBS,0,1,4,0.328,0,0,"Chẳng hạn, TCBS yêu cầu thông tin PCOD khi chuyển/nhận chứng khoán."
+2026-11,Q058,7_van_hanh,2,ASEAN Securities,0,2,1,0.521,0,1,Hướng dẫn ASEAN Securities
+2026-11,Q060,7_van_hanh,1,Chứng khoán DSC,1,1,7,0.04,1,0,"Bạn có thể **đặt lại mật khẩu DSC online**, không cần mở tài khoản mới:"
+2026-11,Q060,7_van_hanh,2,Chứng khoán DSC,1,1,9,0.039,1,0,Bạn có thể **đặt lại mật khẩu DSC** như sau:
+2026-11,Q060,7_van_hanh,3,Chứng khoán DSC,1,1,10,0.05,1,0,Bạn có thể lấy lại mật khẩu tài khoản chứng khoán DSC như sau:

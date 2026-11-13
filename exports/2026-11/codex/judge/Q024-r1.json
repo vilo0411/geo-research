@@ -1,0 +1,57 @@
+{
+ "prompt_id": "Q024",
+ "run": "1",
+ "judge_version": 3,
+ "input_sha": "be9cd6e2d59728211ccc36d936656384e574898f",
+ "model": "gpt-6.1-sol",
+ "started_at": "2026-11-13T16:27:45",
+ "ok": true,
+ "duration_sec": 13.6,
+ "usage": {
+  "input_tokens": 8935,
+  "cached_input_tokens": 0,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 368,
+  "reasoning_output_tokens": 0
+ },
+ "warnings": [],
+ "verdict": {
+  "answer_type": "mot_ctck",
+  "top_pick": null,
+  "entities": [
+   {
+    "entity": "Chứng khoán DSC",
+    "sentiment": 0,
+    "evidence": "Lãi suất margin DSC dành cho khách hàng phổ thông là 13,5%/năm",
+    "recommendation": "chi_liet_ke",
+    "list_position": null,
+    "attributes": [
+     "margin_lai_suat",
+     "khuyen_mai"
+    ],
+    "positioning": "Lãi margin phổ thông 13,5%/năm, ưu đãi tùy gói và điều kiện",
+    "best_for": "",
+    "drawback": "Lãi suất có thể thay đổi theo từng thời kỳ",
+    "products": [],
+    "claims": [
+     {
+      "attribute": "margin_lai_suat",
+      "claim": "Lãi suất margin dành cho khách hàng phổ thông là 13,5%/năm.",
+      "quote": "Lãi suất margin DSC dành cho khách hàng phổ thông là 13,5%/năm"
+     },
+     {
+      "attribute": "khuyen_mai",
+      "claim": "DSC giới thiệu lãi suất ưu đãi từ 10%–13,5%/năm, tùy gói và điều kiện.",
+      "quote": "mức ưu đãi từ 10%–13,5%/năm**, tùy gói và điều kiện áp dụng."
+     },
+     {
+      "attribute": "margin_lai_suat",
+      "claim": "Vay 100 triệu trong 30 ngày với lãi suất 13,5%/năm tốn khoảng 1,11 triệu đồng tiền lãi, theo cơ sở 365 ngày/năm.",
+      "quote": "vay **100 triệu trong 30 ngày** ở mức 13,5%/năm thì tiền lãi khoảng **1,11 triệu đồng** (tính trên cơ sở 365 ngày/năm)."
+     }
+    ]
+   }
+  ]
+ },
+ "error": ""
+}

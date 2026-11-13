@@ -1,0 +1,52 @@
+{
+ "prompt_id": "Q053",
+ "run": "1",
+ "judge_version": 3,
+ "input_sha": "ad466d934cd15cb2abc4ee0cee1f6371b5e0e079",
+ "model": "gpt-6.1-sol",
+ "started_at": "2026-11-13T16:35:24",
+ "ok": true,
+ "duration_sec": 10.9,
+ "usage": {
+  "input_tokens": 8920,
+  "cached_input_tokens": 7296,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 244,
+  "reasoning_output_tokens": 0
+ },
+ "warnings": [],
+ "verdict": {
+  "answer_type": "mot_ctck",
+  "top_pick": null,
+  "entities": [
+   {
+    "entity": "Chứng khoán DSC",
+    "sentiment": 0,
+    "evidence": "Nạp tiền vào DSC qua kênh thu hộ định danh được xử lý theo thời gian thực (realtime)",
+    "recommendation": "chi_liet_ke",
+    "list_position": null,
+    "attributes": [
+     "khac",
+     "cskh"
+    ],
+    "positioning": "Nạp tiền qua kênh thu hộ định danh được xử lý realtime",
+    "best_for": "",
+    "drawback": "Không cam kết thời gian cho mọi cách chuyển khoản",
+    "products": [],
+    "claims": [
+     {
+      "attribute": "khac",
+      "claim": "Nạp tiền qua kênh thu hộ định danh được xử lý theo thời gian thực.",
+      "quote": "Nạp tiền vào DSC qua kênh thu hộ định danh được xử lý theo thời gian thực (realtime)"
+     },
+     {
+      "attribute": "cskh",
+      "claim": "Có thể liên hệ DSC qua số (024) 3880 3456 để kiểm tra tiền chưa hiện số dư.",
+      "quote": "liên hệ DSC qua **(024) 3880 3456** để được kiểm tra."
+     }
+    ]
+   }
+  ]
+ },
+ "error": ""
+}

@@ -1,0 +1,82 @@
+{
+ "prompt_id": "Q013",
+ "run": "1",
+ "judge_version": 3,
+ "input_sha": "27729e861cd53ecb483f10b152f4dde5fbc618e7",
+ "model": "gpt-6.1-sol",
+ "started_at": "2026-11-13T16:22:08",
+ "ok": true,
+ "duration_sec": 18.7,
+ "usage": {
+  "input_tokens": 9248,
+  "cached_input_tokens": 0,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 636,
+  "reasoning_output_tokens": 105
+ },
+ "warnings": [],
+ "verdict": {
+  "answer_type": "so_sanh",
+  "top_pick": null,
+  "entities": [
+   {
+    "entity": "KIS",
+    "sentiment": 1,
+    "evidence": "Bạn có thể xem trước KIS, DNSE và KBSV",
+    "recommendation": "nam_trong_de_xuat",
+    "list_position": 1,
+    "attributes": [
+     "margin_lai_suat",
+     "khuyen_mai"
+    ],
+    "positioning": "Lãi margin ưu đãi thấp cho khoản vay ngắn ngày",
+    "best_for": "Người vay vài ngày",
+    "drawback": "Sau ưu đãi, lãi suất lên 11%/năm",
+    "products": [
+     "Margin K5",
+     "K10",
+     "K15"
+    ],
+    "claims": []
+   },
+   {
+    "entity": "DNSE",
+    "sentiment": 1,
+    "evidence": "Bạn có thể xem trước KIS, DNSE và KBSV",
+    "recommendation": "nam_trong_de_xuat",
+    "list_position": 2,
+    "attributes": [
+     "margin_lai_suat",
+     "khuyen_mai"
+    ],
+    "positioning": "Lãi margin ưu đãi từ 5,99% trong 30 ngày đầu",
+    "best_for": "Người vay khoảng một tháng",
+    "drawback": "Chỉ áp dụng danh mục ưu đãi; lãi thông thường 12,5%/năm",
+    "products": [
+     "Rocket X"
+    ],
+    "claims": []
+   },
+   {
+    "entity": "KBSV",
+    "sentiment": 1,
+    "evidence": "KB Bestie đáng cân nhắc vì ưu đãi không chỉ kéo dài vài ngày đầu.",
+    "recommendation": "nam_trong_de_xuat",
+    "list_position": 3,
+    "attributes": [
+     "margin_lai_suat",
+     "khuyen_mai",
+     "mo_tai_khoan"
+    ],
+    "positioning": "Ưu đãi margin kéo dài cho dư nợ dưới 100 triệu đồng",
+    "best_for": "Người vay dưới 100 triệu, giữ lâu hơn",
+    "drawback": "Chỉ khách mở mới năm 2026; dư nợ từ 100 triệu chịu 10,9%/năm",
+    "products": [
+     "KB Bestie"
+    ],
+    "claims": []
+   }
+  ]
+ },
+ "error": ""
+}

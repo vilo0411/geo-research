@@ -1,0 +1,64 @@
+{
+ "prompt_id": "Q005",
+ "run": "1",
+ "judge_version": 3,
+ "input_sha": "f94b9bfd7fae7697b2ac18c5a2ca0fe77516a88f",
+ "model": "gpt-6.1-sol",
+ "started_at": "2026-11-13T16:19:45",
+ "ok": true,
+ "duration_sec": 12.3,
+ "usage": {
+  "input_tokens": 9265,
+  "cached_input_tokens": 0,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 246,
+  "reasoning_output_tokens": 0
+ },
+ "warnings": [],
+ "verdict": {
+  "answer_type": "kien_thuc",
+  "top_pick": null,
+  "entities": [
+   {
+    "entity": "VNDIRECT",
+    "sentiment": 0,
+    "evidence": "Giải thích của VNDIRECT",
+    "recommendation": "nhac_qua",
+    "list_position": null,
+    "attributes": [],
+    "positioning": "",
+    "best_for": "",
+    "drawback": "",
+    "products": [],
+    "claims": []
+   },
+   {
+    "entity": "SSI",
+    "sentiment": 0,
+    "evidence": "[SSI](https://www.ssi.com.vn/tin-tuc/tin-tuc-chung/margin-la-gi-khi-nao-nha-dau-tu-can-dung-den-margin)",
+    "recommendation": "nhac_qua",
+    "list_position": null,
+    "attributes": [],
+    "positioning": "",
+    "best_for": "",
+    "drawback": "",
+    "products": [],
+    "claims": []
+   },
+   {
+    "entity": "BSC",
+    "sentiment": 0,
+    "evidence": "[BSC](https://www.bsc.com.vn/tin-tuc/tin-chi-tiet/95800-giao-dich-ky-quy-margin-la-gi/)",
+    "recommendation": "nhac_qua",
+    "list_position": null,
+    "attributes": [],
+    "positioning": "",
+    "best_for": "",
+    "drawback": "",
+    "products": [],
+    "claims": []
+   }
+  ]
+ },
+ "error": ""
+}

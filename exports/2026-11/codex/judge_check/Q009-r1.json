@@ -1,0 +1,76 @@
+{
+ "prompt_id": "Q009",
+ "run": "1",
+ "judge_version": 3,
+ "input_sha": "11e045046c3e572a745bad2d6673b0f1ba733e1f",
+ "model": "gpt-6.1-sol",
+ "started_at": "2026-11-13T16:38:44",
+ "ok": true,
+ "duration_sec": 19.0,
+ "usage": {
+  "input_tokens": 9167,
+  "cached_input_tokens": 0,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 580,
+  "reasoning_output_tokens": 98
+ },
+ "warnings": [],
+ "verdict": {
+  "answer_type": "danh_sach",
+  "top_pick": null,
+  "entities": [
+   {
+    "entity": "TCBS",
+    "sentiment": 2,
+    "evidence": "mình nghiêng về TCBS nếu tự giao dịch",
+    "recommendation": "khuyen_chon",
+    "list_position": 1,
+    "attributes": [
+     "phi_giao_dich"
+    ],
+    "positioning": "Phí môi giới thấp, phù hợp tự giao dịch",
+    "best_for": "Người mới tự giao dịch, ưu tiên phí thấp",
+    "drawback": "Vẫn thu hộ phí Sở 0,03% giá trị giao dịch",
+    "products": [],
+    "claims": []
+   },
+   {
+    "entity": "SSI",
+    "sentiment": 2,
+    "evidence": "SSI nếu muốn có người tư vấn hỗ trợ.",
+    "recommendation": "khuyen_chon",
+    "list_position": 2,
+    "attributes": [
+     "tu_van_moi_gioi",
+     "phi_giao_dich"
+    ],
+    "positioning": "Có lựa chọn tự giao dịch hoặc chuyên viên tư vấn",
+    "best_for": "Người muốn có chuyên viên tư vấn",
+    "drawback": "Cần hỏi rõ phí và phạm vi hỗ trợ trước khi đăng ký",
+    "products": [],
+    "claims": []
+   },
+   {
+    "entity": "VNDIRECT",
+    "sentiment": 1,
+    "evidence": "Có gói DTA và DBA cho hai nhu cầu này",
+    "recommendation": "nam_trong_de_xuat",
+    "list_position": 3,
+    "attributes": [
+     "tu_van_moi_gioi",
+     "phi_giao_dich",
+     "mo_tai_khoan"
+    ],
+    "positioning": "Có gói cho tự giao dịch và môi giới chăm sóc",
+    "best_for": "Người muốn chọn tự giao dịch hoặc môi giới",
+    "drawback": "Phí phụ thuộc gói tài khoản, cần xác nhận đúng gói khi mở",
+    "products": [
+     "DTA",
+     "DBA"
+    ],
+    "claims": []
+   }
+  ]
+ },
+ "error": ""
+}

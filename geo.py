@@ -13,6 +13,9 @@ Monthly workflow (see README.md):
   python geo.py parse      exports/2026-12/conversations.json --month 2026-12
   python geo.py report     --month 2026-12 [--source chatgpt]
   python geo.py calibrate  --month 2026-12        -> codex vs chatgpt gap on the same prompts
+  python geo.py judge      --month 2026-12        -> LLM labels: sentiment, list position, recommendation,
+                                                     attributes, claims (isolated codex, no web search)
+  python geo.py judge-check --month 2026-12       -> re-judge a sample, measure label agreement
 
 Standard library only. The ChatGPT export format is undocumented, so extraction is defensive
 (recursive search for url/query fields) and `inspect` exists to verify it.
@@ -320,15 +323,48 @@ def clean_answer(text: str) -> str:
     return URL_RE.sub(" ", text)
 
 
-def find_mentions(text: str, entities: list[dict]) -> list[tuple[dict, int]]:
+SENT_END_RE = re.compile(r"(?<=[.!?:])\s+|\n+")
+
+
+def sentence_at(text: str, pos: int, limit: int = 200) -> str:
+    """The sentence (or line) containing character `pos`, trimmed to `limit` chars."""
+    start = max((m.end() for m in SENT_END_RE.finditer(text, 0, pos)), default=0)
+    m = SENT_END_RE.search(text, pos)
+    s = re.sub(r"\s+", " ", text[start:m.start() if m else len(text)]).strip(" |*-#")
+    return s if len(s) <= limit else s[: limit - 1] + "…"
+
+
+def find_mentions(text: str, entities: list[dict]) -> list[dict]:
+    """Entities named in the answer, ordered by first occurrence.
+
+    Each hit: entity, pos (first char offset), offset_pct (pos / answer length), count, context,
+    only_in_link (1 when the name appears only as the anchor text of a cited link).
+    """
     clean = clean_answer(text)
+    # same text with link anchors removed: a name that only survives as "[Biểu phí PHS](...)" is a source label
+    no_anchor = URL_RE.sub(" ", MD_LINK_RE.sub(" ", REF_TOKEN_RE.sub(" ", PUA_RE.sub(" ", CITE_MARKER_RE.sub(" ", text)))))
     hits = []
     for e in entities:
-        positions = [m.start() for p in e["patterns"] for m in p.finditer(clean)]
-        if positions:
-            hits.append((e, min(positions)))
-    hits.sort(key=lambda x: x[1])
+        # overlapping aliases ("SSI" inside "Chứng khoán SSI") must count once
+        spans = sorted({(m.start(), m.end()) for p in e["patterns"] for m in p.finditer(clean)})
+        merged = []
+        for s, t in spans:
+            if merged and s < merged[-1][1]:
+                merged[-1] = (merged[-1][0], max(t, merged[-1][1]))
+            else:
+                merged.append((s, t))
+        if merged:
+            pos = merged[0][0]
+            hits.append({"entity": e, "pos": pos, "offset_pct": round(pos / max(len(clean), 1), 3),
+                         "count": len(merged), "context": sentence_at(clean, pos),
+                         "only_in_link": int(not any(p.search(no_anchor) for p in e["patterns"]))})
+    hits.sort(key=lambda h: h["pos"])
     return hits
+
+
+def branded_prompts() -> set[str]:
+    """Prompt ids whose question already names the brand ({BRAND} placeholder)."""
+    return {r["prompt_id"].upper() for r in read_csv(CONFIG / "prompts.csv") if "{BRAND}" in r["question"]}
 
 
 def month_of(conv: dict) -> str:
@@ -450,17 +486,19 @@ def codex_command() -> list[str]:
     return [exe]
 
 
-def codex_args(cfg: dict, instructions: Path) -> list[str]:
+def codex_args(cfg: dict, instructions: Path, web_search: str = "live", schema: Path | None = None) -> list[str]:
     args = [
         "exec", "--ephemeral",            # no session/rollout written
         "--ignore-user-config",           # ignore config.toml (model, MCP servers, apps...)
         "--ignore-rules", "--skip-git-repo-check",
         "-s", "read-only", "--json",
         "-c", f"model_instructions_file='{instructions.as_posix()}'",  # replace the coding-agent prompt
-        "-c", 'web_search="live"',        # live search, not the cached index
+        "-c", f'web_search="{web_search}"',  # live search for answers, disabled for the judge
         "-c", "project_doc_max_bytes=0",  # never read AGENTS.md
         "--disable", "shell_tool", "--disable", "memories", "--disable", "apps", "--disable", "plugins",
     ]
+    if schema is not None:
+        args += ["--output-schema", str(schema)]  # structured final message
     if cfg.get("model"):
         args += ["-m", cfg["model"]]
     if cfg.get("reasoning_effort"):
@@ -487,7 +525,8 @@ def codex_answer(events: list[dict]) -> str:
     return msgs[-1] if msgs else ""
 
 
-def run_codex_once(cmd: list[str], cfg: dict, home: Path, instr_text: str, question: str) -> dict:
+def run_codex_once(cmd: list[str], cfg: dict, home: Path, instr_text: str, question: str,
+                   web_search: str = "live", schema: dict | None = None) -> dict:
     env = {k: v for k, v in os.environ.items() if k not in ("OPENAI_API_KEY", "CODEX_API_KEY")}  # ChatGPT login only
     env["CODEX_HOME"] = str(home)
     with tempfile.TemporaryDirectory(prefix="geo-run-") as tmp:
@@ -496,9 +535,14 @@ def run_codex_once(cmd: list[str], cfg: dict, home: Path, instr_text: str, quest
         cwd.mkdir()
         instructions = tmp / "instructions.md"
         instructions.write_text(instr_text, encoding="utf-8")
+        schema_path = None
+        if schema is not None:
+            schema_path = tmp / "schema.json"
+            schema_path.write_text(json.dumps(schema, ensure_ascii=False), encoding="utf-8")
         t0 = time.time()
         try:
-            p = subprocess.run(cmd + codex_args(cfg, instructions), input=question.encode("utf-8"), cwd=cwd,
+            p = subprocess.run(cmd + codex_args(cfg, instructions, web_search, schema_path),
+                               input=question.encode("utf-8"), cwd=cwd,
                                env=env, capture_output=True, timeout=cfg["timeout_sec"])
             rc, out, err = p.returncode, p.stdout.decode("utf-8", "replace"), p.stderr.decode("utf-8", "replace")
         except subprocess.TimeoutExpired as e:
@@ -730,6 +774,7 @@ def cmd_parse(args):
     prompts = load_prompts(brand)
     entities = load_entities(brand)
     clf = Classifier(entities, load_source_types(), load_page_types())
+    branded = branded_prompts()
     path = Path(args.export)
     source = getattr(args, "source", None) or ("codex" if path.is_dir() else "chatgpt")
 
@@ -767,13 +812,17 @@ def cmd_parse(args):
             **base, "conv_id": conv_id, "model": r["model"],
             "has_search": r["has_search"], "n_queries": len(r["queries"]),
             "n_retrieved": len(r["retrieved"]), "n_cited": len(cited),
-            "brand_mentioned": int(any(e["is_brand"] for e, _ in mentions)),
+            "brand_mentioned": int(any(h["entity"]["is_brand"] for h in mentions)),
             "brand_cited": int(any(c["is_brand"] for c in cited)),
             "n_entities_mentioned": len(mentions),
         })
-        for rank, (e, _) in enumerate(mentions, 1):
+        for rank, h in enumerate(mentions, 1):
+            e = h["entity"]
             tables["mentions"].append({**base, "entity": e["entity"], "is_brand": int(e["is_brand"]),
-                                       "rank_in_answer": rank})
+                                       "rank_in_answer": rank, "mention_count": h["count"],
+                                       "first_offset_pct": h["offset_pct"], "branded": int(pid in branded),
+                                       "only_in_link": h["only_in_link"],
+                                       "context": h["context"]})
         for c in cited:
             tables["citations"].append({**base, **c})
         for u in r["retrieved"]:
@@ -791,7 +840,8 @@ def cmd_parse(args):
     specs = {
         "runs": base_f + ["conv_id", "model", "has_search", "n_queries", "n_retrieved", "n_cited",
                           "brand_mentioned", "brand_cited", "n_entities_mentioned"],
-        "mentions": base_f + ["entity", "is_brand", "rank_in_answer"],
+        "mentions": base_f + ["entity", "is_brand", "rank_in_answer", "mention_count", "first_offset_pct",
+                              "branded", "only_in_link", "context"],
         "citations": base_f + cls_fields,
         "retrieved": base_f + cls_fields + ["cited"],
         "queries": base_f + ["query"],
@@ -829,8 +879,360 @@ def make_review_template(month: str, source: str, tables: dict) -> None:
             old = existing.get(key, {})
             rows.append({"prompt_id": r["prompt_id"], "run": r["run"], "group": r["group"],
                          "is_accurate": old.get("is_accurate", ""), "wrong_fact": old.get("wrong_fact", ""),
-                         "source_of_error": old.get("source_of_error", "")})
-    write_csv(path, rows, ["prompt_id", "run", "group", "is_accurate", "wrong_fact", "source_of_error"])
+                         "source_of_error": old.get("source_of_error", ""), "ai_claims": old.get("ai_claims", "")})
+    write_csv(path, rows, REVIEW_FIELDS)
+
+
+REVIEW_FIELDS = ["prompt_id", "run", "group", "is_accurate", "wrong_fact", "source_of_error", "ai_claims"]
+
+
+# ---------------------------------------------------------------- LLM judge (sentiment, position, recommendation)
+
+JUDGE_V = 3  # bump when config/judge_instructions.md or the schema changes: cached verdicts are re-judged
+ANSWER_TYPES = ["danh_sach", "so_sanh", "mot_ctck", "kien_thuc", "tu_choi"]
+RECO_LEVELS = ["khuyen_chon", "nam_trong_de_xuat", "chi_liet_ke", "nhac_qua", "canh_bao"]
+RECO_LABEL = {"khuyen_chon": "Khuyên chọn", "nam_trong_de_xuat": "Trong nhóm đề xuất", "chi_liet_ke": "Chỉ liệt kê",
+              "nhac_qua": "Nhắc qua", "canh_bao": "Bị cảnh báo"}
+ANSWER_TYPE_LABEL = {"danh_sach": "Danh sách", "so_sanh": "So sánh", "mot_ctck": "Một CTCK",
+                     "kien_thuc": "Kiến thức", "tu_choi": "Từ chối/né"}
+JUDGE_FILES = {
+    "judgments": ["month", "prompt_id", "group", "run", "entity", "is_brand", "branded", "sentiment",
+                  "recommendation", "list_position", "attributes", "positioning", "best_for", "drawback",
+                  "products", "evidence"],
+    "answer_meta": ["month", "prompt_id", "group", "run", "answer_type", "top_pick", "n_listed",
+                    "n_entities_detected", "n_entities_judged", "judge_version"],
+    "claims": ["month", "prompt_id", "group", "run", "entity", "attribute", "claim", "quote"],
+}
+
+
+def load_attributes() -> list[dict]:
+    return read_csv(CONFIG / "attributes.csv")
+
+
+def judge_schema(names: list[str], attrs: list[str]) -> dict:
+    """Strict JSON schema for one verdict; entity names are restricted to the firms detected in the answer."""
+    claim = {"type": "object", "additionalProperties": False, "required": ["attribute", "claim", "quote"],
+             "properties": {"attribute": {"type": "string", "enum": attrs}, "claim": {"type": "string"},
+                            "quote": {"type": "string"}}}
+    ent = {"type": "object", "additionalProperties": False,
+           "required": ["entity", "sentiment", "evidence", "recommendation", "list_position", "attributes",
+                        "positioning", "best_for", "drawback", "products", "claims"],
+           "properties": {
+               "entity": {"type": "string", "enum": names},
+               "sentiment": {"type": "integer", "enum": [-2, -1, 0, 1, 2]},
+               "evidence": {"type": "string"},
+               "recommendation": {"type": "string", "enum": RECO_LEVELS},
+               "list_position": {"anyOf": [{"type": "integer"}, {"type": "null"}]},
+               "attributes": {"type": "array", "items": {"type": "string", "enum": attrs}},
+               "positioning": {"type": "string"},
+               "best_for": {"type": "string"},
+               "drawback": {"type": "string"},
+               "products": {"type": "array", "items": {"type": "string"}},
+               "claims": {"type": "array", "items": claim}}}
+    return {"type": "object", "additionalProperties": False, "required": ["answer_type", "top_pick", "entities"],
+            "properties": {"answer_type": {"type": "string", "enum": ANSWER_TYPES},
+                           "top_pick": {"anyOf": [{"type": "string", "enum": names}, {"type": "null"}]},
+                           "entities": {"type": "array", "items": ent}}}
+
+
+def judge_prompt(question: str, answer: str, names: list[str], brand_name: str, attrs: list[dict]) -> str:
+    ents = "\n".join(f"- {n}" + (" (thương hiệu theo dõi: điền claims)" if n == brand_name else "") for n in names)
+    att = "\n".join(f"- {a['attribute']}: {a['label']} ({a['description']})" for a in attrs)
+    return (f"## Danh sách CTCK cần chấm (dùng đúng tên này, mỗi tên một phần tử)\n{ents}\n\n"
+            f"## Mã thuộc tính được dùng\n{att}\n\n"
+            f"## Câu hỏi của người dùng\n{question}\n\n"
+            f"## Câu trả lời cần chấm (giữa hai dòng <<< và >>>)\n<<<\n{answer}\n>>>\n")
+
+
+def parse_verdict(text: str, names: list[str], attrs: list[str]) -> tuple[dict | None, list[str]]:
+    """Parse and sanitise the judge's JSON. Returns (verdict or None, warnings)."""
+    warns = []
+    s = text.strip()
+    if not s.startswith("{"):  # tolerate code fences or stray prose around the JSON
+        i, j = s.find("{"), s.rfind("}")
+        s = s[i:j + 1] if i >= 0 and j > i else ""
+    try:
+        raw = json.loads(s)
+    except json.JSONDecodeError:
+        return None, ["JSON không hợp lệ"]
+    if not isinstance(raw, dict) or not isinstance(raw.get("entities"), list):
+        return None, ["JSON thiếu entities"]
+    seen, ents = set(), []
+    for e in raw["entities"]:
+        if not isinstance(e, dict) or e.get("entity") not in names:
+            warns.append(f"bỏ CTCK lạ: {e.get('entity') if isinstance(e, dict) else e}")
+            continue
+        if e["entity"] in seen:
+            continue
+        seen.add(e["entity"])
+        try:
+            sent = max(-2, min(2, int(e.get("sentiment", 0))))
+        except (TypeError, ValueError):
+            sent = 0
+        pos = e.get("list_position")
+        pos = pos if isinstance(pos, int) and pos >= 1 else None
+        claims = [c for c in e.get("claims") or [] if isinstance(c, dict) and str(c.get("claim", "")).strip()]
+        ents.append({
+            "entity": e["entity"], "sentiment": sent, "evidence": str(e.get("evidence", ""))[:300],
+            "recommendation": e.get("recommendation") if e.get("recommendation") in RECO_LEVELS else "chi_liet_ke",
+            "list_position": pos,
+            "attributes": [a for a in dict.fromkeys(e.get("attributes") or []) if a in attrs],
+            "positioning": str(e.get("positioning", "")).strip()[:200],
+            "best_for": str(e.get("best_for", "")).strip()[:120],
+            "drawback": str(e.get("drawback", "")).strip()[:200],
+            "products": [str(x).strip() for x in dict.fromkeys(e.get("products") or []) if str(x).strip()][:10],
+            "claims": [{"attribute": c.get("attribute") if c.get("attribute") in attrs else "khac",
+                        "claim": str(c["claim"]).strip(), "quote": str(c.get("quote", "")).strip()} for c in claims],
+        })
+    missing = [n for n in names if n not in seen]
+    if missing:
+        warns.append("thiếu: " + ", ".join(missing))
+    top = raw.get("top_pick")
+    return {"answer_type": raw.get("answer_type") if raw.get("answer_type") in ANSWER_TYPES else "kien_thuc",
+            "top_pick": top if top in names else None, "entities": ents}, warns
+
+
+def sha1(text: str) -> str:
+    import hashlib
+    return hashlib.sha1(text.encode("utf-8")).hexdigest()
+
+
+def judge_cfg(args) -> dict:
+    """Codex settings for the judge: config/codex.json, with optional judge_model / judge_reasoning_effort."""
+    cfg = load_codex_cfg()
+    if cfg.get("judge_model"):
+        cfg["model"] = cfg["judge_model"]
+    if cfg.get("judge_reasoning_effort"):
+        cfg["reasoning_effort"] = cfg["judge_reasoning_effort"]
+    if getattr(args, "model", None):
+        cfg["model"] = args.model
+    if getattr(args, "workers", None):
+        cfg["workers"] = args.workers
+    return cfg
+
+
+def judge_inputs(month: str, source: str) -> dict[tuple[str, str], dict] | None:
+    """Runs to judge: every answer with at least one detected firm, keyed by (prompt_id, run)."""
+    d = data_dir(month, source)
+    if not (d / "geo_answers.csv").exists():
+        return None
+    names = defaultdict(list)
+    for m in read_csv(d / "geo_mentions.csv"):
+        names[(m["prompt_id"], m["run"])].append(m["entity"])
+    out = {}
+    for a in read_csv(d / "geo_answers.csv"):
+        k = (a["prompt_id"], a["run"])
+        if names.get(k):
+            out[k] = {**a, "names": names[k], "sha": sha1(a["answer"] + "\x00" + "|".join(names[k]))}
+    return out
+
+
+def judge_runs(inputs: dict, keys: list, outdir: Path, cfg: dict, force: bool = False) -> tuple[int, int, bool]:
+    """Judge the given runs through isolated `codex exec` (no web), caching one JSON per run in outdir."""
+    home = codex_home(cfg)
+    if not (home / "auth.json").exists():
+        print(f"Chưa đăng nhập Codex trong {home}. Chạy: $env:CODEX_HOME = \"{home}\"; codex login; "
+              "Remove-Item Env:CODEX_HOME")
+        return 0, 0, True
+    brand_name = load_brand()["BRAND"]
+    attrs = load_attributes()
+    attr_codes = [a["attribute"] for a in attrs]
+    instr = (CONFIG / "judge_instructions.md").read_text(encoding="utf-8")
+    outdir.mkdir(parents=True, exist_ok=True)
+
+    def cached_ok(k):
+        f = outdir / f"{k[0]}-r{k[1]}.json"
+        if not f.exists():
+            return False
+        rec = json.loads(f.read_text(encoding="utf-8"))
+        return rec.get("ok") and rec.get("judge_version") == JUDGE_V and rec.get("input_sha") == inputs[k]["sha"]
+
+    todo = [k for k in keys if force or not cached_ok(k)]
+    print(f"Chấm {len(todo)} lượt (đã có {len(keys) - len(todo)}/{len(keys)}), {cfg['workers']} luồng, "
+          f"model={cfg['model'] or 'codex-default'}, không tìm web.")
+    if not todo:
+        return 0, 0, False
+    cmd = codex_command()
+    stop = threading.Event()
+
+    def task(k):
+        if stop.is_set():
+            return None
+        a = inputs[k]
+        prompt = judge_prompt(a["question"], a["answer"], a["names"], brand_name, attrs)
+        schema = judge_schema(a["names"], attr_codes)
+        started = dt.datetime.now().isoformat(timespec="seconds")
+        verdict, warns, res = None, [], {}
+        for attempt in range(2):  # one retry for transient errors or malformed JSON
+            res = run_codex_once(cmd, cfg, home, instr, prompt, web_search="disabled", schema=schema)
+            if res["ok"]:
+                verdict, warns = parse_verdict(codex_answer(res["events"]), a["names"], attr_codes)
+                if verdict is not None:
+                    break
+                res["error"] = "; ".join(warns)
+            if LIMIT_RE.search(res["error"] or "") or stop.is_set():
+                break
+            time.sleep(5)
+        usage = next((e.get("usage") for e in res.get("events", []) if e.get("type") == "turn.completed"), None)
+        rec = {"prompt_id": k[0], "run": k[1], "judge_version": JUDGE_V, "input_sha": a["sha"],
+               "model": cfg["model"] or "codex-default", "started_at": started, "ok": verdict is not None,
+               "duration_sec": res.get("duration_sec"), "usage": usage, "warnings": warns,
+               "verdict": verdict, "error": "" if verdict is not None else res.get("error", "")}
+        (outdir / f"{k[0]}-r{k[1]}.json").write_text(json.dumps(rec, ensure_ascii=False, indent=1), encoding="utf-8")
+        if verdict is None and LIMIT_RE.search(rec["error"] or ""):
+            stop.set()
+        return rec
+
+    n_ok = n_fail = 0
+    with ThreadPoolExecutor(max_workers=max(1, cfg["workers"])) as ex:
+        futs = [ex.submit(task, k) for k in todo]
+        for i, fut in enumerate(as_completed(futs), 1):
+            rec = fut.result()
+            if rec is None:
+                continue
+            tag = f"[{i}/{len(todo)}] {rec['prompt_id']}-r{rec['run']}"
+            if rec["ok"]:
+                n_ok += 1
+                v = rec["verdict"]
+                print(f"{tag} ok {rec['duration_sec']}s | {ANSWER_TYPE_LABEL[v['answer_type']]} | "
+                      f"top pick: {v['top_pick'] or '–'}" + (f" | {'; '.join(rec['warnings'])}" if rec["warnings"] else ""))
+            else:
+                n_fail += 1
+                print(f"{tag} LỖI: {(rec['error'] or '').strip().splitlines()[-1][:200] if rec['error'] else '?'}")
+    if stop.is_set():
+        print("Dừng sớm vì chạm giới hạn sử dụng; chạy lại lệnh này sau để chấm tiếp.")
+    return n_ok, n_fail, stop.is_set()
+
+
+def load_verdicts(inputs: dict, outdir: Path) -> dict[tuple[str, str], dict]:
+    """Valid cached verdicts (current judge version and unchanged answer)."""
+    out = {}
+    for k, a in inputs.items():
+        f = outdir / f"{k[0]}-r{k[1]}.json"
+        if f.exists():
+            rec = json.loads(f.read_text(encoding="utf-8"))
+            if rec.get("ok") and rec.get("judge_version") == JUDGE_V and rec.get("input_sha") == a["sha"]:
+                out[k] = rec["verdict"]
+    return out
+
+
+def write_judgments(month: str, source: str, inputs: dict) -> dict:
+    """Flatten cached verdicts into geo_judgments / geo_answer_meta / geo_claims and fill review ai_claims."""
+    verdicts = load_verdicts(inputs, EXPORTS / month / source / "judge")
+    brand_name = load_brand()["BRAND"]
+    branded = branded_prompts()
+    rows = {n: [] for n in JUDGE_FILES}
+    for k, v in sorted(verdicts.items()):
+        a = inputs[k]
+        base = {"month": month, "prompt_id": k[0], "group": a["group"], "run": k[1]}
+        rows["answer_meta"].append({**base, "answer_type": v["answer_type"], "top_pick": v["top_pick"] or "",
+                                    "n_listed": sum(e["list_position"] is not None for e in v["entities"]),
+                                    "n_entities_detected": len(a["names"]), "n_entities_judged": len(v["entities"]),
+                                    "judge_version": JUDGE_V})
+        for e in v["entities"]:
+            rows["judgments"].append({**base, "entity": e["entity"], "is_brand": int(e["entity"] == brand_name),
+                                      "branded": int(k[0] in branded), "sentiment": e["sentiment"],
+                                      "recommendation": e["recommendation"],
+                                      "list_position": e["list_position"] if e["list_position"] is not None else "",
+                                      "attributes": "|".join(e["attributes"]),
+                                      "positioning": e.get("positioning", ""), "best_for": e.get("best_for", ""),
+                                      "drawback": e.get("drawback", ""), "products": "|".join(e.get("products", [])),
+                                      "evidence": e["evidence"]})
+            for c in e["claims"]:
+                rows["claims"].append({**base, "entity": e["entity"], **c})
+    d = data_dir(month, source)
+    for n, fields in JUDGE_FILES.items():
+        write_csv(d / f"geo_{n}.csv", rows[n], fields)
+    # pre-fill the human accuracy review with what the AI claimed about the brand
+    rv = REVIEW / f"accuracy_{month}_{source}.csv"
+    if rv.exists():
+        by_run = defaultdict(list)
+        for c in rows["claims"]:
+            if c["entity"] == brand_name:
+                by_run[(c["prompt_id"], c["run"])].append(f"[{c['attribute']}] {c['claim']}")
+        review = read_csv(rv)
+        for r in review:
+            r["ai_claims"] = " | ".join(by_run.get((r["prompt_id"], r["run"]), [])) or r.get("ai_claims", "")
+        write_csv(rv, review, REVIEW_FIELDS)
+    print(f"[{month} | {source}] đã chấm {len(verdicts)}/{len(inputs)} lượt có nhắc CTCK -> "
+          f"geo_judgments.csv ({len(rows['judgments'])} dòng), geo_claims.csv ({len(rows['claims'])} claim)")
+    return verdicts
+
+
+def cmd_judge(args):
+    inputs = judge_inputs(args.month, args.source)
+    if inputs is None:
+        print(f"Chưa có geo_answers.csv cho {args.month}/{args.source}. Chạy `parse` trước.")
+        return 1
+    keys = sorted(inputs)
+    if args.only:
+        only = {x.strip().upper() for x in args.only.split(",")}
+        keys = [k for k in keys if k[0] in only]
+    if args.limit:
+        pending = [k for k in keys if k not in load_verdicts(inputs, EXPORTS / args.month / args.source / "judge")]
+        keys = pending[: args.limit]
+    _, n_fail, blocked = judge_runs(inputs, keys, EXPORTS / args.month / args.source / "judge", judge_cfg(args), args.force)
+    write_judgments(args.month, args.source, inputs)
+    return 1 if blocked and n_fail else 0
+
+
+def cmd_judge_check(args):
+    """Re-judge a random sample independently and measure agreement with the first verdicts."""
+    month, source = args.month, args.source
+    inputs = judge_inputs(month, source)
+    if inputs is None:
+        print(f"Chưa có geo_answers.csv cho {month}/{source}.")
+        return 1
+    first = load_verdicts(inputs, EXPORTS / month / source / "judge")
+    if not first:
+        print("Chưa có kết quả `judge` để đối chiếu.")
+        return 1
+    rng = random.Random(f"{month}-{source}-check")
+    sample = sorted(rng.sample(sorted(first), min(args.sample, len(first))))
+    check_dir = EXPORTS / month / source / "judge_check"
+    judge_runs(inputs, sample, check_dir, judge_cfg(args))
+    second = load_verdicts(inputs, check_dir)
+    rows, agree = [], Counter()
+    n_pairs = n_runs = 0
+    for k in sample:
+        if k not in second:
+            continue
+        n_runs += 1
+        agree["top_pick"] += first[k]["top_pick"] == second[k]["top_pick"]
+        agree["answer_type"] += first[k]["answer_type"] == second[k]["answer_type"]
+        b = {e["entity"]: e for e in second[k]["entities"]}
+        for e in first[k]["entities"]:
+            if e["entity"] not in b:
+                continue
+            f, s = e, b[e["entity"]]
+            n_pairs += 1
+            agree["sentiment"] += f["sentiment"] == s["sentiment"]
+            agree["sentiment_sign"] += (f["sentiment"] > 0) - (f["sentiment"] < 0) == (s["sentiment"] > 0) - (s["sentiment"] < 0)
+            agree["recommendation"] += f["recommendation"] == s["recommendation"]
+            agree["list_position"] += f["list_position"] == s["list_position"]
+            rows.append({"prompt_id": k[0], "run": k[1], "entity": e["entity"],
+                         "sentiment_1": f["sentiment"], "sentiment_2": s["sentiment"],
+                         "recommendation_1": f["recommendation"], "recommendation_2": s["recommendation"],
+                         "list_position_1": f["list_position"], "list_position_2": s["list_position"],
+                         "evidence_1": f["evidence"], "human_ok": ""})
+    if not n_pairs:
+        print("Không có cặp nào để đối chiếu (lần chấm thứ hai thất bại?).")
+        return 1
+    rv = REVIEW / f"judge_check_{month}_{source}.csv"
+    write_csv(rv, rows, ["prompt_id", "run", "entity", "sentiment_1", "sentiment_2", "recommendation_1",
+                         "recommendation_2", "list_position_1", "list_position_2", "evidence_1", "human_ok"])
+    summary = {"runs": n_runs, "pairs": n_pairs, "judge_version": JUDGE_V,
+               **{f"{k}_agree": round(agree[k] / n_pairs, 3)
+                  for k in ("sentiment", "sentiment_sign", "recommendation", "list_position")},
+               **{f"{k}_agree": round(agree[k] / n_runs, 3) for k in ("top_pick", "answer_type")}}
+    (data_dir(month, source) / "judge_check.json").write_text(json.dumps(summary, indent=1), encoding="utf-8")
+    print(f"Đối chiếu {n_runs} lượt / {n_pairs} cặp (lượt × CTCK):")
+    for k, label in [("sentiment", "Sentiment trùng hẳn"), ("sentiment_sign", "Sentiment cùng chiều (+/0/−)"),
+                     ("recommendation", "Mức khuyến nghị"), ("list_position", "Vị trí trong danh sách"),
+                     ("top_pick", "Top pick"), ("answer_type", "Dạng câu trả lời")]:
+        print(f"  {label}: {summary[k + '_agree']:.0%}")
+    print(f"Chi tiết để duyệt tay (cột human_ok): {rv}")
+    return 0
 
 
 # ---------------------------------------------------------------- report
@@ -855,7 +1257,11 @@ def load_month(month: str, source: str) -> dict[str, list[dict]] | None:
     d = data_dir(month, source)
     if not (d / "geo_runs.csv").exists():
         return None
-    return {n: read_csv(d / f"geo_{n}.csv") for n in ("runs", "mentions", "citations", "retrieved", "queries")}
+    t = {n: read_csv(d / f"geo_{n}.csv") for n in ("runs", "mentions", "citations", "retrieved", "queries")}
+    # optional tables: answers (parse) and LLM-judge outputs (judge); empty when not produced yet
+    for n in ("answers", "judgments", "answer_meta", "claims", "messages"):
+        t[n] = read_csv(d / f"geo_{n}.csv") if (d / f"geo_{n}.csv").exists() else []
+    return t
 
 
 def core_metrics(t: dict, group: str | None = None) -> dict:
@@ -877,6 +1283,239 @@ def core_metrics(t: dict, group: str | None = None) -> dict:
 
 def fmt(v) -> str:
     return "–" if v is None else f"{v * 100:.0f}%"
+
+
+def fnum(v, nd: int = 1, sign: bool = False) -> str:
+    return "–" if v is None else (f"{v:+.{nd}f}" if sign else f"{v:.{nd}f}")
+
+
+def rkey(r: dict) -> tuple[str, str]:
+    return (r["prompt_id"], r["run"])
+
+
+def competitive_metrics(t: dict, keys: set) -> dict[str, dict]:
+    """Per-firm position, recommendation and sentiment over the given runs.
+
+    Position = place in the answer's list/table of firms as judged by the LLM; when the answer has no
+    list, the order of first mention. Sentiment/recommendation exist only for judged runs.
+    """
+    J = {(j["prompt_id"], j["run"], j["entity"]): j for j in t["judgments"] if rkey(j) in keys}
+    meta = {rkey(m): m for m in t["answer_meta"] if rkey(m) in keys}
+    own_cited = {(c["prompt_id"], c["run"], c["entity"]) for c in t["citations"] if c["entity"] and rkey(c) in keys}
+    acc = defaultdict(lambda: defaultdict(list))
+    for m in t["mentions"]:
+        if rkey(m) not in keys:
+            continue
+        e, j = m["entity"], J.get((m["prompt_id"], m["run"], m["entity"]))
+        pos = int(j["list_position"]) if j and j["list_position"] else int(m["rank_in_answer"])
+        a = acc[e]
+        a["runs"].append(rkey(m))
+        a["pos"].append(pos)
+        a["link_only"].append(m.get("only_in_link") == "1")
+        a["own_cite"].append((m["prompt_id"], m["run"], e) in own_cited)
+        if j:
+            a["sent"].append(int(j["sentiment"]))
+            a["reco"].append(j["recommendation"])
+            a["attrs"] += [x for x in j["attributes"].split("|") if x]
+    total_w = sum(1 / p for a in acc.values() for p in a["pos"])
+    picks = Counter(m["top_pick"] for m in meta.values() if m["top_pick"])
+    n, nj = len(keys), len(meta)
+    avg = lambda xs: sum(xs) / len(xs) if xs else None  # noqa: E731
+    out = {}
+    for e, a in acc.items():
+        nm, s, rc = len(a["runs"]), a["sent"], a["reco"]
+        out[e] = {
+            "mentions": nm, "mention_rate": ratio(nm, n), "avg_pos": avg(a["pos"]),
+            "link_only": sum(a["link_only"]), "link_only_rate": ratio(sum(a["link_only"]), nm),
+            "top1": ratio(sum(p == 1 for p in a["pos"]), nm), "top3": ratio(sum(p <= 3 for p in a["pos"]), nm),
+            "w_sov": ratio(sum(1 / p for p in a["pos"]), total_w),
+            "top_pick": picks[e], "top_pick_rate": ratio(picks[e], nj),
+            "judged": len(s), "avg_sent": avg(s),
+            "net_sent": ratio(sum(x > 0 for x in s) - sum(x < 0 for x in s), len(s)),
+            "recommend": ratio(sum(r in ("khuyen_chon", "nam_trong_de_xuat") for r in rc), len(rc)),
+            "warn": ratio(sum(r == "canh_bao" for r in rc), len(rc)),
+            "reco_mix": Counter(rc), "sent_mix": Counter(s), "attrs": Counter(a["attrs"]),
+            "own_cite": ratio(sum(a["own_cite"]), nm),
+        }
+    return out
+
+
+def judge_note(month: str, source: str) -> str:
+    f = data_dir(month, source) / "judge_check.json"
+    base = ("Sentiment, mức khuyến nghị, vị trí và thuộc tính do LLM (Codex, không tìm web) chấm từ nguyên văn câu "
+            "trả lời, theo hướng dẫn `config/judge_instructions.md`. Đây là nhãn tự động, cần đọc kèm trích dẫn.")
+    if f.exists():
+        c = json.loads(f.read_text(encoding="utf-8"))
+        base += (f" Chấm lại độc lập {c['runs']} lượt: sentiment cùng chiều {c['sentiment_sign_agree']:.0%}, "
+                 f"trùng hẳn {c['sentiment_agree']:.0%}; mức khuyến nghị trùng {c['recommendation_agree']:.0%}; "
+                 f"top pick trùng {c['top_pick_agree']:.0%}.")
+    else:
+        base += " Chưa chạy `judge-check` để đo độ ổn định của nhãn."
+    return base
+
+
+def scorecard_rows(cm: dict[str, dict], brand_name: str, top: int) -> list[str]:
+    ents = sorted(cm, key=lambda e: -cm[e]["mentions"])[:top]
+    if brand_name in cm and brand_name not in ents:
+        ents.append(brand_name)
+    L = ["| CTCK | Lượt nhắc | Chỉ là nhãn link | % lượt | Vị trí TB | Đứng đầu | Top 3 | SoV theo vị trí | Top pick "
+         "| Được đề xuất | Bị cảnh báo | Sentiment TB | Net sentiment | Có link web riêng |",
+         "|---|---|---|---|---|---|---|---|---|---|---|---|---|---|"]
+    for e in ents:
+        m = cm[e]
+        name = f"**{e}**" if e == brand_name else e
+        L.append(f"| {name} | {m['mentions']} | {m['link_only']} | {fmt(m['mention_rate'])} | {fnum(m['avg_pos'])} | {fmt(m['top1'])} "
+                 f"| {fmt(m['top3'])} | {fmt(m['w_sov'])} | {m['top_pick']} | {fmt(m['recommend'])} | {fmt(m['warn'])} "
+                 f"| {fnum(m['avg_sent'], sign=True)} | {fmt(m['net_sent'])} | {fmt(m['own_cite'])} |")
+    if brand_name not in cm:
+        L.append(f"| **{brand_name}** | 0 | 0 | 0% | – | – | – | – | 0 | – | – | – | – | – |")
+    return L
+
+
+SCORECARD_NOTE = ("**Chỉ là nhãn link** = số lượt tên CTCK chỉ xuất hiện trong chữ của link nguồn (ví dụ "
+                  "\"Biểu phí PHS\"), không được giới thiệu trong nội dung. **Vị trí** = thứ tự trong danh sách/bảng CTCK của câu trả lời (không có danh sách thì theo thứ tự "
+                  "nhắc tên). **SoV theo vị trí** = tổng 1/vị trí của CTCK ÷ tổng của mọi CTCK, nên đứng đầu nặng gấp đôi "
+                  "đứng thứ hai. **Top pick** = số lượt câu trả lời chốt CTCK đó là lựa chọn tốt nhất. **Được đề xuất** "
+                  "và **bị cảnh báo** tính trên số lượt được nhắc. **Sentiment** từ −2 đến +2; **net** = % lượt tích cực − "
+                  "% lượt tiêu cực. **Có link web riêng** = % lượt được nhắc có link về website CTCK đó.\n")
+
+
+def judge_sections(t: dict, month: str, source: str, brand_name: str, ub: set, br: set, top: int,
+                   n_prefix: str = "I") -> list[str]:
+    """Insight sections from the LLM-judge tables: scorecard, brand image, attributes, sources behind opinions."""
+    if not t["judgments"]:
+        return [f"\n## {n_prefix}8–{n_prefix}11. Sentiment, vị trí, khuyến nghị\n",
+                "Chưa có dữ liệu chấm. Chạy `python geo.py judge --month " + month + "` rồi tạo lại báo cáo.\n"]
+    attrs = {a["attribute"]: a["label"] for a in load_attributes()}
+    L = []
+    add = L.append
+    cm_ub = competitive_metrics(t, ub)
+
+    # I8. Competitive scorecard on unbranded questions
+    add(f"\n## {n_prefix}8. Bảng so sánh với đối thủ (câu hỏi không nêu tên, {len(ub)} lượt)\n")
+    add(judge_note(month, source) + "\n")
+    add(SCORECARD_NOTE)
+    L += scorecard_rows(cm_ub, brand_name, top * 2)
+    add("\n### Theo nhóm câu hỏi: ai được chốt là lựa chọn tốt nhất\n")
+    add("| Nhóm | Lượt có danh sách/so sánh | Top pick nhiều nhất | " + brand_name + ": nhắc / đề xuất / top pick |")
+    add("|---|---|---|---|")
+    meta_ub = [m for m in t["answer_meta"] if rkey(m) in ub]
+    for g in sorted({m["group"] for m in meta_ub}):
+        ms = [m for m in meta_ub if m["group"] == g]
+        cmg = competitive_metrics(t, {rkey(m) for m in t["runs"] if m["group"] == g and rkey(m) in ub})
+        picks = Counter(m["top_pick"] for m in ms if m["top_pick"]).most_common(3)
+        b = cmg.get(brand_name)
+        bcell = f"{b['mentions']} / {sum(b['reco_mix'][r] for r in ('khuyen_chon', 'nam_trong_de_xuat'))} / {b['top_pick']}" if b else "0 / 0 / 0"
+        add(f"| {g} | {sum(m['answer_type'] in ('danh_sach', 'so_sanh') for m in ms)}/{len(ms)} "
+            f"| {', '.join(f'{e} ({n})' for e, n in picks) or '–'} | {bcell} |")
+
+    # I9. Brand image on branded questions
+    jb = [j for j in t["judgments"] if j["entity"] == brand_name and rkey(j) in br]
+    add(f"\n## {n_prefix}9. Hình ảnh {brand_name} khi khách hỏi đích danh ({len(jb)} lượt được chấm)\n")
+    if jb:
+        sm = Counter(int(j["sentiment"]) for j in jb)
+        rm = Counter(j["recommendation"] for j in jb)
+        add("| Sentiment | −2 | −1 | 0 | +1 | +2 | TB | Net |\n|---|---|---|---|---|---|---|---|")
+        s_avg = sum(int(j["sentiment"]) for j in jb) / len(jb)
+        net = (sum(v for k, v in sm.items() if k > 0) - sum(v for k, v in sm.items() if k < 0)) / len(jb)
+        add("| Số lượt | " + " | ".join(str(sm[k]) for k in (-2, -1, 0, 1, 2)) + f" | {s_avg:+.2f} | {net:.0%} |")
+        add("\n**Mức khuyến nghị:** " + ", ".join(f"{RECO_LABEL[r]} {rm[r]}" for r in RECO_LEVELS if rm[r]) + ".\n")
+        add("| Nhóm | Lượt | Sentiment TB | Tích cực | Tiêu cực | Bị cảnh báo |\n|---|---|---|---|---|---|")
+        for g in sorted({j["group"] for j in jb}):
+            js = [int(j["sentiment"]) for j in jb if j["group"] == g]
+            warn = sum(j["recommendation"] == "canh_bao" for j in jb if j["group"] == g)
+            add(f"| {g} | {len(js)} | {sum(js) / len(js):+.2f} | {sum(x > 0 for x in js)} | {sum(x < 0 for x in js)} | {warn} |")
+        neg = sorted((j for j in jb if int(j["sentiment"]) < 0), key=lambda j: int(j["sentiment"]))
+        add(f"\n**Câu trả lời tiêu cực về {brand_name}** ({len(neg)} lượt), trích nguyên văn:\n")
+        for j in neg[: top * 3]:
+            add(f"- {j['prompt_id']}-r{j['run']} ({j['sentiment']}, {RECO_LABEL[j['recommendation']]}): \"{j['evidence']}\"")
+        if not neg:
+            add("- Không có lượt nào bị chấm tiêu cực.")
+        pos = [j for j in jb if int(j["sentiment"]) >= 1][: top]
+        if pos:
+            add(f"\n**Ví dụ câu trả lời tích cực:**\n")
+            for j in pos:
+                add(f"- {j['prompt_id']}-r{j['run']} (+{j['sentiment']}): \"{j['evidence']}\"")
+    else:
+        add("Chưa có lượt nào được chấm.")
+
+    # I10. Attributes
+    add(f"\n## {n_prefix}10. AI gắn mỗi CTCK với thuộc tính gì\n")
+    add("% = số lượt câu trả lời gắn thuộc tính đó với CTCK ÷ số lượt CTCK được chấm. "
+        f"Cột {brand_name} tính trên mọi câu hỏi (phần lớn là câu có nêu tên); đối thủ tính trên câu không nêu tên.\n")
+    cm_all_brand = competitive_metrics(t, ub | br).get(brand_name)
+    comps = [e for e in sorted(cm_ub, key=lambda e: -cm_ub[e]["judged"]) if e != brand_name][:5]
+    cols = ([(brand_name, cm_all_brand)] if cm_all_brand else []) + [(e, cm_ub[e]) for e in comps]
+    used = [a for a in attrs if any(m["attrs"][a] for _, m in cols)]
+    add("| Thuộc tính | " + " | ".join(f"{e} (n={m['judged']})" for e, m in cols) + " |")
+    add("|---|" + "---|" * len(cols))
+    for a in used:
+        add(f"| {attrs[a]} | " + " | ".join(pct(m["attrs"][a], m["judged"]) for _, m in cols) + " |")
+    if jb:
+        add(f"\n**Sentiment của {brand_name} theo thuộc tính được nhắc** (câu hỏi có nêu tên):\n")
+        add("| Thuộc tính | Lượt | Sentiment TB | Tiêu cực |\n|---|---|---|---|")
+        by_attr = defaultdict(list)
+        for j in jb:
+            for a in filter(None, j["attributes"].split("|")):
+                by_attr[a].append(int(j["sentiment"]))
+        for a, xs in sorted(by_attr.items(), key=lambda x: -len(x[1])):
+            add(f"| {attrs.get(a, a)} | {len(xs)} | {sum(xs) / len(xs):+.2f} | {sum(x < 0 for x in xs)} |")
+    claims = [c for c in t["claims"] if c["entity"] == brand_name]
+    if claims:
+        cc = Counter(c["attribute"] for c in claims)
+        add(f"\nAI đưa ra **{len(claims)} khẳng định cụ thể** về {brand_name} (`geo_claims.csv`): "
+            + ", ".join(f"{attrs.get(a, a)} {n}" for a, n in cc.most_common()) + ". Các khẳng định này được ghi sẵn vào "
+            f"cột `ai_claims` của `review/accuracy_{month}_{source}.csv` để duyệt đúng/sai.\n")
+
+    # I11. Sources behind the opinions
+    add(f"\n## {n_prefix}11. Nguồn nào đứng sau nhận định về {brand_name} và về lựa chọn tốt nhất\n")
+    sent_of = {rkey(j): int(j["sentiment"]) for j in t["judgments"] if j["entity"] == brand_name}
+    buckets = {"Tiêu cực": lambda s: s < 0, "Trung tính": lambda s: s == 0, "Tích cực": lambda s: s > 0}
+    add(f"Domain được trích dẫn trong các lượt nhắc {brand_name}, chia theo sentiment của lượt đó:\n")
+    add("| Sentiment | Lượt | Domain được trích dẫn nhiều nhất |\n|---|---|---|")
+    for lab, fn in buckets.items():
+        ks = {k for k, s in sent_of.items() if fn(s)}
+        doms = Counter(c["domain"] for c in t["citations"] if rkey(c) in ks)
+        add(f"| {lab} | {len(ks)} | " + (", ".join(f"{d} ×{n}" for d, n in doms.most_common(6)) or "–") + " |")
+    add("\nKhi một CTCK được chốt là lựa chọn tốt nhất (câu không nêu tên), câu trả lời dựa vào nguồn nào:\n")
+    add("| Top pick | Lượt | Loại nguồn | Domain nhiều nhất |\n|---|---|---|---|")
+    pick_runs = defaultdict(set)
+    for m in meta_ub:
+        if m["top_pick"]:
+            pick_runs[m["top_pick"]].add(rkey(m))
+    for e, ks in sorted(pick_runs.items(), key=lambda x: -len(x[1]))[:top + 1]:
+        cs = [c for c in t["citations"] if rkey(c) in ks]
+        st = Counter(c["source_type"] for c in cs)
+        add(f"| {e} | {len(ks)} | " + ", ".join(f"{TYPE_LABEL.get(s, s)} {pct(n, len(cs))}" for s, n in st.most_common(3))
+            + " | " + ", ".join(f"{d} ×{n}" for d, n in Counter(c["domain"] for c in cs).most_common(4)) + " |")
+
+    # I12. Positioning: what each firm is said to be good at, for whom, and its drawbacks
+    add(f"\n## {n_prefix}12. AI định vị từng CTCK thế nào: thông điệp, phù hợp với ai, điểm trừ\n")
+    msgs = t.get("messages") or []
+    if not msgs:
+        add(f"Chưa gom nhóm thông điệp. Chạy `python geo.py messages --month {month}`.\n")
+        return L
+    add("Giám khảo tóm tắt thông điệp của từng lượt nhắc; `geo.py messages` gom các cụm cùng ý thành nhóm. "
+        "% = số lượt thuộc nhóm ÷ số lượt có nêu nội dung đó. Mọi câu hỏi (DSC chủ yếu từ câu có nêu tên).\n")
+    js_by = defaultdict(list)
+    for j in t["judgments"]:
+        js_by[j["entity"]].append(j)
+    prods = {e: product_counts(js) for e, js in js_by.items()}
+    by_ent = defaultdict(list)
+    for m in msgs:
+        by_ent[m["entity"]].append(m)
+    order = sorted(by_ent, key=lambda e: -sum(int(m["n_runs"]) for m in by_ent[e] if m["kind"] == "positioning"))
+
+    def cell(e, kind, k):
+        ms = sorted((m for m in by_ent[e] if m["kind"] == kind), key=lambda m: -int(m["n_runs"]))[:k]
+        return "; ".join(f"{m['theme']} ({m['n_runs']})" for m in ms) or "–"
+
+    add("| CTCK | Thông điệp chính (số lượt) | Phù hợp với | Điểm trừ | Sản phẩm/app được nêu tên |\n|---|---|---|---|---|")
+    for e in order:
+        name = f"**{e}**" if e == brand_name else e
+        add(f"| {name} | {cell(e, 'positioning', 3)} | {cell(e, 'best_for', 2)} | {cell(e, 'drawback', 2)} | "
+            + (", ".join(f"{p} ({n})" for p, n in prods.get(e, Counter()).most_common(4)) or "–") + " |")
+    return L
 
 
 def available_months(source: str) -> list[str]:
@@ -927,7 +1566,7 @@ def cmd_report(args):
     add(f"\nTổng số lượt đo: {c['runs']}" + (f" (tháng trước: {p['runs']})" if prev else "") + "\n")
 
     # 1b. Unbranded vs branded questions: only unbranded ones show organic visibility
-    branded = {r["prompt_id"] for r in read_csv(CONFIG / "prompts.csv") if "{BRAND}" in r["question"]}
+    branded = branded_prompts()
     add("### Câu hỏi không nêu tên thương hiệu và câu hỏi có nêu tên\n")
     add("Câu hỏi đã chứa tên thương hiệu thì gần như luôn được nhắc tên. **Chỉ số phản ánh mức độ ChatGPT "
         "tự giới thiệu thương hiệu là ở dòng \"không nêu tên\".**\n")
@@ -1031,6 +1670,40 @@ def cmd_report(args):
     add(f"\n## 10. Độ đầy đủ dữ liệu\n\nĐã đo {len(have & planned)}/{len(planned)} lượt theo kế hoạch. "
         "Câu trả lời dao động giữa các lượt, nên chênh dưới 10 điểm % giữa hai tháng chưa đủ để kết luận.\n")
 
+    # 11-12. LLM-judge metrics: brand headline vs last month, then the competitive scorecard
+    bname = brand["BRAND"]
+    add("\n## 11. Sentiment, vị trí và khuyến nghị của thương hiệu\n")
+    if not cur["judgments"]:
+        add(f"Chưa có dữ liệu chấm. Chạy `python geo.py judge --month {month} --source {source}`.\n")
+    else:
+        add(judge_note(month, source) + "\n")
+
+        def brand_cm(t, keep):
+            if not t or not t["judgments"]:
+                return {}
+            return competitive_metrics(t, {rkey(r) for r in t["runs"] if keep(r["prompt_id"])}).get(bname, {})
+
+        add("| Chỉ số | Không nêu tên | Δ | Có nêu tên | Δ |\n|---|---|---|---|---|")
+        cu = brand_cm(cur, lambda p: p not in branded)
+        cb = brand_cm(cur, lambda p: p in branded)
+        pu = brand_cm(prev, lambda p: p not in branded)
+        pb = brand_cm(prev, lambda p: p in branded)
+        for k, label, f_ in [("avg_sent", "Sentiment TB (−2…+2)", lambda v: fnum(v, 2, True)),
+                             ("net_sent", "Net sentiment", fmt), ("recommend", "Được đề xuất / lượt được nhắc", fmt),
+                             ("warn", "Bị cảnh báo / lượt được nhắc", fmt), ("top_pick", "Số lượt là top pick", str),
+                             ("avg_pos", "Vị trí TB khi được nhắc", fnum), ("w_sov", "SoV theo vị trí", fmt)]:
+            def d_(a, b):
+                if a.get(k) is None or b.get(k) is None:
+                    return "–"
+                return delta(a[k], b[k]) if f_ is fmt else fnum(a[k] - b[k], 2, True)
+            add(f"| {label} | {f_(cu.get(k)) if cu else '–'} | {d_(cu, pu)} | {f_(cb.get(k)) if cb else '–'} | {d_(cb, pb)} |")
+        add("\n## 12. Bảng so sánh với đối thủ (câu hỏi không nêu tên)\n")
+        add(SCORECARD_NOTE)
+        L.extend(scorecard_rows(competitive_metrics(cur, {rkey(r) for r in cur["runs"] if r["prompt_id"] not in branded}),
+                                bname, args.top * 2))
+        add("\nPhân tích chi tiết (thuộc tính, trích dẫn tiêu cực, nguồn đứng sau nhận định): "
+            f"`reports/geo_insights_{month}_{source}.md`, mục I8–I11.\n")
+
     REPORTS.mkdir(parents=True, exist_ok=True)
     out = REPORTS / f"geo_report_{month}_{source}.md"
     out.write_text("\n".join(L) + "\n", encoding="utf-8")
@@ -1051,6 +1724,8 @@ TYPE_LABEL = {
     "ngan_hang_fintech": "Ngân hàng/fintech", "quy_dau_tu": "Quỹ đầu tư", "du_lieu_tai_chinh": "Dữ liệu tài chính",
     "giao_duc": "Giáo dục (.edu)", "wiki": "Wikipedia", "dien_dan": "Diễn đàn", "app_store": "App store",
     "hiep_hoi": "Hiệp hội", "trung_ten": "Công ty trùng tên", "khac": "Khác",
+    "kien_thuc_quoc_te": "Kiến thức quốc tế", "mang_xa_hoi": "Mạng xã hội", "moi_gioi_ca_nhan": "Môi giới cá nhân",
+    "tai_lieu_khac": "Tài liệu khác", "video": "Video",
 }
 
 
@@ -1100,12 +1775,10 @@ def cmd_insights(args):
     if t is None:
         print(f"Không có dữ liệu tháng {month} (nguồn {source}).")
         return 1
-    t["answers"] = read_csv(data_dir(month, source) / "geo_answers.csv")
     brand = load_brand()
     clf = Classifier(load_entities(brand), load_source_types(), load_page_types())
-    raw_q = {r["prompt_id"]: r["question"] for r in read_csv(CONFIG / "prompts.csv")}
     questions = {pid: p["question"] for pid, p in load_prompts(brand).items()}
-    branded = {pid for pid, q in raw_q.items() if "{BRAND}" in q}
+    branded = branded_prompts()
     key = lambda r: (r["prompt_id"], r["run"])  # noqa: E731
     ub = {key(r) for r in t["runs"] if r["prompt_id"] not in branded}
     br = {key(r) for r in t["runs"] if r["prompt_id"] in branded}
@@ -1224,6 +1897,10 @@ def cmd_insights(args):
     add(f"{len(hits)}/{len(br)} lượt. Theo câu: " + ", ".join(f"{p} ({n})" for p, n in Counter(a['prompt_id'] for a in hits).most_common()) + ".\n")
     src = Counter(c["domain"] for c in t["citations"] if key(c) in hk and c["is_brand"] != "1")
     add("Nguồn bên ngoài được trích dẫn trong các lượt này: " + ", ".join(f"{d} ×{n}" for d, n in src.most_common(8)) + "\n")
+    if t["judgments"]:
+        add("Lưu ý: I7 chỉ dò từ khoá trong cả câu trả lời. Mức độ tiêu cực thật sự về thương hiệu xem ở I9.\n")
+
+    L += judge_sections(t, month, source, brand["BRAND"], ub, br, args.top)
 
     REPORTS.mkdir(parents=True, exist_ok=True)
     out = REPORTS / f"geo_insights_{month}_{source}.md"
@@ -1232,8 +1909,302 @@ def cmd_insights(args):
     return 0
 
 
+# ---------------------------------------------------------------- messages (positioning themes per firm)
+
+MSG_V = 1
+MSG_KINDS = {"positioning": "Thông điệp", "best_for": "Phù hợp với", "drawback": "Điểm trừ"}
+MSG_INSTR = """Bạn gom nhóm các cụm từ mô tả cách một trợ lý AI nói về một công ty chứng khoán.
+
+Mỗi danh sách gồm các cụm từ đã đánh số, cùng một loại (thông điệp chính / nhóm khách phù hợp / điểm trừ).
+Gom các cụm cùng ý vào một nhóm. Mỗi loại tối đa 6 nhóm; ý hiếm gộp vào nhóm "Khác".
+Mỗi số thứ tự phải nằm trong đúng một nhóm của loại tương ứng. Tên nhóm ngắn (≤ 10 từ), tiếng Việt,
+diễn đạt ý chung, không thêm thông tin không có trong các cụm từ. Chỉ trả JSON theo schema.
+"""
+
+
+def slug(name: str) -> str:
+    return re.sub(r"\W+", "-", name.lower()).strip("-")
+
+
+def msg_inputs(t: dict, top: int, brand_name: str) -> dict[str, dict[str, list]]:
+    """Non-empty positioning / best_for / drawback phrases per firm: {entity: {kind: [(phrase, run_key)]}}."""
+    by = defaultdict(lambda: defaultdict(list))
+    for j in t["judgments"]:
+        for k in MSG_KINDS:
+            if j.get(k, "").strip():
+                by[j["entity"]][k].append((j[k].strip(), rkey(j)))
+    ranked = sorted(by, key=lambda e: -len(by[e]["positioning"]))
+    keep = [e for e in ranked if len(by[e]["positioning"]) >= 3][:top]
+    if brand_name in by and brand_name not in keep:
+        keep.append(brand_name)
+    return {e: by[e] for e in keep}
+
+
+def cmd_messages(args):
+    """Cluster each firm's free-text positioning into a few themes (codex, no web); counts are computed here."""
+    month, source = args.month, args.source
+    t = load_month(month, source)
+    if t is None or not t["judgments"] or "positioning" not in t["judgments"][0]:
+        print("Chưa có geo_judgments.csv có cột positioning. Chạy `judge` trước.")
+        return 1
+    brand_name = load_brand()["BRAND"]
+    inputs = msg_inputs(t, args.top, brand_name)
+    cfg = judge_cfg(args)
+    home = codex_home(cfg)
+    cmd = codex_command()
+    outdir = EXPORTS / month / source / "messages"
+    outdir.mkdir(parents=True, exist_ok=True)
+    schema = {"type": "object", "additionalProperties": False, "required": ["groups"],
+              "properties": {"groups": {"type": "array", "items": {
+                  "type": "object", "additionalProperties": False, "required": ["kind", "theme", "members"],
+                  "properties": {"kind": {"type": "string", "enum": list(MSG_KINDS)}, "theme": {"type": "string"},
+                                 "members": {"type": "array", "items": {"type": "integer"}}}}}}}
+
+    def task(ent):
+        lists = inputs[ent]
+        prompt = f"## Công ty: {ent}\n"
+        for k, label in MSG_KINDS.items():
+            prompt += f"\n## Loại `{k}` ({label})\n" + "\n".join(f"{i}. {p}" for i, (p, _) in enumerate(lists[k])) + "\n"
+        h = sha1(prompt + str(MSG_V))
+        f = outdir / f"{slug(ent)}.json"
+        if f.exists() and not args.force:
+            rec = json.loads(f.read_text(encoding="utf-8"))
+            if rec.get("input_sha") == h and rec.get("ok"):
+                return ent, rec, True
+        res, groups = {}, None
+        for _ in range(2):
+            res = run_codex_once(cmd, cfg, home, MSG_INSTR, prompt, web_search="disabled", schema=schema)
+            if res["ok"]:
+                try:
+                    groups = json.loads(codex_answer(res["events"]))["groups"]
+                    break
+                except (json.JSONDecodeError, KeyError, TypeError):
+                    res["error"] = "JSON không hợp lệ"
+            if LIMIT_RE.search(res.get("error") or ""):
+                break
+        rec = {"entity": ent, "input_sha": h, "ok": groups is not None, "groups": groups or [],
+               "error": res.get("error", "") if groups is None else ""}
+        f.write_text(json.dumps(rec, ensure_ascii=False, indent=1), encoding="utf-8")
+        return ent, rec, False
+
+    results = {}
+    with ThreadPoolExecutor(max_workers=max(1, cfg["workers"])) as ex:
+        for ent, rec, cached in ex.map(task, list(inputs)):
+            results[ent] = rec
+            print(f"{ent}: {'(đã có) ' if cached else ''}{'ok' if rec['ok'] else 'LỖI ' + rec['error'][-150:]}")
+    rows = []
+    for ent, rec in results.items():
+        if not rec["ok"]:
+            continue
+        lists = inputs[ent]
+        seen = {k: set() for k in MSG_KINDS}
+        for g in rec["groups"]:
+            k = g["kind"]
+            idx = [i for i in g["members"] if 0 <= i < len(lists[k]) and i not in seen[k]]
+            seen[k].update(idx)
+            if not idx:
+                continue
+            runs = {lists[k][i][1] for i in idx}
+            n_all = len({rk for _, rk in lists[k]})
+            rows.append({"month": month, "entity": ent, "is_brand": int(ent == brand_name), "kind": k,
+                         "theme": g["theme"].strip(), "n_runs": len(runs), "share": round(len(runs) / n_all, 3),
+                         "examples": " | ".join(dict.fromkeys(lists[k][i][0] for i in idx))[:400],
+                         "prompt_ids": " ".join(sorted({rk[0] for rk in runs}))})
+        missing = sum(len(lists[k]) - len(seen[k]) for k in MSG_KINDS)
+        if missing:
+            print(f"  {ent}: {missing} cụm từ chưa được gom nhóm")
+    write_csv(data_dir(month, source) / "geo_messages.csv", rows,
+              ["month", "entity", "is_brand", "kind", "theme", "n_runs", "share", "examples", "prompt_ids"])
+    print(f"Đã ghi {data_dir(month, source) / 'geo_messages.csv'} ({len(rows)} nhóm, {len(results)} CTCK)")
+    return 0
+
+
+def product_counts(judgments: list[dict]) -> Counter:
+    """Products named per run, merged case-insensitively; shown under their most frequent spelling."""
+    forms, n = defaultdict(Counter), Counter()
+    for j in judgments:
+        for p in dict.fromkeys(filter(None, j.get("products", "").split("|"))):
+            k = re.sub(r"\s+", " ", p.lower()).strip()
+            forms[k][p] += 1
+            n[k] += 1
+    return Counter({forms[k].most_common(1)[0][0]: c for k, c in n.items()})
+
+
+def find_entity(name: str, entities: list[dict]) -> dict | None:
+    n = name.strip().lower()
+    for e in entities:
+        if e["entity"].lower() == n or any(p.fullmatch(name.strip()) for p in e["patterns"]):
+            return e
+    return None
+
+
+def entity_profile(t: dict, ent: dict, clf, questions: dict, branded: set, top: int) -> list[str]:
+    """Drill-down for one firm: which questions pull it in, which searches target it, pages read vs cited, what is said."""
+    name = ent["entity"]
+    L = []
+    add = L.append
+    runs = {rkey(r): r for r in t["runs"]}
+    ub = {k for k in runs if k[0] not in branded}
+    site, read, cited, named = (defaultdict(set) for _ in range(4))
+    site_q, name_q = Counter(), Counter()
+    for q in t["queries"]:
+        hosts = [h.lower().removeprefix("www.") for h in SITE_Q_RE.findall(q["query"])]
+        if any(any(domain_match(h, d) for d in ent["domains"]) for h in hosts):
+            site[q["prompt_id"]].add(rkey(q))
+            site_q[q["query"].lower()] += 1
+        elif any(p.search(q["query"]) for p in ent["patterns"]):
+            name_q[q["query"].lower()] += 1
+    for r in t["retrieved"]:
+        if r["entity"] == name:
+            read[r["prompt_id"]].add(rkey(r))
+            if r["cited"] == "1":
+                cited[r["prompt_id"]].add(rkey(r))
+    ment = {}
+    for m in t["mentions"]:
+        if m["entity"] == name:
+            named[m["prompt_id"]].add(rkey(m))
+            ment[rkey(m)] = m
+    picks = defaultdict(set)
+    for m in t["answer_meta"]:
+        if m["top_pick"] == name:
+            picks[m["prompt_id"]].add(rkey(m))
+    flat = lambda d, keep=None: set().union(*d.values()) & (keep if keep is not None else set(runs)) if d else set()  # noqa: E731
+    S, R, C, N, P = (flat(d, ub) for d in (site, read, cited, named, picks))
+    cm = competitive_metrics(t, ub).get(name, {})
+
+    add(f"## 1. Tổng quan (câu hỏi không nêu tên thương hiệu theo dõi: {len(ub)} lượt)\n")
+    add("| Bước | Số lượt | Ghi chú |\n|---|---|---|")
+    add(f"| Được nhắm bằng lệnh `site:` | {len(S)} | model chủ động tìm trên website {name} |")
+    add(f"| Trang {name} được đọc | {len(R)} | có trong kết quả tìm |")
+    add(f"| Trang {name} được trích dẫn | {len(C)} | tỷ lệ chọn {pct(len(C), len(R))} số lượt được đọc |")
+    lo = {k for k in N if ment[k].get("only_in_link") == "1"}
+    add(f"| Được nhắc tên | {len(N)} | {pct(len(N), len(ub))} số lượt |")
+    add(f"| ↳ trong đó chỉ là nhãn link nguồn | {len(lo)} | tên chỉ nằm trong chữ của link, ví dụ \"{ment[next(iter(lo))]['context'][:60]}\" |"
+        if lo else "| ↳ trong đó chỉ là nhãn link nguồn | 0 | |")
+    add(f"| Được đọc nhưng không được nhắc tên | {len(R - N)} | website có mặt nhưng {name} không vào câu trả lời |")
+    add(f"| Được nhắc tên nhưng không có link về website | {len(N - C)} | tên đến từ kiến thức sẵn có hoặc nguồn khác |")
+    add(f"| Được chốt là lựa chọn tốt nhất | {len(P)} | |")
+    if cm:
+        add(f"\nKhi được nhắc: vị trí TB {fnum(cm['avg_pos'])}, đứng đầu {fmt(cm['top1'])}, được đề xuất {fmt(cm['recommend'])}, "
+            f"sentiment TB {fnum(cm['avg_sent'], 2, True)}.\n")
+
+    add("\n## 2. Câu hỏi nào kéo " + name + " vào\n")
+    add("| Câu | Nhóm | Câu hỏi | Lượt | site: | Đọc | Trích dẫn | Nhắc tên | Top pick |\n|---|---|---|---|---|---|---|---|---|")
+    n_per = Counter(k[0] for k in runs)
+    pids = sorted(set(site) | set(read) | set(named), key=lambda p: (-len(named[p]), -len(cited[p]), -len(read[p]), p))
+    for p in pids:
+        mark = " *(có nêu tên DSC)*" if p in branded else ""
+        add(f"| {p} | {runs[next(k for k in runs if k[0] == p)]['group']} | {questions.get(p, '')}{mark} | {n_per[p]} "
+            f"| {len(site[p])} | {len(read[p])} | {len(cited[p])} | {len(named[p])} | {len(picks[p])} |")
+
+    add("\n## 3. Lệnh tìm liên quan\n")
+    add(f"**Lệnh `site:` nhắm vào {name}** ({sum(site_q.values())} lệnh):\n")
+    for q, n in site_q.most_common(top * 2):
+        add(f"- `{q}` ×{n}")
+    if not site_q:
+        add("- Không có.")
+    add(f"\n**Lệnh tìm thường có tên {name}** ({sum(name_q.values())} lệnh):\n")
+    for q, n in name_q.most_common(top * 2):
+        add(f"- `{q}` ×{n}")
+    if not name_q:
+        add("- Không có.")
+
+    add(f"\n## 4. Trang nào của {name} được đọc và được trích dẫn (mọi câu hỏi, tính theo lượt)\n")
+    host_r, host_c, url_r, url_c, ptype = defaultdict(set), defaultdict(set), defaultdict(set), defaultdict(set), {}
+    for r in t["retrieved"]:
+        if r["entity"] != name:
+            continue
+        u = r["url"].split("?")[0]
+        url_r[u].add(rkey(r))
+        host_r[r["domain"]].add(rkey(r))
+        ptype[u] = r["page_type"]
+        if r["cited"] == "1":
+            url_c[u].add(rkey(r))
+            host_c[r["domain"]].add(rkey(r))
+    add("| Tên miền | Được đọc | Được trích dẫn | Tỷ lệ chọn |\n|---|---|---|---|")
+    for h in sorted(host_r, key=lambda h: -len(host_r[h])):
+        add(f"| {h} | {len(host_r[h])} | {len(host_c[h])} | {pct(len(host_c[h]), len(host_r[h]))} |")
+    add("\n| Trang | Loại trang | Được đọc | Được trích dẫn | Tỷ lệ chọn |\n|---|---|---|---|---|")
+    for u in sorted(url_r, key=lambda u: (-len(url_c[u]), -len(url_r[u])))[: top * 4]:
+        note = " (PDF)" if u.lower().endswith(".pdf") else (" (/en/)" if "/en/" in u else "")
+        add(f"| {u}{note} | {ptype[u]} | {len(url_r[u])} | {len(url_c[u])} | {pct(len(url_c[u]), len(url_r[u]))} |")
+
+    add(f"\n## 5. Nguồn bên ngoài được trích dẫn khi {name} được nhắc tên\n")
+    nk = flat(named)
+    ext = [c for c in t["citations"] if rkey(c) in nk and c["entity"] != name]
+    add(f"Trong {len(nk)} lượt nhắc tên {name}, có {len(ext)} link trỏ ra ngoài website {name}:\n")
+    st = Counter(c["source_type"] for c in ext)
+    add("- Theo loại nguồn: " + (", ".join(f"{TYPE_LABEL.get(s, s)} {n}" for s, n in st.most_common(6)) or "–"))
+    add("- Domain nhiều nhất: " + (", ".join(f"{d} ×{n}" for d, n in Counter(c['domain'] for c in ext).most_common(8)) or "–"))
+    third = [c for c in ext if c["source_type"] not in ("doi_thu_ctck", "chinh_chu")]
+    if third:
+        add("- Trang bên thứ ba (không phải website CTCK) được trích dẫn: " + ", ".join(
+            f"{u} ×{n}" for u, n in Counter(c['url'] for c in third).most_common(top)))
+
+    add(f"\n## 6. AI nói gì về {name}\n")
+    js = [j for j in t["judgments"] if j["entity"] == name]
+    if not js:
+        add("Chưa có dữ liệu chấm.")
+        return L
+    sm = Counter(int(j["sentiment"]) for j in js)
+    rm = Counter(j["recommendation"] for j in js)
+    add(f"{len(js)} lượt được chấm. Sentiment: " + ", ".join(f"{k:+d}: {sm[k]}" for k in (-2, -1, 0, 1, 2) if sm[k])
+        + ". Khuyến nghị: " + ", ".join(f"{RECO_LABEL[r]} {rm[r]}" for r in RECO_LEVELS if rm[r]) + ".\n")
+    msgs = [m for m in t.get("messages", []) if m["entity"] == name]
+    if msgs:
+        for k, label in MSG_KINDS.items():
+            ms = sorted((m for m in msgs if m["kind"] == k), key=lambda m: -int(m["n_runs"]))
+            if ms:
+                add(f"**{label}:**\n")
+                for m in ms:
+                    add(f"- {m['theme']}: {m['n_runs']} lượt ({fmt(float(m['share']))}). Ví dụ: "
+                        f"\"{m['examples'].split(' | ')[0]}\"")
+                add("")
+    elif "positioning" in js[0]:
+        add("**Thông điệp (nguyên văn do giám khảo tóm tắt, chưa gom nhóm; chạy `geo.py messages` để gom):**\n")
+        for p, n in Counter(j["positioning"] for j in js if j["positioning"]).most_common(top * 2):
+            add(f"- {p} ×{n}")
+    if js and "products" in js[0]:
+        prods = product_counts(js)
+        if prods:
+            add("**Sản phẩm, app, gói được nêu tên:** " + ", ".join(f"{p} ×{n}" for p, n in prods.most_common(12)) + "\n")
+    add("**Trích dẫn nguyên văn tiêu biểu:**\n")
+    for j in sorted(js, key=lambda j: (j["recommendation"] != "khuyen_chon", -abs(int(j["sentiment"]))))[:top]:
+        add(f"- {j['prompt_id']}-r{j['run']} ({RECO_LABEL[j['recommendation']]}, {int(j['sentiment']):+d}): \"{j['evidence']}\"")
+    return L
+
+
+def cmd_entity(args):
+    month, source = args.month, args.source
+    t = load_month(month, source)
+    if t is None:
+        print(f"Không có dữ liệu tháng {month} (nguồn {source}).")
+        return 1
+    brand = load_brand()
+    entities = load_entities(brand)
+    clf = Classifier(entities, load_source_types(), load_page_types())
+    questions = {pid: p["question"] for pid, p in load_prompts(brand).items()}
+    branded = branded_prompts()
+    REPORTS.mkdir(parents=True, exist_ok=True)
+    for raw in args.name:
+        ent = find_entity(raw, entities)
+        if not ent:
+            print(f"Không tìm thấy '{raw}' trong config/entities.csv.")
+            continue
+        L = [f"# Hồ sơ {ent['entity']} trong câu trả lời AI – tháng {month} – {SOURCE_LABEL[source]}\n",
+             f"Website: {', '.join(ent['domains']) or '(chưa khai báo domain trong entities.csv)'}. "
+             "Đơn vị đếm là lượt (một lần hỏi), trừ khi ghi khác.\n"]
+        L += entity_profile(t, ent, clf, questions, branded, args.top)
+        out = REPORTS / f"entity_{slug(ent['entity'])}_{month}_{source}.md"
+        out.write_text("\n".join(L) + "\n", encoding="utf-8")
+        print(f"Đã ghi {out}")
+    return 0
+
+
 def subset(t: dict, pids: set[str]) -> dict:
-    return {k: [r for r in rows if r["prompt_id"] in pids] for k, rows in t.items()}
+    # tables not keyed by run (e.g. messages, aggregated per firm) are kept whole
+    return {k: [r for r in rows if r["prompt_id"] in pids] if rows and "prompt_id" in rows[0] else rows
+            for k, rows in t.items()}
 
 
 def jaccard(a: set, b: set):
@@ -1349,10 +2320,38 @@ def main(argv=None):
     s.add_argument("--month", required=True)
     s.add_argument("--source", choices=SOURCES, default="codex")
     s.add_argument("--top", type=int, default=5)
+    s = sub.add_parser("judge", help="LLM judge via isolated codex (no web): sentiment, position, recommendation")
+    s.add_argument("--month", required=True)
+    s.add_argument("--source", choices=SOURCES, default="codex")
+    s.add_argument("--only", help="comma-separated prompt ids")
+    s.add_argument("--limit", type=int, help="max new runs to judge this time (resumable)")
+    s.add_argument("--workers", type=int)
+    s.add_argument("--model", help="override judge model")
+    s.add_argument("--force", action="store_true", help="re-judge runs that already have a verdict")
+    s = sub.add_parser("judge-check", help="re-judge a random sample and measure judge agreement")
+    s.add_argument("--month", required=True)
+    s.add_argument("--source", choices=SOURCES, default="codex")
+    s.add_argument("--sample", type=int, default=20)
+    s.add_argument("--workers", type=int)
+    s.add_argument("--model")
+    s = sub.add_parser("messages", help="group each firm's positioning / best-for / drawback into themes (codex)")
+    s.add_argument("--month", required=True)
+    s.add_argument("--source", choices=SOURCES, default="codex")
+    s.add_argument("--top", type=int, default=12, help="number of firms (brand always included)")
+    s.add_argument("--workers", type=int)
+    s.add_argument("--model")
+    s.add_argument("--force", action="store_true")
+    s = sub.add_parser("entity", help="drill-down profile of one or more firms")
+    s.add_argument("name", nargs="+", help='firm name or alias, e.g. "Phú Hưng" DNSE')
+    s.add_argument("--month", required=True)
+    s.add_argument("--source", choices=SOURCES, default="codex")
+    s.add_argument("--top", type=int, default=5)
     args = ap.parse_args(argv)
     sys.stdout.reconfigure(encoding="utf-8")
     return {"codex-run": cmd_codex_run, "checklist": cmd_checklist, "inspect": cmd_inspect, "parse": cmd_parse,
-            "report": cmd_report, "calibrate": cmd_calibrate, "insights": cmd_insights}[args.cmd](args) or 0
+            "report": cmd_report, "calibrate": cmd_calibrate, "insights": cmd_insights,
+            "judge": cmd_judge, "judge-check": cmd_judge_check, "messages": cmd_messages,
+            "entity": cmd_entity}[args.cmd](args) or 0
 
 
 if __name__ == "__main__":

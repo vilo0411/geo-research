@@ -1,0 +1,314 @@
+{
+ "prompt_id": "Q022",
+ "run": "1",
+ "judge_version": 3,
+ "input_sha": "bd15e1ed2a026dee4b5ac5b9a6a9823b80aee30e",
+ "model": "gpt-6.1-sol",
+ "started_at": "2026-11-13T16:26:49",
+ "ok": true,
+ "duration_sec": 64.5,
+ "usage": {
+  "input_tokens": 10029,
+  "cached_input_tokens": 0,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 2720,
+  "reasoning_output_tokens": 41
+ },
+ "warnings": [],
+ "verdict": {
+  "answer_type": "danh_sach",
+  "top_pick": null,
+  "entities": [
+   {
+    "entity": "KIS",
+    "sentiment": 0,
+    "evidence": "| **KIS** | 10,4% | Margin K từ 5,5% trong 5 ngày đầu |",
+    "recommendation": "chi_liet_ke",
+    "list_position": 1,
+    "attributes": [
+     "margin_lai_suat",
+     "khuyen_mai"
+    ],
+    "positioning": "Lãi margin thông thường 10,4%, có ưu đãi ngắn hạn",
+    "best_for": "",
+    "drawback": "Ưu đãi chỉ trong 5 ngày đầu",
+    "products": [
+     "Margin K"
+    ],
+    "claims": []
+   },
+   {
+    "entity": "Pinetree",
+    "sentiment": 0,
+    "evidence": "| **Pinetree** | 11,5% | P-Zero: 0% trong 30 ngày đầu, tối đa 100 triệu |",
+    "recommendation": "chi_liet_ke",
+    "list_position": 2,
+    "attributes": [
+     "margin_lai_suat",
+     "khuyen_mai"
+    ],
+    "positioning": "Lãi margin 11,5%, ưu đãi 0% trong 30 ngày đầu",
+    "best_for": "",
+    "drawback": "Ưu đãi giới hạn 30 ngày đầu, tối đa 100 triệu",
+    "products": [
+     "P-Zero"
+    ],
+    "claims": []
+   },
+   {
+    "entity": "ACBS",
+    "sentiment": 0,
+    "evidence": "| **ACBS** | 11,65% tự giao dịch; 14% có tư vấn | Tùy loại tài khoản |",
+    "recommendation": "chi_liet_ke",
+    "list_position": 3,
+    "attributes": [
+     "margin_lai_suat",
+     "tu_van_moi_gioi"
+    ],
+    "positioning": "Lãi margin phân biệt tài khoản tự giao dịch và có tư vấn",
+    "best_for": "",
+    "drawback": "Tài khoản có tư vấn chịu lãi 14%",
+    "products": [],
+    "claims": []
+   },
+   {
+    "entity": "KBSV",
+    "sentiment": 0,
+    "evidence": "| **KBSV** | 12% | KB Bestie: 7,5% với dư nợ dưới 100 triệu, trong 3 tháng |",
+    "recommendation": "chi_liet_ke",
+    "list_position": 4,
+    "attributes": [
+     "margin_lai_suat",
+     "khuyen_mai"
+    ],
+    "positioning": "Lãi margin 12%, có gói ưu đãi 7,5%",
+    "best_for": "",
+    "drawback": "Ưu đãi cho dư nợ dưới 100 triệu, trong 3 tháng",
+    "products": [
+     "KB Bestie"
+    ],
+    "claims": []
+   },
+   {
+    "entity": "TCBS",
+    "sentiment": 0,
+    "evidence": "| **TCBS** | 12–13,5%, tùy mã | Có chính sách giảm lãi theo dư nợ, tài sản chuyển về |",
+    "recommendation": "chi_liet_ke",
+    "list_position": 5,
+    "attributes": [
+     "margin_lai_suat",
+     "khuyen_mai"
+    ],
+    "positioning": "Lãi margin tùy mã, giảm lãi theo dư nợ và tài sản chuyển về",
+    "best_for": "",
+    "drawback": "Ưu đãi tùy giá trị chuyển về và hạn mức, trong 90 ngày",
+    "products": [],
+    "claims": []
+   },
+   {
+    "entity": "SHS",
+    "sentiment": 0,
+    "evidence": "| **SHS** | 12–13,5% | Tùy chính sách khách hàng |",
+    "recommendation": "chi_liet_ke",
+    "list_position": 6,
+    "attributes": [
+     "margin_lai_suat"
+    ],
+    "positioning": "Lãi margin 12–13,5%, tùy chính sách khách hàng",
+    "best_for": "",
+    "drawback": "",
+    "products": [],
+    "claims": []
+   },
+   {
+    "entity": "DNSE",
+    "sentiment": 0,
+    "evidence": "| **DNSE** | 12,5% | Gói từ 5,99% trong 30 ngày đầu, theo danh mục riêng |",
+    "recommendation": "chi_liet_ke",
+    "list_position": 7,
+    "attributes": [
+     "margin_lai_suat",
+     "khuyen_mai"
+    ],
+    "positioning": "Lãi margin 12,5%, có gói từ 5,99%",
+    "best_for": "",
+    "drawback": "Ưu đãi trong 30 ngày đầu, theo danh mục riêng",
+    "products": [],
+    "claims": []
+   },
+   {
+    "entity": "FPTS",
+    "sentiment": 0,
+    "evidence": "| **FPTS** | Khoảng 12,65% | Biểu lãi ngày 0,03465753%; tối thiểu 30.000 đồng/món |",
+    "recommendation": "chi_liet_ke",
+    "list_position": 8,
+    "attributes": [
+     "margin_lai_suat"
+    ],
+    "positioning": "Lãi margin khoảng 12,65%, công bố mức lãi theo ngày",
+    "best_for": "",
+    "drawback": "Lãi tối thiểu 30.000 đồng/món",
+    "products": [],
+    "claims": []
+   },
+   {
+    "entity": "Mirae Asset",
+    "sentiment": 0,
+    "evidence": "| **Mirae Asset** | 13% | Cần kiểm tra chương trình tại thời điểm vay |",
+    "recommendation": "chi_liet_ke",
+    "list_position": 9,
+    "attributes": [
+     "margin_lai_suat"
+    ],
+    "positioning": "Lãi margin thông thường 13%",
+    "best_for": "",
+    "drawback": "",
+    "products": [],
+    "claims": []
+   },
+   {
+    "entity": "Yuanta",
+    "sentiment": 0,
+    "evidence": "| **Yuanta** | 13% | YS55: 8–9,75% cho danh mục riêng |",
+    "recommendation": "chi_liet_ke",
+    "list_position": 10,
+    "attributes": [
+     "margin_lai_suat",
+     "khuyen_mai"
+    ],
+    "positioning": "Lãi margin 13%, có gói 8–9,75% cho danh mục riêng",
+    "best_for": "",
+    "drawback": "Gói ưu đãi áp dụng cho danh mục riêng",
+    "products": [
+     "YS55"
+    ],
+    "claims": []
+   },
+   {
+    "entity": "SSI",
+    "sentiment": 0,
+    "evidence": "| **SSI** | 13,5% | Nhập Cuộc: 7,99% trong 90 ngày, tối đa 3 tỷ |",
+    "recommendation": "chi_liet_ke",
+    "list_position": 11,
+    "attributes": [
+     "margin_lai_suat",
+     "khuyen_mai",
+     "tu_van_moi_gioi",
+     "mo_tai_khoan"
+    ],
+    "positioning": "Lãi margin 13,5%, gói Nhập Cuộc ưu đãi 7,99%",
+    "best_for": "Khách có tư vấn, mở mới hoặc tái kích hoạt",
+    "drawback": "Ưu đãi có điều kiện khách hàng, trong 90 ngày, tối đa 3 tỷ",
+    "products": [
+     "Nhập Cuộc"
+    ],
+    "claims": []
+   },
+   {
+    "entity": "Vietcap",
+    "sentiment": 0,
+    "evidence": "| **Vietcap** | 13,5% | V89: 9,7%, tối đa 500 triệu |",
+    "recommendation": "chi_liet_ke",
+    "list_position": 12,
+    "attributes": [
+     "margin_lai_suat",
+     "khuyen_mai"
+    ],
+    "positioning": "Lãi margin 13,5%, có gói V89 lãi 9,7%",
+    "best_for": "",
+    "drawback": "Gói ưu đãi tối đa 500 triệu",
+    "products": [
+     "V89"
+    ],
+    "claims": []
+   },
+   {
+    "entity": "VPBankS",
+    "sentiment": 0,
+    "evidence": "| **VPBankS** | 13,5% | Hyperdrive: 9,9%, tối đa 1 tỷ, theo danh mục |",
+    "recommendation": "chi_liet_ke",
+    "list_position": 13,
+    "attributes": [
+     "margin_lai_suat",
+     "khuyen_mai"
+    ],
+    "positioning": "Lãi margin 13,5%, gói Hyperdrive lãi 9,9%",
+    "best_for": "",
+    "drawback": "Ưu đãi tối đa 1 tỷ, theo danh mục",
+    "products": [
+     "Hyperdrive"
+    ],
+    "claims": []
+   },
+   {
+    "entity": "MBS",
+    "sentiment": 0,
+    "evidence": "| **MBS** | Khoảng 13,5–13,7% | Có gói 7,5% hoặc 9,9%, giới hạn dư nợ và đối tượng |",
+    "recommendation": "chi_liet_ke",
+    "list_position": 14,
+    "attributes": [
+     "margin_lai_suat",
+     "khuyen_mai"
+    ],
+    "positioning": "Lãi margin khoảng 13,5–13,7%, có gói ưu đãi 7,5% hoặc 9,9%",
+    "best_for": "",
+    "drawback": "Gói ưu đãi giới hạn dư nợ và đối tượng",
+    "products": [],
+    "claims": []
+   },
+   {
+    "entity": "VNDIRECT",
+    "sentiment": 0,
+    "evidence": "| **VNDIRECT** | Khoảng 13,5% | T10: 0% trong 10 ngày đầu, sau đó 16% |",
+    "recommendation": "chi_liet_ke",
+    "list_position": 15,
+    "attributes": [
+     "margin_lai_suat",
+     "khuyen_mai"
+    ],
+    "positioning": "Lãi margin khoảng 13,5%, T10 miễn lãi 10 ngày đầu",
+    "best_for": "",
+    "drawback": "Gói T10 sau 10 ngày đầu chịu lãi 16%",
+    "products": [
+     "T10"
+    ],
+    "claims": []
+   },
+   {
+    "entity": "VPS",
+    "sentiment": 0,
+    "evidence": "| **VPS** | 14% | Phát Tài: 8,8% trong 90 ngày đầu, tối đa 5 tỷ |",
+    "recommendation": "chi_liet_ke",
+    "list_position": 16,
+    "attributes": [
+     "margin_lai_suat",
+     "khuyen_mai"
+    ],
+    "positioning": "Lãi margin 14%, gói Phát Tài ưu đãi 8,8%",
+    "best_for": "",
+    "drawback": "Ưu đãi trong 90 ngày đầu, tối đa 5 tỷ",
+    "products": [
+     "Phát Tài"
+    ],
+    "claims": []
+   },
+   {
+    "entity": "HSC",
+    "sentiment": 0,
+    "evidence": "| **HSC** | 14% | Trang lãi suất không nêu gói ưu đãi |",
+    "recommendation": "chi_liet_ke",
+    "list_position": 17,
+    "attributes": [
+     "margin_lai_suat",
+     "khuyen_mai"
+    ],
+    "positioning": "Lãi margin hiện hành 14%, trang công bố không nêu gói ưu đãi",
+    "best_for": "",
+    "drawback": "Trang lãi suất không nêu gói ưu đãi",
+    "products": [],
+    "claims": []
+   }
+  ]
+ },
+ "error": ""
+}

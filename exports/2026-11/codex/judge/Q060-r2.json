@@ -1,0 +1,64 @@
+{
+ "prompt_id": "Q060",
+ "run": "2",
+ "judge_version": 3,
+ "input_sha": "40ca326924102c0a5c124cf1e6a9edcdad2e550e",
+ "model": "gpt-6.1-sol",
+ "started_at": "2026-11-13T16:36:52",
+ "ok": true,
+ "duration_sec": 12.6,
+ "usage": {
+  "input_tokens": 9041,
+  "cached_input_tokens": 7296,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 352,
+  "reasoning_output_tokens": 0
+ },
+ "warnings": [],
+ "verdict": {
+  "answer_type": "mot_ctck",
+  "top_pick": null,
+  "entities": [
+   {
+    "entity": "Chứng khoán DSC",
+    "sentiment": 0,
+    "evidence": "Bạn có thể **đặt lại mật khẩu DSC** như sau:",
+    "recommendation": "chi_liet_ke",
+    "list_position": null,
+    "attributes": [
+     "app_nen_tang",
+     "cskh"
+    ],
+    "positioning": "Có hướng dẫn khôi phục mật khẩu và kênh hỗ trợ xác minh",
+    "best_for": "",
+    "drawback": "",
+    "products": [
+     "DSC Trading"
+    ],
+    "claims": [
+     {
+      "attribute": "app_nen_tang",
+      "claim": "Có ứng dụng DSC Trading và trang giao dịch tại https://trading.dsc.com.vn/.",
+      "quote": "Mở ứng dụng **DSC Trading** hoặc vào [trang giao dịch chính thức](https://trading.dsc.com.vn/)."
+     },
+     {
+      "attribute": "app_nen_tang",
+      "claim": "Có chức năng Quên mật khẩu tại màn hình đăng nhập để xác thực và đặt lại mật khẩu.",
+      "quote": "Tại màn hình đăng nhập, chọn **“Quên mật khẩu”**."
+     },
+     {
+      "attribute": "khac",
+      "claim": "Số tài khoản DSC có dạng 024C cộng 6 chữ số.",
+      "quote": "số tài khoản có dạng **024C + 6 chữ số**."
+     },
+     {
+      "attribute": "cskh",
+      "claim": "Khách hàng không khôi phục được hoặc mất quyền truy cập điện thoại/email đăng ký có thể liên hệ dvkh@dsc.com.vn để được hướng dẫn xác minh.",
+      "quote": "liên hệ bộ phận Dịch vụ khách hàng DSC qua **dvkh@dsc.com.vn** để được hướng dẫn xác minh."
+     }
+    ]
+   }
+  ]
+ },
+ "error": ""
+}

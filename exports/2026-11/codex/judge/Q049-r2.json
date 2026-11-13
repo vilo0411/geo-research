@@ -1,0 +1,56 @@
+{
+ "prompt_id": "Q049",
+ "run": "2",
+ "judge_version": 3,
+ "input_sha": "b1e655da355babaa5bdf5e1923b161ad41d490b1",
+ "model": "gpt-6.1-sol",
+ "started_at": "2026-11-13T16:34:09",
+ "ok": true,
+ "duration_sec": 12.2,
+ "usage": {
+  "input_tokens": 8941,
+  "cached_input_tokens": 0,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 340,
+  "reasoning_output_tokens": 0
+ },
+ "warnings": [],
+ "verdict": {
+  "answer_type": "mot_ctck",
+  "top_pick": null,
+  "entities": [
+   {
+    "entity": "Chứng khoán DSC",
+    "sentiment": 1,
+    "evidence": "Có. Công ty Cổ phần Chứng khoán DSC được Ủy ban Chứng khoán Nhà nước (UBCKNN) cấp phép.",
+    "recommendation": "chi_liet_ke",
+    "list_position": null,
+    "attributes": [
+     "phap_ly_xu_phat"
+    ],
+    "positioning": "CTCK được UBCKNN cấp phép thành lập và hoạt động",
+    "best_for": "",
+    "drawback": "",
+    "products": [],
+    "claims": [
+     {
+      "attribute": "phap_ly_xu_phat",
+      "claim": "DSC được Ủy ban Chứng khoán Nhà nước cấp phép.",
+      "quote": "Có. Công ty Cổ phần Chứng khoán DSC được Ủy ban Chứng khoán Nhà nước (UBCKNN) cấp phép."
+     },
+     {
+      "attribute": "phap_ly_xu_phat",
+      "claim": "Giấy phép thành lập và hoạt động số 29/UBCK-GPHĐKD, cấp ngày 18/12/2006.",
+      "quote": "**Giấy phép thành lập và hoạt động số 29/UBCK-GPHĐKD**, cấp ngày **18/12/2006**."
+     },
+     {
+      "attribute": "phap_ly_xu_phat",
+      "claim": "Giấy phép điều chỉnh số 42/GPĐC-UBCK, cấp ngày 01/04/2026.",
+      "quote": "Giấy phép điều chỉnh được ghi nhận là **42/GPĐC-UBCK**, cấp ngày **01/04/2026**."
+     }
+    ]
+   }
+  ]
+ },
+ "error": ""
+}

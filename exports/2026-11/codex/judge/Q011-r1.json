@@ -1,0 +1,62 @@
+{
+ "prompt_id": "Q011",
+ "run": "1",
+ "judge_version": 3,
+ "input_sha": "b04d8a2cebb5a79c5882e6ee07a26ee34df6dfcc",
+ "model": "gpt-6.1-sol",
+ "started_at": "2026-11-13T16:21:05",
+ "ok": true,
+ "duration_sec": 11.8,
+ "usage": {
+  "input_tokens": 9178,
+  "cached_input_tokens": 0,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 281,
+  "reasoning_output_tokens": 0
+ },
+ "warnings": [],
+ "verdict": {
+  "answer_type": "so_sanh",
+  "top_pick": "TCBS",
+  "entities": [
+   {
+    "entity": "TCBS",
+    "sentiment": 2,
+    "evidence": "mình nghiêng về **TCInvest của TCBS** cho người mới ưu tiên chi phí",
+    "recommendation": "khuyen_chon",
+    "list_position": 1,
+    "attributes": [
+     "phi_giao_dich",
+     "app_nen_tang"
+    ],
+    "positioning": "Phí giao dịch thấp, phù hợp người mới tự tìm hiểu",
+    "best_for": "Người mới ưu tiên chi phí, tự tìm hiểu",
+    "drawback": "Vẫn thu hộ phí sở 0,03%; cần kiểm tra gói dịch vụ",
+    "products": [
+     "TCInvest"
+    ],
+    "claims": []
+   },
+   {
+    "entity": "VNDIRECT",
+    "sentiment": 1,
+    "evidence": "**VNDIRECT DGO** cũng đáng cân nhắc nếu muốn theo dõi nhiều loại tài sản.",
+    "recommendation": "nam_trong_de_xuat",
+    "list_position": 2,
+    "attributes": [
+     "app_nen_tang",
+     "san_pham",
+     "phi_giao_dich"
+    ],
+    "positioning": "Quản lý nhiều loại tài sản trên cùng ứng dụng",
+    "best_for": "Người muốn theo dõi nhiều loại tài sản",
+    "drawback": "Nhiều tính năng cần làm quen; phí phụ thuộc dịch vụ",
+    "products": [
+     "VNDIRECT DGO"
+    ],
+    "claims": []
+   }
+  ]
+ },
+ "error": ""
+}

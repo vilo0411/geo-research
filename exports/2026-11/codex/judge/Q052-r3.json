@@ -1,0 +1,65 @@
+{
+ "prompt_id": "Q052",
+ "run": "3",
+ "judge_version": 3,
+ "input_sha": "1af95ad6de2c2aa4495dacaee7c17b706248add7",
+ "model": "gpt-6.1-sol",
+ "started_at": "2026-11-13T16:35:10",
+ "ok": true,
+ "duration_sec": 14.4,
+ "usage": {
+  "input_tokens": 9233,
+  "cached_input_tokens": 7296,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 422,
+  "reasoning_output_tokens": 0
+ },
+ "warnings": [],
+ "verdict": {
+  "answer_type": "mot_ctck",
+  "top_pick": null,
+  "entities": [
+   {
+    "entity": "Chứng khoán DSC",
+    "sentiment": 1,
+    "evidence": "DSC đáng cân nhắc nếu bạn được mức phí 0,1%, thấy ứng dụng thuận tiện và hỗ trợ đáp ứng nhu cầu.",
+    "recommendation": "nam_trong_de_xuat",
+    "list_position": null,
+    "attributes": [
+     "phi_giao_dich",
+     "margin_lai_suat",
+     "app_nen_tang",
+     "tu_van_moi_gioi",
+     "cskh"
+    ],
+    "positioning": "Đáng cân nhắc nếu phí thấp, ứng dụng và hỗ trợ phù hợp",
+    "best_for": "người được áp dụng phí 0,1%",
+    "drawback": "Phí khác nhau theo tài khoản; chưa đủ dữ liệu đánh giá ứng dụng, hỗ trợ",
+    "products": [],
+    "claims": [
+     {
+      "attribute": "phi_giao_dich",
+      "claim": "Phí giao dịch tài khoản do Khối Tư vấn số quản lý là 0,1%.",
+      "quote": "**Khối Tư vấn số quản lý:** 0,1% giá trị giao dịch."
+     },
+     {
+      "attribute": "phi_giao_dich",
+      "claim": "Phí giao dịch tài khoản do môi giới quản lý là 0,15–0,3%, tùy giá trị giao dịch trong ngày.",
+      "quote": "**Môi giới quản lý:** 0,15–0,3%, tùy giá trị giao dịch trong ngày."
+     },
+     {
+      "attribute": "phi_giao_dich",
+      "claim": "Phí SMS biến động số dư là 11.000 đồng/tháng và có phí lưu ký.",
+      "quote": "SMS biến động số dư: 11.000 đồng/tháng; ngoài ra có phí lưu ký."
+     },
+     {
+      "attribute": "margin_lai_suat",
+      "claim": "Lãi suất và tỷ lệ cho vay được quy định theo từng thời kỳ và từng mã chứng khoán.",
+      "quote": "DSC quy định lãi suất và tỷ lệ cho vay theo từng thời kỳ, từng mã chứng khoán."
+     }
+    ]
+   }
+  ]
+ },
+ "error": ""
+}

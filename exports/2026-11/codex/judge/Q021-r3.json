@@ -1,0 +1,55 @@
+{
+ "prompt_id": "Q021",
+ "run": "3",
+ "judge_version": 3,
+ "input_sha": "1ddd88305a3d52273ce901db2c34041c6a21a908",
+ "model": "gpt-6.1-sol",
+ "started_at": "2026-11-13T16:26:40",
+ "ok": true,
+ "duration_sec": 15.8,
+ "usage": {
+  "input_tokens": 9005,
+  "cached_input_tokens": 0,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 325,
+  "reasoning_output_tokens": 69
+ },
+ "warnings": [],
+ "verdict": {
+  "answer_type": "kien_thuc",
+  "top_pick": null,
+  "entities": [
+   {
+    "entity": "SSI",
+    "sentiment": 0,
+    "evidence": "SSI áp dụng **0,15% cho giao dịch trực tuyến thuộc gói chủ động**, đã bao gồm phí trả Sở.",
+    "recommendation": "chi_liet_ke",
+    "list_position": null,
+    "attributes": [
+     "phi_giao_dich"
+    ],
+    "positioning": "Phí giao dịch trực tuyến gói chủ động 0,15%, đã gồm phí Sở",
+    "best_for": "",
+    "drawback": "",
+    "products": [
+     "gói chủ động"
+    ],
+    "claims": []
+   },
+   {
+    "entity": "HSC",
+    "sentiment": 0,
+    "evidence": "[Thông tin tại HSC]",
+    "recommendation": "nhac_qua",
+    "list_position": null,
+    "attributes": [],
+    "positioning": "",
+    "best_for": "",
+    "drawback": "",
+    "products": [],
+    "claims": []
+   }
+  ]
+ },
+ "error": ""
+}

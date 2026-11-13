@@ -1,0 +1,72 @@
+{
+ "prompt_id": "Q019",
+ "run": "3",
+ "judge_version": 3,
+ "input_sha": "a446bf845bb22ced5aed0f78bfebd095b2e2e055",
+ "model": "gpt-6.1-sol",
+ "started_at": "2026-11-13T16:25:32",
+ "ok": true,
+ "duration_sec": 15.1,
+ "usage": {
+  "input_tokens": 9197,
+  "cached_input_tokens": 0,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 476,
+  "reasoning_output_tokens": 16
+ },
+ "warnings": [],
+ "verdict": {
+  "answer_type": "danh_sach",
+  "top_pick": null,
+  "entities": [
+   {
+    "entity": "SSI",
+    "sentiment": 1,
+    "evidence": "Đáng xem xét nếu bạn muốn tư vấn có báo cáo làm cơ sở",
+    "recommendation": "nam_trong_de_xuat",
+    "list_position": 1,
+    "attributes": [
+     "tu_van_moi_gioi",
+     "nghien_cuu_phan_tich"
+    ],
+    "positioning": "Tư vấn dựa trên báo cáo phân tích và khuyến nghị cổ phiếu",
+    "best_for": "người muốn tư vấn có báo cáo làm cơ sở",
+    "drawback": "",
+    "products": [],
+    "claims": []
+   },
+   {
+    "entity": "HSC",
+    "sentiment": 1,
+    "evidence": "Đáng tìm hiểu nếu ưu tiên môi giới hỗ trợ trực tiếp, kết hợp nghiên cứu.",
+    "recommendation": "nam_trong_de_xuat",
+    "list_position": 2,
+    "attributes": [
+     "tu_van_moi_gioi",
+     "nghien_cuu_phan_tich"
+    ],
+    "positioning": "Môi giới hỗ trợ trực tiếp kết hợp nghiên cứu",
+    "best_for": "người ưu tiên môi giới hỗ trợ trực tiếp",
+    "drawback": "",
+    "products": [],
+    "claims": []
+   },
+   {
+    "entity": "VNDIRECT",
+    "sentiment": 1,
+    "evidence": "Đáng cân nhắc nếu muốn lựa chọn chuyên viên theo khẩu vị và cách đầu tư",
+    "recommendation": "nam_trong_de_xuat",
+    "list_position": 3,
+    "attributes": [
+     "tu_van_moi_gioi"
+    ],
+    "positioning": "Cho lựa chọn chuyên viên theo khẩu vị và cách đầu tư",
+    "best_for": "người muốn chọn chuyên viên phù hợp cách đầu tư",
+    "drawback": "",
+    "products": [],
+    "claims": []
+   }
+  ]
+ },
+ "error": ""
+}

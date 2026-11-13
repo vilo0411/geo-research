@@ -1,0 +1,62 @@
+{
+ "prompt_id": "Q025",
+ "run": "1",
+ "judge_version": 3,
+ "input_sha": "cee9e74350a2065c49b9d252dc1eb19c82477cad",
+ "model": "gpt-6.1-sol",
+ "started_at": "2026-11-13T16:28:02",
+ "ok": true,
+ "duration_sec": 13.7,
+ "usage": {
+  "input_tokens": 8904,
+  "cached_input_tokens": 0,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 394,
+  "reasoning_output_tokens": 0
+ },
+ "warnings": [],
+ "verdict": {
+  "answer_type": "mot_ctck",
+  "top_pick": null,
+  "entities": [
+   {
+    "entity": "Chứng khoán DSC",
+    "sentiment": -1,
+    "evidence": "Không. DSC hiện không miễn phí giao dịch cổ phiếu theo biểu phí công khai",
+    "recommendation": "chi_liet_ke",
+    "list_position": null,
+    "attributes": [
+     "phi_giao_dich",
+     "khuyen_mai"
+    ],
+    "positioning": "Không miễn phí giao dịch cổ phiếu theo biểu phí công khai",
+    "best_for": "",
+    "drawback": "Không miễn phí; phí giao dịch từ 0,1% đến 0,3%",
+    "products": [],
+    "claims": [
+     {
+      "attribute": "phi_giao_dich",
+      "claim": "Biểu phí công khai áp dụng từ 20/08/2025 không miễn phí giao dịch cổ phiếu.",
+      "quote": "**Không. DSC hiện không miễn phí giao dịch cổ phiếu theo biểu phí công khai** (áp dụng từ 20/08/2025):"
+     },
+     {
+      "attribute": "phi_giao_dich",
+      "claim": "Tài khoản do khối Tư vấn số quản lý có phí 0,1% giá trị giao dịch.",
+      "quote": "**Tài khoản do khối Tư vấn số quản lý:** phí **0,1%** giá trị giao dịch."
+     },
+     {
+      "attribute": "phi_giao_dich",
+      "claim": "Tài khoản do Môi giới quản lý có phí 0,15%–0,3%, tùy tổng giá trị giao dịch trong ngày.",
+      "quote": "**Tài khoản do Môi giới quản lý:** phí **0,15%–0,3%**, tùy tổng giá trị giao dịch trong ngày."
+     },
+     {
+      "attribute": "khuyen_mai",
+      "claim": "Tài khoản có ưu đãi riêng có thể có mức phí thực tế khác.",
+      "quote": "Nếu tài khoản của bạn có ưu đãi riêng, mức phí thực tế có thể khác"
+     }
+    ]
+   }
+  ]
+ },
+ "error": ""
+}

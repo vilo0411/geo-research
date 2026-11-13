@@ -1,0 +1,64 @@
+{
+ "entity": "VPBankS",
+ "input_sha": "3b063283b1a00e1ab51802eb454f2823a67b042c",
+ "ok": true,
+ "groups": [
+  {
+   "kind": "positioning",
+   "theme": "Thứ mười thị phần môi giới HOSE quý III/2026",
+   "members": [
+    0,
+    2,
+    3
+   ]
+  },
+  {
+   "kind": "positioning",
+   "theme": "Hạng mười công ty chứng khoán uy tín 2025",
+   "members": [
+    1
+   ]
+  },
+  {
+   "kind": "positioning",
+   "theme": "Lãi margin 13,5%, ưu đãi 9,9%",
+   "members": [
+    4,
+    5
+   ]
+  },
+  {
+   "kind": "positioning",
+   "theme": "Miễn phí môi giới phái sinh",
+   "members": [
+    6,
+    7
+   ]
+  },
+  {
+   "kind": "best_for",
+   "theme": "Người ưu tiên phí môi giới phái sinh thấp",
+   "members": [
+    0,
+    1
+   ]
+  },
+  {
+   "kind": "drawback",
+   "theme": "Ưu đãi có điều kiện và giới hạn",
+   "members": [
+    0,
+    1
+   ]
+  },
+  {
+   "kind": "drawback",
+   "theme": "Cần xác nhận phí theo chế độ chăm sóc",
+   "members": [
+    2,
+    3
+   ]
+  }
+ ],
+ "error": ""
+}

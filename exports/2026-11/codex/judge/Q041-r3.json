@@ -1,0 +1,51 @@
+{
+ "prompt_id": "Q041",
+ "run": "3",
+ "judge_version": 3,
+ "input_sha": "3b5087ae272fb0bcc12bba01e895fe5ee3fe0e1f",
+ "model": "gpt-6.1-sol",
+ "started_at": "2026-11-13T16:31:22",
+ "ok": true,
+ "duration_sec": 11.6,
+ "usage": {
+  "input_tokens": 8953,
+  "cached_input_tokens": 0,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 182,
+  "reasoning_output_tokens": 50
+ },
+ "warnings": [],
+ "verdict": {
+  "answer_type": "kien_thuc",
+  "top_pick": null,
+  "entities": [
+   {
+    "entity": "SSI",
+    "sentiment": 0,
+    "evidence": "[Hướng dẫn SSI]",
+    "recommendation": "nhac_qua",
+    "list_position": null,
+    "attributes": [],
+    "positioning": "",
+    "best_for": "",
+    "drawback": "",
+    "products": [],
+    "claims": []
+   },
+   {
+    "entity": "Vietcap",
+    "sentiment": 0,
+    "evidence": "[Hướng dẫn Vietcap]",
+    "recommendation": "nhac_qua",
+    "list_position": null,
+    "attributes": [],
+    "positioning": "",
+    "best_for": "",
+    "drawback": "",
+    "products": [],
+    "claims": []
+   }
+  ]
+ },
+ "error": ""
+}

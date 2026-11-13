@@ -1,0 +1,79 @@
+{
+ "prompt_id": "Q060",
+ "run": "1",
+ "judge_version": 3,
+ "input_sha": "5c4779551c592d5673393e39bf9c5d3115ddd1a7",
+ "model": "gpt-6.1-sol",
+ "started_at": "2026-11-13T16:36:48",
+ "ok": true,
+ "duration_sec": 18.4,
+ "usage": {
+  "input_tokens": 9036,
+  "cached_input_tokens": 0,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 558,
+  "reasoning_output_tokens": 0
+ },
+ "warnings": [],
+ "verdict": {
+  "answer_type": "mot_ctck",
+  "top_pick": null,
+  "entities": [
+   {
+    "entity": "Chứng khoán DSC",
+    "sentiment": 0,
+    "evidence": "Bạn có thể **đặt lại mật khẩu DSC online**, không cần mở tài khoản mới:",
+    "recommendation": "chi_liet_ke",
+    "list_position": null,
+    "attributes": [
+     "app_nen_tang",
+     "cskh"
+    ],
+    "positioning": "Hỗ trợ đặt lại mật khẩu online qua DSC Trading",
+    "best_for": "người quên mật khẩu tài khoản",
+    "drawback": "",
+    "products": [
+     "DSC Trading"
+    ],
+    "claims": [
+     {
+      "attribute": "app_nen_tang",
+      "claim": "Có thể đặt lại mật khẩu online mà không cần mở tài khoản mới.",
+      "quote": "Bạn có thể **đặt lại mật khẩu DSC online**, không cần mở tài khoản mới:"
+     },
+     {
+      "attribute": "app_nen_tang",
+      "claim": "DSC Trading có mục Quên mật khẩu tại màn hình đăng nhập.",
+      "quote": "Truy cập [DSC Trading](https://trading.dsc.com.vn/), chọn **Đăng nhập → Quên mật khẩu**."
+     },
+     {
+      "attribute": "app_nen_tang",
+      "claim": "Yêu cầu đặt lại mật khẩu bằng số tài khoản dạng 024C… và số điện thoại đã đăng ký.",
+      "quote": "Nhập **số tài khoản chứng khoán dạng 024C…** và **số điện thoại đã đăng ký với DSC**, rồi nhấn **Yêu cầu**."
+     },
+     {
+      "attribute": "app_nen_tang",
+      "claim": "OTP được gửi qua SMS, gồm 6 số và có hiệu lực 2 phút.",
+      "quote": "Nhập **mã OTP gửi qua SMS**. Theo hướng dẫn DSC, mã gồm 6 số, có hiệu lực 2 phút."
+     },
+     {
+      "attribute": "app_nen_tang",
+      "claim": "Hoàn tất đổi mật khẩu bằng cách nhập mật khẩu mới hai lần và chọn Chấp nhận.",
+      "quote": "Nhập mật khẩu mới hai lần, chọn **Chấp nhận**, sau đó đăng nhập lại."
+     },
+     {
+      "attribute": "cskh",
+      "claim": "Có thể tìm số tài khoản trong SMS hoặc email DSC gửi khi mở tài khoản.",
+      "quote": "**Nếu quên cả số tài khoản:** tìm lại SMS hoặc email DSC gửi khi mở tài khoản."
+     },
+     {
+      "attribute": "cskh",
+      "claim": "Khi không nhận OTP hoặc không còn dùng số điện thoại đăng ký, liên hệ hỗ trợ qua website chính thức để được hướng dẫn xác minh.",
+      "quote": "Nếu không nhận được OTP hoặc không còn dùng số điện thoại đã đăng ký, hãy liên hệ bộ phận hỗ trợ qua [website chính thức DSC](https://www.dsc.com.vn/) để được hướng dẫn xác minh."
+     }
+    ]
+   }
+  ]
+ },
+ "error": ""
+}

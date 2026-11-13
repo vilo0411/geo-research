@@ -1,0 +1,77 @@
+{
+ "prompt_id": "Q023",
+ "run": "2",
+ "judge_version": 3,
+ "input_sha": "7a7625b356b49f7c1ccac4410e526dd6c588d809",
+ "model": "gpt-6.1-sol",
+ "started_at": "2026-11-13T16:39:22",
+ "ok": true,
+ "duration_sec": 16.6,
+ "usage": {
+  "input_tokens": 8969,
+  "cached_input_tokens": 0,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 581,
+  "reasoning_output_tokens": 0
+ },
+ "warnings": [],
+ "verdict": {
+  "answer_type": "mot_ctck",
+  "top_pick": null,
+  "entities": [
+   {
+    "entity": "Chứng khoán DSC",
+    "sentiment": 0,
+    "evidence": "Phí giao dịch **cổ phiếu, chứng chỉ quỹ và chứng quyền có bảo đảm tại DSC** tùy nhóm tài khoản:",
+    "recommendation": "chi_liet_ke",
+    "list_position": null,
+    "attributes": [
+     "phi_giao_dich",
+     "san_pham"
+    ],
+    "positioning": "Phí giao dịch phân theo nhóm tài khoản và giá trị giao dịch",
+    "best_for": "",
+    "drawback": "",
+    "products": [],
+    "claims": [
+     {
+      "attribute": "phi_giao_dich",
+      "claim": "Tài khoản do khối Tư vấn số quản lý chịu phí 0,1% với mọi giá trị giao dịch.",
+      "quote": "| **Tài khoản do khối Tư vấn số quản lý** — mọi giá trị | **0,1%** |"
+     },
+     {
+      "attribute": "phi_giao_dich",
+      "claim": "Tài khoản do Môi giới quản lý giao dịch dưới 100 triệu đồng chịu phí 0,3%.",
+      "quote": "| **Tài khoản do Môi giới quản lý** — dưới 100 triệu đồng | 0,3% |"
+     },
+     {
+      "attribute": "phi_giao_dich",
+      "claim": "Tài khoản do Môi giới quản lý giao dịch từ 100 triệu đến 300 triệu đồng chịu phí 0,25%.",
+      "quote": "| Từ 100 triệu đến 300 triệu đồng | 0,25% |"
+     },
+     {
+      "attribute": "phi_giao_dich",
+      "claim": "Tài khoản do Môi giới quản lý giao dịch trên 300 triệu đến 500 triệu đồng chịu phí 0,2%.",
+      "quote": "| Trên 300 triệu đến 500 triệu đồng | 0,2% |"
+     },
+     {
+      "attribute": "phi_giao_dich",
+      "claim": "Tài khoản do Môi giới quản lý giao dịch trên 500 triệu đồng chịu phí 0,15%.",
+      "quote": "| Trên 500 triệu đồng | 0,15% |"
+     },
+     {
+      "attribute": "phi_giao_dich",
+      "claim": "Phí tính trên giá trị giao dịch, theo biểu phí áp dụng từ 20/08/2025.",
+      "quote": "Phí tính trên **giá trị giao dịch**, theo [biểu phí chính thức DSC áp dụng từ 20/08/2025](https://dsc.com.vn/bieu-phi)."
+     },
+     {
+      "attribute": "phi_giao_dich",
+      "claim": "Tài khoản Tư vấn số mua 100 triệu đồng cổ phiếu chịu phí 100.000 đồng; bán tính phí riêng.",
+      "quote": "Tài khoản thuộc khối Tư vấn số mua 100 triệu đồng cổ phiếu thì phí giao dịch là **100.000 đồng**; bán cũng tính phí riêng."
+     }
+    ]
+   }
+  ]
+ },
+ "error": ""
+}

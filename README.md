@@ -55,9 +55,16 @@ python geo.py checklist --month 2026-12          # -> data\2026-12\chatgpt\check
    ```powershell
    python geo.py parse exports\2026-12\conversations.json --month 2026-12
    python geo.py calibrate --month 2026-12          # -> reports\calibration_2026-12.md
+   python geo.py judge --month 2026-12              # LLM chấm sentiment, vị trí, khuyến nghị (~30 phút, chạy tiếp được)
+   python geo.py judge-check --month 2026-12        # chấm lại 20 lượt ngẫu nhiên để đo độ ổn định của nhãn
+   python geo.py messages --month 2026-12           # gom thông điệp / nhóm khách phù hợp / điểm trừ của từng CTCK
+   python geo.py entity "Phú Hưng" DNSE --month 2026-12   # hồ sơ chi tiết từng CTCK -> reports\entity_<tên>_2026-12_codex.md
    python geo.py report --month 2026-12             # -> reports\geo_report_2026-12_codex.md
    python geo.py insights --month 2026-12           # -> reports\geo_insights_2026-12_codex.md
    ```
+   - `judge` gửi từng câu trả lời có nhắc CTCK cho Codex, cũng cách ly như `codex-run` nhưng **tắt tìm web**, kèm hướng dẫn `config\judge_instructions.md` và JSON schema bắt buộc. Kết quả lưu ở `exports\<tháng>\codex\judge\` và chỉ chấm lại khi câu trả lời, danh sách CTCK hoặc `JUDGE_V` trong `geo.py` thay đổi.
+   - Sửa hướng dẫn chấm hoặc `config\attributes.csv` thì tăng `JUDGE_V` để chấm lại toàn bộ.
+   - Model chấm: mặc định dùng `model` trong `config\codex.json`; đặt `judge_model` / `judge_reasoning_effort` để dùng model khác.
    - `insights` tính các bảng phân tích theo kiểu quangsilic:
      - Phễu "nhận lệnh `site:` → được đọc → được trích dẫn → được nhắc tên" của từng CTCK.
      - Danh sách CTCK được nhắc theo từng câu hỏi.
@@ -66,9 +73,10 @@ python geo.py checklist --month 2026-12          # -> data\2026-12\chatgpt\check
      - Tỷ lệ trích dẫn theo định dạng trang: PDF, bản `/en/`, HTML.
      - Con số về thương hiệu có nhất quán giữa các lượt không.
      - Rủi ro danh tiếng.
+     - Từ kết quả `judge` (I8–I11): bảng so sánh với đối thủ (vị trí, top pick, được đề xuất, sentiment), hình ảnh thương hiệu khi hỏi đích danh kèm trích dẫn tiêu cực, thuộc tính AI gắn với từng CTCK, nguồn đứng sau nhận định.
    - Dựa trên các bảng đó, viết bản tổng hợp insight, ví dụ `reports\geo_insights_2026-11_tong-hop.md`.
    - Xuất PDF kèm biểu đồ: `python report_pdf.py --month 2026-12`.
-     - Script đọc file `*_tong-hop.md` và chèn biểu đồ vào chỗ có đánh dấu `<!-- chart:named|heatmap|funnel|destination|brand_pages|format|hero -->`.
+     - Script đọc file `*_tong-hop.md` và chèn biểu đồ vào chỗ có đánh dấu `<!-- chart:named|heatmap|funnel|destination|brand_pages|format|source_mix|helpcenter|sentiment|rank|recommend|attributes|hero -->`.
      - Ảnh PNG của từng biểu đồ lưu ở `reports\charts_<tháng>\`.
      - Script này cần `matplotlib` và `reportlab`. Riêng `geo.py` vẫn chỉ dùng thư viện chuẩn.
 5. Đối thủ mới: mở `data\2026-12\codex\entity_candidates.csv`. File này liệt kê các tên hoặc domain giống CTCK nhưng chưa có trong `config\entities.csv`. Thêm những tên đúng là CTCK vào `entities.csv`, rồi chạy lại `parse` và `report`.
@@ -76,6 +84,7 @@ python geo.py checklist --month 2026-12          # -> data\2026-12\chatgpt\check
    - Cột `is_accurate`: điền `dung` hoặc `sai`.
    - Cột `wrong_fact`: ghi thông tin bị sai.
    - Cột `source_of_error`: ghi domain gây sai.
+   - Cột `ai_claims` do `judge` điền sẵn: các khẳng định cụ thể AI nói về thương hiệu (phí, lãi, giấy phép…), để biết cần kiểm chứng gì.
 
    Đối chiếu với câu trả lời trong `data\2026-12\codex\geo_answers.csv`. Duyệt xong thì chạy lại `report`.
 
@@ -89,12 +98,21 @@ Lần đầu export ChatGPT: chạy `python geo.py inspect exports\...\conversat
 | Owned citation share | Trong các lượt có nhắc tên thương hiệu: số link về domain chính chủ / tổng số link |
 | Share of voice | Số lượt nhắc thương hiệu / tổng số lượt nhắc mọi CTCK |
 | Loại trang được đọc và được trích dẫn | Loại trang nào trên website CTCK được chọn làm nguồn |
+| Vị trí TB, đứng đầu, top 3 | Thứ tự CTCK trong danh sách/bảng của câu trả lời (LLM chấm); không có danh sách thì theo thứ tự nhắc tên |
+| SoV theo vị trí | Tổng 1/vị trí của CTCK ÷ tổng của mọi CTCK |
+| Top pick | Số lượt câu trả lời chốt CTCK đó là lựa chọn tốt nhất |
+| Được đề xuất / bị cảnh báo | % lượt được nhắc mà CTCK được khuyên chọn hoặc nằm trong nhóm đề xuất / bị khuyên tránh |
+| Chỉ là nhãn link | Tên CTCK chỉ nằm trong chữ của link nguồn (ví dụ "Biểu phí PHS"), không được giới thiệu trong nội dung. Vẫn tính vào lượt nhắc, nhưng báo cáo tách riêng |
+| Sentiment TB, net sentiment | Điểm −2…+2 theo ấn tượng tổng thể; net = % lượt tích cực − % lượt tiêu cực |
+
+Các chỉ số dùng nhãn LLM chỉ tách nghĩa khi xem riêng câu **không nêu tên** (cạnh tranh thật) và câu **có nêu tên** (hình ảnh thương hiệu).
 
 ## File
 - `exports\<tháng>\codex\Qxxx-rN.json`: output gốc của từng lượt Codex. Có trường `ok`; các lượt lỗi sẽ được chạy lại.
 - `data\<tháng>\<codex|chatgpt>\`:
   - `geo_runs.csv`, `geo_mentions.csv`, `geo_citations.csv`, `geo_retrieved.csv`, `geo_queries.csv`, `geo_answers.csv`
   - `entity_candidates.csv`: ứng viên đối thủ mới.
+  - `geo_judgments.csv` (lượt × CTCK: sentiment, khuyến nghị, vị trí, thuộc tính, trích dẫn), `geo_answer_meta.csv` (dạng câu trả lời, top pick), `geo_claims.csv` (khẳng định cụ thể về thương hiệu), `judge_check.json` (độ đồng thuận khi chấm lại).
 - `reports\`: `geo_report_<tháng>_<nguồn>.md` và `calibration_<tháng>.md`.
 
 ## Kiểm thử

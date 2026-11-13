@@ -1,0 +1,111 @@
+{
+ "prompt_id": "Q016",
+ "run": "4",
+ "judge_version": 3,
+ "input_sha": "8c8b6c907717ac3f1709eddcedd9495872230f8c",
+ "model": "gpt-6.1-sol",
+ "started_at": "2026-11-13T16:24:02",
+ "ok": true,
+ "duration_sec": 25.9,
+ "usage": {
+  "input_tokens": 9756,
+  "cached_input_tokens": 0,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 930,
+  "reasoning_output_tokens": 81
+ },
+ "warnings": [],
+ "verdict": {
+  "answer_type": "danh_sach",
+  "top_pick": null,
+  "entities": [
+   {
+    "entity": "TCBS",
+    "sentiment": 1,
+    "evidence": "Phù hợp để cân nhắc nếu tự giao dịch và muốn mức phí rõ ràng.",
+    "recommendation": "nam_trong_de_xuat",
+    "list_position": 1,
+    "attributes": [
+     "phi_giao_dich",
+     "tu_van_moi_gioi"
+    ],
+    "positioning": "Phí rõ ràng, phù hợp người tự giao dịch",
+    "best_for": "người tự giao dịch",
+    "drawback": "Có iWealth Partner, phí theo thỏa thuận 0,03–0,3%",
+    "products": [
+     "iWealth Partner"
+    ],
+    "claims": []
+   },
+   {
+    "entity": "DNSE",
+    "sentiment": 1,
+    "evidence": "Có chính sách **0% cho giao dịch tiền mặt**, chưa gồm phí Sở",
+    "recommendation": "nam_trong_de_xuat",
+    "list_position": 2,
+    "attributes": [
+     "phi_giao_dich",
+     "margin_lai_suat",
+     "tu_van_moi_gioi"
+    ],
+    "positioning": "Miễn phí giao dịch tiền mặt, cần kiểm tra loại tài khoản",
+    "best_for": "người tự giao dịch bằng tiền mặt",
+    "drawback": "Chưa gồm phí Sở; không mặc định miễn phí khi dùng margin",
+    "products": [],
+    "claims": []
+   },
+   {
+    "entity": "Pinetree",
+    "sentiment": 0,
+    "evidence": "Không nên dựa vào quảng cáo “0 phí” cũ.",
+    "recommendation": "nam_trong_de_xuat",
+    "list_position": 3,
+    "attributes": [
+     "phi_giao_dich",
+     "san_pham"
+    ],
+    "positioning": "Biểu phí mới 0,03%, không còn mặc định theo quảng cáo miễn phí",
+    "best_for": "người tự giao dịch",
+    "drawback": "Khách được đối tác giới thiệu chịu phí mặc định 0,15%",
+    "products": [],
+    "claims": []
+   },
+   {
+    "entity": "Shinhan",
+    "sentiment": 1,
+    "evidence": "**Đã dùng ngân hàng Shinhan:** đáng xem xét **Shinhan Securities**, nhưng cần xác nhận đầy đủ điều kiện duy trì.",
+    "recommendation": "nam_trong_de_xuat",
+    "list_position": 4,
+    "attributes": [
+     "phi_giao_dich",
+     "khuyen_mai"
+    ],
+    "positioning": "Miễn phí giao dịch trọn đời với điều kiện liên kết ngân hàng",
+    "best_for": "người đã dùng ngân hàng Shinhan",
+    "drawback": "Phải duy trì duy nhất ngân hàng Shinhan làm tài khoản thanh toán",
+    "products": [],
+    "claims": []
+   },
+   {
+    "entity": "KBSV",
+    "sentiment": 1,
+    "evidence": "**Muốn tận dụng ưu đãi ban đầu:** xem **KBSV**, đồng thời hỏi trước mức phí khi hết 90 ngày hoặc 12 tháng.",
+    "recommendation": "nam_trong_de_xuat",
+    "list_position": 5,
+    "attributes": [
+     "phi_giao_dich",
+     "khuyen_mai"
+    ],
+    "positioning": "Miễn phí giao dịch có thời hạn, phù hợp tận dụng ưu đãi ban đầu",
+    "best_for": "người muốn tận dụng ưu đãi ban đầu",
+    "drawback": "Ưu đãi có thời hạn, cần kiểm tra phí sau ưu đãi",
+    "products": [
+     "KB Zero Fee",
+     "KB Bestie"
+    ],
+    "claims": []
+   }
+  ]
+ },
+ "error": ""
+}

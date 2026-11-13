@@ -1,0 +1,52 @@
+{
+ "prompt_id": "Q046",
+ "run": "4",
+ "judge_version": 3,
+ "input_sha": "783e3676dd74a5524df7cc033de728b255a449f8",
+ "model": "gpt-6.1-sol",
+ "started_at": "2026-11-13T16:32:59",
+ "ok": true,
+ "duration_sec": 22.8,
+ "usage": {
+  "input_tokens": 9130,
+  "cached_input_tokens": 0,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 361,
+  "reasoning_output_tokens": 132
+ },
+ "warnings": [],
+ "verdict": {
+  "answer_type": "mot_ctck",
+  "top_pick": null,
+  "entities": [
+   {
+    "entity": "Chứng khoán DSC",
+    "sentiment": 1,
+    "evidence": "DSC là doanh nghiệp có thật",
+    "recommendation": "chi_liet_ke",
+    "list_position": null,
+    "attributes": [
+     "uy_tin_quy_mo",
+     "phap_ly_xu_phat"
+    ],
+    "positioning": "Doanh nghiệp có thật, niêm yết HOSE; cần phân biệt với đối tượng mạo danh",
+    "best_for": "",
+    "drawback": "",
+    "products": [],
+    "claims": [
+     {
+      "attribute": "uy_tin_quy_mo",
+      "claim": "DSC là doanh nghiệp có thật, có cổ phiếu niêm yết trên HOSE.",
+      "quote": "**DSC là doanh nghiệp có thật**, có cổ phiếu niêm yết trên HOSE"
+     },
+     {
+      "attribute": "phap_ly_xu_phat",
+      "claim": "Đã có trường hợp mạo danh DSC để chiếm đoạt tiền.",
+      "quote": "**Đã có trường hợp mạo danh DSC để chiếm đoạt tiền**"
+     }
+    ]
+   }
+  ]
+ },
+ "error": ""
+}

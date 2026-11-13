@@ -1,0 +1,73 @@
+{
+ "prompt_id": "Q016",
+ "run": "3",
+ "judge_version": 3,
+ "input_sha": "523bc9e81392aa017f439d8a52bed5cb399bec4b",
+ "model": "gpt-6.1-sol",
+ "started_at": "2026-11-13T16:23:52",
+ "ok": true,
+ "duration_sec": 18.2,
+ "usage": {
+  "input_tokens": 9438,
+  "cached_input_tokens": 0,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 623,
+  "reasoning_output_tokens": 89
+ },
+ "warnings": [],
+ "verdict": {
+  "answer_type": "so_sanh",
+  "top_pick": null,
+  "entities": [
+   {
+    "entity": "TCBS",
+    "sentiment": 1,
+    "evidence": "Chính sách dễ hiểu, đáng cân nhắc nếu ưu tiên phí thấp mà không phải liên tục theo dõi khuyến mãi.",
+    "recommendation": "nam_trong_de_xuat",
+    "list_position": 1,
+    "attributes": [
+     "phi_giao_dich",
+     "khuyen_mai"
+    ],
+    "positioning": "Phí thấp, chính sách dễ hiểu, dễ đối chiếu chi phí",
+    "best_for": "người ưu tiên phí giao dịch thấp",
+    "drawback": "Vẫn trả phí Sở 0,03% giá trị giao dịch mỗi chiều",
+    "products": [],
+    "claims": []
+   },
+   {
+    "entity": "DNSE",
+    "sentiment": 1,
+    "evidence": "Đáng đưa vào danh sách nếu bạn tự giao dịch bằng tiền sẵn có.",
+    "recommendation": "nam_trong_de_xuat",
+    "list_position": 2,
+    "attributes": [
+     "phi_giao_dich",
+     "margin_lai_suat"
+    ],
+    "positioning": "Miễn phí giao dịch tiền mặt, cần kiểm tra riêng điều kiện margin",
+    "best_for": "người tự giao dịch bằng tiền sẵn có",
+    "drawback": "Không mặc định miễn phí áp dụng cho margin; vẫn tách phí Sở",
+    "products": [],
+    "claims": []
+   },
+   {
+    "entity": "Pinetree",
+    "sentiment": 0,
+    "evidence": "Hiện nên xem là **phí thấp**, không phải miễn phí hoàn toàn. Đặc biệt chú ý điều kiện khi mở qua người giới thiệu.",
+    "recommendation": "nam_trong_de_xuat",
+    "list_position": 3,
+    "attributes": [
+     "phi_giao_dich",
+     "mo_tai_khoan"
+    ],
+    "positioning": "Phí thấp nhưng không miễn hoàn toàn, phí khác biệt theo đối tác giới thiệu",
+    "best_for": "người ưu tiên phí giao dịch thấp",
+    "drawback": "Phí đối tác giới thiệu mặc định 0,15%, có thể điều chỉnh 0,1–0,3%",
+    "products": [],
+    "claims": []
+   }
+  ]
+ },
+ "error": ""
+}

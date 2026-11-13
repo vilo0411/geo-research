@@ -1,0 +1,13 @@
+attribute,label,description
+phi_giao_dich,Phí giao dịch,"Phí môi giới, biểu phí, miễn phí giao dịch"
+margin_lai_suat,Margin & lãi vay,"Lãi suất margin, tỷ lệ cho vay, danh mục ký quỹ, ứng trước"
+app_nen_tang,App & nền tảng,"Ứng dụng, web trading, tốc độ, giao diện, tính năng đặt lệnh"
+nghien_cuu_phan_tich,Nghiên cứu & phân tích,"Báo cáo phân tích, khuyến nghị cổ phiếu, dữ liệu thị trường"
+tu_van_moi_gioi,Tư vấn & môi giới,"Đội ngũ môi giới, tư vấn cá nhân, chăm sóc nhà đầu tư"
+uy_tin_quy_mo,Uy tín & quy mô,"Thị phần, vốn điều lệ, lịch sử, xếp hạng, độ an toàn"
+mo_tai_khoan,Mở tài khoản,"eKYC, thủ tục, thời gian mở tài khoản, điều kiện"
+san_pham,Sản phẩm đầu tư,"Phái sinh, trái phiếu, chứng chỉ quỹ, ETF, chứng quyền, sản phẩm tích lũy"
+cskh,Hỗ trợ khách hàng,"Hotline, chi nhánh, phản hồi khiếu nại, hướng dẫn sử dụng"
+phap_ly_xu_phat,Pháp lý & xử phạt,"Bị xử phạt, thanh tra, vi phạm, tranh chấp, giấy phép"
+khuyen_mai,Ưu đãi & khuyến mãi,"Chương trình ưu đãi, hoàn phí, quà tặng khách mới"
+khac,Khác,Thuộc tính không thuộc nhóm nào ở trên

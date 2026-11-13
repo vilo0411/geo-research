@@ -1,0 +1,72 @@
+{
+ "prompt_id": "Q019",
+ "run": "4",
+ "judge_version": 3,
+ "input_sha": "9e158353ab85c42fb334719e41cb93c0fa31a8cb",
+ "model": "gpt-6.1-sol",
+ "started_at": "2026-11-13T16:25:43",
+ "ok": true,
+ "duration_sec": 16.2,
+ "usage": {
+  "input_tokens": 9208,
+  "cached_input_tokens": 0,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 524,
+  "reasoning_output_tokens": 64
+ },
+ "warnings": [],
+ "verdict": {
+  "answer_type": "danh_sach",
+  "top_pick": null,
+  "entities": [
+   {
+    "entity": "HSC",
+    "sentiment": 1,
+    "evidence": "Đáng đưa vào danh sách nếu muốn có người tư vấn đồng hành.",
+    "recommendation": "nam_trong_de_xuat",
+    "list_position": 1,
+    "attributes": [
+     "tu_van_moi_gioi",
+     "nghien_cuu_phan_tich"
+    ],
+    "positioning": "Có đội ngũ môi giới, nghiên cứu và hỗ trợ hoạch định đầu tư",
+    "best_for": "người muốn có tư vấn đồng hành",
+    "drawback": "",
+    "products": [],
+    "claims": []
+   },
+   {
+    "entity": "SSI",
+    "sentiment": 1,
+    "evidence": "Đáng cân nhắc nếu bạn muốn tư vấn có báo cáo làm cơ sở",
+    "recommendation": "nam_trong_de_xuat",
+    "list_position": 2,
+    "attributes": [
+     "tu_van_moi_gioi",
+     "nghien_cuu_phan_tich"
+    ],
+    "positioning": "Tư vấn dựa trên báo cáo phân tích và khuyến nghị cổ phiếu",
+    "best_for": "người muốn tư vấn có báo cáo làm cơ sở",
+    "drawback": "",
+    "products": [],
+    "claims": []
+   },
+   {
+    "entity": "VNDIRECT",
+    "sentiment": 1,
+    "evidence": "Đáng tìm hiểu nếu bạn muốn lựa chọn chuyên viên riêng theo nhu cầu",
+    "recommendation": "nam_trong_de_xuat",
+    "list_position": 3,
+    "attributes": [
+     "tu_van_moi_gioi"
+    ],
+    "positioning": "Lựa chọn chuyên viên riêng, tư vấn giao dịch và phân bổ tài sản",
+    "best_for": "người muốn chọn chuyên viên riêng theo nhu cầu",
+    "drawback": "",
+    "products": [],
+    "claims": []
+   }
+  ]
+ },
+ "error": ""
+}

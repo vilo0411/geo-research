@@ -1,0 +1,70 @@
+{
+ "prompt_id": "Q020",
+ "run": "2",
+ "judge_version": 3,
+ "input_sha": "491478dc57e81a38edca3aefe120e7563f77f6c8",
+ "model": "gpt-6.1-sol",
+ "started_at": "2026-11-13T16:25:59",
+ "ok": true,
+ "duration_sec": 20.0,
+ "usage": {
+  "input_tokens": 9164,
+  "cached_input_tokens": 0,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 538,
+  "reasoning_output_tokens": 0
+ },
+ "warnings": [],
+ "verdict": {
+  "answer_type": "so_sanh",
+  "top_pick": "Chứng khoán DSC",
+  "entities": [
+   {
+    "entity": "Chứng khoán DSC",
+    "sentiment": 1,
+    "evidence": "Mình nghiêng DSC nếu bạn tự giao dịch và được áp dụng phí 0,1%",
+    "recommendation": "khuyen_chon",
+    "list_position": 1,
+    "attributes": [
+     "phi_giao_dich",
+     "tu_van_moi_gioi"
+    ],
+    "positioning": "Phí thấp khi chọn tài khoản do khối Tư vấn số quản lý",
+    "best_for": "Người tự giao dịch được áp dụng phí 0,1%",
+    "drawback": "Tài khoản môi giới có phí 0,15–0,3%, tùy giá trị giao dịch/ngày",
+    "products": [],
+    "claims": [
+     {
+      "attribute": "phi_giao_dich",
+      "claim": "Phí giao dịch 0,1% với tài khoản do khối Tư vấn số quản lý.",
+      "quote": "phí giao dịch **0,1%** với tài khoản do **khối Tư vấn số** quản lý."
+     },
+     {
+      "attribute": "phi_giao_dich",
+      "claim": "Tài khoản do môi giới quản lý có biểu phí 0,15–0,3%, tùy giá trị giao dịch/ngày.",
+      "quote": "tài khoản do môi giới quản lý có biểu phí **0,15–0,3%**, tùy giá trị giao dịch/ngày."
+     }
+    ]
+   },
+   {
+    "entity": "SSI",
+    "sentiment": 1,
+    "evidence": "SSI đáng cân nhắc khi ưu tiên công ty có thị phần môi giới lớn.",
+    "recommendation": "nam_trong_de_xuat",
+    "list_position": 2,
+    "attributes": [
+     "uy_tin_quy_mo",
+     "app_nen_tang",
+     "tu_van_moi_gioi",
+     "margin_lai_suat"
+    ],
+    "positioning": "Công ty có thị phần môi giới lớn",
+    "best_for": "Người ưu tiên công ty có thị phần lớn",
+    "drawback": "Thị phần lớn không đảm bảo ứng dụng tốt hay tư vấn sinh lời hơn",
+    "products": [],
+    "claims": []
+   }
+  ]
+ },
+ "error": ""
+}

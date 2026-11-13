@@ -1,0 +1,74 @@
+{
+ "prompt_id": "Q010",
+ "run": "5",
+ "judge_version": 3,
+ "input_sha": "bcbd1b1f87659a4331edafb61a37955a6703c04a",
+ "model": "gpt-6.1-sol",
+ "started_at": "2026-11-13T16:38:44",
+ "ok": true,
+ "duration_sec": 19.4,
+ "usage": {
+  "input_tokens": 9324,
+  "cached_input_tokens": 0,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 589,
+  "reasoning_output_tokens": 56
+ },
+ "warnings": [],
+ "verdict": {
+  "answer_type": "danh_sach",
+  "top_pick": "DNSE",
+  "entities": [
+   {
+    "entity": "DNSE",
+    "sentiment": 2,
+    "evidence": "Nếu chỉ ưu tiên phí và tự giao dịch không vay margin, **hãy xem DNSE trước, rồi so với TCBS**.",
+    "recommendation": "khuyen_chon",
+    "list_position": 1,
+    "attributes": [
+     "phi_giao_dich"
+    ],
+    "positioning": "Phí thuộc nhóm thấp nhất cho giao dịch không ký quỹ",
+    "best_for": "Người tự giao dịch không vay margin",
+    "drawback": "Vẫn trả phí Sở 0,018–0,027% tùy sàn/sản phẩm",
+    "products": [],
+    "claims": []
+   },
+   {
+    "entity": "TCBS",
+    "sentiment": 1,
+    "evidence": "Nếu chỉ ưu tiên phí và tự giao dịch không vay margin, **hãy xem DNSE trước, rồi so với TCBS**.",
+    "recommendation": "nam_trong_de_xuat",
+    "list_position": 2,
+    "attributes": [
+     "phi_giao_dich",
+     "tu_van_moi_gioi"
+    ],
+    "positioning": "Phí 0,03% khi không có người tư vấn",
+    "best_for": "Người tự giao dịch",
+    "drawback": "Có người tư vấn, phí có thể lên tới 0,3%",
+    "products": [
+     "iWealth Partner"
+    ],
+    "claims": []
+   },
+   {
+    "entity": "Shinhan",
+    "sentiment": 0,
+    "evidence": "Có chương trình **0% phí giao dịch trọn đời cho khách mới**, nhưng phải liên kết và duy trì duy nhất tài khoản thanh toán Shinhan Bank",
+    "recommendation": "nam_trong_de_xuat",
+    "list_position": 3,
+    "attributes": [
+     "phi_giao_dich",
+     "khuyen_mai"
+    ],
+    "positioning": "Ưu đãi phí giao dịch 0% trọn đời kèm điều kiện liên kết ngân hàng",
+    "best_for": "Khách mới",
+    "drawback": "Phải duy trì duy nhất tài khoản Shinhan Bank; chưa rõ phí Sở",
+    "products": [],
+    "claims": []
+   }
+  ]
+ },
+ "error": ""
+}

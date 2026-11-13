@@ -1,0 +1,40 @@
+{
+ "prompt_id": "Q007",
+ "run": "1",
+ "judge_version": 3,
+ "input_sha": "b3f08060e20cecb1b2a55f789fdd75b090490782",
+ "model": "gpt-6.1-sol",
+ "started_at": "2026-11-13T16:20:08",
+ "ok": true,
+ "duration_sec": 20.4,
+ "usage": {
+  "input_tokens": 9220,
+  "cached_input_tokens": 0,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 97,
+  "reasoning_output_tokens": 0
+ },
+ "warnings": [],
+ "verdict": {
+  "answer_type": "kien_thuc",
+  "top_pick": null,
+  "entities": [
+   {
+    "entity": "VNDIRECT",
+    "sentiment": 0,
+    "evidence": "Tham khảo phân loại quỹ tại VNDIRECT",
+    "recommendation": "nhac_qua",
+    "list_position": null,
+    "attributes": [
+     "san_pham"
+    ],
+    "positioning": "Nguồn tham khảo phân loại quỹ",
+    "best_for": "",
+    "drawback": "",
+    "products": [],
+    "claims": []
+   }
+  ]
+ },
+ "error": ""
+}

@@ -1,0 +1,92 @@
+{
+ "prompt_id": "Q048",
+ "run": "4",
+ "judge_version": 3,
+ "input_sha": "06f058d09df8e74280a906992a05d77220ee2e0e",
+ "model": "gpt-6.1-sol",
+ "started_at": "2026-11-13T16:33:50",
+ "ok": true,
+ "duration_sec": 19.9,
+ "usage": {
+  "input_tokens": 9332,
+  "cached_input_tokens": 7296,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 724,
+  "reasoning_output_tokens": 0
+ },
+ "warnings": [],
+ "verdict": {
+  "answer_type": "mot_ctck",
+  "top_pick": null,
+  "entities": [
+   {
+    "entity": "Chứng khoán DSC",
+    "sentiment": 1,
+    "evidence": "Nếu bạn đầu tư không quá thường xuyên, DSC là lựa chọn có thể thử.",
+    "recommendation": "nam_trong_de_xuat",
+    "list_position": null,
+    "attributes": [
+     "app_nen_tang",
+     "mo_tai_khoan",
+     "phi_giao_dich",
+     "cskh"
+    ],
+    "positioning": "App đủ chức năng thiết yếu, đáng cân nhắc cho giao dịch cơ bản",
+    "best_for": "người đầu tư không quá thường xuyên",
+    "drawback": "Phí tùy tài khoản; tốc độ và độ ổn định chưa được kiểm chứng độc lập",
+    "products": [
+     "DSC Trading",
+     "DSC-OTP"
+    ],
+    "claims": [
+     {
+      "attribute": "app_nen_tang",
+      "claim": "Có các chức năng đặt, hủy, sửa lệnh, theo dõi danh mục, chuyển tiền và lịch sử giao dịch.",
+      "quote": "đặt/hủy/sửa lệnh, theo dõi danh mục và lãi lỗ, chuyển tiền, xem lịch sử giao dịch."
+     },
+     {
+      "attribute": "mo_tai_khoan",
+      "claim": "Hỗ trợ mở tài khoản eKYC.",
+      "quote": "mở tài khoản eKYC"
+     },
+     {
+      "attribute": "app_nen_tang",
+      "claim": "Có DSC-OTP và đăng nhập sinh trắc học.",
+      "quote": "Có DSC-OTP và đăng nhập bằng vân tay/khuôn mặt."
+     },
+     {
+      "attribute": "app_nen_tang",
+      "claim": "App Store hiển thị điểm 4,6/5 từ 574 lượt đánh giá tại thời điểm kiểm tra.",
+      "quote": "App Store đang hiển thị **4,6/5 từ 574 lượt đánh giá** khi mình kiểm tra."
+     },
+     {
+      "attribute": "phi_giao_dich",
+      "claim": "Biểu phí được nêu áp dụng từ ngày 20/08/2025.",
+      "quote": "Theo biểu phí DSC công bố, áp dụng từ 20/08/2025:"
+     },
+     {
+      "attribute": "phi_giao_dich",
+      "claim": "Tài khoản do khối Tư vấn số quản lý có phí giao dịch cổ phiếu 0,1%.",
+      "quote": "| Do khối Tư vấn số quản lý | **0,1%** giá trị giao dịch |"
+     },
+     {
+      "attribute": "phi_giao_dich",
+      "claim": "Tài khoản do Môi giới quản lý có phí giao dịch cổ phiếu 0,15–0,3%, tùy giá trị giao dịch/ngày.",
+      "quote": "| Do Môi giới quản lý | **0,15–0,3%**, tùy giá trị giao dịch/ngày |"
+     },
+     {
+      "attribute": "phi_giao_dich",
+      "claim": "Lệnh 50 triệu đồng chịu phí 50.000 đồng ở mức 0,1% hoặc 150.000 đồng ở mức 0,3%, chưa tính thuế và chi phí khác.",
+      "quote": "một lệnh 50 triệu đồng có phí **50.000 đồng ở mức 0,1%**, hoặc **150.000 đồng ở mức 0,3%** — chưa tính thuế và chi phí khác."
+     },
+     {
+      "attribute": "phi_giao_dich",
+      "claim": "Biểu phí có phí SMS gia tăng 11.000 đồng/tháng và phí đóng tài khoản 50.000 đồng.",
+      "quote": "biểu phí có SMS gia tăng 11.000 đồng/tháng và phí đóng tài khoản 50.000 đồng."
+     }
+    ]
+   }
+  ]
+ },
+ "error": ""
+}

@@ -1,0 +1,62 @@
+{
+ "prompt_id": "Q046",
+ "run": "1",
+ "judge_version": 3,
+ "input_sha": "efc6a2d5d722dc9ff7059ff630f35ec5ad8ec680",
+ "model": "gpt-6.1-sol",
+ "started_at": "2026-11-13T16:32:44",
+ "ok": true,
+ "duration_sec": 14.6,
+ "usage": {
+  "input_tokens": 9158,
+  "cached_input_tokens": 7296,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 416,
+  "reasoning_output_tokens": 0
+ },
+ "warnings": [],
+ "verdict": {
+  "answer_type": "mot_ctck",
+  "top_pick": null,
+  "entities": [
+   {
+    "entity": "Chứng khoán DSC",
+    "sentiment": 0,
+    "evidence": "tôi chưa thấy căn cứ đáng tin cậy để kết luận công ty này “lừa đảo”.",
+    "recommendation": "chi_liet_ke",
+    "list_position": null,
+    "attributes": [
+     "uy_tin_quy_mo",
+     "phap_ly_xu_phat"
+    ],
+    "positioning": "Có giấy phép hoạt động, từng bị xử phạt, chưa có căn cứ kết luận lừa đảo",
+    "best_for": "",
+    "drawback": "Từng bị xử phạt về nhiều vi phạm, gồm công bố thông tin sai lệch",
+    "products": [],
+    "claims": [
+     {
+      "attribute": "phap_ly_xu_phat",
+      "claim": "DSC là thành viên lưu ký mã 024 theo ghi nhận của VSDC.",
+      "quote": "Tổng công ty Lưu ký và Bù trừ chứng khoán Việt Nam ghi nhận DSC là thành viên lưu ký mã 024"
+     },
+     {
+      "attribute": "phap_ly_xu_phat",
+      "claim": "DSC được UBCKNN cấp giấy phép số 29/UBCK-GPHĐKD ngày 18/12/2006.",
+      "quote": "được UBCKNN cấp phép số 29/UBCK-GPHĐKD ngày 18/12/2006."
+     },
+     {
+      "attribute": "phap_ly_xu_phat",
+      "claim": "UBCKNN công bố quyết định xử phạt DSC ngày 9/9/2025 về nhiều vi phạm, gồm công bố thông tin sai lệch.",
+      "quote": "UBCKNN công bố quyết định xử phạt ngày 9/9/2025 về nhiều vi phạm trong hoạt động chứng khoán, bao gồm công bố thông tin sai lệch."
+     },
+     {
+      "attribute": "khac",
+      "claim": "Website chính thức của DSC là dsc.com.vn.",
+      "quote": "website chính thức **[dsc.com.vn](https://www.dsc.com.vn/)**"
+     }
+    ]
+   }
+  ]
+ },
+ "error": ""
+}

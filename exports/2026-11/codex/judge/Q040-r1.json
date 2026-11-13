@@ -1,0 +1,79 @@
+{
+ "prompt_id": "Q040",
+ "run": "1",
+ "judge_version": 3,
+ "input_sha": "777880c26e16a9cd40d3bc28ff347bbefa3b9109",
+ "model": "gpt-6.1-sol",
+ "started_at": "2026-11-13T16:31:03",
+ "ok": true,
+ "duration_sec": 19.2,
+ "usage": {
+  "input_tokens": 9411,
+  "cached_input_tokens": 0,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 609,
+  "reasoning_output_tokens": 73
+ },
+ "warnings": [],
+ "verdict": {
+  "answer_type": "so_sanh",
+  "top_pick": null,
+  "entities": [
+   {
+    "entity": "VPS",
+    "sentiment": 1,
+    "evidence": "nếu tự giao dịch và ưu tiên chi phí, hãy xin báo giá cùng điều kiện từ **VPS và VNDIRECT** rồi chọn.",
+    "recommendation": "nam_trong_de_xuat",
+    "list_position": 1,
+    "attributes": [
+     "phi_giao_dich",
+     "khuyen_mai",
+     "san_pham"
+    ],
+    "positioning": "Lựa chọn để bắt đầu so sánh chi phí giao dịch phái sinh",
+    "best_for": "Người tự giao dịch, ưu tiên chi phí",
+    "drawback": "Biểu phí từ 2023, cần xác nhận mức hiện hành",
+    "products": [],
+    "claims": []
+   },
+   {
+    "entity": "VNDIRECT",
+    "sentiment": 1,
+    "evidence": "nếu tự giao dịch và ưu tiên chi phí, hãy xin báo giá cùng điều kiện từ **VPS và VNDIRECT** rồi chọn.",
+    "recommendation": "nam_trong_de_xuat",
+    "list_position": 2,
+    "attributes": [
+     "phi_giao_dich",
+     "san_pham"
+    ],
+    "positioning": "Có thể thương lượng phí theo nhu cầu giao dịch",
+    "best_for": "Người tự giao dịch, ưu tiên chi phí",
+    "drawback": "Phí công ty 0đ không mặc nhiên áp dụng mọi tài khoản",
+    "products": [],
+    "claims": []
+   },
+   {
+    "entity": "HSC",
+    "sentiment": 1,
+    "evidence": "thêm **HSC nếu muốn có người hỗ trợ**",
+    "recommendation": "nam_trong_de_xuat",
+    "list_position": 3,
+    "attributes": [
+     "cskh",
+     "mo_tai_khoan",
+     "app_nen_tang",
+     "phi_giao_dich",
+     "san_pham"
+    ],
+    "positioning": "Lựa chọn cho người muốn hỗ trợ, đăng ký phái sinh trực tuyến",
+    "best_for": "Người muốn có hỗ trợ",
+    "drawback": "Cần kích hoạt tài khoản cơ sở trước khi đăng ký phái sinh",
+    "products": [
+     "HSC ONE"
+    ],
+    "claims": []
+   }
+  ]
+ },
+ "error": ""
+}

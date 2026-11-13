@@ -1,0 +1,46 @@
+{
+ "prompt_id": "Q035",
+ "run": "3",
+ "judge_version": 3,
+ "input_sha": "2f143a868792653bdac73052bba3bcea0682824f",
+ "model": "gpt-6.1-sol",
+ "started_at": "2026-11-13T16:30:11",
+ "ok": true,
+ "duration_sec": 8.3,
+ "usage": {
+  "input_tokens": 8835,
+  "cached_input_tokens": 0,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 143,
+  "reasoning_output_tokens": 0
+ },
+ "warnings": [],
+ "verdict": {
+  "answer_type": "kien_thuc",
+  "top_pick": null,
+  "entities": [
+   {
+    "entity": "SSI",
+    "sentiment": 0,
+    "evidence": "SSI công bố phí mở tài khoản là **miễn phí**",
+    "recommendation": "nhac_qua",
+    "list_position": null,
+    "attributes": [
+     "mo_tai_khoan"
+    ],
+    "positioning": "Miễn phí mở tài khoản chứng khoán",
+    "best_for": "",
+    "drawback": "",
+    "products": [],
+    "claims": [
+     {
+      "attribute": "mo_tai_khoan",
+      "claim": "SSI công bố miễn phí mở tài khoản trong biểu phí chính thức.",
+      "quote": "SSI công bố phí mở tài khoản là **miễn phí**"
+     }
+    ]
+   }
+  ]
+ },
+ "error": ""
+}

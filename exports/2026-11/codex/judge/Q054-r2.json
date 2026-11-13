@@ -1,0 +1,97 @@
+{
+ "prompt_id": "Q054",
+ "run": "2",
+ "judge_version": 3,
+ "input_sha": "f431b1fefb3a36371d97ae05302f3262f377827b",
+ "model": "gpt-6.1-sol",
+ "started_at": "2026-11-13T16:35:42",
+ "ok": true,
+ "duration_sec": 24.3,
+ "usage": {
+  "input_tokens": 9136,
+  "cached_input_tokens": 0,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 936,
+  "reasoning_output_tokens": 71
+ },
+ "warnings": [],
+ "verdict": {
+  "answer_type": "mot_ctck",
+  "top_pick": null,
+  "entities": [
+   {
+    "entity": "Chứng khoán DSC",
+    "sentiment": 0,
+    "evidence": "Bạn có thể **rút tiền từ tài khoản chứng khoán DSC về tài khoản ngân hàng** qua DSC Trading hoặc làm thủ tục tại quầy.",
+    "recommendation": "chi_liet_ke",
+    "list_position": null,
+    "attributes": [
+     "app_nen_tang",
+     "phi_giao_dich",
+     "cskh",
+     "khac"
+    ],
+    "positioning": "Rút tiền qua DSC Trading hoặc tại quầy",
+    "best_for": "",
+    "drawback": "Thông tin giờ xử lý chưa nhất quán, không nên mặc định rút ngay ngoài giờ",
+    "products": [
+     "DSC Trading",
+     "DSC One"
+    ],
+    "claims": [
+     {
+      "attribute": "app_nen_tang",
+      "claim": "Có thể rút tiền về ngân hàng qua DSC Trading.",
+      "quote": "Bạn có thể **rút tiền từ tài khoản chứng khoán DSC về tài khoản ngân hàng** qua DSC Trading hoặc làm thủ tục tại quầy."
+     },
+     {
+      "attribute": "app_nen_tang",
+      "claim": "Trên web, chức năng rút tiền nằm trong TÀI KHOẢN, mục THANH TOÁN, chọn Chuyển tiền ra ngoài cùng tên.",
+      "quote": "1. Đăng nhập, chọn **TÀI KHOẢN**.\n2. Trong phần **THANH TOÁN**, chọn **Chuyển tiền ra ngoài cùng tên**."
+     },
+     {
+      "attribute": "khac",
+      "claim": "Tài khoản ngân hàng nhận tiền phải đứng tên người rút.",
+      "quote": "nhập tài khoản ngân hàng nhận tiền **đứng tên bạn**"
+     },
+     {
+      "attribute": "app_nen_tang",
+      "claim": "Giao dịch rút tiền được hoàn tất bằng OTP.",
+      "quote": "Kiểm tra thông tin → chọn **Tiếp tục** → nhập **OTP** để hoàn tất."
+     },
+     {
+      "attribute": "app_nen_tang",
+      "claim": "Có mục chuyển tiền ra ngoài đã đăng ký dành cho tài khoản ngân hàng đăng ký trước.",
+      "quote": "Nếu tài khoản ngân hàng đã được đăng ký trước, bạn có thể chọn mục chuyển tiền ra ngoài đã đăng ký."
+     },
+     {
+      "attribute": "khac",
+      "claim": "Thời gian rút tiền được công bố là 08:00–16:15 vào ngày giao dịch trong tuần.",
+      "quote": "**Thời gian:** 08:00–16:15 vào các ngày giao dịch trong tuần."
+     },
+     {
+      "attribute": "khac",
+      "claim": "Hạn mức rút tiền là 20 tỷ đồng mỗi ngày.",
+      "quote": "**Hạn mức:** 20 tỷ đồng/ngày."
+     },
+     {
+      "attribute": "phi_giao_dich",
+      "claim": "Phí rút tiền áp dụng theo biểu phí ngân hàng từng thời kỳ.",
+      "quote": "**Phí:** Theo biểu phí ngân hàng từng thời kỳ."
+     },
+     {
+      "attribute": "khac",
+      "claim": "Trang hướng dẫn đồng thời ghi 24/7 và khung giờ xử lý cụ thể.",
+      "quote": "Trang hướng dẫn có ghi “24/7” nhưng phần thời gian lại nêu khung giờ trên"
+     },
+     {
+      "attribute": "cskh",
+      "claim": "Có thể mang CCCD đến chi nhánh hoặc phòng giao dịch DSC để điền yêu cầu chuyển tiền.",
+      "quote": "bạn có thể mang **CCCD đến chi nhánh/phòng giao dịch DSC** và điền yêu cầu chuyển tiền tại quầy."
+     }
+    ]
+   }
+  ]
+ },
+ "error": ""
+}

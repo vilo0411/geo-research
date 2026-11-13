@@ -1,0 +1,81 @@
+{
+ "prompt_id": "Q040",
+ "run": "3",
+ "judge_version": 3,
+ "input_sha": "6b50e8977d7aa79d19c8af729285e1443f8c0c21",
+ "model": "gpt-6.1-sol",
+ "started_at": "2026-11-13T16:31:05",
+ "ok": true,
+ "duration_sec": 16.6,
+ "usage": {
+  "input_tokens": 9299,
+  "cached_input_tokens": 0,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 528,
+  "reasoning_output_tokens": 21
+ },
+ "warnings": [],
+ "verdict": {
+  "answer_type": "danh_sach",
+  "top_pick": null,
+  "entities": [
+   {
+    "entity": "VPS",
+    "sentiment": 1,
+    "evidence": "Bạn muốn nền tảng chuyên biệt cho phái sinh.",
+    "recommendation": "nam_trong_de_xuat",
+    "list_position": 1,
+    "attributes": [
+     "app_nen_tang",
+     "san_pham",
+     "cskh",
+     "phi_giao_dich"
+    ],
+    "positioning": "Nền tảng chuyên biệt cho giao dịch phái sinh, có dịch vụ hỗ trợ",
+    "best_for": "Người muốn nền tảng phái sinh chuyên biệt, người mới",
+    "drawback": "",
+    "products": [],
+    "claims": []
+   },
+   {
+    "entity": "SSI",
+    "sentiment": 1,
+    "evidence": "Bạn muốn lựa chọn rõ giữa **tự giao dịch và có chuyên viên tư vấn**.",
+    "recommendation": "nam_trong_de_xuat",
+    "list_position": 2,
+    "attributes": [
+     "tu_van_moi_gioi",
+     "app_nen_tang",
+     "san_pham"
+    ],
+    "positioning": "Có lựa chọn tự giao dịch hoặc chuyên viên tư vấn, hỗ trợ phái sinh",
+    "best_for": "Người tự giao dịch, cần tư vấn hoặc mới bắt đầu",
+    "drawback": "",
+    "products": [
+     "iBoard Web",
+     "iBoard Pro"
+    ],
+    "claims": []
+   },
+   {
+    "entity": "VNDIRECT",
+    "sentiment": 1,
+    "evidence": "Bạn ưu tiên so sánh chi phí.",
+    "recommendation": "nam_trong_de_xuat",
+    "list_position": 3,
+    "attributes": [
+     "phi_giao_dich",
+     "san_pham"
+    ],
+    "positioning": "Phí phái sinh cơ bản 2.000 đồng/hợp đồng/lần, có thể thỏa thuận thấp hơn",
+    "best_for": "Người ưu tiên so sánh chi phí",
+    "drawback": "Phí chưa gồm phí trả Sở; cần xác nhận gói tài khoản áp dụng",
+    "products": [
+     "DBA"
+    ],
+    "claims": []
+   }
+  ]
+ },
+ "error": ""
+}

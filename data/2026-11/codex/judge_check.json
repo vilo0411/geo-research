@@ -1,0 +1,11 @@
+{
+ "runs": 20,
+ "pairs": 48,
+ "judge_version": 3,
+ "sentiment_agree": 0.854,
+ "sentiment_sign_agree": 0.958,
+ "recommendation_agree": 0.917,
+ "list_position_agree": 1.0,
+ "top_pick_agree": 1.0,
+ "answer_type_agree": 0.9
+}

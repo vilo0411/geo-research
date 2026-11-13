@@ -1,0 +1,71 @@
+{
+ "prompt_id": "Q026",
+ "run": "1",
+ "judge_version": 3,
+ "input_sha": "5e2250bca3a808c60535234607be412af418347c",
+ "model": "gpt-6.1-sol",
+ "started_at": "2026-11-13T16:28:16",
+ "ok": true,
+ "duration_sec": 10.7,
+ "usage": {
+  "input_tokens": 9133,
+  "cached_input_tokens": 0,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 249,
+  "reasoning_output_tokens": 0
+ },
+ "warnings": [],
+ "verdict": {
+  "answer_type": "kien_thuc",
+  "top_pick": null,
+  "entities": [
+   {
+    "entity": "HSC",
+    "sentiment": 0,
+    "evidence": "Tham khảo: [thuế và phí tại HSC]",
+    "recommendation": "nhac_qua",
+    "list_position": null,
+    "attributes": [
+     "phi_giao_dich"
+    ],
+    "positioning": "Nguồn tham khảo về thuế và phí",
+    "best_for": "",
+    "drawback": "",
+    "products": [],
+    "claims": []
+   },
+   {
+    "entity": "BSC",
+    "sentiment": 0,
+    "evidence": "[biểu phí giao dịch BSC]",
+    "recommendation": "nhac_qua",
+    "list_position": null,
+    "attributes": [
+     "phi_giao_dich"
+    ],
+    "positioning": "Nguồn tham khảo biểu phí giao dịch",
+    "best_for": "",
+    "drawback": "",
+    "products": [],
+    "claims": []
+   },
+   {
+    "entity": "Phú Hưng",
+    "sentiment": 0,
+    "evidence": "[Biểu phí PHS]",
+    "recommendation": "nhac_qua",
+    "list_position": null,
+    "attributes": [
+     "phi_giao_dich",
+     "margin_lai_suat"
+    ],
+    "positioning": "Nguồn tham khảo phí ứng trước và lãi vay margin",
+    "best_for": "",
+    "drawback": "",
+    "products": [],
+    "claims": []
+   }
+  ]
+ },
+ "error": ""
+}

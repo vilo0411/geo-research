@@ -1,0 +1,75 @@
+{
+ "prompt_id": "Q034",
+ "run": "3",
+ "judge_version": 3,
+ "input_sha": "4a2ceb239dd441b225d34306ff1f35c8ab9d1d3a",
+ "model": "gpt-6.1-sol",
+ "started_at": "2026-11-13T16:29:55",
+ "ok": true,
+ "duration_sec": 15.4,
+ "usage": {
+  "input_tokens": 9111,
+  "cached_input_tokens": 0,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 513,
+  "reasoning_output_tokens": 0
+ },
+ "warnings": [],
+ "verdict": {
+  "answer_type": "mot_ctck",
+  "top_pick": null,
+  "entities": [
+   {
+    "entity": "Chứng khoán DSC",
+    "sentiment": 0,
+    "evidence": "Bạn có thể **mở tài khoản chứng khoán DSC online** qua ứng dụng **DSC Trading**",
+    "recommendation": "chi_liet_ke",
+    "list_position": null,
+    "attributes": [
+     "mo_tai_khoan",
+     "app_nen_tang",
+     "cskh"
+    ],
+    "positioning": "Hỗ trợ mở tài khoản online qua DSC Trading và eKYC",
+    "best_for": "người muốn mở tài khoản online",
+    "drawback": "",
+    "products": [
+     "DSC Trading"
+    ],
+    "claims": [
+     {
+      "attribute": "mo_tai_khoan",
+      "claim": "Có thể mở tài khoản online qua DSC Trading hoặc trang đăng ký của DSC.",
+      "quote": "Bạn có thể **mở tài khoản chứng khoán DSC online** qua ứng dụng **DSC Trading** hoặc bắt đầu tại [trang đăng ký chính thức của DSC](https://www.dsc.com.vn/mo-tai-khoan)."
+     },
+     {
+      "attribute": "app_nen_tang",
+      "claim": "DSC Trading có trên App Store và CH Play.",
+      "quote": "**Tải DSC Trading** từ App Store hoặc CH Play"
+     },
+     {
+      "attribute": "mo_tai_khoan",
+      "claim": "Quy trình đăng ký có xác thực OTP gửi về điện thoại.",
+      "quote": "**Xác thực bảo mật và nhập OTP** gửi về điện thoại."
+     },
+     {
+      "attribute": "mo_tai_khoan",
+      "claim": "Người đăng ký được chọn số tài khoản và nhập mã môi giới nếu có.",
+      "quote": "**Chọn số tài khoản**, nhập mã môi giới nếu có, rồi chọn **“Mở tài khoản”**."
+     },
+     {
+      "attribute": "mo_tai_khoan",
+      "claim": "Cần hoàn tất kích hoạt, eKYC và ký hợp đồng điện tử để giao dịch.",
+      "quote": "**Hoàn tất eKYC và ký hợp đồng điện tử** theo hướng dẫn trên màn hình. Đừng dừng ở thông báo cấp số tài khoản — bạn cần hoàn tất kích hoạt để giao dịch."
+     },
+     {
+      "attribute": "cskh",
+      "claim": "DSC công bố số điện thoại 024 3880 3456 để liên hệ hỗ trợ.",
+      "quote": "Nếu gặp lỗi đăng ký hoặc xác thực, liên hệ DSC qua **024 3880 3456**, được công bố trên [website DSC](https://dsc.com.vn/dich-vu/mo-tai-khoan)."
+     }
+    ]
+   }
+  ]
+ },
+ "error": ""
+}

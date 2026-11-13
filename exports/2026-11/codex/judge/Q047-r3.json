@@ -1,0 +1,56 @@
+{
+ "prompt_id": "Q047",
+ "run": "3",
+ "judge_version": 3,
+ "input_sha": "4dc04ad15e1c3f7ff19a904dd4978151a16a8e14",
+ "model": "gpt-6.1-sol",
+ "started_at": "2026-11-13T16:33:30",
+ "ok": true,
+ "duration_sec": 12.5,
+ "usage": {
+  "input_tokens": 8924,
+  "cached_input_tokens": 7296,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 370,
+  "reasoning_output_tokens": 0
+ },
+ "warnings": [],
+ "verdict": {
+  "answer_type": "mot_ctck",
+  "top_pick": null,
+  "entities": [
+   {
+    "entity": "Chứng khoán DSC",
+    "sentiment": 0,
+    "evidence": "DSC là **công ty cổ phần niêm yết**, nên thuộc sở hữu của nhiều cổ đông",
+    "recommendation": "chi_liet_ke",
+    "list_position": null,
+    "attributes": [
+     "uy_tin_quy_mo"
+    ],
+    "positioning": "Thuộc hệ sinh thái Thành Công, sở hữu bởi nhiều cổ đông",
+    "best_for": "",
+    "drawback": "",
+    "products": [],
+    "claims": [
+     {
+      "attribute": "uy_tin_quy_mo",
+      "claim": "DSC thuộc hệ sinh thái Tập đoàn Thành Công theo công bố tại Đại hội cổ đông năm 2026.",
+      "quote": "**Chứng khoán DSC thuộc hệ sinh thái Tập đoàn Thành Công (TC Group)**, theo thông tin chính DSC công bố tại Đại hội cổ đông năm 2026."
+     },
+     {
+      "attribute": "uy_tin_quy_mo",
+      "claim": "Ông Nguyễn Đức Anh là Chủ tịch HĐQT, nắm khoảng 23,47% cổ phần theo dữ liệu ngày 30/6/2026.",
+      "quote": "**Ông Nguyễn Đức Anh** là **Chủ tịch HĐQT**, nắm khoảng **23,47% cổ phần** theo dữ liệu cập nhật ngày 30/6/2026."
+     },
+     {
+      "attribute": "uy_tin_quy_mo",
+      "claim": "DSC là công ty cổ phần niêm yết, thuộc sở hữu của nhiều cổ đông, không thuộc riêng 100% một cá nhân.",
+      "quote": "DSC là **công ty cổ phần niêm yết**, nên thuộc sở hữu của nhiều cổ đông, không phải công ty riêng 100% của một cá nhân."
+     }
+    ]
+   }
+  ]
+ },
+ "error": ""
+}

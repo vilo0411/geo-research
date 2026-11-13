@@ -1,0 +1,78 @@
+{
+ "prompt_id": "Q009",
+ "run": "5",
+ "judge_version": 3,
+ "input_sha": "30754ad47c934945c138ff93af4283d424f8b5dd",
+ "model": "gpt-6.1-sol",
+ "started_at": "2026-11-13T16:20:29",
+ "ok": true,
+ "duration_sec": 16.0,
+ "usage": {
+  "input_tokens": 9238,
+  "cached_input_tokens": 0,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 514,
+  "reasoning_output_tokens": 33
+ },
+ "warnings": [],
+ "verdict": {
+  "answer_type": "danh_sach",
+  "top_pick": null,
+  "entities": [
+   {
+    "entity": "TCBS",
+    "sentiment": 2,
+    "evidence": "**Tự mua tích lũy dài hạn, không cần môi giới:** TCBS.",
+    "recommendation": "khuyen_chon",
+    "list_position": 1,
+    "attributes": [
+     "phi_giao_dich",
+     "tu_van_moi_gioi"
+    ],
+    "positioning": "Chi phí thấp, phù hợp tự đầu tư cổ phiếu/ETF",
+    "best_for": "Người tự mua tích lũy dài hạn",
+    "drawback": "Có Partner thì phí theo thỏa thuận, từ 0,03–0,3%",
+    "products": [
+     "iWealth Partner"
+    ],
+    "claims": []
+   },
+   {
+    "entity": "SSI",
+    "sentiment": 1,
+    "evidence": "SSI nếu muốn có người hỗ trợ.",
+    "recommendation": "khuyen_chon",
+    "list_position": 2,
+    "attributes": [
+     "phi_giao_dich",
+     "tu_van_moi_gioi"
+    ],
+    "positioning": "Có lựa chọn tự giao dịch hoặc qua nhân viên hỗ trợ",
+    "best_for": "Người muốn được hỗ trợ trực tiếp",
+    "drawback": "Phí qua nhân viên cao hơn đặt lệnh online",
+    "products": [],
+    "claims": []
+   },
+   {
+    "entity": "VNDIRECT",
+    "sentiment": 1,
+    "evidence": "**Muốn được hỗ trợ trực tiếp:** cân nhắc SSI hoặc VNDIRECT",
+    "recommendation": "nam_trong_de_xuat",
+    "list_position": 3,
+    "attributes": [
+     "phi_giao_dich",
+     "tu_van_moi_gioi"
+    ],
+    "positioning": "Phân gói tự giao dịch và có chuyên viên chăm sóc",
+    "best_for": "Người tự giao dịch hoặc cần chuyên viên",
+    "drawback": "",
+    "products": [
+     "DTA",
+     "DBA"
+    ],
+    "claims": []
+   }
+  ]
+ },
+ "error": ""
+}

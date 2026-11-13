@@ -1,0 +1,61 @@
+{
+ "prompt_id": "Q038",
+ "run": "2",
+ "judge_version": 3,
+ "input_sha": "bda615bf3b81d0661546cf25435cc8dd6d39efa2",
+ "model": "gpt-6.1-sol",
+ "started_at": "2026-11-13T16:30:35",
+ "ok": true,
+ "duration_sec": 13.6,
+ "usage": {
+  "input_tokens": 9190,
+  "cached_input_tokens": 0,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 371,
+  "reasoning_output_tokens": 31
+ },
+ "warnings": [],
+ "verdict": {
+  "answer_type": "so_sanh",
+  "top_pick": null,
+  "entities": [
+   {
+    "entity": "TCBS",
+    "sentiment": 1,
+    "evidence": "Tôi sẽ xem **TCBS để tìm lựa chọn phù hợp**",
+    "recommendation": "nam_trong_de_xuat",
+    "list_position": 1,
+    "attributes": [
+     "san_pham",
+     "tu_van_moi_gioi"
+    ],
+    "positioning": "Có iBond và kênh môi giới bán lại iConnect",
+    "best_for": "người muốn mua và tìm người mua lại trái phiếu",
+    "drawback": "Bán lại phụ thuộc cung cầu, không phải cam kết mua lại",
+    "products": [
+     "iBond",
+     "iConnect"
+    ],
+    "claims": []
+   },
+   {
+    "entity": "VNDIRECT",
+    "sentiment": 1,
+    "evidence": "**VNDIRECT DBond nếu cần ngày thu hồi vốn theo hợp đồng**",
+    "recommendation": "nam_trong_de_xuat",
+    "list_position": 2,
+    "attributes": [
+     "san_pham"
+    ],
+    "positioning": "DBond có cam kết mua lại tại ngày quy định",
+    "best_for": "người cần ngày thu hồi vốn theo hợp đồng",
+    "drawback": "Cần đánh giá khả năng thực hiện cam kết và điều kiện bán trước hạn",
+    "products": [
+     "DBond"
+    ],
+    "claims": []
+   }
+  ]
+ },
+ "error": ""
+}

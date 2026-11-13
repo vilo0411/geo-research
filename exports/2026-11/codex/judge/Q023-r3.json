@@ -1,0 +1,81 @@
+{
+ "prompt_id": "Q023",
+ "run": "3",
+ "judge_version": 3,
+ "input_sha": "2a866c4b46161050428a834a09c6d7a511bda79d",
+ "model": "gpt-6.1-sol",
+ "started_at": "2026-11-13T16:27:45",
+ "ok": true,
+ "duration_sec": 17.7,
+ "usage": {
+  "input_tokens": 8976,
+  "cached_input_tokens": 0,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 595,
+  "reasoning_output_tokens": 0
+ },
+ "warnings": [],
+ "verdict": {
+  "answer_type": "mot_ctck",
+  "top_pick": null,
+  "entities": [
+   {
+    "entity": "Chứng khoán DSC",
+    "sentiment": 0,
+    "evidence": "phí giao dịch **cổ phiếu, chứng chỉ quỹ và chứng quyền** như sau:",
+    "recommendation": "chi_liet_ke",
+    "list_position": null,
+    "attributes": [
+     "phi_giao_dich"
+    ],
+    "positioning": "Phí giao dịch phân theo loại tài khoản và giá trị giao dịch",
+    "best_for": "",
+    "drawback": "",
+    "products": [],
+    "claims": [
+     {
+      "attribute": "phi_giao_dich",
+      "claim": "Biểu phí được nêu áp dụng từ 20/08/2025 cho cổ phiếu, chứng chỉ quỹ và chứng quyền.",
+      "quote": "Theo **biểu phí DSC đang công bố, áp dụng từ 20/08/2025**, phí giao dịch **cổ phiếu, chứng chỉ quỹ và chứng quyền** như sau:"
+     },
+     {
+      "attribute": "phi_giao_dich",
+      "claim": "Tài khoản do khối Tư vấn số quản lý chịu phí 0,1% với mọi giá trị giao dịch.",
+      "quote": "| **Tài khoản do khối Tư vấn số quản lý** — mọi giá trị giao dịch | **0,1%** |"
+     },
+     {
+      "attribute": "phi_giao_dich",
+      "claim": "Tài khoản do môi giới quản lý có giá trị giao dịch trong ngày dưới 100 triệu đồng chịu phí 0,3%.",
+      "quote": "| Tài khoản do môi giới quản lý — dưới 100 triệu đồng | 0,3% |"
+     },
+     {
+      "attribute": "phi_giao_dich",
+      "claim": "Tài khoản do môi giới quản lý giao dịch từ 100–300 triệu đồng trong ngày chịu phí 0,25%.",
+      "quote": "| Từ 100–300 triệu đồng | 0,25% |"
+     },
+     {
+      "attribute": "phi_giao_dich",
+      "claim": "Tài khoản do môi giới quản lý giao dịch trên 300–500 triệu đồng trong ngày chịu phí 0,2%.",
+      "quote": "| Trên 300–500 triệu đồng | 0,2% |"
+     },
+     {
+      "attribute": "phi_giao_dich",
+      "claim": "Tài khoản do môi giới quản lý giao dịch trên 500 triệu đồng trong ngày chịu phí 0,15%.",
+      "quote": "| Trên 500 triệu đồng | 0,15% |"
+     },
+     {
+      "attribute": "phi_giao_dich",
+      "claim": "Phí được tính trên giá trị giao dịch.",
+      "quote": "Phí tính trên **giá trị giao dịch**."
+     },
+     {
+      "attribute": "phi_giao_dich",
+      "claim": "Tài khoản thuộc khối Tư vấn số giao dịch 100 triệu đồng có phí 100.000 đồng.",
+      "quote": "Nếu tài khoản thuộc khối Tư vấn số, giao dịch 100 triệu đồng thì phí là **100.000 đồng**."
+     }
+    ]
+   }
+  ]
+ },
+ "error": ""
+}

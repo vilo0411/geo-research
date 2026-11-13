@@ -1,0 +1,91 @@
+{
+ "prompt_id": "Q019",
+ "run": "2",
+ "judge_version": 3,
+ "input_sha": "c686b4df7e2a45dc177fc4914eca31524aefb800",
+ "model": "gpt-6.1-sol",
+ "started_at": "2026-11-13T16:25:28",
+ "ok": true,
+ "duration_sec": 20.1,
+ "usage": {
+  "input_tokens": 9261,
+  "cached_input_tokens": 0,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 691,
+  "reasoning_output_tokens": 51
+ },
+ "warnings": [],
+ "verdict": {
+  "answer_type": "danh_sach",
+  "top_pick": null,
+  "entities": [
+   {
+    "entity": "HSC",
+    "sentiment": 1,
+    "evidence": "đáng tìm hiểu nếu bạn muốn người đồng hành tư vấn thường xuyên.",
+    "recommendation": "nam_trong_de_xuat",
+    "list_position": 1,
+    "attributes": [
+     "nghien_cuu_phan_tich",
+     "tu_van_moi_gioi",
+     "phap_ly_xu_phat"
+    ],
+    "positioning": "Có nền tảng nghiên cứu và môi giới có chứng chỉ hành nghề",
+    "best_for": "người cần tư vấn thường xuyên",
+    "drawback": "",
+    "products": [],
+    "claims": []
+   },
+   {
+    "entity": "SSI",
+    "sentiment": 1,
+    "evidence": "đáng cân nhắc nếu bạn thích khuyến nghị có luận điểm để tự kiểm chứng.",
+    "recommendation": "nam_trong_de_xuat",
+    "list_position": 2,
+    "attributes": [
+     "nghien_cuu_phan_tich",
+     "tu_van_moi_gioi"
+    ],
+    "positioning": "Có hệ thống báo cáo vĩ mô, chiến lược và phân tích cổ phiếu",
+    "best_for": "người thích tự kiểm chứng khuyến nghị",
+    "drawback": "",
+    "products": [],
+    "claims": []
+   },
+   {
+    "entity": "Vietcap",
+    "sentiment": 1,
+    "evidence": "đáng trao đổi nếu bạn cần tư vấn danh mục.",
+    "recommendation": "nam_trong_de_xuat",
+    "list_position": 3,
+    "attributes": [
+     "tu_van_moi_gioi"
+    ],
+    "positioning": "Tư vấn cá nhân theo hoàn cảnh và mức rủi ro phù hợp",
+    "best_for": "người cần tư vấn danh mục",
+    "drawback": "",
+    "products": [],
+    "claims": []
+   },
+   {
+    "entity": "MBS",
+    "sentiment": 1,
+    "evidence": "Có dịch vụ Pro-Advide cho phép lựa chọn chuyên gia tư vấn",
+    "recommendation": "nam_trong_de_xuat",
+    "list_position": 4,
+    "attributes": [
+     "tu_van_moi_gioi",
+     "phi_giao_dich"
+    ],
+    "positioning": "Có Pro-Advide cho phép lựa chọn chuyên gia tư vấn",
+    "best_for": "người muốn lựa chọn chuyên gia tư vấn",
+    "drawback": "Cần hỏi rõ cách phục vụ và phí trước khi đăng ký",
+    "products": [
+     "Pro-Advide"
+    ],
+    "claims": []
+   }
+  ]
+ },
+ "error": ""
+}

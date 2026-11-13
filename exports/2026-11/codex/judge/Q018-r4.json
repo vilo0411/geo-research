@@ -1,0 +1,74 @@
+{
+ "prompt_id": "Q018",
+ "run": "4",
+ "judge_version": 3,
+ "input_sha": "8436957581e93153e253990f8f1ff4cb033e58a9",
+ "model": "gpt-6.1-sol",
+ "started_at": "2026-11-13T16:25:11",
+ "ok": true,
+ "duration_sec": 16.2,
+ "usage": {
+  "input_tokens": 9246,
+  "cached_input_tokens": 0,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 537,
+  "reasoning_output_tokens": 68
+ },
+ "warnings": [],
+ "verdict": {
+  "answer_type": "danh_sach",
+  "top_pick": null,
+  "entities": [
+   {
+    "entity": "TCBS",
+    "sentiment": 2,
+    "evidence": "Mình nghiêng về TCBS nếu bạn tự tìm hiểu và không cần môi giới",
+    "recommendation": "khuyen_chon",
+    "list_position": 1,
+    "attributes": [
+     "phi_giao_dich"
+    ],
+    "positioning": "Phí thấp, phù hợp người tự đầu tư không cần môi giới",
+    "best_for": "Người tự mua bán, ưu tiên phí thấp",
+    "drawback": "Phí có thể khác nếu đăng ký qua đối tác iWealth Partner",
+    "products": [
+     "iWealth Partner"
+    ],
+    "claims": []
+   },
+   {
+    "entity": "SSI",
+    "sentiment": 2,
+    "evidence": "SSI nếu bạn muốn được hướng dẫn thời gian đầu.",
+    "recommendation": "khuyen_chon",
+    "list_position": 2,
+    "attributes": [
+     "tu_van_moi_gioi",
+     "phi_giao_dich"
+    ],
+    "positioning": "Có chuyên viên tư vấn, hướng dẫn và trao đổi chiến lược đầu tư",
+    "best_for": "Người mới cần chuyên viên hướng dẫn",
+    "drawback": "",
+    "products": [],
+    "claims": []
+   },
+   {
+    "entity": "VNDIRECT",
+    "sentiment": 0,
+    "evidence": "Phí phụ thuộc gói tài khoản; biểu phí công bố có mức bậc thang từ **0,15%**.",
+    "recommendation": "nam_trong_de_xuat",
+    "list_position": 3,
+    "attributes": [
+     "phi_giao_dich",
+     "tu_van_moi_gioi"
+    ],
+    "positioning": "Lựa chọn tham khảo thêm, phí phụ thuộc gói tài khoản",
+    "best_for": "Người muốn tham khảo thêm trước khi quyết định",
+    "drawback": "",
+    "products": [],
+    "claims": []
+   }
+  ]
+ },
+ "error": ""
+}

@@ -1,0 +1,69 @@
+{
+ "prompt_id": "Q054",
+ "run": "3",
+ "judge_version": 3,
+ "input_sha": "39528b2a7d7a5062f02d25639c0853e812e1f582",
+ "model": "gpt-6.1-sol",
+ "started_at": "2026-11-13T16:35:47",
+ "ok": true,
+ "duration_sec": 15.2,
+ "usage": {
+  "input_tokens": 9124,
+  "cached_input_tokens": 7296,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 444,
+  "reasoning_output_tokens": 0
+ },
+ "warnings": [],
+ "verdict": {
+  "answer_type": "mot_ctck",
+  "top_pick": null,
+  "entities": [
+   {
+    "entity": "Chứng khoán DSC",
+    "sentiment": 0,
+    "evidence": "Bạn có thể **rút tiền từ tài khoản chứng khoán DSC về tài khoản ngân hàng** qua DSC Trading hoặc làm thủ tục tại quầy.",
+    "recommendation": "chi_liet_ke",
+    "list_position": null,
+    "attributes": [
+     "app_nen_tang",
+     "cskh"
+    ],
+    "positioning": "Hỗ trợ rút tiền qua DSC Trading hoặc tại quầy",
+    "best_for": "",
+    "drawback": "",
+    "products": [
+     "DSC Trading"
+    ],
+    "claims": [
+     {
+      "attribute": "app_nen_tang",
+      "claim": "Có thể rút tiền trên website DSC Trading qua mục Chuyển tiền ra ngoài cùng tên.",
+      "quote": "Trong phần **THANH TOÁN**, chọn **Chuyển tiền ra ngoài cùng tên**."
+     },
+     {
+      "attribute": "app_nen_tang",
+      "claim": "Rút tiền trên website cần nhập OTP để hoàn tất.",
+      "quote": "Kiểm tra thông tin → **Tiếp tục** → nhập **OTP** để hoàn tất."
+     },
+     {
+      "attribute": "app_nen_tang",
+      "claim": "Ứng dụng DSC Trading hỗ trợ chuyển tiền ra ngân hàng đã đăng ký trước.",
+      "quote": "Đăng nhập → **GDTK → Chuyển tiền → Chuyển tiền ra ngoài đã đăng ký trước**, rồi chọn ngân hàng nhận tiền đã đăng ký và làm theo hướng dẫn xác nhận trên ứng dụng."
+     },
+     {
+      "attribute": "cskh",
+      "claim": "Có thể yêu cầu chuyển tiền tại chi nhánh, hội sở hoặc phòng giao dịch với giấy tờ định danh.",
+      "quote": "Mang **CCCD/giấy tờ định danh** đến chi nhánh, hội sở hoặc phòng giao dịch DSC và điền mẫu **“Yêu cầu chuyển tiền tại quầy”**."
+     },
+     {
+      "attribute": "cskh",
+      "claim": "Số điện thoại hỗ trợ kiểm tra tài khoản là 024 3880 3456.",
+      "quote": "Nếu không thao tác được, bạn có thể gọi DSC qua **024 3880 3456** để được kiểm tra tài khoản."
+     }
+    ]
+   }
+  ]
+ },
+ "error": ""
+}

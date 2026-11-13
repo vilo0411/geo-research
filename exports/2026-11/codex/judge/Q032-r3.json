@@ -1,0 +1,55 @@
+{
+ "prompt_id": "Q032",
+ "run": "3",
+ "judge_version": 3,
+ "input_sha": "61fd75e660d90fbd51303abda742a7ba694a554d",
+ "model": "gpt-6.1-sol",
+ "started_at": "2026-11-13T16:29:31",
+ "ok": true,
+ "duration_sec": 13.4,
+ "usage": {
+  "input_tokens": 9442,
+  "cached_input_tokens": 0,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 314,
+  "reasoning_output_tokens": 49
+ },
+ "warnings": [],
+ "verdict": {
+  "answer_type": "kien_thuc",
+  "top_pick": null,
+  "entities": [
+   {
+    "entity": "Vietcap",
+    "sentiment": 0,
+    "evidence": "Hướng dẫn hồ sơ của Vietcap",
+    "recommendation": "nhac_qua",
+    "list_position": null,
+    "attributes": [
+     "mo_tai_khoan"
+    ],
+    "positioning": "Cung cấp hướng dẫn hồ sơ mở tài khoản cho người nước ngoài",
+    "best_for": "người nước ngoài",
+    "drawback": "",
+    "products": [],
+    "claims": []
+   },
+   {
+    "entity": "TCBS",
+    "sentiment": 0,
+    "evidence": "Thông tin từ TCBS",
+    "recommendation": "nhac_qua",
+    "list_position": null,
+    "attributes": [
+     "mo_tai_khoan"
+    ],
+    "positioning": "Nguồn hướng dẫn mở tài khoản cho người nước ngoài cư trú và không cư trú",
+    "best_for": "người nước ngoài",
+    "drawback": "",
+    "products": [],
+    "claims": []
+   }
+  ]
+ },
+ "error": ""
+}

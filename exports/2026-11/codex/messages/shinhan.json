@@ -1,0 +1,63 @@
+{
+ "entity": "Shinhan",
+ "input_sha": "b99e25d29d36e74a363e41e0fdc09a22e3087fc3",
+ "ok": true,
+ "groups": [
+  {
+   "kind": "positioning",
+   "theme": "Miễn phí giao dịch trọn đời có điều kiện",
+   "members": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ]
+  },
+  {
+   "kind": "positioning",
+   "theme": "Phí trực tuyến 0,15% giá trị giao dịch ngày",
+   "members": [
+    8
+   ]
+  },
+  {
+   "kind": "best_for",
+   "theme": "Khách mới",
+   "members": [
+    0,
+    1,
+    4
+   ]
+  },
+  {
+   "kind": "best_for",
+   "theme": "Khách đã hoặc sẵn sàng dùng Shinhan Bank",
+   "members": [
+    2,
+    3,
+    5,
+    6,
+    7
+   ]
+  },
+  {
+   "kind": "drawback",
+   "theme": "Duy trì duy nhất tài khoản thanh toán Shinhan Bank",
+   "members": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ]
+  }
+ ],
+ "error": ""
+}

@@ -1,0 +1,103 @@
+{
+ "prompt_id": "Q044",
+ "run": "2",
+ "judge_version": 3,
+ "input_sha": "4e7a3c6a07191e898f8ca29a9860c9257e9333c8",
+ "model": "gpt-6.1-sol",
+ "started_at": "2026-11-13T16:31:57",
+ "ok": true,
+ "duration_sec": 20.6,
+ "usage": {
+  "input_tokens": 9309,
+  "cached_input_tokens": 0,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 752,
+  "reasoning_output_tokens": 60
+ },
+ "warnings": [],
+ "verdict": {
+  "answer_type": "danh_sach",
+  "top_pick": null,
+  "entities": [
+   {
+    "entity": "TCBS",
+    "sentiment": 1,
+    "evidence": "TCBS và DNSE là hai bên đáng tìm hiểu trước",
+    "recommendation": "nam_trong_de_xuat",
+    "list_position": 1,
+    "attributes": [
+     "app_nen_tang",
+     "nghien_cuu_phan_tich",
+     "tu_van_moi_gioi"
+    ],
+    "positioning": "AI tư vấn danh mục cá nhân hóa và cố vấn tài chính tự động",
+    "best_for": "người cần robot gợi ý đầu tư",
+    "drawback": "",
+    "products": [
+     "Mập thông thái",
+     "Robo Advisor",
+     "TCInvest"
+    ],
+    "claims": []
+   },
+   {
+    "entity": "DNSE",
+    "sentiment": 1,
+    "evidence": "TCBS và DNSE là hai bên đáng tìm hiểu trước",
+    "recommendation": "nam_trong_de_xuat",
+    "list_position": 2,
+    "attributes": [
+     "app_nen_tang",
+     "nghien_cuu_phan_tich"
+    ],
+    "positioning": "Trợ lý AI hỏi–đáp, phân tích thị trường và đánh giá danh mục",
+    "best_for": "người cần robot gợi ý đầu tư",
+    "drawback": "",
+    "products": [
+     "Ensa",
+     "Entrade X",
+     "Trading Ideas"
+    ],
+    "claims": []
+   },
+   {
+    "entity": "VNDIRECT",
+    "sentiment": 1,
+    "evidence": "Nếu chủ yếu muốn AI đọc tin, lọc thông tin thì xem thêm VNDIRECT và Pinetree.",
+    "recommendation": "nam_trong_de_xuat",
+    "list_position": 3,
+    "attributes": [
+     "app_nen_tang",
+     "nghien_cuu_phan_tich"
+    ],
+    "positioning": "AI tóm tắt tin tức, đánh giá cảm xúc và chấm điểm cổ phiếu",
+    "best_for": "người muốn AI đọc tin, lọc thông tin",
+    "drawback": "Không phải khuyến nghị mua/bán",
+    "products": [
+     "Trợ lý thông tin AI"
+    ],
+    "claims": []
+   },
+   {
+    "entity": "Pinetree",
+    "sentiment": 1,
+    "evidence": "Nếu chủ yếu muốn AI đọc tin, lọc thông tin thì xem thêm VNDIRECT và Pinetree.",
+    "recommendation": "nam_trong_de_xuat",
+    "list_position": 4,
+    "attributes": [
+     "app_nen_tang",
+     "nghien_cuu_phan_tich"
+    ],
+    "positioning": "AI đánh giá thị trường, cổ phiếu qua tin tức và cảm xúc",
+    "best_for": "người muốn AI đọc tin, lọc thông tin",
+    "drawback": "Thiên về hỗ trợ thông tin hơn là robot tư vấn danh mục",
+    "products": [
+     "Bản tin AI",
+     "AlphaTrading"
+    ],
+    "claims": []
+   }
+  ]
+ },
+ "error": ""
+}

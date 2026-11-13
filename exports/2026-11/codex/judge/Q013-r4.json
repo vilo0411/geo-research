@@ -1,0 +1,91 @@
+{
+ "prompt_id": "Q013",
+ "run": "4",
+ "judge_version": 3,
+ "input_sha": "50c2b787af1b0c93c2caa5a22c6765794e496c1a",
+ "model": "gpt-6.1-sol",
+ "started_at": "2026-11-13T16:22:32",
+ "ok": true,
+ "duration_sec": 19.9,
+ "usage": {
+  "input_tokens": 9372,
+  "cached_input_tokens": 0,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 727,
+  "reasoning_output_tokens": 64
+ },
+ "warnings": [],
+ "verdict": {
+  "answer_type": "danh_sach",
+  "top_pick": null,
+  "entities": [
+   {
+    "entity": "An Bình",
+    "sentiment": 1,
+    "evidence": "vay dưới 1 tỷ và đủ điều kiện thì so thêm ABS",
+    "recommendation": "nam_trong_de_xuat",
+    "list_position": 2,
+    "attributes": [
+     "margin_lai_suat",
+     "khuyen_mai"
+    ],
+    "positioning": "Margin ưu đãi 6,9%/năm cho khách mới hoặc quay lại",
+    "best_for": "Người vay dưới 1 tỷ và đủ điều kiện",
+    "drawback": "Dư nợ ưu đãi tối đa 1 tỷ, chương trình có thời hạn",
+    "products": [],
+    "claims": []
+   },
+   {
+    "entity": "TCBS",
+    "sentiment": 1,
+    "evidence": "vay khoảng 3–6 tháng thì xem kỹ TCBS",
+    "recommendation": "nam_trong_de_xuat",
+    "list_position": 3,
+    "attributes": [
+     "margin_lai_suat",
+     "mo_tai_khoan",
+     "khuyen_mai"
+    ],
+    "positioning": "Margin ưu đãi 7,69%/năm qua gói tài khoản kép",
+    "best_for": "Người vay khoảng 3–6 tháng",
+    "drawback": "Cần đáp ứng điều kiện mở tài khoản và lịch sử vay",
+    "products": [
+     "Gói tài khoản kép Techcombank–TCBS"
+    ],
+    "claims": []
+   },
+   {
+    "entity": "DNSE",
+    "sentiment": 1,
+    "evidence": "Bạn có thể xem trước ABS, TCBS và DNSE nếu ưu tiên lãi margin thấp.",
+    "recommendation": "nam_trong_de_xuat",
+    "list_position": 1,
+    "attributes": [
+     "margin_lai_suat",
+     "khuyen_mai"
+    ],
+    "positioning": "Margin ưu đãi từ 5,99%/năm trong 30 ngày đầu",
+    "best_for": "Người vay ngắn khoảng một tháng",
+    "drawback": "Chỉ ưu đãi 30 ngày đầu, danh mục cổ phiếu giới hạn",
+    "products": [],
+    "claims": []
+   },
+   {
+    "entity": "KIS",
+    "sentiment": 1,
+    "evidence": "đáng đối chiếu nếu bạn vay lâu, không muốn phụ thuộc ưu đãi ngắn hạn.",
+    "recommendation": "nam_trong_de_xuat",
+    "list_position": 4,
+    "attributes": [
+     "margin_lai_suat"
+    ],
+    "positioning": "Margin tiêu chuẩn 10,4%/năm, đáng đối chiếu khi vay lâu",
+    "best_for": "Người vay lâu, không muốn phụ thuộc ưu đãi",
+    "drawback": "",
+    "products": [],
+    "claims": []
+   }
+  ]
+ },
+ "error": ""
+}

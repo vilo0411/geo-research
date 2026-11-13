@@ -1,0 +1,158 @@
+{
+ "prompt_id": "Q022",
+ "run": "2",
+ "judge_version": 3,
+ "input_sha": "156ed43246a4b006d71780493ea039deffce5ce3",
+ "model": "gpt-6.1-sol",
+ "started_at": "2026-11-13T16:26:50",
+ "ok": true,
+ "duration_sec": 34.7,
+ "usage": {
+  "input_tokens": 9903,
+  "cached_input_tokens": 0,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 1300,
+  "reasoning_output_tokens": 62
+ },
+ "warnings": [],
+ "verdict": {
+  "answer_type": "danh_sach",
+  "top_pick": null,
+  "entities": [
+   {
+    "entity": "SSI",
+    "sentiment": 0,
+    "evidence": "Gói Nhập Cuộc **7,99%/năm trong 90 ngày**, hạn mức 3 tỷ đồng",
+    "recommendation": "chi_liet_ke",
+    "list_position": 1,
+    "attributes": [
+     "margin_lai_suat",
+     "khuyen_mai"
+    ],
+    "positioning": "Có lãi suất thông thường và gói margin ưu đãi Nhập Cuộc",
+    "best_for": "Khách mở mới hoặc quay lại vay margin",
+    "drawback": "Ưu đãi giới hạn 90 ngày, hạn mức và điều kiện khách hàng",
+    "products": [
+     "Gói Nhập Cuộc"
+    ],
+    "claims": []
+   },
+   {
+    "entity": "VPS",
+    "sentiment": 0,
+    "evidence": "Gói Phát Tài **8,8%/năm**, hạn mức ưu đãi tới 5 tỷ đồng/khách hàng/ngày",
+    "recommendation": "chi_liet_ke",
+    "list_position": 2,
+    "attributes": [
+     "margin_lai_suat",
+     "khuyen_mai"
+    ],
+    "positioning": "Có lãi suất thông thường và gói margin ưu đãi Phát Tài",
+    "best_for": "Tài khoản mở từ 14/01/2026",
+    "drawback": "Cần xác nhận điều kiện ưu đãi còn áp dụng",
+    "products": [
+     "Gói Phát Tài"
+    ],
+    "claims": []
+   },
+   {
+    "entity": "HSC",
+    "sentiment": 0,
+    "evidence": "Mức hiện hành công bố trên trang lãi suất.",
+    "recommendation": "chi_liet_ke",
+    "list_position": 3,
+    "attributes": [
+     "margin_lai_suat"
+    ],
+    "positioning": "Lãi suất margin hiện hành 14%/năm",
+    "best_for": "",
+    "drawback": "",
+    "products": [],
+    "claims": []
+   },
+   {
+    "entity": "Vietcap",
+    "sentiment": 0,
+    "evidence": "Áp dụng mức tiêu chuẩn này từ 01/09/2026.",
+    "recommendation": "chi_liet_ke",
+    "list_position": 4,
+    "attributes": [
+     "margin_lai_suat"
+    ],
+    "positioning": "Lãi suất margin tiêu chuẩn 13,5%/năm từ 01/09/2026",
+    "best_for": "",
+    "drawback": "",
+    "products": [],
+    "claims": []
+   },
+   {
+    "entity": "VPBankS",
+    "sentiment": 0,
+    "evidence": "Có gói ưu đãi **9,9%/năm**, tùy điều kiện khách hàng.",
+    "recommendation": "chi_liet_ke",
+    "list_position": 5,
+    "attributes": [
+     "margin_lai_suat",
+     "khuyen_mai"
+    ],
+    "positioning": "Lãi suất thông thường 13,5%, có ưu đãi 9,9%/năm",
+    "best_for": "",
+    "drawback": "Ưu đãi tùy điều kiện khách hàng",
+    "products": [],
+    "claims": []
+   },
+   {
+    "entity": "TCBS",
+    "sentiment": 0,
+    "evidence": "Chương trình chuyển cổ phiếu về TCBS: **10,5–12%/năm trong 90 ngày**",
+    "recommendation": "chi_liet_ke",
+    "list_position": 6,
+    "attributes": [
+     "margin_lai_suat",
+     "khuyen_mai"
+    ],
+    "positioning": "Ưu đãi lãi margin khi chuyển cổ phiếu về",
+    "best_for": "Khách chuyển cổ phiếu về TCBS",
+    "drawback": "Ưu đãi 90 ngày, hạn mức tùy giá trị chuyển về",
+    "products": [],
+    "claims": []
+   },
+   {
+    "entity": "MBS",
+    "sentiment": 0,
+    "evidence": "Khách mở mới sử dụng dịch vụ Giao dịch chủ động: **7,5%/năm**, hạn mức 300 triệu đồng",
+    "recommendation": "chi_liet_ke",
+    "list_position": 7,
+    "attributes": [
+     "margin_lai_suat",
+     "khuyen_mai"
+    ],
+    "positioning": "Ưu đãi margin 7,5% cho khách mở mới dùng Giao dịch chủ động",
+    "best_for": "Khách mở mới dùng Giao dịch chủ động",
+    "drawback": "Hạn mức 300 triệu, giải ngân mới trong 90 ngày từ đăng ký",
+    "products": [
+     "Giao dịch chủ động"
+    ],
+    "claims": []
+   },
+   {
+    "entity": "VNDIRECT",
+    "sentiment": 0,
+    "evidence": "Miễn lãi 10 ngày đầu theo điều kiện sản phẩm.",
+    "recommendation": "chi_liet_ke",
+    "list_position": 8,
+    "attributes": [
+     "margin_lai_suat"
+    ],
+    "positioning": "Gói T10 miễn lãi 10 ngày đầu, sau đó 16%/năm",
+    "best_for": "",
+    "drawback": "Lãi 16%/năm từ ngày thứ 11; không đại diện mọi khoản vay",
+    "products": [
+     "T10"
+    ],
+    "claims": []
+   }
+  ]
+ },
+ "error": ""
+}

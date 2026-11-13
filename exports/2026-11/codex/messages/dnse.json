@@ -1,0 +1,106 @@
+{
+ "entity": "DNSE",
+ "input_sha": "8703c5d7bbd68e7537cbc5ab42e3996535022e73",
+ "ok": true,
+ "groups": [
+  {
+   "kind": "positioning",
+   "theme": "Phí thấp hoặc miễn phí giao dịch tiền mặt",
+   "members": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    9,
+    10,
+    11,
+    12,
+    13
+   ]
+  },
+  {
+   "kind": "positioning",
+   "theme": "Lãi margin ưu đãi",
+   "members": [
+    5,
+    6,
+    7,
+    8,
+    14
+   ]
+  },
+  {
+   "kind": "positioning",
+   "theme": "AI phân tích và gợi ý đầu tư",
+   "members": [
+    15,
+    16,
+    17
+   ]
+  },
+  {
+   "kind": "best_for",
+   "theme": "Người tự giao dịch tiền mặt, ưu tiên phí thấp",
+   "members": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    9,
+    10,
+    11,
+    12,
+    13
+   ]
+  },
+  {
+   "kind": "best_for",
+   "theme": "Người vay ngắn hạn hoặc tìm margin lãi thấp",
+   "members": [
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "kind": "best_for",
+   "theme": "Người cần AI phân tích và gợi ý đầu tư",
+   "members": [
+    14,
+    15,
+    16
+   ]
+  },
+  {
+   "kind": "drawback",
+   "theme": "Phí Sở và mức phí khác theo dịch vụ",
+   "members": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    9,
+    10,
+    11,
+    12,
+    13
+   ]
+  },
+  {
+   "kind": "drawback",
+   "theme": "Ưu đãi margin giới hạn thời gian, danh mục, gói",
+   "members": [
+    5,
+    6,
+    7,
+    8,
+    14
+   ]
+  }
+ ],
+ "error": ""
+}

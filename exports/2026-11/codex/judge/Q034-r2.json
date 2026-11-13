@@ -1,0 +1,75 @@
+{
+ "prompt_id": "Q034",
+ "run": "2",
+ "judge_version": 3,
+ "input_sha": "26198585b5c5ed6c45e7df3091eabc687cb23e13",
+ "model": "gpt-6.1-sol",
+ "started_at": "2026-11-13T16:29:55",
+ "ok": true,
+ "duration_sec": 16.3,
+ "usage": {
+  "input_tokens": 9086,
+  "cached_input_tokens": 0,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 543,
+  "reasoning_output_tokens": 0
+ },
+ "warnings": [],
+ "verdict": {
+  "answer_type": "mot_ctck",
+  "top_pick": null,
+  "entities": [
+   {
+    "entity": "Chứng khoán DSC",
+    "sentiment": 0,
+    "evidence": "Bạn có thể **mở tài khoản chứng khoán DSC online** qua ứng dụng **DSC Trading**",
+    "recommendation": "chi_liet_ke",
+    "list_position": null,
+    "attributes": [
+     "mo_tai_khoan",
+     "app_nen_tang",
+     "cskh"
+    ],
+    "positioning": "Mở tài khoản online qua DSC Trading, xác thực eKYC và ký hợp đồng điện tử",
+    "best_for": "",
+    "drawback": "",
+    "products": [
+     "DSC Trading"
+    ],
+    "claims": [
+     {
+      "attribute": "mo_tai_khoan",
+      "claim": "Có thể mở tài khoản online qua DSC Trading hoặc trang đăng ký chính thức.",
+      "quote": "Bạn có thể **mở tài khoản chứng khoán DSC online** qua ứng dụng **DSC Trading** hoặc bắt đầu tại [trang đăng ký chính thức của DSC](https://www.dsc.com.vn/mo-tai-khoan)."
+     },
+     {
+      "attribute": "app_nen_tang",
+      "claim": "DSC Trading có trên App Store và CH Play, có mục đăng ký tài khoản.",
+      "quote": "**Tải DSC Trading** trên App Store hoặc CH Play, mở ứng dụng và chọn **“Đăng ký ngay”**."
+     },
+     {
+      "attribute": "mo_tai_khoan",
+      "claim": "Đăng ký yêu cầu thông tin cá nhân, tạo mật khẩu và xác thực OTP qua điện thoại.",
+      "quote": "**Nhập thông tin:** họ tên có dấu, số CCCD, email, số điện thoại và tạo mật khẩu.\n3. **Xác thực bảo mật và OTP** gửi về số điện thoại."
+     },
+     {
+      "attribute": "mo_tai_khoan",
+      "claim": "Người đăng ký được chọn số tài khoản và nhập mã nhân viên môi giới nếu có.",
+      "quote": "**Chọn số tài khoản**, nhập mã nhân viên môi giới nếu có, rồi nhấn **“Mở tài khoản”**."
+     },
+     {
+      "attribute": "mo_tai_khoan",
+      "claim": "Hoàn tất eKYC gồm chụp giấy tờ, xác thực khuôn mặt, kiểm tra thông tin và ký hợp đồng điện tử.",
+      "quote": "**Hoàn tất eKYC:** chụp giấy tờ, xác thực khuôn mặt theo hướng dẫn, kiểm tra thông tin và **ký hợp đồng điện tử**."
+     },
+     {
+      "attribute": "cskh",
+      "claim": "Số điện thoại hỗ trợ khi gặp lỗi là 024 3880 3456.",
+      "quote": "Nếu gặp lỗi, gọi **024 3880 3456**"
+     }
+    ]
+   }
+  ]
+ },
+ "error": ""
+}

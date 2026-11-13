@@ -1,0 +1,57 @@
+{
+ "entity": "KIS",
+ "input_sha": "6b4f4c206f6bf9a9e24c56b314ee7f76205f52b6",
+ "ok": true,
+ "groups": [
+  {
+   "kind": "positioning",
+   "theme": "Thứ tám thị phần môi giới HOSE quý III/2026",
+   "members": [
+    0,
+    1,
+    2
+   ]
+  },
+  {
+   "kind": "positioning",
+   "theme": "Lãi margin ưu đãi cho vay ngắn ngày",
+   "members": [
+    3,
+    5
+   ]
+  },
+  {
+   "kind": "positioning",
+   "theme": "Lãi margin tiêu chuẩn 10,4%/năm",
+   "members": [
+    4,
+    6
+   ]
+  },
+  {
+   "kind": "best_for",
+   "theme": "Người vay ngắn ngày",
+   "members": [
+    0,
+    2
+   ]
+  },
+  {
+   "kind": "best_for",
+   "theme": "Người vay lâu không phụ thuộc ưu đãi",
+   "members": [
+    1
+   ]
+  },
+  {
+   "kind": "drawback",
+   "theme": "Ưu đãi ngắn, sau đó lãi 11%/năm",
+   "members": [
+    0,
+    1,
+    2
+   ]
+  }
+ ],
+ "error": ""
+}

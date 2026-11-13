@@ -1,0 +1,78 @@
+{
+ "prompt_id": "Q018",
+ "run": "2",
+ "judge_version": 3,
+ "input_sha": "29a04a8365b3db0f08ea1b0ef719d7d92ea2f9af",
+ "model": "gpt-6.1-sol",
+ "started_at": "2026-11-13T16:24:45",
+ "ok": true,
+ "duration_sec": 27.5,
+ "usage": {
+  "input_tokens": 9238,
+  "cached_input_tokens": 0,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 606,
+  "reasoning_output_tokens": 79
+ },
+ "warnings": [],
+ "verdict": {
+  "answer_type": "danh_sach",
+  "top_pick": null,
+  "entities": [
+   {
+    "entity": "TCBS",
+    "sentiment": 2,
+    "evidence": "**Tự học, mua tích lũy bằng tiền sẵn có:** mình chọn **TCBS**, lưu ý chọn đúng gói phí.",
+    "recommendation": "khuyen_chon",
+    "list_position": 1,
+    "attributes": [
+     "phi_giao_dich",
+     "tu_van_moi_gioi"
+    ],
+    "positioning": "Phí thấp, phù hợp người tự đầu tư",
+    "best_for": "Người tự giao dịch, ưu tiên tiết kiệm phí",
+    "drawback": "Có Partner, phí có thể từ 0,03–0,3% theo thỏa thuận",
+    "products": [
+     "iWealth Partner"
+    ],
+    "claims": []
+   },
+   {
+    "entity": "SSI",
+    "sentiment": 1,
+    "evidence": "**Cần hướng dẫn và trao đổi thường xuyên:** mình cân nhắc **SSI**",
+    "recommendation": "khuyen_chon",
+    "list_position": 2,
+    "attributes": [
+     "tu_van_moi_gioi",
+     "phi_giao_dich"
+    ],
+    "positioning": "Có chuyên viên tư vấn, hỗ trợ trao đổi danh mục",
+    "best_for": "Người cần hướng dẫn và tư vấn thường xuyên",
+    "drawback": "Cần hỏi phí đúng gói và trao đổi trước với chuyên viên",
+    "products": [],
+    "claims": []
+   },
+   {
+    "entity": "VNDIRECT",
+    "sentiment": 1,
+    "evidence": "Có gói **DTA** dành cho người tự giao dịch và **DBA** có chuyên viên môi giới hỗ trợ",
+    "recommendation": "nam_trong_de_xuat",
+    "list_position": 3,
+    "attributes": [
+     "tu_van_moi_gioi",
+     "phi_giao_dich"
+    ],
+    "positioning": "Có lựa chọn tự giao dịch hoặc chuyên viên môi giới hỗ trợ",
+    "best_for": "Người muốn chọn tự giao dịch hoặc có tư vấn",
+    "drawback": "Phí phụ thuộc gói đăng ký",
+    "products": [
+     "DTA",
+     "DBA"
+    ],
+    "claims": []
+   }
+  ]
+ },
+ "error": ""
+}

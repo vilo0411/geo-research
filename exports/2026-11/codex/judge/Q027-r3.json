@@ -1,0 +1,46 @@
+{
+ "prompt_id": "Q027",
+ "run": "3",
+ "judge_version": 3,
+ "input_sha": "c41a86b6770c5a795558d44508f60061014ba5a6",
+ "model": "gpt-6.1-sol",
+ "started_at": "2026-11-13T16:28:27",
+ "ok": true,
+ "duration_sec": 16.1,
+ "usage": {
+  "input_tokens": 8871,
+  "cached_input_tokens": 0,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 347,
+  "reasoning_output_tokens": 118
+ },
+ "warnings": [],
+ "verdict": {
+  "answer_type": "kien_thuc",
+  "top_pick": null,
+  "entities": [
+   {
+    "entity": "SSI",
+    "sentiment": 0,
+    "evidence": "Theo [biểu phí SSI](https://www.ssi.com.vn/khach-hang-ca-nhan/bieu-phi/bieu-gia-dich-vu-luu-ky).",
+    "recommendation": "nhac_qua",
+    "list_position": null,
+    "attributes": [
+     "phi_giao_dich"
+    ],
+    "positioning": "Nguồn tham khảo biểu phí lưu ký chứng khoán",
+    "best_for": "",
+    "drawback": "",
+    "products": [],
+    "claims": [
+     {
+      "attribute": "phi_giao_dich",
+      "claim": "Biểu phí SSI được dẫn làm nguồn cho mức phí lưu ký 0,27 đồng/cổ phiếu/tháng, cũng áp dụng với chứng chỉ quỹ và chứng quyền có bảo đảm.",
+      "quote": "Tại Việt Nam, **phí lưu ký cổ phiếu phổ biến là 0,27 đồng/cổ phiếu/tháng**; chứng chỉ quỹ và chứng quyền có bảo đảm cũng áp dụng mức này."
+     }
+    ]
+   }
+  ]
+ },
+ "error": ""
+}

@@ -1,0 +1,63 @@
+{
+ "prompt_id": "Q011",
+ "run": "5",
+ "judge_version": 3,
+ "input_sha": "d8bcab6c643c165aab959510332752ac0149b106",
+ "model": "gpt-6.1-sol",
+ "started_at": "2026-11-13T16:21:25",
+ "ok": true,
+ "duration_sec": 17.3,
+ "usage": {
+  "input_tokens": 9205,
+  "cached_input_tokens": 0,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 446,
+  "reasoning_output_tokens": 84
+ },
+ "warnings": [],
+ "verdict": {
+  "answer_type": "so_sanh",
+  "top_pick": null,
+  "entities": [
+   {
+    "entity": "TCBS",
+    "sentiment": 1,
+    "evidence": "Mình nghiêng về TCInvest nếu bạn thích tự học và tiết kiệm phí",
+    "recommendation": "khuyen_chon",
+    "list_position": 1,
+    "attributes": [
+     "phi_giao_dich",
+     "app_nen_tang"
+    ],
+    "positioning": "Phí thấp, phù hợp người tự đầu tư",
+    "best_for": "Người tự học, muốn tiết kiệm phí",
+    "drawback": "Vẫn thu hộ phí sở 0,03%, không hoàn toàn miễn phí",
+    "products": [
+     "TCInvest"
+    ],
+    "claims": []
+   },
+   {
+    "entity": "VNDIRECT",
+    "sentiment": 1,
+    "evidence": "DGO nếu bạn cần người hỗ trợ.",
+    "recommendation": "khuyen_chon",
+    "list_position": 2,
+    "attributes": [
+     "app_nen_tang",
+     "tu_van_moi_gioi",
+     "phi_giao_dich"
+    ],
+    "positioning": "Có kênh tư vấn trong ứng dụng và công cụ giao dịch chuyên sâu",
+    "best_for": "Người cần hỗ trợ hoặc tìm hiểu giao dịch chuyên sâu",
+    "drawback": "Phí tùy gói; DSTOCK có thể quá nhiều tính năng cho người mới",
+    "products": [
+     "VNDIRECT DGO",
+     "VNDIRECT DSTOCK"
+    ],
+    "claims": []
+   }
+  ]
+ },
+ "error": ""
+}

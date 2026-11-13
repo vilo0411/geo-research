@@ -1,0 +1,76 @@
+{
+ "prompt_id": "Q028",
+ "run": "1",
+ "judge_version": 3,
+ "input_sha": "3d38d00e268566b27ac255b8f3c465263affb392",
+ "model": "gpt-6.1-sol",
+ "started_at": "2026-11-13T16:39:51",
+ "ok": true,
+ "duration_sec": 17.4,
+ "usage": {
+  "input_tokens": 9216,
+  "cached_input_tokens": 0,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 562,
+  "reasoning_output_tokens": 63
+ },
+ "warnings": [],
+ "verdict": {
+  "answer_type": "so_sanh",
+  "top_pick": null,
+  "entities": [
+   {
+    "entity": "TCBS",
+    "sentiment": 2,
+    "evidence": "Nếu ưu tiên phí thấp, hãy so **TCBS và VPBankS** trước",
+    "recommendation": "khuyen_chon",
+    "list_position": 1,
+    "attributes": [
+     "phi_giao_dich",
+     "san_pham"
+    ],
+    "positioning": "Thuộc nhóm phí giao dịch phái sinh thấp nhất, miễn phí công ty thu",
+    "best_for": "Người giao dịch phái sinh ưu tiên phí thấp",
+    "drawback": "",
+    "products": [
+     "Zero Fee"
+    ],
+    "claims": []
+   },
+   {
+    "entity": "VPBankS",
+    "sentiment": 2,
+    "evidence": "Nếu ưu tiên phí thấp, hãy so **TCBS và VPBankS** trước",
+    "recommendation": "khuyen_chon",
+    "list_position": 2,
+    "attributes": [
+     "phi_giao_dich",
+     "san_pham",
+     "tu_van_moi_gioi"
+    ],
+    "positioning": "Thuộc nhóm phí giao dịch phái sinh thấp nhất, miễn phí công ty thu",
+    "best_for": "Người giao dịch phái sinh ưu tiên phí thấp",
+    "drawback": "Cần xác nhận mức phí nếu chọn nhân viên chăm sóc tài khoản",
+    "products": [],
+    "claims": []
+   },
+   {
+    "entity": "MBS",
+    "sentiment": -1,
+    "evidence": "| MBS | 3.000 đồng/HĐ/lượt | Chưa gồm phí Sở, VSDC và thuế.",
+    "recommendation": "chi_liet_ke",
+    "list_position": 3,
+    "attributes": [
+     "phi_giao_dich",
+     "san_pham"
+    ],
+    "positioning": "Thu phí phái sinh cao hơn hai lựa chọn miễn phí được so sánh",
+    "best_for": "",
+    "drawback": "Phí 3.000 đồng/HĐ/lượt, chưa gồm phí Sở, VSDC và thuế",
+    "products": [],
+    "claims": []
+   }
+  ]
+ },
+ "error": ""
+}

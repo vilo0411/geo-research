@@ -1,0 +1,51 @@
+{
+ "prompt_id": "Q041",
+ "run": "2",
+ "judge_version": 3,
+ "input_sha": "b92d70f22daf7625565e8f2f8c2c2640b861dd43",
+ "model": "gpt-6.1-sol",
+ "started_at": "2026-11-13T16:31:21",
+ "ok": true,
+ "duration_sec": 7.7,
+ "usage": {
+  "input_tokens": 8944,
+  "cached_input_tokens": 0,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 133,
+  "reasoning_output_tokens": 0
+ },
+ "warnings": [],
+ "verdict": {
+  "answer_type": "kien_thuc",
+  "top_pick": null,
+  "entities": [
+   {
+    "entity": "VNDIRECT",
+    "sentiment": 0,
+    "evidence": "[Hướng dẫn VNDIRECT]",
+    "recommendation": "nhac_qua",
+    "list_position": null,
+    "attributes": [],
+    "positioning": "",
+    "best_for": "",
+    "drawback": "",
+    "products": [],
+    "claims": []
+   },
+   {
+    "entity": "HSC",
+    "sentiment": 0,
+    "evidence": "[Hướng dẫn HSC]",
+    "recommendation": "nhac_qua",
+    "list_position": null,
+    "attributes": [],
+    "positioning": "",
+    "best_for": "",
+    "drawback": "",
+    "products": [],
+    "claims": []
+   }
+  ]
+ },
+ "error": ""
+}

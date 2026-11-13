@@ -1,0 +1,76 @@
+{
+ "prompt_id": "Q048",
+ "run": "2",
+ "judge_version": 3,
+ "input_sha": "5b851be4566e21a6b21f56e52d797deaa7484909",
+ "model": "gpt-6.1-sol",
+ "started_at": "2026-11-13T16:33:36",
+ "ok": true,
+ "duration_sec": 16.5,
+ "usage": {
+  "input_tokens": 9305,
+  "cached_input_tokens": 0,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 529,
+  "reasoning_output_tokens": 0
+ },
+ "warnings": [],
+ "verdict": {
+  "answer_type": "mot_ctck",
+  "top_pick": null,
+  "entities": [
+   {
+    "entity": "Chứng khoán DSC",
+    "sentiment": 1,
+    "evidence": "**Có thể dùng thử**, nhất là khi bạn chủ yếu mua và nắm giữ, đồng thời được xác nhận mức phí phù hợp.",
+    "recommendation": "nam_trong_de_xuat",
+    "list_position": null,
+    "attributes": [
+     "app_nen_tang",
+     "phi_giao_dich",
+     "margin_lai_suat"
+    ],
+    "positioning": "App đáp ứng giao dịch và quản lý danh mục cơ bản, phí tùy tài khoản",
+    "best_for": "người chủ yếu mua và nắm giữ",
+    "drawback": "Chưa kiểm chứng tốc độ, độ ổn định; phí tùy nhóm tài khoản",
+    "products": [
+     "DSC Trading",
+     "DSC-OTP"
+    ],
+    "claims": [
+     {
+      "attribute": "app_nen_tang",
+      "claim": "Có đặt, hủy, sửa lệnh, theo dõi danh mục, chuyển tiền, sao kê và đăng ký quyền mua.",
+      "quote": "đặt/hủy/sửa lệnh, theo dõi danh mục, chuyển tiền, sao kê, đăng ký quyền mua"
+     },
+     {
+      "attribute": "app_nen_tang",
+      "claim": "Có DSC-OTP và đăng nhập bằng vân tay hoặc khuôn mặt.",
+      "quote": "có DSC-OTP và đăng nhập vân tay/khuôn mặt."
+     },
+     {
+      "attribute": "app_nen_tang",
+      "claim": "Trang App Store được tra cứu hiển thị điểm 4,6/5 từ 574 lượt đánh giá.",
+      "quote": "trang App Store được tra cứu hiển thị **4,6/5 từ 574 lượt đánh giá**."
+     },
+     {
+      "attribute": "phi_giao_dich",
+      "claim": "Tài khoản do khối Tư vấn số quản lý có phí giao dịch công bố 0,1%.",
+      "quote": "biểu phí công bố mức **0,1% giá trị giao dịch** cho tài khoản do khối Tư vấn số quản lý."
+     },
+     {
+      "attribute": "phi_giao_dich",
+      "claim": "Tài khoản do môi giới quản lý có phí 0,15–0,3%, tùy giá trị giao dịch trong ngày.",
+      "quote": "Tài khoản do môi giới quản lý có biểu phí **0,15–0,3%**, tùy giá trị giao dịch trong ngày."
+     },
+     {
+      "attribute": "phi_giao_dich",
+      "claim": "Phí SMS gia tăng là 11.000 đồng/tháng.",
+      "quote": "Phí SMS gia tăng là **11.000 đồng/tháng**."
+     }
+    ]
+   }
+  ]
+ },
+ "error": ""
+}

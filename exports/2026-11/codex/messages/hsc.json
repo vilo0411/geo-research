@@ -1,0 +1,115 @@
+{
+ "entity": "HSC",
+ "input_sha": "f8425b97644769beb4f2035d241aac9645d1ce20",
+ "ok": true,
+ "groups": [
+  {
+   "kind": "positioning",
+   "theme": "Thứ hạng thị phần và uy tín",
+   "members": [
+    0,
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "kind": "positioning",
+   "theme": "Môi giới hỗ trợ, nghiên cứu và tư vấn",
+   "members": [
+    5,
+    6,
+    7,
+    8,
+    9,
+    16
+   ]
+  },
+  {
+   "kind": "positioning",
+   "theme": "Nền tảng học chứng khoán miễn phí",
+   "members": [
+    4
+   ]
+  },
+  {
+   "kind": "positioning",
+   "theme": "Lãi suất margin hiện hành 14%/năm",
+   "members": [
+    10,
+    11,
+    12
+   ]
+  },
+  {
+   "kind": "positioning",
+   "theme": "Nguồn thông tin thuế và phí",
+   "members": [
+    13,
+    14,
+    17
+   ]
+  },
+  {
+   "kind": "positioning",
+   "theme": "Phí phái sinh và điều kiện miễn phí",
+   "members": [
+    15
+   ]
+  },
+  {
+   "kind": "best_for",
+   "theme": "Người cần môi giới hỗ trợ và tư vấn",
+   "members": [
+    1,
+    2,
+    3,
+    4,
+    6
+   ]
+  },
+  {
+   "kind": "best_for",
+   "theme": "Người muốn học bài bản và được hỗ trợ",
+   "members": [
+    0
+   ]
+  },
+  {
+   "kind": "best_for",
+   "theme": "Khách hàng cá nhân",
+   "members": [
+    5
+   ]
+  },
+  {
+   "kind": "drawback",
+   "theme": "Cần xác nhận phạm vi tư vấn và phí",
+   "members": [
+    0
+   ]
+  },
+  {
+   "kind": "drawback",
+   "theme": "Không nêu gói ưu đãi lãi suất",
+   "members": [
+    1
+   ]
+  },
+  {
+   "kind": "drawback",
+   "theme": "Miễn phí có ngưỡng giao dịch cao",
+   "members": [
+    2
+   ]
+  },
+  {
+   "kind": "drawback",
+   "theme": "Phải kích hoạt tài khoản cơ sở trước",
+   "members": [
+    3
+   ]
+  }
+ ],
+ "error": ""
+}
