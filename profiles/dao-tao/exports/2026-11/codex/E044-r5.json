@@ -1,0 +1,220 @@
+{
+ "source": "codex",
+ "month": "2026-11",
+ "title": "E044-r5",
+ "prompt_id": "E044",
+ "run": 5,
+ "question": "Chứng khoán DSC có khóa học đào tạo nhà đầu tư không?",
+ "model": "gpt-6.1-sol",
+ "reasoning_effort": "default",
+ "started_at": "2026-11-26T14:44:54",
+ "ok": true,
+ "returncode": 0,
+ "duration_sec": 16.9,
+ "events": [
+  {
+   "type": "thread.started",
+   "thread_id": "01a216d0-87d4-7cb2-836e-f45e67459520"
+  },
+  {
+   "type": "turn.started"
+  },
+  {
+   "type": "item.started",
+   "item": {
+    "id": "exec-e1335a4e-9ce3-4ccf-8f3e-271a4284ff8e",
+    "type": "web_search",
+    "query": "",
+    "action": {
+     "type": "other"
+    }
+   }
+  },
+  {
+   "type": "item.completed",
+   "item": {
+    "id": "exec-e1335a4e-9ce3-4ccf-8f3e-271a4284ff8e",
+    "type": "web_search",
+    "query": "site.dsc.com.vn khóa học đào tạo nhà đầu tư DSC",
+    "action": {
+     "type": "search",
+     "query": "site.dsc.com.vn khóa học đào tạo nhà đầu tư DSC"
+    },
+    "results": [
+     {
+      "type": "text_result",
+      "domain": "elearn.dsc.com.vn",
+      "ref_id": "turn0search0",
+      "snippet": "Hướng dẫn đăng ký khóa học DSC eLearn ... : Khóa học với kiến thức chuyên sâu cho nhà đầu tư. ... Quý khách có",
+      "title": "Hướng dẫn đăng ký khóa học chứng khoán tại DSC E-Learn",
+      "url": "https://elearn.dsc.com.vn/huong-dan/huong-dan-dang-ky-khoa-hoc-tren-dsc-elearn"
+     },
+     {
+      "type": "text_result",
+      "domain": "elearn.dsc.com.vn",
+      "ref_id": "turn0search1",
+      "snippet": "Tập đầu tư mô phỏng trước khi vào giao dịch thực tế ... Đánh giá kiến thức khi kết thúc khóa học ... info@dsc.com.vn",
+      "title": "Khóa học chứng khoán online từ cơ bản đến nâng cao cho người mới - DSC",
+      "url": "https://elearn.dsc.com.vn/"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.dsc.com.vn",
+      "ref_id": "turn0search2",
+      "snippet": "# Khóa học kỹ thuật thực chiến chứng khoán cho nhà đầu tư ... Khóa học gồm 4 buổi video học trên DSC Tài Chính",
+      "title": "Khóa học kỹ thuật thực chiến chứng khoán cho nhà đầu tư",
+      "url": "https://www.dsc.com.vn/kien-thuc/khoa-hoc-ky-thuat-thuc-chien"
+     },
+     {
+      "type": "text_result",
+      "domain": "elearn.dsc.com.vn",
+      "ref_id": "turn0search3",
+      "snippet": "Nền tảng trực tuyến cung cấp khóa học tài chính - chứng khoán từ cơ bản đến chuyên sâu giúp nâng cao kiến thức cho",
+      "title": "DSC E-Learn là nền tảng cung cấp khóa học đầu tư chứng khoán trực tuyến cho người mới",
+      "url": "https://elearn.dsc.com.vn/gioi-thieu"
+     },
+     {
+      "type": "text_result",
+      "domain": "dsc.com.vn",
+      "ref_id": "turn0search4",
+      "snippet": "Nhà đầu tư sẽ nhận được hỗ trợ và tư vấn miễn phí trong suốt quá trình đầu tư bởi đội ngũ chuyên gia của",
+      "title": "Chứng khoán DSC - Uy tín hàng đầu, đồng hành cùng nhà đầu tư",
+      "url": "https://dsc.com.vn/"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.dsc.com.vn",
+      "ref_id": "turn0search5",
+      "snippet": "* Xây danh mục và kế hoạch giao dịch phù hợp với khẩu vị rủi ro của mình. ... * Người muốn học bài bản",
+      "title": "Khóa học tân thủ chứng khoán miễn phí",
+      "url": "https://www.dsc.com.vn/kien-thuc/khoa-hoc-chung-khoan-tan-thu"
+     },
+     {
+      "type": "text_result",
+      "domain": "financialfilings.com",
+      "ref_id": "turn0search6",
+      "snippet": "Thay vì các công cụ rời rạc, DSC đã hợp nhất toàn bộ trải nghiệm người dùng vào một hệ sinh thái số đồng bộ,",
+      "title": "Công ty Cổ phần Chứng khoán DSC - Annual Report 2025 | FinancialFilings",
+      "url": "https://financialfilings.com/filings/cong-ty-co-phan-chung-khoan-dsc/annual-report/2026/45016802/"
+     },
+     {
+      "type": "text_result",
+      "domain": "extgw.dsc.com.vn",
+      "ref_id": "turn0search12",
+      "snippet": "▪ DSC Demo: Nền tảng giao dịch chứng khoán ảo giúp nhà đầu tư mới làm quen với thị ... ▪ DSC Elearn: Nền tảng",
+      "title": "CÔNG TY \nCỔ PHẦN \nCHỨNG \nKHOÁN \nDSC\nDigitally sign",
+      "url": "https://extgw.dsc.com.vn/eback/uploads/Tai_lieu_hop_DHDCD_thuong_nien_2025_ver_2_5_d0001c5c3c.pdf"
+     },
+     {
+      "type": "text_result",
+      "domain": "elearn.dsc.com.vn",
+      "ref_id": "turn0search7",
+      "snippet": "Cách 1: Mở tài khoản giao dịch chứng khoán tại DSC hệ thống sẽ trực tiếp sinh ra một tài khoản Dịch vụ Tư vấn",
+      "title": "Hướng dẫn đăng ký tài khoản đào tạo DSC E-Learn",
+      "url": "https://elearn.dsc.com.vn/huong-dan"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.dsc.com.vn",
+      "ref_id": "turn0search8",
+      "snippet": "Nhà đầu tư sẽ nhận được hỗ trợ và tư vấn miễn phí trong suốt quá trình đầu tư bởi đội ngũ chuyên gia của",
+      "title": "Chứng khoán DSC - Uy tín hàng đầu, đồng hành cùng nhà đầu tư",
+      "url": "https://www.dsc.com.vn/"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.dsc.com.vn",
+      "ref_id": "turn0search9",
+      "snippet": "Bài viết này của DSC sẽ là kim chỉ nam, giúp bạn hiểu rõ tại sao cần trang bị kiến thức, đồng thời cung cấp",
+      "title": "Khóa học chứng khoán cho người mới, lộ trình chi tiết cho F0",
+      "url": "https://www.dsc.com.vn/kien-thuc/khoa-hoc-chung-khoan"
+     },
+     {
+      "type": "text_result",
+      "domain": "cdn.24hmoney.vn",
+      "ref_id": "turn0search13",
+      "snippet": "Năm 2025, Công ty đã chú trọng tập trung triển khai các khóa đào tạo hội nhập và văn hóa để giúp CBNV mới nhanh",
+      "title": "BCTN_DSC_2024.indd",
+      "url": "https://cdn.24hmoney.vn/upload/file/2026-1/2026-03-28/no-name-1774644609.pdf"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.youtube.com",
+      "ref_id": "turn0youtube14",
+      "snippet": "# ⚡HƯỚNG DẪN CHUYỂN/RÚT TIỀN⚡ | Hướng dẫn sử dụng DSC Trading trên website cho nhà đầu tư chứng khoán ... 👉 Subcribe kênh Youtube",
+      "title": "⚡HƯỚNG DẪN CHUYỂN/RÚT TIỀN⚡ | Hướng dẫn sử dụng DSC Trading trên website cho nhà đầu tư chứng khoán - YouTube",
+      "url": "https://www.youtube.com/watch?v=OsqXxgThFfQ"
+     },
+     {
+      "type": "text_result",
+      "domain": "dsc.com.vn",
+      "ref_id": "turn0search10",
+      "snippet": "Nhà đầu tư sẽ nhận được hỗ trợ và tư vấn miễn phí trong suốt quá trình đầu tư bởi đội ngũ chuyên gia của",
+      "title": "Dịch vụ mở tài khoản - DSC",
+      "url": "https://dsc.com.vn/dich-vu/mo-tai-khoan"
+     },
+     {
+      "type": "text_result",
+      "domain": "extgw.dsc.com.vn",
+      "ref_id": "turn0search15",
+      "snippet": "Công tác kiểm tra, kiểm soát và quản trị rủi ro của DSC chú trọng thực hiện, đáp ứng các yêu cầu của pháp luật",
+      "title": "DSC SECURITIES",
+      "url": "https://extgw.dsc.com.vn/eback/uploads/240321_DSC_Tai_lieu_hop_DHDCD_Final_7308a20963.pdf"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.dsc.com.vn",
+      "ref_id": "turn0search11",
+      "snippet": "Nhà đầu tư sẽ nhận được hỗ trợ và tư vấn miễn phí trong suốt quá trình đầu tư bởi đội ngũ chuyên gia của",
+      "title": "Dịch vụ mở tài khoản - DSC",
+      "url": "https://www.dsc.com.vn/dich-vu/mo-tai-khoan"
+     },
+     {
+      "type": "text_result",
+      "domain": "cmsv5.fiingroup.vn",
+      "ref_id": "turn0search16",
+      "snippet": "| Giấy chứng nhận đăng ký doanh nghiệp số | Giấy phép thành lập và hoạt động công ty chứng khoán số 29/UBCK-GPHĐKD do Ủy",
+      "title": "Báo cáo thường niên 2023",
+      "url": "https://cmsv5.fiingroup.vn/medialib/Crawler/2024/2024-02/2024-02-07/150927_CTN_FINAL_signed.pdf"
+     },
+     {
+      "type": "text_result",
+      "domain": "file.fpts.com.vn",
+      "ref_id": "turn0search17",
+      "snippet": "Giấy phép thành lập và hoạt động công ty chứng khoán số 29/UBCK-GPHĐKD do Ủy ban Chứng khoán Nhà nước cấp lần đầu ngày 18/12/2006",
+      "title": "Báo cáo thường niên DSC 2024",
+      "url": "https://file.fpts.com.vn/FileStore2/File/2025/03/25/20250325_20250325_-_DSC_-_CBTT_Bao_cao_thuong_nien_nam_2024.pdf"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.youtube.com",
+      "ref_id": "turn0youtube18",
+      "snippet": "⚡ Hướng dẫn sử dụng DSC Trading trên website cho nhà đầu tư chứng khoán⚡ ... 👉 Subcribe kênh Youtube chính thức của DSC để",
+      "title": "Hướng dẫn giao dịch chứng khoán online DSC Trading trên website - YouTube",
+      "url": "https://www.youtube.com/watch?v=h8K0WOhlJLA"
+     }
+    ]
+   }
+  },
+  {
+   "type": "item.completed",
+   "item": {
+    "id": "item_1",
+    "type": "agent_message",
+    "text": "**Có. Chứng khoán DSC có đào tạo nhà đầu tư qua nền tảng trực tuyến [DSC eLearn](https://elearn.dsc.com.vn/)**, với các khóa từ cơ bản đến nâng cao.\n\nMột số lựa chọn:\n- **Khóa học chứng khoán Tân thủ — miễn phí:** dành cho người mới, hướng dẫn lập kế hoạch đầu tư, xây dựng danh mục và thực hành giao dịch trên tài khoản ảo. [Xem khóa học](https://www.dsc.com.vn/kien-thuc/khoa-hoc-chung-khoan-tan-thu).\n- **Khóa học Kỹ thuật thực chiến:** gồm 4 buổi video và 2 buổi Zoom hỏi đáp, đào sâu phân tích kỹ thuật và quản lý vốn. [Xem chi tiết](https://www.dsc.com.vn/kien-thuc/khoa-hoc-ky-thuat-thuc-chien).\n\nBạn có thể vào DSC eLearn → **“Khóa học”** → chọn khóa phù hợp → **“Đăng ký ngay”**. Nền tảng có cả khóa miễn phí và có phí, nên kiểm tra mức phí từng khóa trước khi đăng ký. [Hướng dẫn đăng ký](https://elearn.dsc.com.vn/huong-dan/huong-dan-dang-ky-khoa-hoc-tren-dsc-elearn)."
+   }
+  },
+  {
+   "type": "turn.completed",
+   "usage": {
+    "input_tokens": 22080,
+    "cached_input_tokens": 16256,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 336,
+    "reasoning_output_tokens": 0
+   }
+  }
+ ],
+ "thread_id": "01a216d0-87d4-7cb2-836e-f45e67459520",
+ "error": ""
+}

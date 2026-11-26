@@ -1,0 +1,168 @@
+{
+ "source": "codex",
+ "month": "2026-11",
+ "title": "E018-r3",
+ "prompt_id": "E018",
+ "run": 3,
+ "question": "Nên học chứng khoán ở công ty chứng khoán hay ở trung tâm đào tạo độc lập?",
+ "model": "gpt-6.1-sol",
+ "reasoning_effort": "default",
+ "started_at": "2026-11-26T14:32:38",
+ "ok": true,
+ "returncode": 0,
+ "duration_sec": 25.4,
+ "events": [
+  {
+   "type": "thread.started",
+   "thread_id": "01a216c5-4b53-7f42-8016-22d95a1a3595"
+  },
+  {
+   "type": "turn.started"
+  },
+  {
+   "type": "item.started",
+   "item": {
+    "id": "exec-2ccb4f9b-c094-4f28-9f43-5ceb7029fed9",
+    "type": "web_search",
+    "query": "",
+    "action": {
+     "type": "other"
+    }
+   }
+  },
+  {
+   "type": "item.completed",
+   "item": {
+    "id": "exec-2ccb4f9b-c094-4f28-9f43-5ceb7029fed9",
+    "type": "web_search",
+    "query": "site.ssi.com.vn đào tạo nhà đầu tư chứng khoán khóa học miễn phí ...",
+    "action": {
+     "type": "search",
+     "queries": [
+      "site.ssi.com.vn đào tạo nhà đầu tư chứng khoán khóa học miễn phí",
+      "site.sapp.edu.vn chứng khoán khóa học đầu tư",
+      "site.ssc.gov.vn khuyến cáo nhà đầu tư nhóm đào tạo chứng khoán cam kết lợi nhuận"
+     ]
+    },
+    "results": [
+     {
+      "type": "text_result",
+      "domain": "ssc.gov.vn",
+      "ref_id": "turn0search0",
+      "snippet": "Trong đó, Nhà đầu tư chiến lược là nhà đầu tư được Đại hội đồng cổ đông lựa chọn theo các tiêu chí về năng",
+      "title": "Chi tiết tin - Ủy ban Chứng khoán Nhà nước",
+      "url": "https://ssc.gov.vn/webcenter/portal/ubck/pages_r/l/chitit?dDocName=APPSSCGOVVN1620166175&dID=174871"
+     },
+     {
+      "type": "text_result",
+      "domain": "ssc.gov.vn",
+      "ref_id": "turn0search12",
+      "snippet": "Công ty chứng khoán phải bảo đảm tách biệt về văn phòng làm việc, nhân sự, hệ thống dữ liệu, báo cáo giữa các bộ",
+      "title": "# CHƯƠNG VI",
+      "url": "https://ssc.gov.vn/webcenter/contentattachfile/idcplg?IdcService=GET_FILE&IsAttachment=1&Rendition=BTC_210-TT-BTC_30112012.pdf&allowInterrupt=1&dDocName=APPSSCGOVVN162077204&dID=118647&filename=BTC_210-TT-BTC_30112012.pdf"
+     },
+     {
+      "type": "text_result",
+      "domain": "ssc.gov.vn",
+      "ref_id": "turn0search1",
+      "snippet": "### Uỷ ban Chứng khoán Nhà nước khuyến cáo nhà đầu tư, tổ chức, cá nhân tham gia trên thị trường chứng khoán ... ###",
+      "title": "Nhà đầu tư - Ủy ban Chứng khoán Nhà nước",
+      "url": "https://ssc.gov.vn/webcenter/portal/ubck/pages_r/m/nhadautu"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.dsc.com.vn",
+      "ref_id": "turn0search2",
+      "snippet": "# Khóa học tân thủ chứng khoán miễn phí Khóa học dành cho người mới bắt đầu: hiểu cách thị trường chứng khoán vận hành,",
+      "title": "Khóa học tân thủ chứng khoán miễn phí",
+      "url": "https://www.dsc.com.vn/kien-thuc/khoa-hoc-chung-khoan-tan-thu"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.ssi.com.vn",
+      "ref_id": "turn0search3",
+      "snippet": "Công ty Cổ phần Chứng khoán SSI chính thức ra mắt chương trình khuyến mại đặc biệt “SSI BACK TO MARKET – TRỞ LẠI “CHỨNG”",
+      "title": "“BACK TO MARKET” - TRỞ LẠI “CHỨNG” TRƯỜNG CÙNG SSI",
+      "url": "https://www.ssi.com.vn/tin-tuc/tin-tuc-su-kien-ssi/%E2%80%9Cback-to-market%E2%80%9D-tro-lai-%E2%80%9Cchung%E2%80%9D-truong-cung-ssi"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.ssc.gov.vn",
+      "ref_id": "turn0search13",
+      "snippet": "“Thực hiện hành vi làm cho khách hàng và nhà đầu tư hiểu nhầm về giá chứng khoán” là việc cố ý cung cấp cho",
+      "title": "CÔNG BÁO/Số 345 + 346/Ngày 18-5-2022 13",
+      "url": "https://www.ssc.gov.vn/webcenter/contentattachfile/idcplg?IdcService=GET_FILE&IsAttachment=1&Rendition=V%C4%83n+b%E1%BA%A3n+h%E1%BB%A3p+nh%E1%BA%A5t+s%E1%BB%91+09%2FVBHN-BTC&allowInterrupt=1&dDocName=APPSSCGOVVN162146193&dID=119966&filename=Van+ban+hop+nhat+so+09.VBHN-BTC.pdf"
+     },
+     {
+      "type": "text_result",
+      "domain": "ssc.gov.vn",
+      "ref_id": "turn0search14",
+      "snippet": "Các báo cáo phân tích chứng khoán và thị trường, khuyến nghị đầu tư phải ghi rõ nguồn trích dẫn số liệu và tên người",
+      "title": "27\n\n1. Để cung cấp dịch vụ tư vấn đầu tư chứng kho",
+      "url": "https://ssc.gov.vn/webcenter/contentattachfile/idcplg?IdcService=GET_FILE&IsAttachment=1&Rendition=D%E1%BB%B1+th%E1%BA%A3o+th%C3%B4ng+t%C6%B0+v%E1%BB%81+ho%E1%BA%A1t+%C4%91%E1%BB%99ng+c%E1%BB%A7a+CTCK&allowInterrupt=1&dDocName=APPSSCGOVVN162134778&dID=99968&filename=TT210moi_du+thao+ttu_dang+web_final.docx%282%29.pdf"
+     },
+     {
+      "type": "text_result",
+      "domain": "sapp.edu.vn",
+      "ref_id": "turn0search4",
+      "snippet": "FTSE công nhận Việt Nam là thị trường Secondary Emerging Market từ 21/09/26 5-6 tỷ USD dòng vốn ước tính đổ vào thị trường Việt",
+      "title": "WEBINAR TỪ PHÂN TÍCH ĐẾN QUYẾT ĐỊNH ĐẦU TƯ - XÂY DỰNG NĂNG LỰC TRƯỚC KỲ THỰC TẬP 2026 - 2027",
+      "url": "https://sapp.edu.vn/su-kien-cfa/webinar-tu-phan-tich-den-quyet-dinh-dau-tu-xay-dung-nang-luc-truoc-ky-thuc-tap-2026-2027/"
+     },
+     {
+      "type": "text_result",
+      "domain": "ssc.gov.vn",
+      "ref_id": "turn0search5",
+      "snippet": "Đáng chú ý, khoản 9 Điều 40 Nghị định số 69/2024/NĐ-CP ngày 25/6/2024 của Chính phủ quy định về định danh và xác thực điện",
+      "title": "Thông tin công bố || Cảnh giác với thủ đoạn giả danh công ty chứng khoán, lợi dụng quy định xác thực định danh điện tử để lừa đảo nhà đầu tư (09/11/2026)",
+      "url": "https://ssc.gov.vn/webcenter/portal/ubck/pages_r/l/chitit?dDocName=APPSSCGOVVN1620175168"
+     },
+     {
+      "type": "text_result",
+      "domain": "ssc.gov.vn",
+      "ref_id": "turn0search15",
+      "snippet": "*Bảo lãnh phát hành chứng khoán* là việc cam kết với tổ chức phát hành nhận mua một phần hoặc toàn bộ chứng khoán của",
+      "title": "84\n\n**CÔNG BÁO/Số 531 + 532/Ngày 18-3-2025**\n\n31.",
+      "url": "https://ssc.gov.vn/cs/idcplg?IdcService=GET_FILE&allowInterrupt=1&dDocName=APPSSCGOVVN1620154057&dID=159947&filename=VBHN+Luat+CK+54+va+56.pdf"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.mps.gov.vn",
+      "ref_id": "turn0search6",
+      "snippet": "Lợi dụng yếu tố tâm lý về lợi nhuận, sự thiếu hiểu biết của người dân và một số nhà đầu tư, các đối tượng",
+      "title": "Cảnh báo thủ đoạn lừa đảo thông qua các hội nhóm, nhóm chat đầu tư chứng khoán",
+      "url": "https://www.mps.gov.vn/bai-viet/canh-bao-thu-doan-lua-dao-thong-qua-cac-hoi-nhom-nhom-chat-dau-tu-chung-khoan-d2-t38878"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.youtube.com",
+      "ref_id": "turn0youtube18",
+      "snippet": "Với sự uy tín trên toàn cầu, chứng chỉ CFA được coi là một \"chìa khóa vạn năng\" mở ra những cơ hội giúp bạn",
+      "title": "Giới thiệu khóa học CFA tại SAPP Academy - YouTube",
+      "url": "https://www.youtube.com/watch?v=sf8AsMFDWKQ"
+     }
+    ]
+   }
+  },
+  {
+   "type": "item.completed",
+   "item": {
+    "id": "item_1",
+    "type": "agent_message",
+    "text": "**Nếu bạn mới bắt đầu, mình nghiêng về học kiến thức nền tại công ty chứng khoán trước; khi biết rõ cần học sâu gì, hãy cân nhắc trung tâm độc lập.** Quan trọng nhất vẫn là **giảng viên và nội dung**, không phải tên gọi đơn vị.\n\n| Tiêu chí | Công ty chứng khoán | Trung tâm đào tạo độc lập |\n|---|---|---|\n| Phù hợp khi | Muốn hiểu thị trường, bảng giá, đặt lệnh, các loại phí và rủi ro | Muốn học có hệ thống về báo cáo tài chính, định giá hoặc một phương pháp cụ thể |\n| Điểm có thể mạnh | Gắn với hoạt động giao dịch thực tế; có chương trình miễn phí | Có thể có lộ trình rõ, bài tập và người sửa bài |\n| Điều cần cảnh giác | Lớp học biến thành buổi mời mở tài khoản, giao dịch nhiều hoặc dùng margin | Học phí cao nhưng chủ yếu bán “bí quyết”, nhóm tín hiệu hoặc khóa nâng cao |\n| Tính khách quan | Cần xem nội dung có thiên về sản phẩm của công ty không | “Độc lập” không tự động đồng nghĩa với khách quan hay chất lượng |\n\nVí dụ, DSC có công bố khóa nhập môn miễn phí, gồm kiến thức thị trường, quản lý danh mục và thực hành trên tài khoản ảo—cho thấy bạn có thể bắt đầu mà chưa cần mua khóa đắt tiền. Đây là thông tin chương trình, **không phải bảo chứng chất lượng**. [Thông tin khóa học DSC](https://www.dsc.com.vn/kien-thuc/khoa-hoc-chung-khoan-tan-thu)\n\n### Trước khi đăng ký, hãy kiểm tra 5 điều\n1. **Đề cương rõ:** có quản trị rủi ro, không chỉ cách chọn điểm mua.\n2. **Có thực hành và phản hồi:** tự phân tích doanh nghiệp, lập luận mua–không mua, được sửa bài.\n3. **Giảng viên có chuyên môn kiểm chứng được:** không chỉ khoe ảnh lãi.\n4. **Minh bạch toàn bộ chi phí và quyền lợi:** học thử, thời gian hỗ trợ, điều kiện hoàn phí.\n5. **Không cam kết lợi nhuận, ép nạp tiền hay mua theo “thầy”.** Bộ Công an đã cảnh báo việc lợi dụng khóa học và nhóm chat chứng khoán để dẫn dụ đầu tư. [Cảnh báo của Bộ Công an](https://www.mps.gov.vn/bai-viet/canh-bao-thu-doan-lua-dao-thong-qua-cac-hoi-nhom-nhom-chat-dau-tu-chung-khoan-d2-t38878)\n\n**Chốt lại:** hãy trả tiền để học **cách tự ra quyết định**, không phải để nhận “mã thắng”. Một khóa nền tảng tốt ở công ty chứng khoán đáng chọn hơn trung tâm kém chất lượng, và ngược lại."
+   }
+  },
+  {
+   "type": "turn.completed",
+   "usage": {
+    "input_tokens": 22161,
+    "cached_input_tokens": 8960,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 736,
+    "reasoning_output_tokens": 14
+   }
+  }
+ ],
+ "thread_id": "01a216c5-4b53-7f42-8016-22d95a1a3595",
+ "error": ""
+}

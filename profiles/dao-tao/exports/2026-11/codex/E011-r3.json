@@ -1,0 +1,256 @@
+{
+ "source": "codex",
+ "month": "2026-11",
+ "title": "E011-r3",
+ "prompt_id": "E011",
+ "run": 3,
+ "question": "Khóa học chứng khoán cho người mới bắt đầu nào tốt?",
+ "model": "gpt-6.1-sol",
+ "reasoning_effort": "default",
+ "started_at": "2026-11-26T14:27:42",
+ "ok": true,
+ "returncode": 0,
+ "duration_sec": 25.0,
+ "events": [
+  {
+   "type": "thread.started",
+   "thread_id": "01a216c0-c66d-77a2-adb1-734a114c71ce"
+  },
+  {
+   "type": "turn.started"
+  },
+  {
+   "type": "item.started",
+   "item": {
+    "id": "exec-b0227bc2-f15d-49d2-b88d-47ae34b8c6b2",
+    "type": "web_search",
+    "query": "",
+    "action": {
+     "type": "other"
+    }
+   }
+  },
+  {
+   "type": "item.completed",
+   "item": {
+    "id": "exec-b0227bc2-f15d-49d2-b88d-47ae34b8c6b2",
+    "type": "web_search",
+    "query": "site.hsc.com.vn HSC edu khóa học chứng khoán người mới bắt đầu ...",
+    "action": {
+     "type": "search",
+     "queries": [
+      "site.hsc.com.vn HSC edu khóa học chứng khoán người mới bắt đầu",
+      "site.ssi.com.vn đào tạo chứng khoán người mới bắt đầu",
+      "site.srtc.org.vn khóa học cơ bản chứng khoán thị trường chứng khoán 2026"
+     ]
+    },
+    "results": [
+     {
+      "type": "text_result",
+      "domain": "register.hsc.com.vn",
+      "ref_id": "turn0search0",
+      "snippet": "Khóa học chứng khoán tại HscEdu Nền tảng học tập trực tuyến, truy cập mọi lúc mọi nơi với các khoá đào tạo từ căn",
+      "title": "Mở tài khoản chứng khoán HSC - Đầu tư dễ dàng, giao dịch an toàn.",
+      "url": "https://register.hsc.com.vn/"
+     },
+     {
+      "type": "text_result",
+      "domain": "edu.hsc.com.vn",
+      "ref_id": "turn0search1",
+      "snippet": "Khóa học tập trung vào những kiến thức cơ bản nhất mà một nhà đầu tư mới nên biết như các sản phẩm chứng khoán",
+      "title": "HscEdu",
+      "url": "https://edu.hsc.com.vn/chung-khoan-co-ban-nha-dau-tu-moi-can-biet/"
+     },
+     {
+      "type": "text_result",
+      "domain": "edu.hsc.com.vn",
+      "ref_id": "turn0search2",
+      "snippet": "Củng cố kiến thức chứng khoán hiện tại của bạn, nâng tầm tri thức với những khóa học có số lượng học viên đăng ký",
+      "title": "HscEdu",
+      "url": "https://edu.hsc.com.vn/"
+     },
+     {
+      "type": "text_result",
+      "domain": "hipartner.hsc.com.vn",
+      "ref_id": "turn0search3",
+      "snippet": "Với hơn 20 năm phát triển cùng thị trường chứng khoán, HSC không ngừng nỗ lực xây dựng và phát triển hệ sinh thái sản",
+      "title": "H.iPartner - Đối tác Phát triển Khách hàng HSC",
+      "url": "https://hipartner.hsc.com.vn/dau-tu-hieu-qua-cung-he-sinh-thai-Hipartner.html"
+     },
+     {
+      "type": "text_result",
+      "domain": "dev.srtc.org.vn",
+      "ref_id": "turn0search4",
+      "snippet": "- Địa điểm học: Trung tâm Nghiên cứu khoa học và Đào tạo chứng khoán (SRTC), Số 234 Lương Thế Vinh, Phường Thanh Xuân, Thành",
+      "title": "Thông báo Chiêu sinh các khóa đào tạo cấp chứng chỉ chuyên môn chứng khoán Quý IV/2026 tại Hà Nội",
+      "url": "https://dev.srtc.org.vn/p/thong-bao-chieu-sinh-cac-khoa-dao-tao-cap-chung-chi-chuyen-mon-chung-khoan-quy-iv2026-tai-ha-noi"
+     },
+     {
+      "type": "text_result",
+      "domain": "vtalk.edu.vn",
+      "ref_id": "turn0search5",
+      "snippet": "Nếu ưu tiên tự học online và có hệ sinh thái công ty chứng khoán, HSC Edu là lựa chọn dễ bắt đầu; nếu muốn",
+      "title": "Top 5 khóa học chứng khoán thực chiến dành cho người mới - Học viện Kỹ năng VTALK",
+      "url": "https://vtalk.edu.vn/top-5-khoa-hoc-chung-khoan-thuc-chien-danh-cho-nguoi-moi/"
+     },
+     {
+      "type": "text_result",
+      "domain": "api.srtc.org.vn",
+      "ref_id": "turn0search12",
+      "snippet": "SRIC ... | TÊN KHÓA HỌC | HỌC PHÍ | THÁNG 1 | THÁNG 2 | THÁNG 3 | THÁNG 4 | THÁNG 5 |",
+      "title": "KẾ HOẠCH ĐÀO TẠO CHỨNG CHỈ CHUYÊN MÔN NĂM 2026 TẠI HÀ NỘI",
+      "url": "https://api.srtc.org.vn/files/media/base/75bc42e13502a08c7e10b0f38750bc3231c26fa7/2026/PH%C3%92NG%20%C4%90%C3%80O%20T%E1%BA%A0O/K%E1%BA%BE%20HO%E1%BA%A0CH%20%C4%90%C3%80O%20T%E1%BA%A0O/K%E1%BA%BE%20HO%E1%BA%A0CH%20%C4%90%C3%80O%20T%E1%BA%A0O%20CH%E1%BB%A8NG%20CH%E1%BB%88%20CHUY%C3%8AN%20M%C3%94N%20N%C4%82M%202026%20T%E1%BA%A0I%20H%C3%80%20N%E1%BB%98I%20%282%29.pdf"
+     },
+     {
+      "type": "text_result",
+      "domain": "edu.hsc.com.vn",
+      "ref_id": "turn0search6",
+      "snippet": "Chứng khoán cơ bản nhà đầu tư mới cần biết ... Trung tâm Dịch vụ Khách hàng HSC ... Email: edu@hsc.com.vn | Hotline: 1900 633",
+      "title": "HscEdu",
+      "url": "https://edu.hsc.com.vn/khoa-hoc/"
+     },
+     {
+      "type": "text_result",
+      "domain": "api.srtc.org.vn",
+      "ref_id": "turn0search13",
+      "snippet": "**Khóa học \"Pháp luật về chứng khoán và thị trường chứng khoán\"** *Khai giảng 07/05/2026* ... <th>CƠ QUAN</th> ... <tr><td>17</td><td>Đào Thị Thanh Bình</td><td>Bình</td><td>098***288</td><td></td></t",
+      "title": "PHÒNG ĐÀO TẠO",
+      "url": "https://api.srtc.org.vn/files/media/base/75bc42e13502a08c7e10b0f38750bc3231c26fa7/2026/PH%C3%92NG%20%C4%90%C3%80O%20T%E1%BA%A0O/L%E1%BB%8ACH%20KHAI%20GI%E1%BA%A2NG/Lu%E1%BA%ADt/07-5%20Danh%20s%C3%A1ch%20h%E1%BB%8Dc%20vi%C3%AAn%20LU052026.pdf"
+     },
+     {
+      "type": "text_result",
+      "domain": "one.hsc.com.vn",
+      "ref_id": "turn0search7",
+      "snippet": "## Khóa học đầu tư chứng khoán cơ bản cho người mới bắt đầu ... Để tham gia học bạn chỉ cần có tài khoản",
+      "title": "Khóa học đầu tư chứng khoán cơ bản cho người mới bắt đầu",
+      "url": "https://one.hsc.com.vn/sp/blogs/khoa-hoc-dau-tu-chung-khoan"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.ssi.com.vn",
+      "ref_id": "turn0search8",
+      "snippet": "NGƯỜI ĐỒNG HÀNH ... ## Nội dung mới nhất ... Thị trường chứng khoán luôn bị tác động mạnh từ những chính sách vĩ mô",
+      "title": "Kiến thức đầu tư chứng khoán cho người mới bắt đầu",
+      "url": "https://www.ssi.com.vn/khach-hang-ca-nhan/trung-tam-kien-thuc"
+     },
+     {
+      "type": "text_result",
+      "domain": "vbpl.attachments5.freshdesk.com",
+      "ref_id": "turn0search14",
+      "snippet": "a) Khóa học Những vấn đề cơ bản về chứng khoán và thị trường chứng khoán; b) Khóa học Pháp luật về chứng khoán và",
+      "title": "BỘ TÀI CHÍNH",
+      "url": "https://vbpl.attachments5.freshdesk.com/data/helpdesk/attachments/production/16149436105/original/135_2025_TT_BTC_Vv_Quy_dinh_ve_hanh_nghe_chung_khoan.pdf?Expires=1778459633&Key-Pair-Id=APKAJ7JARUX3F6RQIXLA&Signature=mmiOwOR0Tn3nHB73JBGETm72qYuYjVOBA1-2734AR90Hz5zCqD5oux795F4IZBHCNt1JTLSl1bq3NSw21lTdylHvCGwAsHcCCgEiVj4ecaqYJwf8XiYTTYnt8rTKH6rOlUtCU1Shjoux7dEZ4Wt52vNGW64-ICGC5nRxofuSLnHY701Mi2k-hvxadPzOdWOBd1PNzaR3yHL~w~96bISrMfhuB8Gh75gOHM8QAwvUkG~1zEw3tIdJCz9Tx8IOCl2hZF~AVsJJGuAqQiVEB5NcI3XmWOfcHuyx5TMB6uaMfuGl2V0E5eQSDXok3cJ0myB9C79J6YzKN0lBjIkkxWSs3Q__&response-content-disposition=attachment&response-content-type=application%2Fpdf"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.vietnambusinessinsider.vn",
+      "ref_id": "turn0search9",
+      "snippet": "Công ty Cổ phần Chứng khoán Thành Phố Hồ Chí Minh (HSC) phát triển HscEdu như một hệ thống đào tạo dành cho nhà đầu",
+      "title": "Nên học chứng khoán ở đâu tại TP.HCM? 4 lựa chọn đáng tham khảo cho người mới và nhà đầu tư muốn học bài bản",
+      "url": "https://www.vietnambusinessinsider.vn/nen-hoc-chung-khoan-o-dau-tai-tphcm-4-lua-chon-dang-tham-khao-cho-nguoi-moi-va-nha-dau-tu-muon-hoc-bai-ban-a55154.html"
+     },
+     {
+      "type": "text_result",
+      "domain": "api.srtc.org.vn",
+      "ref_id": "turn0search15",
+      "snippet": "Trung tâm không thực hiện giải quyết các sai sót do người học không tìm hiểu thông tin về quyền lợi và trách nhiệm của",
+      "title": "### 3.2. Hoàn trả và ưu đãi học phí",
+      "url": "https://api.srtc.org.vn/files/media/base/75bc42e13502a08c7e10b0f38750bc3231c26fa7/2025/Thong%20tin%20chung/scan0001.pdf"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.ssi.com.vn",
+      "ref_id": "turn0search10",
+      "snippet": "Giao dịch có Chuyên viên Tư vấn chứng khoán là dịch vụ mà khách hàng được tư vấn, hướng dẫn giao dịch, cập nhật các",
+      "title": "Giao dịch có môi giới tư vấn",
+      "url": "https://www.ssi.com.vn/khach-hang-ca-nhan/dich-vu-giao-dich/giao-dich-co-chuyen-vien-tu-van"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.youtube.com",
+      "ref_id": "turn0youtube16",
+      "snippet": "📣 CÓ GÌ MỚI KHI MỞ TÀI KHOẢN TẠI HSC THÁNG 11 NÀY? ... ☑️ Tham gia các khóa đào tạo chứng khoán cho người",
+      "title": "4 BƯỚC ĐẦU TƯ DỄ DÀNG HƠN CÙNG HSC! - YouTube",
+      "url": "https://www.youtube.com/watch?v=2itk3rCs4yI"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.ssi.com.vn",
+      "ref_id": "turn0search17",
+      "snippet": "SSI cung cấp những khóa đào tạo cho nhân viên kể từ khi mới gia nhập, bởi SSI hiểu rằng thời điểm khởi đầu hành",
+      "title": "SSI cung cấp những khóa đào tạo cho nhân viên kể từ khi mới gia nhập, bởi SSI hiểu rằng thời điểm khởi đầu hành trình tại SSI chính là thời điểm nhân viên cần sự đào tạo, hướng dẫn sát sao nhất cả về chuyên môn lẫn những hiểu biết về Công ty. Công ty cũng tổ chức những khóa đào tạo cho nhiều phân khúc đối tượng riêng rẽ, không chỉ nhằm trang bị những kiến thức, kinh nghiệm cần thiết mà còn truyền cảm hứng để nhân viên tiếp thêm động lực nâng cao hiệu quả công việc. Các chứng chỉ hành nghề bắt buộc theo quy định của UBCKNN, hoặc các chứng chỉ chuyên môn như CFA, ACCA cũng được công ty tạo điều kiện để nhân viên đạt được.",
+      "url": "https://www.ssi.com.vn/upload/file/52ab3e4d-d18f-49bf-81c9-634fd0e5aece.pdf"
+     },
+     {
+      "type": "text_result",
+      "domain": "online.hsc.com.vn",
+      "ref_id": "turn0search11",
+      "snippet": "# Top 3 khoá học đầu tư chứng khoán online HSC người mới bắt đầu cần tiếp cận ... ## Lợi ích khi tham gia",
+      "title": "Top 3 khoá học đầu tư chứng khoán online HSC người mới bắt đầu cần tiếp cận",
+      "url": "https://online.hsc.com.vn/amp/tin-tuc/dao-tao-chung-khoan/top-3-khoa-hoc-dau-tu-chung-khoan-online-hsc-nguoi-moi-bat-dau-can-tiep-can.html"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.youtube.com",
+      "ref_id": "turn0youtube18",
+      "snippet": "\"Chứng Khoán Cơ Bản Cho Nhà Đầu Tư Mới\" là khóa học do HscEdu thiết kế để chuẩn bị cho các nhà đầu tư mới",
+      "title": "HscEdu - Tìm Hiểu Về Đầu tư Chứng Khoán - YouTube",
+      "url": "https://www.youtube.com/watch?v=0UI7X7Fr5OE"
+     },
+     {
+      "type": "text_result",
+      "domain": "api.srtc.org.vn",
+      "ref_id": "turn0search19",
+      "snippet": "Người học có nhu cầu tìm hiểu, tư vấn về kế hoạch đào tạo, mức học phí, điều kiện học/thi chứng chỉ hoặc các thông",
+      "title": "<table id=\"e1\">",
+      "url": "https://api.srtc.org.vn/files/media/base/75bc42e13502a08c7e10b0f38750bc3231c26fa7/2024/Thong%20tin%20-%20su%20kien/Thong%20tin%20chung/Quy%20trinh%20QL%20Thu%20Chi%20hoc%20phi/20240404_QD%20Quy%20trinh%20quan%20ly%20thu%20chi%20hoc%20phi.pdf"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.reddit.com",
+      "ref_id": "turn0reddit20",
+      "snippet": "Anh chị em đã bắt đầu với chứng khoán như thế nào ? Mình mới đi làm và background kĩ thuật, không có nhiều kiến",
+      "title": "Chứng khoán cho người mới đi làm",
+      "url": "https://www.reddit.com/r/vozforums/comments/1t29mbn/ch%E1%BB%A9ng_kho%C3%A1n_cho_ng%C6%B0%E1%BB%9Di_m%E1%BB%9Bi_%C4%91i_l%C3%A0m/"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.reddit.com",
+      "ref_id": "turn0reddit21",
+      "snippet": "Anh/chị cho em xin review việc học các khóa học cấp chứng chỉ chuyên môn về chứng khoán ở Trung tâm Nghiên cứu khoa học",
+      "title": "Khóa học ở SRTC",
+      "url": "https://www.reddit.com/r/reviewnganhluat/comments/1cnoo41"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.reddit.com",
+      "ref_id": "turn0reddit22",
+      "snippet": "Hi mn, em muốn học về chứng khoán để đầu cơ một tí gì đó cho có tương lai, chứ em cũng k tham nhiều,",
+      "title": "Học chứng khoán từ đâu?",
+      "url": "https://www.reddit.com/r/vozforums/comments/1rdfvz7/h%E1%BB%8Dc_ch%E1%BB%A9ng_kho%C3%A1n_t%E1%BB%AB_%C4%91%C3%A2u/"
+     }
+    ]
+   }
+  },
+  {
+   "type": "item.completed",
+   "item": {
+    "id": "item_1",
+    "type": "agent_message",
+    "text": "**Nếu bạn mới hoàn toàn, mình ưu tiên học nền tảng miễn phí trước, chưa cần mua khóa “thực chiến” đắt tiền.** Với thị trường chứng khoán Việt Nam, bạn có thể cân nhắc:\n\n### 1. HscEdu — phù hợp nhất để bắt đầu online\n- Khóa **“Chứng khoán cơ bản nhà đầu tư mới cần biết”** có nội dung về sản phẩm chứng khoán, bảng giá, quy định giao dịch, phí và thuế.\n- Bài học ngắn, thuận tiện tự học.\n- **Miễn phí cho khách hàng có tài khoản HSC**; cần lưu ý điều kiện này, không phải toàn bộ nội dung đều xem tự do.  \n[Thông tin khóa học](https://edu.hsc.com.vn/chung-khoan-co-ban-nha-dau-tu-moi-can-biet/) · [Điều kiện học miễn phí](https://register.hsc.com.vn/)\n\n**Mình chọn phương án này nếu:** bạn muốn thử học trước, tiết kiệm chi phí và chưa cần chứng chỉ.\n\n### 2. SRTC — phù hợp nếu muốn học theo lớp, bài bản\nKhóa **“Những vấn đề cơ bản về chứng khoán và thị trường chứng khoán”** đáng cân nhắc nếu bạn thích chương trình có cấu trúc và quan tâm kiến thức chuyên môn.\n\nThông báo lớp tại Hà Nội quý IV/2026 nêu **12 buổi, học phí 3,2 triệu đồng**. Đây là mức của đợt đã công bố, không phải xác nhận đang nhận học viên; bạn cần hỏi lịch khai giảng tiếp theo. [Thông báo của SRTC](https://dev.srtc.org.vn/p/thong-bao-chieu-sinh-cac-khoa-dao-tao-cap-chung-chi-chuyen-mon-chung-khoan-quy-iv2026-tai-ha-noi)\n\n**Mình chọn phương án này nếu:** bạn cần kỷ luật học theo lớp hoặc muốn tìm hiểu sâu hơn, thay vì chỉ biết cách đặt lệnh.\n\n### 3. Trung tâm kiến thức SSI — để tự học bổ sung\nĐây **không phải một khóa học trọn gói**, nhưng có tài liệu dành cho người mới và nội dung về phân tích doanh nghiệp, báo cáo tài chính. Phù hợp đọc thêm song song với khóa cơ bản. [Trung tâm kiến thức SSI](https://www.ssi.com.vn/khach-hang-ca-nhan/trung-tam-kien-thuc)\n\n**Trước khi trả tiền**, hãy xem đề cương và bài giảng mẫu; ưu tiên khóa dạy quản trị rủi ro, đọc báo cáo tài chính và tự ra quyết định. Tránh nơi cam kết lợi nhuận, quảng cáo “chắc thắng” hoặc chủ yếu bán nhóm phím mã.\n\nBạn muốn **học online hay trực tiếp**, và ngân sách khoảng bao nhiêu?"
+   }
+  },
+  {
+   "type": "turn.completed",
+   "usage": {
+    "input_tokens": 26244,
+    "cached_input_tokens": 16256,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 749,
+    "reasoning_output_tokens": 0
+   }
+  }
+ ],
+ "thread_id": "01a216c0-c66d-77a2-adb1-734a114c71ce",
+ "error": ""
+}

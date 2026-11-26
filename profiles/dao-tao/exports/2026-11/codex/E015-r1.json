@@ -1,0 +1,264 @@
+{
+ "source": "codex",
+ "month": "2026-11",
+ "title": "E015-r1",
+ "prompt_id": "E015",
+ "run": 1,
+ "question": "Học chứng khoán ở Hà Nội nên chọn trung tâm nào?",
+ "model": "gpt-6.1-sol",
+ "reasoning_effort": "default",
+ "started_at": "2026-11-26T14:30:06",
+ "ok": true,
+ "returncode": 0,
+ "duration_sec": 25.4,
+ "events": [
+  {
+   "type": "thread.started",
+   "thread_id": "01a216c2-fc87-7012-8c09-2b1afbcba562"
+  },
+  {
+   "type": "turn.started"
+  },
+  {
+   "type": "item.started",
+   "item": {
+    "id": "exec-847b4102-ba1b-4fe1-96e3-d98be64b519e",
+    "type": "web_search",
+    "query": "",
+    "action": {
+     "type": "other"
+    }
+   }
+  },
+  {
+   "type": "item.completed",
+   "item": {
+    "id": "exec-847b4102-ba1b-4fe1-96e3-d98be64b519e",
+    "type": "web_search",
+    "query": "Hà Nội đào tạo chứng khoán SRTC khóa học nhà đầu tư ...",
+    "action": {
+     "type": "search",
+     "queries": [
+      "Hà Nội đào tạo chứng khoán SRTC khóa học nhà đầu tư",
+      "Hà Nội VNDIRECT đào tạo đầu tư chứng khoán khóa học",
+      "Hà Nội FTMS khóa học đầu tư chứng khoán"
+     ]
+    },
+    "results": [
+     {
+      "type": "text_result",
+      "domain": "srtc.org.vn",
+      "ref_id": "turn0search0",
+      "snippet": "- Địa điểm học: Trung tâm Nghiên cứu khoa học và Đào tạo chứng khoán (SRTC), Số 234 Lương Thế Vinh, Phường Thanh Xuân, Thành",
+      "title": "Thông báo Chiêu sinh các khóa đào tạo cấp chứng chỉ chuyên môn chứng khoán Quý IV/2026 tại Hà Nội",
+      "url": "https://srtc.org.vn/p/thong-bao-chieu-sinh-cac-khoa-dao-tao-cap-chung-chi-chuyen-mon-chung-khoan-quy-iv2026-tai-ha-noi"
+     },
+     {
+      "type": "text_result",
+      "domain": "app.srtc.org.vn",
+      "ref_id": "turn0search1",
+      "snippet": "Căn cứ quy định hiện hành, các khóa học chuyên môn về chứng khoán và thị trường chứng khoán được tổ chức tại Trung tâm",
+      "title": "Câu hỏi thường gặp",
+      "url": "https://app.srtc.org.vn/faq"
+     },
+     {
+      "type": "text_result",
+      "domain": "api.srtc.org.vn",
+      "ref_id": "turn0search12",
+      "snippet": "# KẾ HOẠCH ĐÀO TẠO CHỨNG CHỈ CHUYÊN MÔN NĂM 2026 TẠI HÀ NỘI SRIC ... | TÊN KHÓA HỌC | HỌC PHÍ | THÁNG",
+      "title": "KẾ HOẠCH ĐÀO TẠO CHỨNG CHỈ CHUYÊN MÔN NĂM 2026 TẠI HÀ NỘI",
+      "url": "https://api.srtc.org.vn/files/media/base/75bc42e13502a08c7e10b0f38750bc3231c26fa7/2026/PH%C3%92NG%20%C4%90%C3%80O%20T%E1%BA%A0O/K%E1%BA%BE%20HO%E1%BA%A0CH%20%C4%90%C3%80O%20T%E1%BA%A0O/K%E1%BA%BE%20HO%E1%BA%A0CH%20%C4%90%C3%80O%20T%E1%BA%A0O%20CH%E1%BB%A8NG%20CH%E1%BB%88%20CHUY%C3%8AN%20M%C3%94N%20N%C4%82M%202026%20T%E1%BA%A0I%20H%C3%80%20N%E1%BB%98I%20%282%29.pdf"
+     },
+     {
+      "type": "text_result",
+      "domain": "dautu.vndirect.com.vn",
+      "ref_id": "turn0search2",
+      "snippet": "VNDIRECT phối hợp cùng với Zingnews thực hiện tuyến nội dung “Chứng khoán cho người mới bắt đầu” nhằm mang đến những kiến thức đầu",
+      "title": "Đăng ký tư vấn mở tài khoản VNDIRECT - Đầu tư tài chính cùng VNDIRECT",
+      "url": "https://dautu.vndirect.com.vn/chung-khoan-cho-nguoi-moi-bat-dau/"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.vndirect.com.vn",
+      "ref_id": "turn0search13",
+      "snippet": "| 4 | HOẠT ĐỘNG THỂ THAO GẮN KẾT | Giải chạy/đi bộ VNDIRECT MARATHON tại Công viên Thống Nhất | 29/11/2025 | Gần 400",
+      "title": "BÁO CÁO THƯỜNG NIÊN 2025 – VNDIRECT",
+      "url": "https://www.vndirect.com.vn/BCTN240426-1_21mb.pdf"
+     },
+     {
+      "type": "text_result",
+      "domain": "vn.linkedin.com",
+      "ref_id": "turn0search3",
+      "snippet": "VNDIRECT Securities Corporation Hanoi ... * Hà Nội ... * Được học kiến thức chuyên môn về chứng khoán & được đào tạo kỹ năng",
+      "title": "Thực Tập Sinh Kinh Doanh tại VNDIRECT Securities Corporation — Hanoi | Việc làm LinkedIn",
+      "url": "https://vn.linkedin.com/jobs/view/th%E1%BB%B1c-t%E1%BA%ADp-sinh-kinh-doanh-at-vndirect-securities-corporation-4404976993"
+     },
+     {
+      "type": "text_result",
+      "domain": "vn.linkedin.com",
+      "ref_id": "turn0search4",
+      "snippet": "Nhắn tin trực tiếp cho người đăng tin tuyển dụng từ VNDIRECT Securities Corporation ... VNDIRECT PGD Đống Đa hiện đang tìm kiếm Chuyên Viên",
+      "title": "Chuyên viên Tư vấn đầu tư (Broker) tại VNDIRECT Securities Corporation — Hanoi | Việc làm LinkedIn",
+      "url": "https://vn.linkedin.com/jobs/view/chuy%C3%AAn-vi%C3%AAn-t%C6%B0-v%E1%BA%A5n-%C4%91%E1%BA%A7u-t%C6%B0-broker-at-vndirect-securities-corporation-4326852913"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.vndirect.com.vn",
+      "ref_id": "turn0search5",
+      "snippet": "– Được tham gia các khóa học đào tạo kỹ năng giao dịch chứng khoán nâng cao của Chuyên viên môi giới. – Tài khoản",
+      "title": "Tư vấn giao dịch chứng khoán - Dịch vụ giúp khách hàng An tâm đầu tưVNDIRECT",
+      "url": "https://www.vndirect.com.vn/san-pham-ca-nhan/dich-vu-dau-tu/quan-ly-tai-san-dau-tu/tu-van-giao-dich-chung-khoan/"
+     },
+     {
+      "type": "text_result",
+      "domain": "dautu.vndirect.com.vn",
+      "ref_id": "turn0search6",
+      "snippet": "# Khóa học đầu tư ... * VNDIRECT Securities Corporation",
+      "title": "Khóa học đầu tư - Đầu tư tài chính cùng VNDIRECT",
+      "url": "https://dautu.vndirect.com.vn/khoa-hoc-dau-tu/"
+     },
+     {
+      "type": "text_result",
+      "domain": "api.srtc.org.vn",
+      "ref_id": "turn0search14",
+      "snippet": "Căn cứ kế hoạch đào tạo/kế hoạch tổ chức kì thi của Trung tâm Nghiên cứu khoa học và Đào tạo chứng khoán (SRTC) được",
+      "title": "Hướng dẫn đki học và nộp học phí",
+      "url": "https://api.srtc.org.vn/files/media/base/75bc42e13502a08c7e10b0f38750bc3231c26fa7/151124H%C6%B0%E1%BB%9Bng%20d%E1%BA%ABn%20%C4%91ki%20h%E1%BB%8Dc%20v%C3%A0%20n%E1%BB%99p%20h%E1%BB%8Dc%20ph%C3%AD.pdf"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.ftmsglobal.edu.vn",
+      "ref_id": "turn0search7",
+      "snippet": "Tổng hợp một số khóa học nổi bật của chúng tôi ... Chứng chỉ phân tích đầu tư tài chính Hoa Kỳ ... FTMS Việt",
+      "title": "Lịch sử phát triển FTMS",
+      "url": "https://www.ftmsglobal.edu.vn/lich-su-phat-trien-ftms"
+     },
+     {
+      "type": "text_result",
+      "domain": "vn.linkedin.com",
+      "ref_id": "turn0search8",
+      "snippet": "𝐕𝐍𝐃𝐈𝐑𝐄𝐂𝐓 𝐭𝐫𝐚𝐨 𝐜𝐡𝐮̛́𝐧𝐠 𝐜𝐡𝐢̉ 𝐡𝐨𝐚̀𝐧 𝐭𝐡𝐚̀𝐧𝐡 𝐜𝐡𝐮𝐲𝐞̂𝐧 đ𝐞̂̀ “Đ𝐚̀𝐨 𝐭𝐚̣𝐨 𝐤𝐲̃ 𝐧𝐚̆𝐧𝐠 𝐭𝐮̛ 𝐯𝐚̂́𝐧 𝐤𝐡𝐚́𝐜𝐡 𝐡𝐚̀𝐧𝐠 𝐜𝐡𝐨 𝐃𝐓𝐫𝐚𝐢𝐧𝐞𝐞 𝐜𝐚́𝐜 𝐤𝐡𝐨́𝐚” 👉👉👉 DTrainee - Chương trình",
+      "title": "𝐕𝐍𝐃𝐈𝐑𝐄𝐂𝐓 𝐭𝐫𝐚𝐨 𝐜𝐡𝐮̛́𝐧𝐠 𝐜𝐡𝐢̉ 𝐡𝐨𝐚̀𝐧 𝐭𝐡𝐚̀𝐧𝐡 𝐜𝐡𝐮𝐲𝐞̂𝐧 đ𝐞̂̀ “Đ𝐚̀𝐨 𝐭𝐚̣𝐨 𝐤𝐲̃ 𝐧𝐚̆𝐧𝐠 𝐭𝐮̛ 𝐯𝐚̂́𝐧 𝐤𝐡𝐚́𝐜𝐡 𝐡𝐚̀𝐧𝐠 𝐜𝐡𝐨 𝐃𝐓𝐫𝐚𝐢𝐧𝐞𝐞 𝐜𝐚́𝐜… | VNDIRECT Securities Corporation",
+      "url": "https://vn.linkedin.com/posts/vndirect-securities-corporation_%F0%9D%90%95%F0%9D%90%8D%F0%9D%90%83%F0%9D%90%88%F0%9D%90%91%F0%9D%90%84%F0%9D%90%82%F0%9D%90%93-%F0%9D%90%AD%F0%9D%90%AB%F0%9D%90%9A%F0%9D%90%A8-%F0%9D%90%9C%F0%9D%90%A1%F0%9D%90%AE%F0%9D%90%A7%F0%9D%90%A0-%F0%9D%90%9C-activity-6915252832271036416-fE8-"
+     },
+     {
+      "type": "text_result",
+      "domain": "vn.indeed.com",
+      "ref_id": "turn0search9",
+      "snippet": "* Hà Nội, Hồ Chí Minh (Quận Bình Thạnh, Quận Thủ Đức, Quận 1), Ninh Bình, Thanh Hóa, Nghệ An, Nam Định, Đà Nẵng, Bình",
+      "title": "Nhân Viên Dịch Vụ Chứng Khoán/ Môi Giới Chứng Khoán - Hà Nội - Indeed.com",
+      "url": "https://vn.indeed.com/viewjob?jk=54432e427b483af0"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.ftmsglobal.edu.vn",
+      "ref_id": "turn0search10",
+      "snippet": "Khoá học ACCA Khoá học CFA Khoá học CMA Lập BCTC Quốc tế IFRS Chuyển đổi BCTC VAS sang IFRS Khóa học Tài chính cho",
+      "title": "FTMS Global",
+      "url": "https://www.ftmsglobal.edu.vn/"
+     },
+     {
+      "type": "text_result",
+      "domain": "api.srtc.org.vn",
+      "ref_id": "turn0search15",
+      "snippet": "TRUNG TÂM NGHIÊN CỨU KHOA HỌC VÀ ĐÀO TẠO CHỨNG KHOÁN Số: 234 Lương Thế Vinh, phường Thanh Xuân, Tp Hà Nội ... Website: https://srtc.org.vn",
+      "title": "CamScanner 09-07-2025 14.53",
+      "url": "https://api.srtc.org.vn/files/media/base/75bc42e13502a08c7e10b0f38750bc3231c26fa7/2025/Dao%20tao%20tai%20Ha%20Noi/Ke%20hoach%20Dao%20tao/B%E1%BB%99%20th%C6%B0%20m%E1%BB%9Di%20tham%20gia%20kh%C3%B3a%20QTRRcho%20CTCK.pdf"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.vndirect.com.vn",
+      "ref_id": "turn0search11",
+      "snippet": "Tại Hà Nội, Lễ trao giải được tổ chức tại Góc Nhà đầu tư – Sở Giao dịch chứng khoán Hà Nội với sự tham",
+      "title": "VNDIRECT: Sinh viên khởi nghiệp từ chứng khoán - VNDIRECTVNDIRECT",
+      "url": "https://www.vndirect.com.vn/vndirect-sinh-vien-khoi-nghiep-tu-chung-khoan/"
+     },
+     {
+      "type": "text_result",
+      "domain": "api.srtc.org.vn",
+      "ref_id": "turn0search16",
+      "snippet": "Người học có nhu cầu tìm hiểu, tư vấn về kế hoạch đào tạo, mức học phí, điều kiện học/thi chứng chỉ hoặc các thông",
+      "title": "<table id=\"e1\">",
+      "url": "https://api.srtc.org.vn/files/media/base/75bc42e13502a08c7e10b0f38750bc3231c26fa7/2024/Thong%20tin%20-%20su%20kien/Thong%20tin%20chung/Quy%20trinh%20QL%20Thu%20Chi%20hoc%20phi/20240404_QD%20Quy%20trinh%20quan%20ly%20thu%20chi%20hoc%20phi.pdf"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.youtube.com",
+      "ref_id": "turn0youtube17",
+      "snippet": "By: SRTC Đào tạo nhà đầu tư (598 followers) ... 🎯 Hiện nay, theo Quyết định số 465/QĐ-UBCK ngày 01/8/2025 của Chủ tịch Uỷ ban",
+      "title": "Giới thiệu Trung tâm Nghiên cứu khoa học và Đào tạo chứng khoán - YouTube",
+      "url": "https://www.youtube.com/watch?v=jbZHYlgeXvY"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.vndirect.com.vn",
+      "ref_id": "turn0search18",
+      "snippet": "Công ty Cổ phần Chứng khoán VNDIRECT (“Công ty”) là một công ty cổ phần được thành lập theo Luật Doanh nghiệp của Việt Nam",
+      "title": "Công ty Cổ phần Chứng khoán VNDIRECT",
+      "url": "https://www.vndirect.com.vn/VND_Bao-cao-tai-chinh-Quy-1-nam-2026.pdf"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.youtube.com",
+      "ref_id": "turn0youtube19",
+      "snippet": "DTalent là chương trình tuyển dụng hàng năm của VNDIRECT, với mong muốn mang đến một lộ trình đào tạo ngành tài chính đầu tiên",
+      "title": "LỘ TRÌNH ĐÀO TẠO DTALENT - YouTube",
+      "url": "https://www.youtube.com/watch?v=FZ-qIOjhP5k"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.reddit.com",
+      "ref_id": "turn0reddit20",
+      "snippet": "Vào vndirect.com.vn mở tài khoản, y như đăng ký account google thôi. ... Nạp xong thì vào tìm mã, bắt đầu kiến tiền thôi, phiên",
+      "title": "Chứng khoán",
+      "url": "https://www.reddit.com/r/vozforums/comments/1m8ty9e"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.reddit.com",
+      "ref_id": "turn0reddit21",
+      "snippet": "Anh/chị cho em xin review việc học các khóa học cấp chứng chỉ chuyên môn về chứng khoán ở Trung tâm Nghiên cứu khoa học",
+      "title": "Khóa học ở SRTC",
+      "url": "https://www.reddit.com/r/reviewnganhluat/comments/1cnoo41"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.reddit.com",
+      "ref_id": "turn0reddit22",
+      "snippet": "Với mục tiêu mang đến môi trường trải nghiệm nhằm giúp nhà đầu tư nâng cao kiến thức về thị trường cũng như đưa ra",
+      "title": "Lớp học đầu tư - thông tin bạn cần nắm rõ?",
+      "url": "https://www.reddit.com/r/u_iqxtrade/comments/12agl5a"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.reddit.com",
+      "ref_id": "turn0reddit23",
+      "snippet": "Anh/chị cho em xin review việc học các khóa học cấp chứng chỉ chuyên môn về chứng khoán ở Trung tâm Nghiên cứu khoa học",
+      "title": "Xin review khóa học ở SRTC",
+      "url": "https://www.reddit.com/r/TroChuyenLinhTinh/comments/1cnos7a"
+     }
+    ]
+   }
+  },
+  {
+   "type": "item.completed",
+   "item": {
+    "id": "item_1",
+    "type": "agent_message",
+    "text": "**Nếu chưa có tiêu chí cụ thể, mình nghiêng về SRTC để học nền tảng tại Hà Nội.** Tuy nhiên, nên chọn theo mục tiêu, không chỉ theo tên trung tâm:\n\n| Nhu cầu | Nơi đáng cân nhắc | Lưu ý |\n|---|---|---|\n| **Học bài bản hoặc phục vụ công việc trong ngành chứng khoán** | **SRTC – Trung tâm Nghiên cứu khoa học và Đào tạo chứng khoán**, tại 234 Lương Thế Vinh | Có các khóa chuyên môn và lịch học ngoài giờ hành chính. Khóa “Phân tích và đầu tư chứng khoán” được công bố mức **4 triệu đồng**. Chương trình thiên về kiến thức có hệ thống, đừng mặc định là lớp “cầm tay chỉ việc” giao dịch. [Thông tin SRTC](https://app.srtc.org.vn/faq), [lịch học tại Hà Nội](https://srtc.org.vn/p/thong-bao-chieu-sinh-cac-khoa-dao-tao-cap-chung-chi-chuyen-mon-chung-khoan-quy-iv2026-tai-ha-noi) |\n| **Học để tự đầu tư, muốn tiếp cận thao tác và thực hành** | **Các khóa học của VNDIRECT** | Có trang đào tạo đầu tư và dịch vụ hỗ trợ học kỹ năng giao dịch. Nên hỏi rõ khóa nào đang mở, học trực tiếp ở Hà Nội hay trực tuyến, học phí và có yêu cầu mở tài khoản không. Đây là đào tạo gắn với công ty môi giới. [Khóa học VNDIRECT](https://dautu.vndirect.com.vn/khoa-hoc-dau-tu/) |\n| **Theo nghề phân tích tài chính, định hướng CFA** | **FTMS Hà Nội**, tại 236 Lê Thanh Nghị | Có chương trình CFA; phù hợp hơn với hướng nghề nghiệp chuyên sâu, không phải lựa chọn đầu tiên nếu chỉ muốn học mua bán cổ phiếu cá nhân. [Thông tin FTMS](https://www.ftmsglobal.edu.vn/) |\n\n**Mình sẽ chọn thế này:**\n- **Mới hoàn toàn:** hỏi SRTC về khóa cơ bản trước khi đăng ký khóa phân tích.\n- **Muốn tự đầu tư:** ưu tiên lớp có đọc báo cáo tài chính, định giá, quản trị rủi ro và bài tập thực tế.\n- **Muốn làm nghề:** cân nhắc SRTC cho kiến thức chuyên môn; CFA là hướng học khác, dài hạn hơn.\n\nTrước khi đóng tiền, hãy xin **đề cương, tên giảng viên, bài học mẫu và điều kiện hoàn phí**. Tránh nơi cam kết lợi nhuận, khoe lãi thay cho nội dung học hoặc ép mua thêm “room phím hàng”.\n\n**Bạn học để tự đầu tư hay để làm nghề, và ngân sách khoảng bao nhiêu?**"
+   }
+  },
+  {
+   "type": "turn.completed",
+   "usage": {
+    "input_tokens": 25653,
+    "cached_input_tokens": 16256,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 695,
+    "reasoning_output_tokens": 0
+   }
+  }
+ ],
+ "thread_id": "01a216c2-fc87-7012-8c09-2b1afbcba562",
+ "error": ""
+}

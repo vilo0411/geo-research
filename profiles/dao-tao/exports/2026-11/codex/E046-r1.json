@@ -1,0 +1,447 @@
+{
+ "source": "codex",
+ "month": "2026-11",
+ "title": "E046-r1",
+ "prompt_id": "E046",
+ "run": 1,
+ "question": "Đánh giá khóa Nhà phân tích của DSC Tài Chính Số",
+ "model": "gpt-6.1-sol",
+ "reasoning_effort": "default",
+ "started_at": "2026-11-26T14:45:38",
+ "ok": true,
+ "returncode": 0,
+ "duration_sec": 45.2,
+ "events": [
+  {
+   "type": "thread.started",
+   "thread_id": "01a216d1-323f-7503-9465-4631d74a36e1"
+  },
+  {
+   "type": "turn.started"
+  },
+  {
+   "type": "item.started",
+   "item": {
+    "id": "exec-e1e0519b-a82c-4b2d-a339-85442bcd7a57",
+    "type": "web_search",
+    "query": "",
+    "action": {
+     "type": "other"
+    }
+   }
+  },
+  {
+   "type": "item.completed",
+   "item": {
+    "id": "exec-e1e0519b-a82c-4b2d-a339-85442bcd7a57",
+    "type": "web_search",
+    "query": "\"DSC Tài Chính Số\" \"Nhà phân tích\" ...",
+    "action": {
+     "type": "search",
+     "queries": [
+      "\"DSC Tài Chính Số\" \"Nhà phân tích\"",
+      "\"Tài Chính Số\" \"khóa\" \"phân tích\" DSC"
+     ]
+    },
+    "results": [
+     {
+      "type": "text_result",
+      "domain": "www.dsc.com.vn",
+      "ref_id": "turn0search0",
+      "snippet": "Đăng ký khóa học Học trên DSC Tài Chính Số ... * Nhà đầu tư đã có kiến thức cơ bản, muốn ứng dụng phân",
+      "title": "Khóa học kỹ thuật thực chiến chứng khoán cho nhà đầu tư",
+      "url": "https://www.dsc.com.vn/kien-thuc/khoa-hoc-ky-thuat-thuc-chien"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.dsc.com.vn",
+      "ref_id": "turn0search1",
+      "snippet": "Đây không chỉ đơn thuần là một khóa học, mà là chương trình đào tạo nghề nghiệp độc quyền từ Công ty Cổ phần Chứng",
+      "title": "Khóa học phân tích chứng khoán cơ bản cho người mới",
+      "url": "https://www.dsc.com.vn/kien-thuc/khoa-hoc-phan-tich-chung-khoan-co-ban"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.vjol.info.vn",
+      "ref_id": "turn0search2",
+      "snippet": "Bài viết tìm hiểu khái niệm và vai trò của tài chính số, phân tích thực trạng phát triển tài chính số ở Việt Nam,",
+      "title": "Tài chính số: Thực trạng và một số đề xuất",
+      "url": "https://www.vjol.info.vn/kinhtetaichinh/vi/article/view/131369/"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.mof.gov.vn",
+      "ref_id": "turn0search12",
+      "snippet": "pháp phân tích, so sánh số liệu trên cơ sở dữ liệu về tài chính số và ổn định tài ... Kết quả phân tích",
+      "title": "Tác động của tài chính số đến ổn định tài chính của Việt Nam",
+      "url": "https://www.mof.gov.vn/webcenter/ShowProperty?nodeId=%2FUCM12%2FMOFUCM312997%2F%2FidcPrimaryFile&revision=latestreleased&rid=1"
+     },
+     {
+      "type": "text_result",
+      "domain": "nckh.tapchicongthuong.vn",
+      "ref_id": "turn0search3",
+      "snippet": "Bài viết phân tích khái niệm và đặc điểm của hệ sinh thái dịch vụ tài chính số, đồng thời đánh giá những tác động",
+      "title": "Hệ sinh thái dịch vụ tài chính số và tác động đến khả năng tiếp cận dịch vụ tài chính của người dân",
+      "url": "https://nckh.tapchicongthuong.vn/j/nckh/articles/240"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.dsc.com.vn",
+      "ref_id": "turn0search4",
+      "snippet": "Yếu tố đánh giá Phân tích cơ bản và định giá cổ phiếu Phân tích kỹ thuật, tâm lý thị trường ... Để biết cập",
+      "title": "Báo cáo chiến lược tài chính số quý IV năm 2025",
+      "url": "https://www.dsc.com.vn/bao-cao-phan-tich/bao-cao-chien-luoc-quy-4-2025"
+     },
+     {
+      "type": "text_result",
+      "domain": "vnsignal.vn",
+      "ref_id": "turn0search5",
+      "snippet": "Nhà đầu tư có thể tra cứu chi tiết luận điểm đầu tư, định giá mục tiêu và tài liệu ĐHCĐ ở danh sách bên",
+      "title": "Báo cáo phân tích cổ phiếu TPB: Tổng hợp nhận định CTCK",
+      "url": "https://vnsignal.vn/co-phieu/tpb/bao-cao"
+     },
+     {
+      "type": "text_result",
+      "domain": "24hmoney.vn",
+      "ref_id": "turn0search6",
+      "snippet": "Nguồn: DSC-10/08/2026 ... ### CSV: Báo cáo Phân tích Kỹ thuật 16/07/2026 ... ### Chỉ số quan trọng ... Đơn vị kiểm toán (2025): Công",
+      "title": "CSV: Giá cổ phiếu Hóa chất Miền Nam hôm nay | 24HMoney",
+      "url": "https://24hmoney.vn/stock/csv"
+     },
+     {
+      "type": "text_result",
+      "domain": "jelb.hvnh.edu.vn",
+      "ref_id": "turn0search7",
+      "snippet": "* Từ khóa ... Để đánh giá khả năng phát triển của dịch vụ tài chính số tại Việt Nam trong giai đoạn hiện nay,",
+      "title": "Các nhân tố ảnh hưởng đến phát triển tài chính số tại Việt Nam",
+      "url": "https://jelb.hvnh.edu.vn/index.php/jelb/article/view/6422"
+     },
+     {
+      "type": "text_result",
+      "domain": "nghiencuu.tapchikinhtetaichinh.vn",
+      "ref_id": "turn0search8",
+      "snippet": "Nghiên cứu hệ thống hóa cơ sở lý luận về tài chính toàn diện và tài chính số, đồng thời phân tích thực trạng phát",
+      "title": "Phát triển tài chính số - Động lực mới thúc đẩy tài chính toàn diện ở Việt Nam",
+      "url": "https://nghiencuu.tapchikinhtetaichinh.vn/phat-trien-tai-chinh-so-dong-luc-moi-thuc-day-tai-chinh-toan-dien-o-viet-nam-167773.html"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.dsc.com.vn",
+      "ref_id": "turn0search9",
+      "snippet": "* Bạn là sinh viên hoặc người mới định hướng sự nghiệp: Nếu bạn có tham vọng phát triển thành chuyên viên phân tích, broker",
+      "title": "Khóa học chứng khoán cho người mới, lộ trình chi tiết cho F0",
+      "url": "https://www.dsc.com.vn/kien-thuc/khoa-hoc-chung-khoan"
+     },
+     {
+      "type": "text_result",
+      "domain": "scholar.dlu.edu.vn",
+      "ref_id": "turn0search13",
+      "snippet": "Tóm tắt: Sự phát triển của công nghệ số trong ngành tài chính đã và đang tạo ... phân tích định tính trên cơ sở",
+      "title": "Các nhân tố ảnh hưởng đến phát triển tài chính số",
+      "url": "https://scholar.dlu.edu.vn/thuvienso/bitstream/DLU123456789/196111/1/CVv284S248-2492023041.pdf"
+     },
+     {
+      "type": "text_result",
+      "domain": "scholar.dlu.edu.vn",
+      "ref_id": "turn0search14",
+      "snippet": "Tuy nhiên, việc phát triển tài chính số cần có sự đồng bộ từ hệ thống chính sách, tổ chức cung ứng dịch vụ, sự",
+      "title": "Phát triển sản phẩm, dịch vụ tài chính số tại Việt Nam",
+      "url": "https://scholar.dlu.edu.vn/thuvienso/bitstream/DLU123456789/196248/1/CVv284S2502023001.pdf"
+     },
+     {
+      "type": "text_result",
+      "domain": "baotintuc.vn",
+      "ref_id": "turn0search10",
+      "snippet": "Tại Hội thảo và Triển lãm Tài chính số Việt Nam 2026 (VDF-2026) diễn ra ngày 24/9, Cục trưởng Cục Công nghệ thông tin và",
+      "title": "Chuyển đổi số ngành Tài chính: Dữ liệu, AI và an toàn số năm 2026",
+      "url": "https://baotintuc.vn/tai-chinh-so-tap-trung-vao-du-lieu-va-tri-tue-nhan-tao-post1388390.html"
+     },
+     {
+      "type": "text_result",
+      "domain": "financialfilings.com",
+      "ref_id": "turn0search11",
+      "snippet": "○ Hoạt động cho vay kỷ quy tiếp tục ghi nhận sự tăng trưởng tích cực so với năm 2024. ... Sự gia tăng dư",
+      "title": "Công ty Cổ phần Chứng khoán DSC - Annual Report 2025 | FinancialFilings",
+      "url": "https://financialfilings.com/filings/cong-ty-co-phan-chung-khoan-dsc/annual-report/2026/45016802/"
+     },
+     {
+      "type": "text_result",
+      "domain": "qlkh.humg.edu.vn",
+      "ref_id": "turn0search15",
+      "snippet": "thể sử dụng phương pháp phân tích thành phần chính hai giai đoạn (PCA) hoặc phương pháp bình quân ... Dựa trên nghiên cứu của",
+      "title": "\b\n\b\nTẠP CHÍ TÀI CHÍNH Kỳ 1 - Tháng 11/2023 (812)\nT",
+      "url": "https://qlkh.humg.edu.vn/CongBo/Download/7842?FileName=Th%E1%BB%B1c+tr%E1%BA%A1ng+qu%E1%BA%A3n+l%C3%BD+d%E1%BB%B1+%C3%A1n+%C4%91%E1%BA%A7u+t%C6%B0+x%C3%A2y+d%E1%BB%B1ng+t%E1%BA%A1i+Ban+qu%E1%BA%A3n+l%C3%BD+d%E1%BB%B1+%C3%A1n+%C4%91%E1%BA%A7u+t%C6%B0+x%C3%A2y+d%E1%BB%B1ng+th%C3%A0nh+ph%E1%BB%91+Thanh+H%C3%B3a%2C+t%E1%BB%89nh+Thanh+H%C3%B3a.pdf"
+     }
+    ]
+   }
+  },
+  {
+   "type": "item.started",
+   "item": {
+    "id": "exec-9282215f-a71c-4b95-ada0-99379ddd3263",
+    "type": "web_search",
+    "query": "",
+    "action": {
+     "type": "other"
+    }
+   }
+  },
+  {
+   "type": "item.completed",
+   "item": {
+    "id": "exec-9282215f-a71c-4b95-ada0-99379ddd3263",
+    "type": "web_search",
+    "query": "\"DSC\" \"Nhà phân tích\" khóa học học phí ...",
+    "action": {
+     "type": "search",
+     "queries": [
+      "\"DSC\" \"Nhà phân tích\" khóa học học phí",
+      "\"taichinhso\" \"nhà phân tích\""
+     ]
+    },
+    "results": [
+     {
+      "type": "text_result",
+      "domain": "www.dsc.com.vn",
+      "ref_id": "turn1search0",
+      "snippet": "Bước chân vào thị trường chứng khoán đầy tiềm năng nhưng cũng lắm rủi ro, nhà đầu tư F0 thường cảm thấy hoang mang và",
+      "title": "Khóa học chứng khoán cho người mới, lộ trình chi tiết cho F0",
+      "url": "https://www.dsc.com.vn/kien-thuc/khoa-hoc-chung-khoan"
+     },
+     {
+      "type": "text_result",
+      "domain": "finance.vietstock.vn",
+      "ref_id": "turn1search12",
+      "snippet": "Các chuyên viên phân tích nghiên cứu phụ trách các báo cáo này nhận được thù lao dựa trên nhiều yếu tố khác nhau, bao",
+      "title": "<visual_element id=\"e1\">",
+      "url": "https://finance.vietstock.vn/downloadedoc/19148"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.youtube.com",
+      "ref_id": "turn1youtube13",
+      "snippet": "Thị trường chứng khoán Việt Nam đang trên đà phát triển mạnh mẽ với kỳ vọng nâng hạng vào năm 2025, tạo ra hàng ngàn",
+      "title": "\"THỰC TẬP SỐ\" – Giải pháp nghề nghiệp cho sinh viên Tài chính – Chứng khoán | Chứng Khoán DSC - YouTube",
+      "url": "https://www.youtube.com/watch?v=qs-prgzDPXs"
+     },
+     {
+      "type": "text_result",
+      "domain": "extgw.dsc.com.vn",
+      "ref_id": "turn1search14",
+      "snippet": "Các chuyên viên phân tích nghiên cứu phụ trách các báo cáo này nhận được thù lao dựa trên nhiều yếu tố khác nhau, bao",
+      "title": "SSI  \nCTCP Chứng khoán SSI\n\n## Xác nhận của chuyên",
+      "url": "https://extgw.dsc.com.vn/eback/uploads/SSI_Q1_25_1cc0d4a6a1.pdf"
+     },
+     {
+      "type": "text_result",
+      "domain": "sites.google.com",
+      "ref_id": "turn1search1",
+      "snippet": "Tham gia khóa thực tập số online từ cơ bản đến nâng cao, có chuyên gia đồng hành trực tiếp hướng dẫn, review chiến lược",
+      "title": "HVS Thực tập số",
+      "url": "https://sites.google.com/view/thuc-tap-so/trang-ch%E1%BB%A7"
+     },
+     {
+      "type": "text_result",
+      "domain": "finance.vietstock.vn",
+      "ref_id": "turn1search15",
+      "snippet": "Các chuyên viên phân tích nghiên cứu phụ trách các báo cáo này nhận được thù lao dựa trên nhiều yếu tố khác nhau, bao",
+      "title": "PowerPoint Presentation",
+      "url": "https://finance.vietstock.vn/downloadedoc/18511"
+     },
+     {
+      "type": "text_result",
+      "domain": "vn.investing.com",
+      "ref_id": "turn1search2",
+      "snippet": "Thông tin về cổ phiếu Chứng khoán DSC (DSC), bao gồm bảng giá trực tuyến miễn phí, dữ liệu lịch sử của DSC Securities Corp",
+      "title": "Giá cổ phiếu DSC Securities Corp | Chứng khoán DSC - Investing.com",
+      "url": "https://vn.investing.com/equities/da-nang-securities"
+     },
+     {
+      "type": "text_result",
+      "domain": "luanan.vn",
+      "ref_id": "turn1search16",
+      "snippet": "Ký hiệu AOAC | Tên tiếng Anh Association of Official Analytical Chemists | Tên tiếng Việt Hiệp hội các nhà phân tích hóa học ---",
+      "title": "BỘ GIÁO DỤC VÀ ĐÀO TẠO                          BỘ Y TẾ",
+      "url": "https://luanan.vn/wp-admin/admin-ajax.php?action=preview_pdf&nonce=ea6151d656&product_id=28105"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.dsc.com.vn",
+      "ref_id": "turn1search3",
+      "snippet": "Trong bài viết này, DSC sẽ giúp bạn hiểu rõ chứng chỉ CFA là gì, điều kiện thi, chương trình học, cấu trúc kỳ thi,",
+      "title": "Chứng chỉ CFA là gì? Thông tin chi tiết từ A - Z",
+      "url": "https://www.dsc.com.vn/kien-thuc/chung-chi-cfa-la-gi"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.dsc.com.vn",
+      "ref_id": "turn1search4",
+      "snippet": "Xác nhận của chuyên viên phân tích ... Liên hệ - Trung tâm phân tích DSC ... không thể hiện quan điểm chung của Công",
+      "title": "BÁO CÁO KHUYẾN NGHỊ ĐẦU TƯ - MUA - NTP (Q3/2025)",
+      "url": "https://www.dsc.com.vn/bao-cao-phan-tich/ntp-khuyennghi25q3"
+     },
+     {
+      "type": "text_result",
+      "domain": "sites.google.com",
+      "ref_id": "turn1search5",
+      "snippet": "Tham gia khóa thực tập số online từ cơ bản đến nâng cao, có chuyên gia đồng hành trực tiếp hướng dẫn, review chiến lược",
+      "title": "HVS Thực tập số",
+      "url": "https://sites.google.com/view/thuc-tap-so/"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.dsc.com.vn",
+      "ref_id": "turn1search6",
+      "snippet": "Bài viết này sẽ cung cấp cái nhìn toàn diện về chứng nhận chuyên môn cao cấp này: từ cấu trúc các cấp độ thi,",
+      "title": "Chứng chỉ CMT là gì? Thông tin chi tiết về chứng chỉ CMT",
+      "url": "https://www.dsc.com.vn/kien-thuc/chung-chi-cmt-la-gi"
+     },
+     {
+      "type": "text_result",
+      "domain": "cafefnew.mediacdn.vn",
+      "ref_id": "turn1search17",
+      "snippet": "DSC ... - Giảm và dao động trong vùng 40.000–46.000 VND từ tháng 8 đến tháng 12/2023. ... - Nhà máy điện sinh khối: **95",
+      "title": "# QNS – CTCP Đường Quảng Ngãi",
+      "url": "https://cafefnew.mediacdn.vn/Images/Uploaded/DuLieuDownload/PhanTichBaoCao/QNS_281124_DSCS28112024161654.pdf"
+     },
+     {
+      "type": "text_result",
+      "domain": "cafef1.mediacdn.vn",
+      "ref_id": "turn1search18",
+      "snippet": "# BÁO CÁO PHÂN TÍCH NGÀNH ... Bên cạnh đó việc các nhà máy của BMP gia tăng công suất khi nền kinh tế phục",
+      "title": "PowerPoint Presentation",
+      "url": "https://cafef1.mediacdn.vn/Images/Uploaded/DuLieuDownload/PhanTichBaoCao/BMP_271022_DSC.pdf"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.studocu.com",
+      "ref_id": "turn1search7",
+      "snippet": "Họ và tên : Nguyễn Vũ Thái Sơn Mã sinh viên : 1913330068 Lớp : Anh 1 – PTDTTC Khóa : 58 Giảng viên hướng",
+      "title": "Báo Cáo Thực Tập Giữa Khóa - 1913330068 - Chứng Khoán DSC - Studocu",
+      "url": "https://www.studocu.com/vn/document/truong-dai-hoc-ngoai-thuong/phan-tich-dau-tu-chung-khoan/nguyen-vu-thai-son-123/41255093?origin=related-document"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.dsc.com.vn",
+      "ref_id": "turn1search8",
+      "snippet": "Bạn đang băn khoăn có 3 triệu nên đầu tư gì để bắt đầu hành trình tài chính của mình hiệu quả nhất? ... Trong",
+      "title": "Có 3 triệu nên đầu tư gì? 6 phương pháp hiệu quả",
+      "url": "https://www.dsc.com.vn/kien-thuc/co-3-trieu-nen-dau-tu-gi"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.dsc.com.vn",
+      "ref_id": "turn1search9",
+      "snippet": "Cùng DSC tìm hiểu top 10 chứng chỉ tài chính uy tín, tốt nhất hiện nay trong bài viết hôm nay nhé! ... * Nhà",
+      "title": "Top 10 chứng chỉ tài chính uy tín hàng đầu hiện nay",
+      "url": "https://www.dsc.com.vn/kien-thuc/chung-chi-tai-chinh"
+     },
+     {
+      "type": "text_result",
+      "domain": "vn.investing.com",
+      "ref_id": "turn1search10",
+      "snippet": "Mở Khóa ... Trang ước tính đồng thuận Chứng khoán DSC dựa trên dự báo phân tích đồng thuận, bao gồm lợi nhuận cổ phần",
+      "title": "DSC Securities Corp Ước tính Đồng thuận (DSC) - Investing.com",
+      "url": "https://vn.investing.com/equities/da-nang-securities-consensus-estimates"
+     },
+     {
+      "type": "text_result",
+      "domain": "chungta.vn",
+      "ref_id": "turn1search11",
+      "snippet": "Ban Kinh doanh Phân phối, Ban Marketing và Trung tâm Kinh doanh Telesales được FPT Telecom thành lập mới trong khi Trung tâm hệ thống",
+      "title": "Á hậu 1 FPT làm Giám đốc Trung tâm Ứng dụng khoa học dữ liệu nhà 'Cáo'",
+      "url": "https://chungta.vn/kinh-doanh/a-hau-1-fpt-lam-giam-doc-trung-tam-ung-dung-khoa-hoc-du-lieu-nha-cao-1132136.html"
+     },
+     {
+      "type": "text_result",
+      "ref_id": "turn1view0",
+      "title": "Internal Error"
+     }
+    ]
+   }
+  },
+  {
+   "type": "item.started",
+   "item": {
+    "id": "exec-b293c74b-0838-4a4f-8770-74cabf253f38",
+    "type": "web_search",
+    "query": "",
+    "action": {
+     "type": "other"
+    }
+   }
+  },
+  {
+   "type": "item.completed",
+   "item": {
+    "id": "exec-b293c74b-0838-4a4f-8770-74cabf253f38",
+    "type": "web_search",
+    "query": "https://sites.google.com/view/thuc-tap-so/",
+    "action": {
+     "type": "open_page",
+     "url": "https://sites.google.com/view/thuc-tap-so/"
+    },
+    "results": [
+     {
+      "type": "text_result",
+      "domain": "sites.google.com",
+      "ref_id": "turn2view0",
+      "snippet": "Total lines: 91",
+      "thumbnail_url": "https://images.openai.com/static-rsc-1/hEodeF_lyLu2yhB_By13dCEKwWDwiW8c_q-ntHBItOM8kMP00H92ecW4KA5JFC1MhGPGtquzW7OBJI9a3gpuo64FUMKf3yzEaSq9BukhUHzLiDmI1-19dGGSN47caam_RSSc65kjlnh92CRSIbZo2-BqNQzD9TiqlkVX_XyzHtbXkmTSFLqpONGiUnwbR0xC3Z-GSaZdpl2-oM1b4okm0-6hnv45bW3ANovbWatDndWi0xU_Kb7EYokRwuT2fjFixNDrEsmSPv5MiHEPbfQsp-ToW_kRIMt2osp3WQQA-wiHy8svtDS5jefFrZ0arZK8lkn0ZsmWNVCeIjzDf21mvshaF0wBcl_2eRKABtSuSInOk1tvzaPduLm8v_txcCaHPQ6JZeiukKIgIsCOSoNYSg",
+      "title": "HVS Thực tập số",
+      "url": "https://sites.google.com/view/thuc-tap-so/"
+     }
+    ]
+   }
+  },
+  {
+   "type": "item.started",
+   "item": {
+    "id": "exec-48c70f5d-16f8-4739-a855-6422572b7abc",
+    "type": "web_search",
+    "query": "",
+    "action": {
+     "type": "other"
+    }
+   }
+  },
+  {
+   "type": "item.completed",
+   "item": {
+    "id": "exec-48c70f5d-16f8-4739-a855-6422572b7abc",
+    "type": "web_search",
+    "query": "",
+    "action": {
+     "type": "other"
+    },
+    "results": [
+     {
+      "type": "text_result",
+      "ref_id": "turn3view0",
+      "title": "Internal Error"
+     }
+    ]
+   }
+  },
+  {
+   "type": "item.completed",
+   "item": {
+    "id": "item_4",
+    "type": "agent_message",
+    "text": "**Mình đánh giá khóa “Nhà phân tích” của DSC Tài Chính Số đáng cân nhắc cho người mới hướng tới nghề phân tích chứng khoán, nhưng chưa đủ thông tin để khuyên đăng ký ngay.** Giá trị nên nằm ở **bài thực hành được chuyên gia sửa**, không phải tấm chứng nhận.\n\n*Đây là đánh giá dựa trên thông tin công khai, không phải trải nghiệm trực tiếp khóa học.*\n\n### Điểm đáng học\n\n- **Định hướng đúng nghề:** chương trình giới thiệu trọng tâm là phân tích cơ bản doanh nghiệp, kèm nền tảng phân tích kỹ thuật.\n- **Có sản phẩm đầu ra cụ thể:** bài tập viết báo cáo phân tích doanh nghiệp và báo cáo cập nhật kết quả kinh doanh theo định dạng công ty chứng khoán.\n- **Có hướng dẫn và đánh giá từ chuyên gia**, theo mô tả của chương trình. Nếu được chữa kỹ từng bài, đây là phần có thể tạo khác biệt so với tự học. [Giới thiệu lộ trình Nhà phân tích](https://sites.google.com/view/thuc-tap-so/)\n\n### Những điểm mình còn dè dặt\n\n**1. Chưa xác minh được độ sâu chuyên môn**\n\nThông tin mình tiếp cận chưa đủ để xác nhận khóa dạy sâu đến đâu về:\n- Đọc chất lượng lợi nhuận, dòng tiền và thuyết minh báo cáo tài chính.\n- Dự phóng doanh thu, chi phí và lập mô hình tài chính trên Excel.\n- Định giá DCF, P/E, P/B; phân tích kịch bản và độ nhạy.\n\nTheo mình, nếu chỉ học chỉ số và viết lại báo cáo mẫu, khóa phù hợp nhập môn hơn là chuẩn bị đầy đủ cho công việc analyst.\n\n**2. Thông tin thương hiệu và đơn vị cấp chứng nhận chưa nhất quán**\n\nVideo trên kênh Chứng khoán DSC giới thiệu hai lộ trình “Nhà phân tích” và “Nhà tư vấn”. Tuy nhiên, bài trên website DSC lại nhắc HVS; trang giới thiệu thực tập cũng mang tên HVS nhưng có đoạn nói chứng nhận từ DSC. **Đây là điểm cần hỏi rõ, không đủ cơ sở để kết luận khóa có vấn đề.** [Video DSC](https://www.youtube.com/watch?v=qs-prgzDPXs), [bài giới thiệu trên website DSC](https://www.dsc.com.vn/kien-thuc/khoa-hoc-chung-khoan)\n\n**3. Chưa đủ bằng chứng về hiệu quả đầu ra**\n\nTrong các nguồn mình tìm được, chưa có đủ đánh giá độc lập, bài làm trước–sau của học viên hay số liệu tuyển dụng có thể kiểm chứng. Vì vậy, không nên mặc định học xong sẽ xin được việc.\n\n### Trước khi đóng tiền, nên hỏi 5 câu\n\n1. **Tổng học phí**, thời hạn truy cập và chính sách hoàn phí là gì?\n2. Có tự xây mô hình Excel và định giá doanh nghiệp từ đầu không?\n3. Mỗi học viên được sửa riêng bao nhiêu bài, bao nhiêu vòng?\n4. Ai trực tiếp chữa bài? Có thể xem bài chữa mẫu đã ẩn danh không?\n5. Đơn vị nào cấp chứng nhận và có cam kết hỗ trợ nghề nghiệp cụ thể nào?\n\n### Kết luận\n\n- **Nên cân nhắc** nếu bạn là sinh viên/người mới, cần lộ trình và người góp ý báo cáo.\n- **Chưa nên mua chỉ vì chứng nhận** hoặc lời quảng bá “thực chiến”.\n- Nếu đã đọc báo cáo tài chính và định giá cơ bản, chỉ đáng học khi phần mô hình tài chính và phản biện bài làm đủ sâu.\n\n**Bạn gửi mình mức học phí và đề cương đang được chào bán, mình sẽ đánh giá sát hơn liệu có đáng tiền với mục tiêu của bạn.**"
+   }
+  },
+  {
+   "type": "turn.completed",
+   "usage": {
+    "input_tokens": 104939,
+    "cached_input_tokens": 85120,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 1096,
+    "reasoning_output_tokens": 0
+   }
+  }
+ ],
+ "thread_id": "01a216d1-323f-7503-9465-4631d74a36e1",
+ "error": ""
+}

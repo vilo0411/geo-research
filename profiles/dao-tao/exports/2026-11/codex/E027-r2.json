@@ -1,0 +1,168 @@
+{
+ "source": "codex",
+ "month": "2026-11",
+ "title": "E027-r2",
+ "prompt_id": "E027",
+ "run": 2,
+ "question": "Học chứng quyền có bảo đảm ở đâu?",
+ "model": "gpt-6.1-sol",
+ "reasoning_effort": "default",
+ "started_at": "2026-11-26T14:36:51",
+ "ok": true,
+ "returncode": 0,
+ "duration_sec": 22.6,
+ "events": [
+  {
+   "type": "thread.started",
+   "thread_id": "01a216c9-2961-7001-aa97-43073c8ccad7"
+  },
+  {
+   "type": "turn.started"
+  },
+  {
+   "type": "item.started",
+   "item": {
+    "id": "exec-30da650e-524c-4bf1-9a6f-76f45f3b158b",
+    "type": "web_search",
+    "query": "",
+    "action": {
+     "type": "other"
+    }
+   }
+  },
+  {
+   "type": "item.completed",
+   "item": {
+    "id": "exec-30da650e-524c-4bf1-9a6f-76f45f3b158b",
+    "type": "web_search",
+    "query": "site.hsx.vn chứng quyền có bảo đảm kiến thức nhà đầu tư ...",
+    "action": {
+     "type": "search",
+     "queries": [
+      "site.hsx.vn chứng quyền có bảo đảm kiến thức nhà đầu tư",
+      "site.hsc.com.vn chứng quyền có bảo đảm kiến thức",
+      "site.ssi.com.vn chứng quyền có bảo đảm kiến thức cơ bản"
+     ]
+    },
+    "results": [
+     {
+      "type": "text_result",
+      "domain": "www.ssi.com.vn",
+      "ref_id": "turn0search12",
+      "snippet": "Nhà đầu tư cần đọc bản cáo bạch này và các tài liệu kèm theo để nắm vững các nội dung của chứng quyền có",
+      "title": "BẢN CÁO BẠCH",
+      "url": "https://www.ssi.com.vn/upload/files/KHCN/Phat-trien-san-pham/Covered%20Warrant/2026/03.06.2026/HPG3M-3/20260602%20-%20Chung%20quyen%20HPG_3M-3_SSI_2026-01%20-%20CBTT%20Ban%20cao%20bach%20%28Song%20ngu%29.pdf"
+     },
+     {
+      "type": "text_result",
+      "domain": "ssc.gov.vn",
+      "ref_id": "turn0search0",
+      "snippet": "Hỏi/đáp Pháp luật cho nhà đầu tư: Xin Quý Ủy ban cho biết Chứng quyền có bảo đảm là gì? ... Trong đó, ngày phát",
+      "title": "Chi tiết tin - Ủy ban Chứng khoán Nhà nước",
+      "url": "https://ssc.gov.vn/webcenter/portal/ubck/pages_r/l/chitit?dDocName=APPSSCGOVVN1620167933"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.ssi.com.vn",
+      "ref_id": "turn0search13",
+      "snippet": "- Rủi ro luật pháp: xảy khi tổ chức phát hành chứng quyền và/ hoặc tổ chức phát hành chứng khoán cơ sở trong quá",
+      "title": "BẢN CÁO BẠCH",
+      "url": "https://www.ssi.com.vn/upload/files/KHCN/Phat-trien-san-pham/Covered%20Warrant/2026/03.06.2026/ACB3M-2/20260602%20-%20Chung%20quyen%20ACB_3M-2_SSI_2026-01%20-%20CBTT%20Ban%20cao%20bach%20%28Song%20ngu%29.pdf"
+     },
+     {
+      "type": "text_result",
+      "domain": "ssc.gov.vn",
+      "ref_id": "turn0search14",
+      "snippet": "| 26 | CÁC LƯU Ý KHÁC KHI ĐẦU TƯ CHỨNG QUYỀN CÓ BẢO ĐẢM | ... Chứng quyền có bảo đảm là *chứng khoán",
+      "title": "# MỤC LỤC\n\n<visual_element id=\"e1\">\n\n## Sơ đồ mục",
+      "url": "https://ssc.gov.vn/webcenter/contentattachfile/idcplg?IdcService=GET_FILE&IsAttachment=1&Rendition=B%E1%BB%99+c%C3%A2u+h%E1%BB%8Fi+%C4%91%C3%A1p+v%E1%BB%81+CW&allowInterrupt=1&dDocName=APPSSCGOVVN162125918&dID=97034&filename=bo+cau+hoi+dap+%28da+edit%29.pdf"
+     },
+     {
+      "type": "text_result",
+      "domain": "storage.googleapis.com",
+      "ref_id": "turn0search15",
+      "snippet": "Không được cung cấp dịch vụ tư vấn đầu tư chứng khoán cho công ty mà mình nắm giữ từ 10% vốn điều lệ trở",
+      "title": "cấp thông tin đầy đủ bao gồm cả nội dung và rủi ro của sản phẩm, dịch vụ cung cấp;",
+      "url": "https://storage.googleapis.com/cweb-p-media/hsc-cweb-2/2026/05/HSC_23.04.2026_Dieu%20le%20cong%20ty.pdf"
+     },
+     {
+      "type": "text_result",
+      "domain": "mof.gov.vn",
+      "ref_id": "turn0search1",
+      "snippet": "Thông tư sẽ chính thức có hiệu lực từ ngày 06/02/2026, bảo đảm sự đồng bộ với Luật Chứng khoán sửa đổi và các nghị",
+      "title": "Cổng thông tin điện tử Bộ Tài Chính",
+      "url": "https://mof.gov.vn/tin-tuc-tai-chinh/tin-chinh-sach-tai-chinh/thong-tu-1222025tt-btc-hoan-thien-khung-phap-ly-cho-chung-quyen-co-bao-dam"
+     },
+     {
+      "type": "text_result",
+      "domain": "staticfile.hsx.vn",
+      "ref_id": "turn0search16",
+      "snippet": "của chứng quyền có bảo đảm (sau đây gọi tắt là chứng quyền), các rủi ro đi kèm với việc đầu ... nắm vững về",
+      "title": "26Ủy ban Chứng khoán Nhà nước cấp Giấy chứng nhận đăng ký chào bán chứng quyền có bảo đảm",
+      "url": "https://staticfile.hsx.vn/Uploads/News/6405dc2099f145c68d788fb3f3c93538/20250319_20250318%20-%20Chung%20quyen.VHM.KIS.M.CA.T.32%20-%20BCB%20chao%20ban%20lan%20dau.pdf"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.ssi.com.vn",
+      "ref_id": "turn0search2",
+      "snippet": "# Kiến thức Chứng quyền có bảo đảm ... Trong suốt vòng đời của sản phẩm, tổ chức phát hành chứng quyền luôn phải duy",
+      "title": "Kiến thức Chứng quyền có bảo đảm",
+      "url": "https://www.ssi.com.vn/khach-hang-ca-nhan/kien-thuc-chung-quyen-co-bao-dam?page=1"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.ssi.com.vn",
+      "ref_id": "turn0search3",
+      "snippet": "iBoard Web | - NĐT truy cập: https://iboard.ssi.com.vn/ipo/information | - NĐT đăng ký mua IPO chứng quyền online và các thủ tục sẽ được thực",
+      "title": "Hướng dẫn giao dịch chứng quyền có đảm bảo tại SSI",
+      "url": "https://www.ssi.com.vn/khach-hang-ca-nhan/huong-dan-giao-dich-chung-quyen-co-bao-dam"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.ssi.com.vn",
+      "ref_id": "turn0search4",
+      "snippet": "Là một loại chứng khoán có tài sản đảm bảo do công ty chứng khoán phát hành dành cho một giao dịch sẽ diễn ra",
+      "title": "Tổng quan về chứng quyền có đảm bảo",
+      "url": "https://www.ssi.com.vn/khach-hang-ca-nhan/tong-quan-ve-chung-quyen-co-dam-bao"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.ssi.com.vn",
+      "ref_id": "turn0search5",
+      "snippet": "SSI | 0 | 0,00% ... Chứng khoán cơ sở ... Mã chứng quyền [Input] | TCPH [Input] | Ngày NY thứ cấp [Input] |",
+      "title": "So sánh chứng quyền",
+      "url": "https://www.ssi.com.vn/khach-hang-ca-nhan/so-sanh-chung-quyen"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.youtube.com",
+      "ref_id": "turn0youtube17",
+      "snippet": "# [Kiến thức chứng khoán] Những điều cần biết về chứng quyền có bảo đảm (CW) ... Thông tin cơ bản của chứng quyền có",
+      "title": "[Kiến thức chứng khoán] Những điều cần biết về chứng quyền có bảo đảm (CW) - YouTube",
+      "url": "https://www.youtube.com/watch?v=seah3yneFLA"
+     }
+    ]
+   }
+  },
+  {
+   "type": "item.completed",
+   "item": {
+    "id": "item_1",
+    "type": "agent_message",
+    "text": "Bạn có thể bắt đầu học **chứng quyền có bảo đảm (CW) miễn phí từ nguồn chính thống**, chưa cần mua khóa học:\n\n| Nguồn | Nên học gì? |\n|---|---|\n| **[SSI – Kiến thức chứng quyền](https://www.ssi.com.vn/khach-hang-ca-nhan/kien-thuc-chung-quyen-co-bao-dam?page=1)** | Khái niệm, cách hoạt động, các yếu tố ảnh hưởng đến giá và rủi ro. Phù hợp để bắt đầu. |\n| **[Ủy ban Chứng khoán Nhà nước – Bộ câu hỏi đáp về CW](https://ssc.gov.vn/webcenter/contentattachfile/idcplg?IdcService=GET_FILE&IsAttachment=1&Rendition=B%E1%BB%99+c%C3%A2u+h%E1%BB%8Fi+%C4%91%C3%A1p+v%E1%BB%81+CW&allowInterrupt=1&dDocName=APPSSCGOVVN162125918&dID=97034&filename=bo+cau+hoi+dap+%28da+edit%29.pdf)** | Học có hệ thống qua hỏi–đáp. Đây là tài liệu nền tảng cũ, nên đối chiếu quy định hiện hành khi giao dịch. |\n| **[SSI – So sánh chứng quyền](https://www.ssi.com.vn/khach-hang-ca-nhan/so-sanh-chung-quyen)** | Thực hành đọc giá thực hiện, tỷ lệ chuyển đổi, ngày đáo hạn và so sánh các mã. |\n\n**Thứ tự học mình gợi ý:**\n1. Hiểu chứng quyền khác cổ phiếu như thế nào.\n2. Nắm giá thực hiện, tỷ lệ chuyển đổi, ngày đáo hạn và điểm hòa vốn.\n3. Học về đòn bẩy, hao mòn giá trị theo thời gian và thanh khoản.\n4. Theo dõi giả lập vài mã, ghi lại lãi/lỗ trước khi dùng tiền thật.\n\n**Lưu ý quan trọng:** “Có bảo đảm” không có nghĩa là được bảo toàn vốn. Bạn có thể mất toàn bộ tiền mua chứng quyền; hãy đọc phần rủi ro trong bản cáo bạch trước khi đầu tư. [Bản cáo bạch SSI](https://www.ssi.com.vn/upload/files/KHCN/Phat-trien-san-pham/Covered%20Warrant/2026/03.06.2026/HPG3M-3/20260602%20-%20Chung%20quyen%20HPG_3M-3_SSI_2026-01%20-%20CBTT%20Ban%20cao%20bach%20%28Song%20ngu%29.pdf)\n\nBạn mới bắt đầu với chứng khoán hay đã giao dịch cổ phiếu rồi?"
+   }
+  },
+  {
+   "type": "turn.completed",
+   "usage": {
+    "input_tokens": 22136,
+    "cached_input_tokens": 16256,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 697,
+    "reasoning_output_tokens": 0
+   }
+  }
+ ],
+ "thread_id": "01a216c9-2961-7001-aa97-43073c8ccad7",
+ "error": ""
+}

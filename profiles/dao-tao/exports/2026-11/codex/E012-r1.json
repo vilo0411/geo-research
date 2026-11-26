@@ -1,0 +1,445 @@
+{
+ "source": "codex",
+ "month": "2026-11",
+ "title": "E012-r1",
+ "prompt_id": "E012",
+ "run": 1,
+ "question": "Khóa học đầu tư chứng khoán online nào đáng học?",
+ "model": "gpt-6.1-sol",
+ "reasoning_effort": "default",
+ "started_at": "2026-11-26T14:28:07",
+ "ok": true,
+ "returncode": 0,
+ "duration_sec": 28.3,
+ "events": [
+  {
+   "type": "thread.started",
+   "thread_id": "01a216c1-2833-7c10-b5d6-7b7e2f94170e"
+  },
+  {
+   "type": "turn.started"
+  },
+  {
+   "type": "item.started",
+   "item": {
+    "id": "exec-78f1dc3f-0535-4f5d-b5ca-e3e4fefa8eeb",
+    "type": "web_search",
+    "query": "",
+    "action": {
+     "type": "other"
+    }
+   }
+  },
+  {
+   "type": "item.completed",
+   "item": {
+    "id": "exec-78f1dc3f-0535-4f5d-b5ca-e3e4fefa8eeb",
+    "type": "web_search",
+    "query": "site.hsc.com.vn HSC online khóa học chứng khoán HSC ...",
+    "action": {
+     "type": "search",
+     "queries": [
+      "site.hsc.com.vn HSC online khóa học chứng khoán HSC",
+      "site.ssi.com.vn đào tạo nhà đầu tư chứng khoán online",
+      "site.hnx.vn đào tạo nhà đầu tư trực tuyến chứng khoán"
+     ]
+    },
+    "results": [
+     {
+      "type": "text_result",
+      "domain": "register.hsc.com.vn",
+      "ref_id": "turn0search0",
+      "snippet": "Khóa học chứng khoán tại HscEdu Nền tảng học tập trực tuyến, truy cập mọi lúc mọi nơi với các khoá đào tạo từ căn",
+      "title": "Mở tài khoản chứng khoán HSC - Đầu tư dễ dàng, giao dịch an toàn.",
+      "url": "https://register.hsc.com.vn/"
+     },
+     {
+      "type": "text_result",
+      "domain": "edu.hsc.com.vn",
+      "ref_id": "turn0search1",
+      "snippet": "Củng cố kiến thức chứng khoán hiện tại của bạn, nâng tầm tri thức với những khóa học có số lượng học viên đăng ký",
+      "title": "HscEdu",
+      "url": "https://edu.hsc.com.vn/"
+     },
+     {
+      "type": "text_result",
+      "domain": "web02.hnx.vn",
+      "ref_id": "turn0search2",
+      "snippet": "Trong khuổn khổ hoạt động của Góc nhà đầu tư , các buổi đào tạo, tọa đàm, hội thảo về các chủ đề tài chính,",
+      "title": "Thông tin nhà đầu tư",
+      "url": "https://web02.hnx.vn/vi-vn/thong-tin-nha-dau-tu-gt.html"
+     },
+     {
+      "type": "text_result",
+      "domain": "hipartner.hsc.com.vn",
+      "ref_id": "turn0search3",
+      "snippet": "Với hơn 20 năm phát triển cùng thị trường chứng khoán, HSC không ngừng nỗ lực xây dựng và phát triển hệ sinh thái sản",
+      "title": "H.iPartner - Đối tác Phát triển Khách hàng HSC",
+      "url": "https://hipartner.hsc.com.vn/dau-tu-hieu-qua-cung-he-sinh-thai-Hipartner.html"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.ssi.com.vn",
+      "ref_id": "turn0search4",
+      "snippet": "(Nguồn: Dantri.com.vn) - Với vị thế là công ty chứng khoán đầu ngành, SSI đặt việc đào tạo kiến thức cho nhà đầu tư là",
+      "title": "SSI đồng hành cùng nhà đầu tư chứng khoán Việt",
+      "url": "https://www.ssi.com.vn/tin-tuc/tin-tuc-su-kien-ssi/ssi-dong-hanh-cung-nha-dau-tu-chung-khoan-viet"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.hsc.com.vn",
+      "ref_id": "turn0search5",
+      "snippet": "Quy định giao dịch ký quỹ Ứng trước Tiền bán Chứng khoán Danh sách Chứng khoán được phép giao dịch Danh sách Chứng khoán được",
+      "title": "Hướng dẫn khách hàng | HSC",
+      "url": "https://www.hsc.com.vn/vi/khach-hang/vi/huong-dan-khach-hang"
+     },
+     {
+      "type": "text_result",
+      "domain": "storage.googleapis.com",
+      "ref_id": "turn0search12",
+      "snippet": "Đồng thời, HSC đã hoàn thiện tất cả các khóa học trên nền tảng HSCEdu - Nền tảng đào tạo trực tuyến dành cho Nhà",
+      "title": "Báo cáo thường niên HSC 2022",
+      "url": "https://storage.googleapis.com/hsc-cweb/annual-report/2022/hsc-ar-2022-vn-20230409.pdf"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.ssi.com.vn",
+      "ref_id": "turn0search6",
+      "snippet": "Giao dịch OTC với những cổ phiếu chuẩn bị niêm yết rất sôi động và giao dịch ngay tại sảnh của các công ty chứng",
+      "title": "MỖI SÁNG THỨC DẬY LÀ MỘT CÂU CHUYỆN “CỔ TÍCH” VỚI THỊ TRƯỜNG CHỨNG KHOÁN",
+      "url": "https://www.ssi.com.vn/tin-tuc/tin-tuc-chung/moi-sang-thuc-day-la-mot-cau-chuyen-%E2%80%9Cco-tich%E2%80%9D-voi-thi-truong-chung-khoan"
+     },
+     {
+      "type": "text_result",
+      "domain": "edu.hsc.com.vn",
+      "ref_id": "turn0search7",
+      "snippet": "Khóa học tập trung vào những kiến thức cơ bản nhất mà một nhà đầu tư mới nên biết như các sản phẩm chứng khoán",
+      "title": "HscEdu",
+      "url": "https://edu.hsc.com.vn/chung-khoan-co-ban-nha-dau-tu-moi-can-biet/"
+     },
+     {
+      "type": "text_result",
+      "domain": "vn.linkedin.com",
+      "ref_id": "turn0search8",
+      "snippet": "Nếu một phương pháp đầu tư đã được kiểm chứng, có tính áp dụng cao và hiệu quả trong dài hạn là điều mà bạn",
+      "title": "️🎉MỞ ĐĂNG KÝ KHÓA HỌC CHỨNG KHOÁN ONLINE QUA ZOOM T2.2023 Đầu tư thành công không thể nào chỉ dựa vào may mắn - Câu này chắc chắn bạn phải nhận, không thể cãi! Nếu một phương pháp đầu tư đã được… | Ho Chi Minh City Securities Corporation (HSC)",
+      "url": "https://vn.linkedin.com/posts/ho-chi-minh-city-securities-corporation-hsc_m%E1%BB%9F-%C4%91%C4%83ng-k%C3%BD-kh%C3%B3a-h%E1%BB%8Dc-ch%E1%BB%A9ng-kho%C3%A1n-online-activity-7029274903090536448-qaBI"
+     },
+     {
+      "type": "text_result",
+      "domain": "financialfilings.com",
+      "ref_id": "turn0search9",
+      "snippet": "Đồng thời, HSC đã hoàn thiện tất cả các khóa học trên nền tảng HSCEdu - Nền tảng đào tạo trực tuyến dành cho Nhà",
+      "title": "Công ty Cổ phần Chứng khoán Thành phố Hồ Chí Minh - Annual Report 2022 | FinancialFilings",
+      "url": "https://financialfilings.com/filings/cong-ty-co-phan-chung-khoan-thanh-pho-ho-chi-minh/annual-report/2023/46955225/"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.hnx.vn",
+      "ref_id": "turn0search10",
+      "snippet": "Thủ tướng Chính phủ Lê Minh Hưng gửi thư chúc mừng kỷ niệm 30 năm Ngày truyền thống ngành Chứng khoán Việt Nam (28/11/1996 -28/11/2026)",
+      "title": "Trang chủ",
+      "url": "https://www.hnx.vn/vi-vn/trang-chu-mobile.html"
+     },
+     {
+      "type": "text_result",
+      "domain": "owa.hnx.vn",
+      "ref_id": "turn0search13",
+      "snippet": "Chiến lược cũng đặt ra mục tiêu hoàn thành việc phân bảng cổ phiếu niêm yết tại Sở Giao Dịch Chứng Khoán trong năm 2025",
+      "title": "VPS\n\n# BẢN CÁO BẠCH NIÊM YẾT TRÁI PHIẾU\n\n**Về số l",
+      "url": "https://owa.hnx.vn/ftp/cims/2025/5_W3/000000014929733_Ban_Cao_Bach_VCK125005.pdf"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.youtube.com",
+      "ref_id": "turn0youtube14",
+      "snippet": "☑️ Mở Online chỉ mất 3 phút. ☑️ Tham gia các khóa đào tạo chứng khoán cho người mới. ... CÔNG TY CỔ PHẦN CHỨNG",
+      "title": "4 BƯỚC ĐẦU TƯ DỄ DÀNG HƠN CÙNG HSC! - YouTube",
+      "url": "https://www.youtube.com/watch?v=2itk3rCs4yI"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.youtube.com",
+      "ref_id": "turn0youtube19",
+      "snippet": "By: Chứng khoán HSC (28700 followers) ... Chính vì thế số lượng tài khoản ở 2 quý này sẽ tăng đột biến, thấu hiểu được",
+      "title": "HSC - MỞ NHANH DỄ DÀNG - ƯU ĐÃI NGẬP TRÀN - YouTube",
+      "url": "https://www.youtube.com/watch?v=sz4ly_AD45k"
+     }
+    ]
+   }
+  },
+  {
+   "type": "item.started",
+   "item": {
+    "id": "exec-a3c04b25-023e-4f7d-9844-96c3ab38167c",
+    "type": "web_search",
+    "query": "",
+    "action": {
+     "type": "other"
+    }
+   }
+  },
+  {
+   "type": "item.completed",
+   "item": {
+    "id": "exec-a3c04b25-023e-4f7d-9844-96c3ab38167c",
+    "type": "web_search",
+    "query": "site.coursera.org learn financial markets Yale financial aid ...",
+    "action": {
+     "type": "search",
+     "queries": [
+      "site.coursera.org learn financial markets Yale financial aid",
+      "site.oyc.yale.edu financial markets shiller",
+      "site.pages.stern.nyu.edu Damodaran online valuation class"
+     ]
+    },
+    "results": [
+     {
+      "type": "text_result",
+      "domain": "pages.stern.nyu.edu",
+      "ref_id": "turn1search0",
+      "snippet": "In my day job, I teach the Corporate Finance and Valuation classes in the MBA program at the Stern School of Business. ... Class |",
+      "title": "Regular Class List",
+      "url": "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/regularclass.htm"
+     },
+     {
+      "type": "text_result",
+      "domain": "pages.stern.nyu.edu",
+      "ref_id": "turn1search1",
+      "snippet": "It is about valuation in all its many forms and I hope that by the end of this class, you can value just about anything",
+      "title": "Valuation Class: Home Page",
+      "url": "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/equity.html"
+     },
+     {
+      "type": "text_result",
+      "domain": "pages.stern.nyu.edu",
+      "ref_id": "turn1search2",
+      "snippet": "This web site is designed to provide supporting material for valuation related topics. ... Damodaran on Valuation (Wiley) | Description ... MBAValuation Class at Stern",
+      "title": "Valuation: Entry Page",
+      "url": "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/valuation/val.htm"
+     },
+     {
+      "type": "text_result",
+      "domain": "pages.stern.nyu.edu",
+      "ref_id": "turn1search3",
+      "snippet": "Valuation class: I just finished a valuation class which the Stern School of Business invested generously enough (by paying for a professional camera person &",
+      "title": "Webcasts",
+      "url": "https://pages.stern.nyu.edu/adamodar/New_Home_Page/webcast.htm"
+     },
+     {
+      "type": "text_result",
+      "domain": "online.yale.edu",
+      "ref_id": "turn1search4",
+      "snippet": "Coursera + Open Yale Courses + YouTube ... Shiller is Sterling Professor of Economics, Department of Economics and Cowles Foundation for Research in Economics, Yale",
+      "title": "Financial Markets | Yale Online",
+      "url": "https://online.yale.edu/courses/financial-markets"
+     },
+     {
+      "type": "text_result",
+      "domain": "pages.stern.nyu.edu",
+      "ref_id": "turn1search5",
+      "snippet": "Post-class test & solution | Chapter 8 ... 9 | Terminal Value | It is the biggest number in any discounted cash flow valuation, and",
+      "title": "Valuation Online Class",
+      "url": "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/webcastvalonline.htm"
+     },
+     {
+      "type": "text_result",
+      "domain": "pages.stern.nyu.edu",
+      "ref_id": "turn1search6",
+      "snippet": "This is a course of 25 short webcasts (about 12-20 minutes apiece), designed both to capture what I do in my regular semester-long valuation class",
+      "title": "Valuation Online Class",
+      "url": "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/webcastvalonline.htm?source=content_type%3Areact%7Cfirst_level_url%3Aarticle%7Csection%3Amain_content%7Cbutton%3Abody_link"
+     },
+     {
+      "type": "text_result",
+      "domain": "pages.stern.nyu.edu",
+      "ref_id": "turn1search7",
+      "snippet": "The choices for books for this class are either Investment Valuation (second edition) or Damodaran on Valuation (second edition). The books are backed up by",
+      "title": "Executive Valuation Class",
+      "url": "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/execvaln.html"
+     },
+     {
+      "type": "text_result",
+      "domain": "pages.stern.nyu.edu",
+      "ref_id": "turn1search8",
+      "snippet": "The Fall Valuation class and thee Spring 2008 classes webcasts are also accessible. ... If you have never visited the site before or find it",
+      "title": "Damodaran On-line",
+      "url": "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/home2.htm"
+     },
+     {
+      "type": "text_result",
+      "domain": "execed.stern.nyu.edu",
+      "ref_id": "turn1search9",
+      "snippet": "Taught by Professor Aswath Damodaran, one of the leaders in the field, Advanced Valuation is for analysts, financial officers, and portfolio managers seeking a deeper",
+      "title": "Advanced Valuation with Aswath Damodaran | NYU Stern Executive Education",
+      "url": "https://execed.stern.nyu.edu/products/advanced-valuation-with-aswath-damodaran"
+     },
+     {
+      "type": "text_result",
+      "domain": "pages.stern.nyu.edu",
+      "ref_id": "turn1search10",
+      "snippet": "You can also download the most updated set of these lecture notes that I used for my class by going to the site for the",
+      "title": "Instructor material: Books",
+      "url": "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/soln.htm"
+     },
+     {
+      "type": "text_result",
+      "domain": "pages.stern.nyu.edu",
+      "ref_id": "turn1search11",
+      "snippet": "Class Content (Stern MBA) ... Damodaran on Valuation (Web site)",
+      "title": "Damodaran On-line",
+      "url": "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/sitemap.htm"
+     },
+     {
+      "type": "text_result",
+      "domain": "pages.stern.nyu.edu",
+      "ref_id": "turn1search12",
+      "snippet": "<td>https://pages.stern.nyu.edu/~adamodar/New_Home_Page/webcastfoundationsonline.htm</td> ... <td>https://execed.stern.nyu.edu/products/advanced-valuation-with-aswath-damodaran</td>",
+      "title": "Teaching2024",
+      "url": "https://pages.stern.nyu.edu/~adamodar/pdfiles/blog/Teaching2024.pdf"
+     },
+     {
+      "type": "text_result",
+      "domain": "pages.stern.nyu.edu",
+      "ref_id": "turn1search13",
+      "snippet": "| Online Class | Webpage for class | YouTube Playlist | ... | Valuation | Link | Link |",
+      "title": "TeachingSpr23",
+      "url": "https://pages.stern.nyu.edu/~adamodar/pdfiles/blog/TeachingSpr23.pdf"
+     },
+     {
+      "type": "text_result",
+      "domain": "pages.stern.nyu.edu",
+      "ref_id": "turn1search14",
+      "snippet": "| **Monday** | *Damodaran on Valuation* — Security Analysis for Investments and Corporate Finance, Second Edition, Aswath Damodaran | - Class | ... | **Wednesday**",
+      "title": "EqSyllabus",
+      "url": "https://pages.stern.nyu.edu/~adamodar/pdfiles/eqnotes/eqsyllspr27.pdf"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.youtube.com",
+      "ref_id": "turn1youtube15",
+      "snippet": "By: Aswath Damodaran (1010000 followers) ... As the spring 2025 semester approaches, and I get ready to teach corporate finance (to Stern MBAs) and valuation",
+      "title": "For the fun of it: An Open House for my Spring 2025 Classes - YouTube",
+      "url": "https://www.youtube.com/watch?v=1gLQS2v6rqE"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.hse.ru",
+      "ref_id": "turn1search17",
+      "snippet": "Название используемого онлайн-курса: Valuation: An Online Class (http://pages.stern.nyu.edu/~adamodar/New_Home_Page/webcastvalonline.htm) ... The online video lectures are provided by New York Univers",
+      "title": "[Оставьте этот титульный лист для дисциплины, закрепленной за одной кафедрой]",
+      "url": "https://www.hse.ru/data/2018/06/05/1150139799/program-2030155462-GDG8Whrq5j.pdf"
+     },
+     {
+      "type": "text_result",
+      "domain": "finanskor.com",
+      "ref_id": "turn1search18",
+      "snippet": "| K21 | Damodaran, A. Valuation Online Class. Session 1: Introduction to valuation | pages.stern.nyu.edu/~adamodar/pdffiles/valonlineslides/session1.pdf | 04.10.2026 | slayt başlıkları ve sayfa numara",
+      "title": "Şirket Değerleme ve Finansal Modelleme",
+      "url": "https://finanskor.com/akademi/sirket-degerleme/ders.pdf"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.reddit.com",
+      "ref_id": "turn1reddit19",
+      "snippet": "Here's the link to Damo's course: http://pages.stern.nyu.edu/\\~adamodar/New\\_Home\\_Page/webcastvalonline.htm? ... What is the difference between the YouTube videos and the NYU advanced valuation cours",
+      "title": "Damodaran's online valuation class (free)",
+      "url": "https://www.reddit.com/r/CFA/comments/frmb8a"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.reddit.com",
+      "ref_id": "turn1reddit20",
+      "snippet": "* https://www.coursera.org/learn/financial-markets-global ... My personal finance knowledge is not that deep.",
+      "title": "Any thoughts on the Financial Markets course by Yale on Coursera?",
+      "url": "https://www.reddit.com/r/personalfinance/comments/1eqocco"
+     },
+     {
+      "type": "text_result",
+      "domain": "en.wikipedia.org",
+      "ref_id": "turn1search21",
+      "snippet": "Other teaching includes the \"Valuation\" program for Stern Executive Education as well as the \"Advanced Valuation\" and \"Corporate Finance\" online certificates at NYU Stern. ...",
+      "title": "Aswath Damodaran",
+      "url": "https://en.wikipedia.org/wiki/Aswath_Damodaran"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.reddit.com",
+      "ref_id": "turn1reddit22",
+      "snippet": "I’m planning to study Damodaran’s Corporate Finance and Valuation courses over the summer. ... I just finished taking his corp fin course at NYU… i",
+      "title": "Damodaran Online vs. In person Lectures",
+      "url": "https://www.reddit.com/r/FinancialCareers/comments/oemic2"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.reddit.com",
+      "ref_id": "turn1reddit23",
+      "snippet": "Valuation datasets & spreadsheets ↳ Damodaran Online (ERP, betas, industry multiples, country risk, DCF templates) — Aswath Damodaran (Data + models) https://pages.stern.nyu.edu/\\~adamodar/",
+      "title": "Valuation Datasets & Spreadsheets",
+      "url": "https://www.reddit.com/r/PaprSwing/comments/1xw0r39/valuation_datasets_spreadsheets/"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.reddit.com",
+      "ref_id": "turn1reddit24",
+      "snippet": "I don’t know if I’ll actually take the time to fully learn valuations but it’s crazy to me to think that the NYU MBA valuation",
+      "title": "Here is a great learning source on corporate finance and valuation if you’re trying to take a step up from sources like investopedia",
+      "url": "https://www.reddit.com/r/finance/comments/georu0"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.reddit.com",
+      "ref_id": "turn1reddit25",
+      "snippet": "I honestly think the financial markets course isn't great. ... Economics is a huge field that may help learn finance, but, for the most part,",
+      "title": "Query about the financial markets course offered by Yale",
+      "url": "https://www.reddit.com/r/coursera/comments/jhdm12"
+     },
+     {
+      "type": "text_result",
+      "domain": "time.com",
+      "ref_id": "turn1news32",
+      "snippet": "When I saw Shiller late last week for an interview about his new book on the economics of deception (\"Phishing for Phools,\" written with Fed",
+      "title": "How Emotions Are Affecting the Stock Market",
+      "url": "https://time.com/4033314/fed-interest-rates-volatility/"
+     },
+     {
+      "type": "text_result",
+      "domain": "time.com",
+      "ref_id": "turn1news34",
+      "snippet": "\"We have about the highest ratio in the world,\" says Robert Shiller, the Nobel Prize-winning Yale economist who popularized the use of this ratio, which",
+      "title": "Why Your Portfolio Should Be Stocked With Global Shares",
+      "url": "https://time.com/4783913/retirement-portfolio-global-shares/"
+     },
+     {
+      "type": "text_result",
+      "domain": "time.com",
+      "ref_id": "turn1news35",
+      "snippet": "But the truth is that the value of firms in the market and their value within the real economy are, as often as not, disconnected.",
+      "title": "The Market Mirage",
+      "url": "https://time.com/3759625/the-market-mirage/"
+     }
+    ]
+   }
+  },
+  {
+   "type": "item.completed",
+   "item": {
+    "id": "item_2",
+    "type": "agent_message",
+    "text": "**Nếu bạn mới bắt đầu đầu tư chứng khoán Việt Nam, mình ưu tiên học miễn phí trước, chưa cần mua khóa vài triệu đồng.** Ba lựa chọn đáng cân nhắc theo mục tiêu:\n\n| Khóa học | Phù hợp với ai? | Điểm đáng học và hạn chế |\n|---|---|---|\n| **HscEdu – Chứng khoán cơ bản nhà đầu tư mới cần biết** | Người mới, muốn học bằng tiếng Việt | Nội dung gồm sản phẩm chứng khoán, quy định giao dịch, phí–thuế và các phương pháp đầu tư. HSC giới thiệu nền tảng học miễn phí; một số nội dung cần đăng nhập, nên kiểm tra điều kiện truy cập. **Đây là lựa chọn mình ưu tiên cho người mới tại Việt Nam.** [Xem khóa học](https://edu.hsc.com.vn/chung-khoan-co-ban-nha-dau-tu-moi-can-biet/) |\n| **Financial Markets – Robert Shiller, Yale** | Người đọc/nghe được tiếng Anh, muốn hiểu bản chất thị trường | Học nền tảng về thị trường tài chính, rủi ro và tài chính hành vi; không phải khóa hướng dẫn chọn cổ phiếu Việt Nam hay “đánh sóng”. Yale cung cấp các đường dẫn học qua Coursera, Open Yale Courses và YouTube; kiểm tra riêng phí nếu muốn chứng chỉ. [Trang chính thức](https://online.yale.edu/courses/financial-markets) |\n| **Valuation Online – Aswath Damodaran, NYU Stern** | Đã biết đọc báo cáo tài chính, muốn đầu tư dựa trên giá trị doanh nghiệp | Có 25 bài giảng ngắn khoảng 12–20 phút, kèm tài liệu và bài kiểm tra. **Mình ưu tiên khóa này để học định giá**, nhưng khá nặng với người hoàn toàn mới và học bằng tiếng Anh. [Xem khóa học](https://pages.stern.nyu.edu/~adamodar/New_Home_Page/webcastvalonline.htm) |\n\n### Khi nào nên trả tiền?\nTheo mình, chỉ đáng trả thêm khi khóa học có:\n- **Bài tập phân tích doanh nghiệp và người chữa bài**, không chỉ video ghi sẵn.\n- Đề cương rõ về báo cáo tài chính, định giá, quản trị danh mục và rủi ro.\n- Bài học thử, thông tin giảng viên và điều kiện hoàn phí minh bạch.\n\n**Nên tránh** khóa cam kết lợi nhuận, quảng cáo “bí kíp thắng chắc”, hoặc chủ yếu bán quyền vào nhóm phím mã. Không khóa học nào bảo đảm đầu tư có lãi.\n\nBạn **mới hoàn toàn hay đã từng mua cổ phiếu**, và muốn học **đầu tư dài hạn hay giao dịch ngắn hạn**? Mình có thể lọc sát hơn theo nhu cầu và ngân sách của bạn."
+   }
+  },
+  {
+   "type": "turn.completed",
+   "usage": {
+    "input_tokens": 39484,
+    "cached_input_tokens": 22016,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 765,
+    "reasoning_output_tokens": 0
+   }
+  }
+ ],
+ "thread_id": "01a216c1-2833-7c10-b5d6-7b7e2f94170e",
+ "error": ""
+}

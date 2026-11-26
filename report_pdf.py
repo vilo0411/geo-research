@@ -16,6 +16,7 @@ from __future__ import annotations
 
 import argparse
 import re
+import os
 import sys
 from collections import Counter, defaultdict
 from pathlib import Path
@@ -754,10 +755,13 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--month", required=True)
     ap.add_argument("--source", default="codex", choices=geo.SOURCES)
+    ap.add_argument("--profile", default=os.environ.get("GEO_PROFILE", ""), help="profiles/<name>/")
     ap.add_argument("--md", help="markdown file (default reports/geo_insights_<month>_tong-hop.md)")
     args = ap.parse_args()
     sys.stdout.reconfigure(encoding="utf-8")
     setup_fonts()
+    if args.profile:
+        geo.set_profile(args.profile)
     md = Path(args.md) if args.md else geo.REPORTS / f"geo_insights_{args.month}_tong-hop.md"
     chart_dir = geo.REPORTS / f"charts_{args.month}"
     chart_dir.mkdir(parents=True, exist_ok=True)

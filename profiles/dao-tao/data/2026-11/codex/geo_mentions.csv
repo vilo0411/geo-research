@@ -1,0 +1,290 @@
+﻿month,prompt_id,group,run,entity,is_brand,rank_in_answer,mention_count,first_offset_pct,branded,only_in_link,context
+2026-11,E001,1_tu_hoc,1,Góc nhà đầu tư HNX,0,1,1,0.246,0,1,"Góc nhà đầu tư của HNX, được xây dựng để phổ biến kiến thức chứng khoán cho nhà đầu tư."
+2026-11,E001,1_tu_hoc,2,SSI,0,1,1,0.417,0,1,Bạn có thể bắt đầu bằng bảng thuật ngữ chứng khoán cơ bản của SSI.
+2026-11,E001,1_tu_hoc,3,SSI,0,1,1,0.256,0,1,Bạn có thể bắt đầu với bộ thuật ngữ cơ bản của SSI và cẩm nang cho người mới của Vietcap.
+2026-11,E001,1_tu_hoc,3,Vietcap,0,2,1,0.276,0,1,Bạn có thể bắt đầu với bộ thuật ngữ cơ bản của SSI và cẩm nang cho người mới của Vietcap.
+2026-11,E004,1_tu_hoc,2,Góc nhà đầu tư HNX,0,1,1,0.743,0,1,Góc nhà đầu tư của HNX:** kiến thức thị trường Việt Nam.
+2026-11,E009,2_chon_noi_hoc,1,SRTC,0,1,3,0.058,0,0,SRTC — phù hợp để học bài bản
+2026-11,E009,2_chon_noi_hoc,1,SSI,0,2,2,0.411,0,0,Trung tâm kiến thức SSI — phù hợp để bắt đầu tự học
+2026-11,E009,2_chon_noi_hoc,2,SRTC,0,1,5,0.071,0,0,SRTC — lựa chọn ưu tiên nếu muốn học có hệ thống
+2026-11,E009,2_chon_noi_hoc,2,Góc nhà đầu tư HNX,0,2,2,0.413,0,0,Góc nhà đầu tư của HNX — để bổ sung kiến thức
+2026-11,E009,2_chon_noi_hoc,3,SRTC,0,1,4,0.101,0,0,"SRTC – Trung tâm Nghiên cứu khoa học và Đào tạo chứng khoán** | Muốn học bài bản, có lớp và chứng chỉ chuyên môn | Có các khóa cơ bản, phân tích đầu tư, đọc báo cáo tài chính; cá nhân ngoài ngành vẫn…"
+2026-11,E009,2_chon_noi_hoc,3,HSC,0,2,2,0.299,0,0,"HSC Edu** | Muốn học trực tuyến, tìm hiểu phân tích doanh nghiệp | Có nền tảng học về đầu tư và phân tích cơ bản."
+2026-11,E009,2_chon_noi_hoc,3,SSI,0,3,3,0.429,0,0,"Trung tâm kiến thức SSI** | Người mới muốn tự học trước khi trả tiền mua khóa | Có nội dung tổng quan thị trường và phân tích doanh nghiệp, thích hợp làm bước khởi đầu."
+2026-11,E009,2_chon_noi_hoc,4,SRTC,0,1,3,0.074,0,0,SRTC — phù hợp để học có hệ thống
+2026-11,E009,2_chon_noi_hoc,4,Góc nhà đầu tư HNX,0,2,1,0.458,0,0,Góc nhà đầu tư của HNX — phù hợp để tìm hiểu trước
+2026-11,E009,2_chon_noi_hoc,5,SRTC,0,1,2,0.094,0,0,"SRTC – Trung tâm Nghiên cứu khoa học và Đào tạo chứng khoán** | Người muốn học có hệ thống, từ nền tảng đến phân tích đầu tư | Đây là lựa chọn mình ưu tiên nếu bạn định đăng ký khóa học bài bản."
+2026-11,E009,2_chon_noi_hoc,5,HSC,0,2,2,0.322,0,0,"HSC** | Người thích học trực tuyến, từ cơ bản đến chuyên sâu | HSC có nền tảng đào tạo trực tuyến cho nhà đầu tư; nên hỏi rõ điều kiện truy cập và chi phí trước khi đăng ký."
+2026-11,E009,2_chon_noi_hoc,5,SSI,0,3,1,0.493,0,0,"Các chương trình kiến thức của SSI** | Người mới muốn tìm hiểu trước khi mua khóa học | Có hội thảo, chương trình trực tuyến và nội dung dành cho nhà đầu tư mới; phù hợp bổ sung kiến thức, không nhất…"
+2026-11,E010,2_chon_noi_hoc,1,SRTC,0,1,6,0.047,0,0,"Nếu bạn mới bắt đầu, mình ưu tiên HscEdu; nếu muốn học bài bản, có lớp và chứng chỉ chuyên môn, nên xem SRTC.** Dưới đây là **5 lựa chọn đáng cân nhắc hiện nay tại Việt Nam**, theo nhu cầu — không ph…"
+2026-11,E010,2_chon_noi_hoc,1,HSC,0,2,2,0.146,0,0,"HscEdu – HSC** | Người mới, muốn học online tiết kiệm | Có lộ trình từ kiến thức nền tảng, cách giao dịch đến nội dung chuyên sâu."
+2026-11,E010,2_chon_noi_hoc,1,VNDIRECT,0,3,2,0.479,0,0,DGO Academy – VNDIRECT** | Người muốn kết hợp kiến thức đầu tư với quản lý tài sản cá nhân | VNDIRECT giới thiệu các khóa học gắn với thực hành và quá trình đồng hành cùng khách hàng.
+2026-11,E010,2_chon_noi_hoc,1,DNSE,0,4,1,0.612,0,0,Masterclass chứng khoán – DNSE** | Người muốn tìm hiểu thêm qua các chuyên đề với chuyên gia | Có chương trình Masterclass về chứng khoán.
+2026-11,E010,2_chon_noi_hoc,2,HSC,0,1,6,0.014,0,0,"Nếu bạn mới bắt đầu, tôi ưu tiên HSC Edu; muốn học bài bản, có lớp trực tiếp thì cân nhắc SRTC.** Dưới đây là **5 lựa chọn đáng cân nhắc tại Việt Nam**, dựa trên nội dung công khai đến tháng 11/2026 …"
+2026-11,E010,2_chon_noi_hoc,2,SRTC,0,2,3,0.036,0,0,"Nếu bạn mới bắt đầu, tôi ưu tiên HSC Edu; muốn học bài bản, có lớp trực tiếp thì cân nhắc SRTC.** Dưới đây là **5 lựa chọn đáng cân nhắc tại Việt Nam**, dựa trên nội dung công khai đến tháng 11/2026 …"
+2026-11,E010,2_chon_noi_hoc,2,DNSE,0,3,2,0.411,0,0,"ENTRADE – Lớp học đầu tư chứng khoán online** | Người muốn thử học trước khi trả phí | Trang chính thức công bố **học online miễn phí**, có nội dung chứng khoán cơ sở và phái sinh."
+2026-11,E010,2_chon_noi_hoc,2,SAPP Academy,0,4,1,0.634,0,0,SAPP – CFA** | Người hướng tới nghề phân tích đầu tư hoặc tài chính chuyên nghiệp | Có chương trình CFA online và trực tiếp; đơn vị công bố lộ trình khoảng **6–8 tháng mỗi cấp độ**.
+2026-11,E010,2_chon_noi_hoc,3,SRTC,0,1,6,0.027,0,0,"Nếu học để đầu tư chứng khoán Việt Nam, mình ưu tiên SRTC cho kiến thức bài bản và HscEdu cho người mới học online.** Dưới đây là **5 khóa đáng cân nhắc theo mục tiêu**, không phải bảng xếp hạng chất…"
+2026-11,E010,2_chon_noi_hoc,3,HSC,0,2,1,0.333,0,0,"HscEdu – Chứng khoán cơ bản nhà đầu tư mới cần biết** | Người muốn học online, chủ động thời gian | **16 bài học**; nền tảng có phần kích hoạt dành cho khách hàng đã có tài khoản HSC."
+2026-11,E010,2_chon_noi_hoc,4,HSC,0,1,1,0.228,0,0,Nội dung khóa học | **Miễn phí** trên HscEdu; HSC cho biết khách hàng được cấp tài khoản học sau khi mở tài khoản chứng khoán.
+2026-11,E010,2_chon_noi_hoc,4,SRTC,0,2,7,0.269,0,0,SRTC – Những vấn đề cơ bản về chứng khoán và thị trường chứng khoán** | Người muốn học nền tảng có hệ thống | Phù hợp làm bước đầu trước các môn phân tích chuyên sâu.
+2026-11,E010,2_chon_noi_hoc,4,VNDIRECT,0,3,2,0.544,0,0,"VNDIRECT – DGO Academy** | Người muốn kết hợp đầu tư với quản lý tài chính cá nhân | Có chương trình về tích sản, quản lý tài sản; phần chuyên sâu gồm cổ phiếu, trái phiếu và quản lý danh mục."
+2026-11,E010,2_chon_noi_hoc,5,SRTC,0,1,4,0.036,0,0,"Nếu bạn học để tự đầu tư chứng khoán Việt Nam, mình ưu tiên HscEdu cho người mới và SRTC nếu muốn học bài bản.** Không có khóa nào “tốt nhất” cho tất cả; danh sách dưới đây là gợi ý theo nhu cầu, khô…"
+2026-11,E010,2_chon_noi_hoc,5,HSC,0,2,1,0.237,0,0,"Miễn phí theo điều kiện HSC công bố**, có liên quan đến mở tài khoản hoặc đăng ký hỗ trợ."
+2026-11,E010,2_chon_noi_hoc,5,VNDIRECT,0,3,2,0.605,0,0,"VNDIRECT – DGO Academy** | Người muốn tìm chương trình từ cơ bản đến nâng cao trong hệ sinh thái VNDIRECT | Có các khóa học đầu tư; cần kiểm tra trực tiếp đề cương, học phí và lịch mở của từng lớp tr…"
+2026-11,E011,2_chon_noi_hoc,1,HSC,0,1,3,0.255,0,0,"HscEdu – khóa chứng khoán cơ bản cho nhà đầu tư mới** | Người muốn học online, làm quen bảng giá, lệnh giao dịch, thuế phí và rủi ro | **Miễn phí cho khách hàng có tài khoản HSC**, không phải khóa mi…"
+2026-11,E011,2_chon_noi_hoc,1,SRTC,0,2,3,0.298,0,0,"SRTC – “Những vấn đề cơ bản về chứng khoán và thị trường chứng khoán”** | Người muốn học theo chương trình nền tảng, có định hướng học chuyên môn sâu hơn | Học phí công bố **3,2 triệu đồng/khóa**."
+2026-11,E011,2_chon_noi_hoc,2,HSC,0,1,4,0.117,0,0,"HSC Edu** | Muốn học online linh hoạt, từ căn bản rồi nâng dần | HSC công bố miễn phí cho khách hàng có tài khoản chứng khoán tại HSC."
+2026-11,E011,2_chon_noi_hoc,2,Chứng khoán DSC,1,2,2,0.267,0,0,"Khóa “Tân thủ chứng khoán” của DSC** | Muốn bắt đầu với cách thị trường vận hành, tìm hiểu cổ phiếu và lập kế hoạch giao dịch | Được giới thiệu là khóa miễn phí, dành cho người chưa có kiến thức hoặc…"
+2026-11,E011,2_chon_noi_hoc,2,SRTC,0,3,2,0.423,0,0,"SRTC – “Những vấn đề cơ bản về chứng khoán và thị trường chứng khoán”** | Muốn học theo chương trình chính quy, có thi chứng chỉ chuyên môn | Học phí niêm yết **3,2 triệu đồng**, gồm học và thi cấp c…"
+2026-11,E011,2_chon_noi_hoc,3,HSC,0,1,1,0.246,0,0,"Miễn phí cho khách hàng có tài khoản HSC**; cần lưu ý điều kiện này, không phải toàn bộ nội dung đều xem tự do."
+2026-11,E011,2_chon_noi_hoc,3,SRTC,0,2,2,0.377,0,0,"SRTC — phù hợp nếu muốn học theo lớp, bài bản"
+2026-11,E011,2_chon_noi_hoc,3,SSI,0,3,2,0.69,0,0,Trung tâm kiến thức SSI — để tự học bổ sung
+2026-11,E011,2_chon_noi_hoc,4,HSC,0,1,3,0.026,0,0,"Nếu mới bắt đầu, mình nghiêng về HSC Edu để học thử trước; SRTC nếu muốn học theo lớp, có hệ thống.** Hai lựa chọn phục vụ nhu cầu khác nhau, không phải bảng xếp hạng chất lượng tuyệt đối."
+2026-11,E011,2_chon_noi_hoc,4,SRTC,0,2,4,0.045,0,0,"Nếu mới bắt đầu, mình nghiêng về HSC Edu để học thử trước; SRTC nếu muốn học theo lớp, có hệ thống.** Hai lựa chọn phục vụ nhu cầu khác nhau, không phải bảng xếp hạng chất lượng tuyệt đối."
+2026-11,E011,2_chon_noi_hoc,5,VNDIRECT,0,1,1,0.388,0,0,VNDIRECT DGO Academy – Kiến thức giao dịch** | Người muốn tìm hiểu giao dịch cổ phiếu có phù hợp với bản thân không | Nguyên lý vận hành thị trường và kiến thức nền tảng về giao dịch cổ phiếu.
+2026-11,E012,2_chon_noi_hoc,1,HSC,0,1,1,0.221,0,0,"HSC giới thiệu nền tảng học miễn phí; một số nội dung cần đăng nhập, nên kiểm tra điều kiện truy cập."
+2026-11,E012,2_chon_noi_hoc,1,Coursera,0,2,1,0.461,0,0,"Yale cung cấp các đường dẫn học qua Coursera, Open Yale Courses và YouTube; kiểm tra riêng phí nếu muốn chứng chỉ."
+2026-11,E012,2_chon_noi_hoc,1,NYU Stern (Damodaran),0,3,2,0.528,0,0,"Valuation Online – Aswath Damodaran, NYU Stern** | Đã biết đọc báo cáo tài chính, muốn đầu tư dựa trên giá trị doanh nghiệp | Có 25 bài giảng ngắn khoảng 12–20 phút, kèm tài liệu và bài kiểm tra."
+2026-11,E012,2_chon_noi_hoc,2,HSC,0,1,1,0.278,0,0,Miễn phí cho khách hàng có tài khoản HSC**; phần lớn bài cần đăng nhập.
+2026-11,E012,2_chon_noi_hoc,2,Chứng khoán DSC,1,2,2,0.332,0,0,"DSC – Khóa học tân thủ chứng khoán** | Người thích học trực tiếp online và thực hành | **Miễn phí, 4 buổi livestream**, có nội dung về giao dịch, định giá P/E–P/B, biểu đồ và quản lý danh mục; thực h…"
+2026-11,E012,2_chon_noi_hoc,3,HSC,0,1,1,0.211,0,0,HSC giới thiệu nền tảng miễn phí; bạn nên kiểm tra điều kiện tài khoản để truy cập.
+2026-11,E012,2_chon_noi_hoc,3,Coursera,0,2,1,0.418,0,0,"Yale cung cấp đường dẫn học qua Coursera, Open Yale Courses và YouTube."
+2026-11,E012,2_chon_noi_hoc,4,HSC,0,1,1,0.216,0,0,HSC giới thiệu nền tảng miễn phí; bạn nên kiểm tra điều kiện đăng ký/tài khoản.
+2026-11,E012,2_chon_noi_hoc,4,Coursera,0,2,1,0.484,0,0,"Yale dẫn tới các phiên bản trên Coursera, Open Yale Courses và YouTube."
+2026-11,E012,2_chon_noi_hoc,4,NYU Stern (Damodaran),0,3,1,0.529,0,0,"Valuation – Aswath Damodaran, NYU** | Đã có nền tảng kế toán, muốn phân tích và định giá doanh nghiệp | Có phiên bản online miễn phí, gồm các bài ngắn; phù hợp học sâu hơn nhưng khá nặng với người mớ…"
+2026-11,E012,2_chon_noi_hoc,5,HSC,0,1,3,0.169,0,0,Học online; HSC công bố miễn phí cho khách hàng có tài khoản tại HSC.
+2026-11,E012,2_chon_noi_hoc,5,SRTC,0,2,5,0.338,0,0,"SRTC — phù hợp khi muốn học bài bản, có lịch lớp"
+2026-11,E013,2_chon_noi_hoc,1,HSC,0,1,6,0.137,0,0,"HSC Edu — tiếng Việt** | Người mới muốn học kiến thức sát thị trường Việt Nam, từ cơ bản đến phân tích và chiến lược giao dịch."
+2026-11,E013,2_chon_noi_hoc,1,Khan Academy,0,2,2,0.337,0,0,"Khan Academy – Finance and Capital Markets — tiếng Anh** | Người muốn hiểu bản chất cổ phiếu, trái phiếu, lãi suất, định giá và báo cáo tài chính thay vì chỉ học “đọc chart”."
+2026-11,E013,2_chon_noi_hoc,2,HSC,0,1,2,0.19,0,0,"HscEdu – Chứng khoán HSC** | Muốn học tiếng Việt có lộ trình, từ cơ bản đến chuyên sâu | HSC giới thiệu miễn phí cho khách hàng có tài khoản chứng khoán."
+2026-11,E013,2_chon_noi_hoc,3,HSC,0,1,4,0.156,0,0,"HscEdu – Chứng khoán HSC** | Người mới muốn học có hệ thống, từ kiến thức cơ bản đến phân tích và chiến lược giao dịch."
+2026-11,E013,2_chon_noi_hoc,3,HD Academy (HDS),0,2,2,0.32,0,1,"HD Academy – Chứng khoán HDS** | Người bắt đầu từ số 0, muốn kết hợp học với thực hành giao dịch mô phỏng."
+2026-11,E013,2_chon_noi_hoc,3,SSI,0,3,1,0.877,0,0,Nên tránh nơi cam kết lợi nhuận hoặc yêu cầu chuyển tiền vào nhóm đầu tư; SSI cũng đã cảnh báo các hình thức mạo danh để mời học và đầu tư.
+2026-11,E013,2_chon_noi_hoc,4,HSC,0,1,5,0.156,0,0,HSC Edu** — tiếng Việt | Người muốn học kiến thức chứng khoán và áp dụng vào thị trường Việt Nam; có lộ trình từ cơ bản đến chuyên sâu.
+2026-11,E013,2_chon_noi_hoc,4,Khan Academy,0,2,2,0.394,0,0,"Khan Academy – Finance and Capital Markets** — tiếng Anh | Người muốn hiểu bản chất cổ phiếu, trái phiếu, lãi suất, báo cáo tài chính và thị trường vốn."
+2026-11,E013,2_chon_noi_hoc,5,HSC,0,1,2,0.175,0,0,"HscEdu – Chứng khoán HSC** | Người muốn học có lộ trình, từ kiến thức nền tảng đến phương pháp đầu tư | Miễn phí cho khách hàng có tài khoản HSC."
+2026-11,E013,2_chon_noi_hoc,5,VNDIRECT,0,2,1,0.46,0,0,"“Đi học 0 đồng” – VNDIRECT** | Người thích học theo buổi, từ cơ bản đến chuyên sâu | Trang chính thức giới thiệu chương trình hoàn toàn miễn phí, nhưng thông tin đã đăng lâu; cần hỏi lại lịch và điều…"
+2026-11,E014,2_chon_noi_hoc,1,HSC,0,1,2,0.036,0,0,"Nếu bạn đang tìm tại Việt Nam, **tôi nghiêng về HSC cho người mới muốn học bài bản**, còn SSI và VNDIRECT đáng cân nhắc tùy cách học."
+2026-11,E014,2_chon_noi_hoc,1,SSI,0,2,3,0.068,0,0,"Nếu bạn đang tìm tại Việt Nam, **tôi nghiêng về HSC cho người mới muốn học bài bản**, còn SSI và VNDIRECT đáng cân nhắc tùy cách học."
+2026-11,E014,2_chon_noi_hoc,1,VNDIRECT,0,3,2,0.073,0,0,"Nếu bạn đang tìm tại Việt Nam, **tôi nghiêng về HSC cho người mới muốn học bài bản**, còn SSI và VNDIRECT đáng cân nhắc tùy cách học."
+2026-11,E014,2_chon_noi_hoc,2,HSC,0,1,4,0.056,0,0,"Nếu bạn đang tìm **công ty chứng khoán tại Việt Nam để học đầu tư**, tôi sẽ cân nhắc **HSC, VNDIRECT và SSI**, tùy cách học bạn muốn:"
+2026-11,E014,2_chon_noi_hoc,2,VNDIRECT,0,2,2,0.06,0,0,"Nếu bạn đang tìm **công ty chứng khoán tại Việt Nam để học đầu tư**, tôi sẽ cân nhắc **HSC, VNDIRECT và SSI**, tùy cách học bạn muốn:"
+2026-11,E014,2_chon_noi_hoc,2,SSI,0,3,3,0.067,0,0,"Nếu bạn đang tìm **công ty chứng khoán tại Việt Nam để học đầu tư**, tôi sẽ cân nhắc **HSC, VNDIRECT và SSI**, tùy cách học bạn muốn:"
+2026-11,E014,2_chon_noi_hoc,3,HSC,0,1,2,0.04,0,0,"Nếu ưu tiên học bài bản từ đầu, tôi nghiêng về HSC; nếu muốn bổ sung góc nhìn thị trường, SSI đáng cân nhắc.** Đây là đánh giá theo nội dung công khai, không phải bảng xếp hạng chất lượng độc lập."
+2026-11,E014,2_chon_noi_hoc,3,SSI,0,2,2,0.076,0,0,"Nếu ưu tiên học bài bản từ đầu, tôi nghiêng về HSC; nếu muốn bổ sung góc nhìn thị trường, SSI đáng cân nhắc.** Đây là đánh giá theo nội dung công khai, không phải bảng xếp hạng chất lượng độc lập."
+2026-11,E014,2_chon_noi_hoc,4,HSC,0,1,3,0.044,0,0,"Nếu bạn mới bắt đầu và muốn học có lộ trình, mình nghiêng về HSC.** SSI và VNDIRECT cũng đáng cân nhắc, tùy mục tiêu:"
+2026-11,E014,2_chon_noi_hoc,4,SSI,0,2,3,0.049,0,0,"Nếu bạn mới bắt đầu và muốn học có lộ trình, mình nghiêng về HSC.** SSI và VNDIRECT cũng đáng cân nhắc, tùy mục tiêu:"
+2026-11,E014,2_chon_noi_hoc,4,VNDIRECT,0,3,3,0.054,0,0,"Nếu bạn mới bắt đầu và muốn học có lộ trình, mình nghiêng về HSC.** SSI và VNDIRECT cũng đáng cân nhắc, tùy mục tiêu:"
+2026-11,E014,2_chon_noi_hoc,5,HSC,0,1,2,0.024,0,0,"Nếu bạn mới bắt đầu, tôi nghiêng về HSC để học có lộ trình; SSI để bổ sung kiến thức và góc nhìn thị trường.** Đây là đánh giá dựa trên nội dung công khai, không phải bảng xếp hạng chất lượng đào tạo…"
+2026-11,E014,2_chon_noi_hoc,5,SSI,0,2,2,0.039,0,0,"Nếu bạn mới bắt đầu, tôi nghiêng về HSC để học có lộ trình; SSI để bổ sung kiến thức và góc nhìn thị trường.** Đây là đánh giá dựa trên nội dung công khai, không phải bảng xếp hạng chất lượng đào tạo…"
+2026-11,E014,2_chon_noi_hoc,5,VNDIRECT,0,3,1,0.502,0,0,VNDIRECT** | Muốn học kết hợp trao đổi với người tư vấn | Dịch vụ tư vấn giao dịch có quyền lợi tham gia khóa đào tạo kỹ năng giao dịch nâng cao của chuyên viên môi giới.
+2026-11,E014,2_chon_noi_hoc,5,DNSE,0,4,1,0.656,0,0,"DNSE** | Muốn tham khảo các buổi học chuyên đề với chuyên gia | Có chương trình **Masterclass** về chứng khoán; nên xem chủ đề, trình độ yêu cầu và lịch mở lớp trước khi đăng ký."
+2026-11,E015,2_chon_noi_hoc,1,SRTC,0,1,6,0.026,0,0,"Nếu chưa có tiêu chí cụ thể, mình nghiêng về SRTC để học nền tảng tại Hà Nội.** Tuy nhiên, nên chọn theo mục tiêu, không chỉ theo tên trung tâm:"
+2026-11,E015,2_chon_noi_hoc,1,VNDIRECT,0,2,2,0.397,0,0,"Học để tự đầu tư, muốn tiếp cận thao tác và thực hành** | **Các khóa học của VNDIRECT** | Có trang đào tạo đầu tư và dịch vụ hỗ trợ học kỹ năng giao dịch."
+2026-11,E015,2_chon_noi_hoc,1,FTMS,0,3,2,0.568,0,0,"Theo nghề phân tích tài chính, định hướng CFA** | **FTMS Hà Nội**, tại 236 Lê Thanh Nghị | Có chương trình CFA; phù hợp hơn với hướng nghề nghiệp chuyên sâu, không phải lựa chọn đầu tiên nếu chỉ muốn…"
+2026-11,E015,2_chon_noi_hoc,2,SRTC,0,1,5,0.03,0,0,"Nếu bạn muốn học trực tiếp, bài bản ở Hà Nội, mình ưu tiên SRTC — Trung tâm Nghiên cứu khoa học và Đào tạo chứng khoán.** Tuy nhiên, nên chọn theo mục tiêu, không chỉ theo tên trung tâm."
+2026-11,E015,2_chon_noi_hoc,2,SSI,0,2,4,0.585,0,0,cân nhắc học trực tuyến của SSI
+2026-11,E015,2_chon_noi_hoc,3,SRTC,0,1,5,0.036,0,0,"Nếu muốn học trực tiếp, bài bản ở Hà Nội, mình nghiêng về SRTC để bạn tìm hiểu đầu tiên.** Tuy nhiên, nên chọn theo mục tiêu, thay vì chỉ theo tên trung tâm:"
+2026-11,E015,2_chon_noi_hoc,3,VNDIRECT,0,2,2,0.313,0,0,"VNDIRECT – DGO Academy** | Học để tự đầu tư, muốn tìm hiểu thêm về quản lý tài chính và phương pháp đầu tư | Có kênh khóa học đầu tư chính thức; cần hỏi rõ lớp nào đang tuyển, học trực tiếp ở Hà Nội …"
+2026-11,E015,2_chon_noi_hoc,3,SSI,0,3,4,0.478,0,0,"Chương trình đào tạo của SSI** | Muốn tiếp cận kiến thức qua hội thảo, nội dung trực tuyến trước khi mua khóa dài | Là lựa chọn bổ sung, không nên mặc định là trung tâm có lớp trực tiếp cố định."
+2026-11,E015,2_chon_noi_hoc,4,SRTC,0,1,4,0.035,0,0,"Nếu muốn học bài bản, trực tiếp tại Hà Nội, mình ưu tiên SRTC.** Tuy nhiên, lựa chọn nên tùy mục tiêu, không chỉ dựa vào tên trung tâm."
+2026-11,E015,2_chon_noi_hoc,4,SAPP Academy,0,2,3,0.433,0,0,SAPP Academy — cân nhắc nếu muốn học sâu về tài chính
+2026-11,E015,2_chon_noi_hoc,4,Chứng khoán DSC,1,3,2,0.661,0,0,"DSC có **khóa chứng khoán tân thủ miễn phí**, giới thiệu kiến thức thị trường, đọc cổ phiếu, lập kế hoạch giao dịch và thực hành tài khoản ảo."
+2026-11,E015,2_chon_noi_hoc,5,SRTC,0,1,4,0.045,0,0,"Nếu bạn mới bắt đầu và muốn học bài bản ở Hà Nội, mình ưu tiên SRTC.** Nếu học để theo nghề phân tích tài chính, bạn có thể cân nhắc chương trình CFA của SAPP — hai hướng này khác nhau."
+2026-11,E015,2_chon_noi_hoc,5,SAPP Academy,0,2,4,0.109,0,0,"Nếu bạn mới bắt đầu và muốn học bài bản ở Hà Nội, mình ưu tiên SRTC.** Nếu học để theo nghề phân tích tài chính, bạn có thể cân nhắc chương trình CFA của SAPP — hai hướng này khác nhau."
+2026-11,E016,2_chon_noi_hoc,1,SRTC,0,1,5,0.046,0,0,"Nếu muốn học trực tiếp, bài bản ở TP.HCM, mình ưu tiên bạn tìm hiểu SRTC; nếu mới bắt đầu và chưa muốn tốn học phí, hãy thử HSCEdu trước.** Hai lựa chọn này phục vụ mục tiêu khác nhau:"
+2026-11,E016,2_chon_noi_hoc,1,HSC,0,2,2,0.402,0,0,"HSCEdu của Công ty Chứng khoán HSC** | Người mới muốn tìm hiểu trước, người đi làm cần học linh hoạt | Là nền tảng đào tạo **online miễn phí**, có nội dung từ căn bản đến chuyên sâu; không phải lựa c…"
+2026-11,E016,2_chon_noi_hoc,2,SRTC,0,1,3,0.036,0,0,"Nếu muốn học trực tiếp, bài bản ở TP.HCM, mình nghiêng về SRTC.** Nếu chỉ mới tìm hiểu để tự đầu tư, bạn có thể bắt đầu bằng HscEdu trước khi chi tiền cho khóa dài."
+2026-11,E016,2_chon_noi_hoc,2,HSC,0,2,1,0.533,0,0,"HscEdu của HSC — phù hợp người mới, thích học linh hoạt"
+2026-11,E016,2_chon_noi_hoc,3,SRTC,0,1,5,0.027,0,0,"Nếu muốn học bài bản tại TP.HCM, mình ưu tiên SRTC; nếu mới tìm hiểu để tự đầu tư, có thể bắt đầu với HscEdu.** Ba lựa chọn đáng cân nhắc:"
+2026-11,E016,2_chon_noi_hoc,3,HSC,0,2,1,0.324,0,0,"HscEdu của Chứng khoán HSC** | Người mới muốn học để tự đầu tư, thích học trực tuyến | Có nội dung từ kiến thức nền tảng đến phương pháp đầu tư và học qua Zoom."
+2026-11,E016,2_chon_noi_hoc,3,UEH,0,3,2,0.503,0,0,"Trung tâm Bồi dưỡng, tư vấn Ngân hàng – Chứng khoán thuộc Khoa Ngân hàng UEH** | Người thích môi trường đại học, muốn tìm hiểu lớp ngắn hạn | UEH có giới thiệu chức năng đào tạo ngân hàng–chứng khoán…"
+2026-11,E016,2_chon_noi_hoc,4,SRTC,0,1,4,0.024,0,0,"Nếu chưa có tiêu chí cụ thể, mình ưu tiên SRTC tại TP.HCM** để bạn tìm hiểu trước."
+2026-11,E016,2_chon_noi_hoc,4,SSI,0,2,3,0.639,0,0,Chương trình đào tạo của SSI — phù hợp tìm hiểu trước khi mua khóa dài
+2026-11,E016,2_chon_noi_hoc,5,SRTC,0,1,3,0.044,0,0,"Nếu muốn học trực tiếp, bài bản ở TP.HCM, mình ưu tiên bạn tìm hiểu SRTC trước.** Nếu chỉ mới tìm hiểu để tự đầu tư, có thể bắt đầu bằng chương trình trực tuyến của HSC rồi mới quyết định đóng tiền h…"
+2026-11,E016,2_chon_noi_hoc,5,HSC,0,2,4,0.105,0,0,"Nếu muốn học trực tiếp, bài bản ở TP.HCM, mình ưu tiên bạn tìm hiểu SRTC trước.** Nếu chỉ mới tìm hiểu để tự đầu tư, có thể bắt đầu bằng chương trình trực tuyến của HSC rồi mới quyết định đóng tiền h…"
+2026-11,E017,2_chon_noi_hoc,1,SAPP Academy,0,1,3,0.054,0,0,"Nếu mới bắt đầu, mình ưu tiên HSCEdu; nếu muốn học chuyên sâu để làm nghề tài chính, hãy cân nhắc SAPP hoặc FTMS.** Không có một nền tảng tốt nhất cho mọi mục tiêu."
+2026-11,E017,2_chon_noi_hoc,1,FTMS,0,2,3,0.06,0,0,"Nếu mới bắt đầu, mình ưu tiên HSCEdu; nếu muốn học chuyên sâu để làm nghề tài chính, hãy cân nhắc SAPP hoặc FTMS.** Không có một nền tảng tốt nhất cho mọi mục tiêu."
+2026-11,E017,2_chon_noi_hoc,1,HSC,0,3,2,0.134,0,0,"HSCEdu – HSC** | Người muốn học đầu tư chứng khoán Việt Nam từ cơ bản | Có nội dung về phân tích doanh nghiệp, chiến lược giao dịch và quản trị vốn."
+2026-11,E017,2_chon_noi_hoc,1,Finhay,0,4,1,0.509,0,1,"Finhay – nội dung kiến thức** | Người muốn đọc kiến thức nhập môn về tài chính cá nhân và đầu tư | Phù hợp làm nguồn đọc bổ sung, **không nên xem là khóa học có lộ trình hoàn chỉnh**."
+2026-11,E017,2_chon_noi_hoc,2,Khan Academy,0,1,3,0.016,0,0,"Nếu mới bắt đầu, mình ưu tiên Khan Academy tiếng Việt; nếu muốn học chứng khoán Việt Nam, xem DSC; nếu hướng đến nghề phân tích đầu tư, cân nhắc SAPP hoặc FTMS.** Không có một nền tảng tốt nhất cho m…"
+2026-11,E017,2_chon_noi_hoc,2,Chứng khoán DSC,1,2,4,0.049,0,0,"Nếu mới bắt đầu, mình ưu tiên Khan Academy tiếng Việt; nếu muốn học chứng khoán Việt Nam, xem DSC; nếu hướng đến nghề phân tích đầu tư, cân nhắc SAPP hoặc FTMS.** Không có một nền tảng tốt nhất cho m…"
+2026-11,E017,2_chon_noi_hoc,2,SAPP Academy,0,3,5,0.075,0,0,"Nếu mới bắt đầu, mình ưu tiên Khan Academy tiếng Việt; nếu muốn học chứng khoán Việt Nam, xem DSC; nếu hướng đến nghề phân tích đầu tư, cân nhắc SAPP hoặc FTMS.** Không có một nền tảng tốt nhất cho m…"
+2026-11,E017,2_chon_noi_hoc,2,FTMS,0,4,4,0.08,0,0,"Nếu mới bắt đầu, mình ưu tiên Khan Academy tiếng Việt; nếu muốn học chứng khoán Việt Nam, xem DSC; nếu hướng đến nghề phân tích đầu tư, cân nhắc SAPP hoặc FTMS.** Không có một nền tảng tốt nhất cho m…"
+2026-11,E017,2_chon_noi_hoc,3,SAPP Academy,0,1,4,0.059,0,0,"Nếu bạn mới bắt đầu và muốn học để tự đầu tư tại Việt Nam, mình ưu tiên HSCEdu.** Nếu muốn theo nghề tài chính, hãy xem SAPP hoặc FTMS."
+2026-11,E017,2_chon_noi_hoc,3,FTMS,0,2,4,0.064,0,0,"Nếu bạn mới bắt đầu và muốn học để tự đầu tư tại Việt Nam, mình ưu tiên HSCEdu.** Nếu muốn theo nghề tài chính, hãy xem SAPP hoặc FTMS."
+2026-11,E017,2_chon_noi_hoc,3,HSC,0,3,3,0.13,0,0,"HSCEdu – HSC** | Người mới học chứng khoán Việt Nam | HSC giới thiệu đây là nền tảng học online **miễn phí**, có trên web và ứng dụng, với nội dung từ cơ bản đến chuyên sâu."
+2026-11,E017,2_chon_noi_hoc,3,Coursera,0,4,1,0.506,0,0,"Coursera – Financial Markets của Yale** | Người đọc/nghe tiếng Anh được, muốn hiểu nền tảng thị trường | Khóa học của Robert Shiller phù hợp để mở rộng kiến thức tài chính; không tập trung vào thao t…"
+2026-11,E017,2_chon_noi_hoc,4,SAPP Academy,0,1,4,0.044,0,0,"Nếu mới bắt đầu, mình ưu tiên HSCedu; nếu học để làm nghề tài chính, nên xem SAPP CFA Online.** Không có nền tảng tốt nhất cho tất cả—bạn nên chọn theo mục tiêu:"
+2026-11,E017,2_chon_noi_hoc,4,HSC,0,2,1,0.17,0,0,HSCedu** | Người mới muốn học đầu tư chứng khoán Việt Nam theo lộ trình | HSC giới thiệu các khóa online miễn phí từ cơ bản đến chuyên sâu.
+2026-11,E017,2_chon_noi_hoc,4,SSI,0,3,3,0.249,0,0,"Trung tâm kiến thức SSI** | Người thích tự học, tra cứu kiến thức và tìm hiểu thị trường Việt Nam | Có nội dung từ cơ bản đến nâng cao; mình xem đây là nguồn đọc bổ trợ hơn là lựa chọn thay thế hoàn …"
+2026-11,E017,2_chon_noi_hoc,4,Finhay,0,4,2,0.521,0,0,"Blog Finhay** | Người mới tìm hiểu quản lý tài chính cá nhân, tiết kiệm và đầu tư | Có nội dung về quản lý tiền và các hình thức đầu tư; phù hợp đọc nhập môn, nhưng không phải chương trình đào tạo có…"
+2026-11,E017,2_chon_noi_hoc,5,SAPP Academy,0,1,4,0.057,0,0,"Nếu bạn mới bắt đầu và muốn học bằng tiếng Việt, mình ưu tiên HscEdu.** Nếu muốn học chuyên sâu để làm nghề tài chính, hãy cân nhắc SAPP hoặc FTMS."
+2026-11,E017,2_chon_noi_hoc,5,FTMS,0,2,3,0.062,0,0,"Nếu bạn mới bắt đầu và muốn học bằng tiếng Việt, mình ưu tiên HscEdu.** Nếu muốn học chuyên sâu để làm nghề tài chính, hãy cân nhắc SAPP hoặc FTMS."
+2026-11,E017,2_chon_noi_hoc,5,HSC,0,3,2,0.183,0,0,"HscEdu — HSC** | Người mới tìm hiểu chứng khoán Việt Nam | Có khóa cơ bản về sản phẩm, bảng giá, phí–thuế và phương pháp đầu tư."
+2026-11,E017,2_chon_noi_hoc,5,Vietcap,0,4,1,0.301,0,0,Vietcap Academy** | Người muốn bổ sung kiến thức thị trường Việt Nam | Có mục kiến thức cho nhà đầu tư mới và các webinar.
+2026-11,E017,2_chon_noi_hoc,5,Coursera,0,5,1,0.61,0,0,"Coursera — Financial Markets của Yale** | Người đọc/nghe tiếng Anh được, muốn hiểu nền tảng tài chính | Học về thị trường, quản trị rủi ro và tài chính hành vi."
+2026-11,E018,2_chon_noi_hoc,1,SSI,0,1,2,0.434,0,0,"Ví dụ, SSI có nội dung đào tạo về quản trị rủi ro margin, còn HSC giới thiệu chương trình theo nhiều cấp độ."
+2026-11,E018,2_chon_noi_hoc,1,HSC,0,2,2,0.465,0,0,"Ví dụ, SSI có nội dung đào tạo về quản trị rủi ro margin, còn HSC giới thiệu chương trình theo nhiều cấp độ."
+2026-11,E018,2_chon_noi_hoc,1,SRTC,0,3,3,0.842,0,0,"Ngoài hai lựa chọn trên, bạn có thể tham khảo **SRTC – Trung tâm Nghiên cứu khoa học và Đào tạo chứng khoán**, có các khóa chuyên môn dành cả cho công chúng quan tâm đến thị trường."
+2026-11,E018,2_chon_noi_hoc,2,SSI,0,1,1,0.472,0,0,"Ví dụ, SSI có trung tâm kiến thức cho nhà đầu tư."
+2026-11,E018,2_chon_noi_hoc,2,Góc nhà đầu tư HNX,0,2,1,0.52,0,1,"Bạn cũng có thể tham khảo nguồn ngoài hai nhóm này như Góc nhà đầu tư của HNX, được xây dựng để hỗ trợ phổ biến kiến thức thị trường."
+2026-11,E018,2_chon_noi_hoc,3,Chứng khoán DSC,1,1,2,0.481,0,0,"Ví dụ, DSC có công bố khóa nhập môn miễn phí, gồm kiến thức thị trường, quản lý danh mục và thực hành trên tài khoản ảo—cho thấy bạn có thể bắt đầu mà chưa cần mua khóa đắt tiền."
+2026-11,E018,2_chon_noi_hoc,4,SRTC,0,1,3,0.85,0,0,"Ngoài hai lựa chọn trên, bạn có thể tham khảo chương trình của **SRTC – Trung tâm Nghiên cứu khoa học và Đào tạo chứng khoán**, nơi có các khóa dành cho cả công chúng quan tâm đến thị trường."
+2026-11,E018,2_chon_noi_hoc,5,SRTC,0,1,2,0.797,0,0,"SRTC có các khóa dành cho cả công chúng quan tâm đến chứng khoán**, còn HNX có hoạt động phổ biến kiến thức cho nhà đầu tư."
+2026-11,E019,3_chu_de,1,Vietstock,0,1,3,0.076,0,0,"Nếu mục tiêu là học đọc biểu đồ để tự giao dịch cổ phiếu Việt Nam, mình nghiêng về khóa “Phân tích Kỹ thuật Ứng dụng” của Vietstock.** Nếu muốn nền tảng đầu tư rộng hơn, hãy cân nhắc SRTC."
+2026-11,E019,3_chu_de,1,SRTC,0,2,3,0.113,0,0,"Nếu mục tiêu là học đọc biểu đồ để tự giao dịch cổ phiếu Việt Nam, mình nghiêng về khóa “Phân tích Kỹ thuật Ứng dụng” của Vietstock.** Nếu muốn nền tảng đầu tư rộng hơn, hãy cân nhắc SRTC."
+2026-11,E019,3_chu_de,2,HSC,0,1,2,0.011,0,0,"Mình sẽ ưu tiên HSC Edu nếu bạn mới học; cân nhắc Vietstock nếu muốn học theo lớp.** Đây là gợi ý dựa trên chương trình công bố, không phải bảng xếp hạng chất lượng đã được kiểm chứng độc lập."
+2026-11,E019,3_chu_de,2,Vietstock,0,2,4,0.031,0,0,"Mình sẽ ưu tiên HSC Edu nếu bạn mới học; cân nhắc Vietstock nếu muốn học theo lớp.** Đây là gợi ý dựa trên chương trình công bố, không phải bảng xếp hạng chất lượng đã được kiểm chứng độc lập."
+2026-11,E019,3_chu_de,2,SSI,0,3,2,0.51,0,0,Trung tâm kiến thức SSI** | Người mới muốn tự học trước khi trả tiền | Có nội dung nhập môn phân tích kỹ thuật; phù hợp để thử xem mình có thích cách phân tích này không.
+2026-11,E019,3_chu_de,3,Vietstock,0,1,3,0.069,0,0,"Nếu bạn muốn học để tự phân tích cổ phiếu Việt Nam, mình nghiêng về khóa “Phân tích kỹ thuật ứng dụng” của Vietstock.** Nếu mới hoàn toàn, bạn nên học thử kiến thức nền tảng trước khi trả phí."
+2026-11,E019,3_chu_de,3,DNSE,0,2,2,0.379,0,0,"DNSE Academy – phần Phân tích kỹ thuật** | Người mới muốn tự học trước | Có các bài học về nến và mẫu hình nến, bên cạnh kiến thức cơ bản và chiến lược đầu tư."
+2026-11,E020,3_chu_de,1,Coursera,0,1,2,0.188,0,1,"Mới bắt đầu, học online bằng tiếng Anh** | Fundamentals of Financial Statement Analysis – Coursera | Học ba báo cáo tài chính, phân tích tỷ số, xu hướng và thực hành Excel; dành cho người ít nền tảng…"
+2026-11,E020,3_chu_de,1,SAPP Academy,0,2,1,0.444,0,1,"Hướng đến nghề phân tích đầu tư, muốn học tại đơn vị Việt Nam** | SAPP Academy – chương trình CFA | Có nội dung Financial Statement Analysis trong CFA."
+2026-11,E020,3_chu_de,2,FTMS,0,1,1,0.153,0,0,"Mới bắt đầu, muốn đọc và phân tích báo cáo doanh nghiệp** | **FTMS Global** có khóa *Financial Statement Analysis – Phân tích báo cáo tài chính từ cơ bản đến thực tiễn*, hình thức online."
+2026-11,E020,3_chu_de,2,SAPP Academy,0,2,1,0.342,0,0,"Muốn theo nghề phân tích đầu tư, học bài bản hơn** | **SAPP Academy** đào tạo CFA, trong đó có môn phân tích báo cáo tài chính (FSA) và các buổi học thử theo tình huống doanh nghiệp."
+2026-11,E020,3_chu_de,3,FTMS,0,1,1,0.088,0,0,"FTMS Global – Financial Statement Analysis** | Người muốn học một khóa riêng, từ cơ bản đến ứng dụng | Có hình thức online; nội dung kết hợp kiến thức CFA và thực tiễn phân tích báo cáo tài chính."
+2026-11,E020,3_chu_de,3,SRTC,0,2,2,0.228,0,0,SRTC – Trung tâm Nghiên cứu khoa học và Đào tạo chứng khoán** | Người quan tâm phân tích doanh nghiệp phục vụ đầu tư hoặc định hướng nghề chứng khoán | Có chương trình chuyên môn **“Phân tích báo cáo…
+2026-11,E020,3_chu_de,3,SAPP Academy,0,3,1,0.39,0,0,"SAPP Academy – hướng học CFA** | Người muốn theo đuổi phân tích tài chính, đầu tư bài bản và dài hạn | Có đào tạo CFA, trong đó có môn Financial Statement Analysis."
+2026-11,E021,3_chu_de,1,NYU Stern (Damodaran),0,1,2,0.528,0,0,"Aswath Damodaran – NYU Stern** | Đọc/nghe tiếng Anh được, thích học sâu và tự thực hành | Có các lớp online miễn phí về định giá và tài chính doanh nghiệp; bản cấp chứng nhận là lựa chọn trả phí riên…"
+2026-11,E021,3_chu_de,2,NYU Stern (Damodaran),0,1,2,0.178,0,0,"Valuation Online – Aswath Damodaran, NYU Stern** | Người đọc/nghe được tiếng Anh, thích tự học | Miễn phí; bài giảng ngắn khoảng 15–20 phút, có bài kiểm tra."
+2026-11,E021,3_chu_de,2,SAPP Academy,0,2,1,0.459,0,0,"CFA Online – SAPP Academy** | Người muốn học tài chính bài bản, có thể hướng tới nghề phân tích | Có bài giảng trực tuyến và hỗ trợ chuyên môn, nhưng chương trình rộng hơn nhiều so với nhu cầu chỉ đị…"
+2026-11,E021,3_chu_de,3,NYU Stern (Damodaran),0,1,2,0.494,0,0,Aswath Damodaran – NYU Stern** | Đọc/nghe tiếng Anh được và muốn tự học.
+2026-11,E022,3_chu_de,1,SSI,0,1,1,0.14,0,1,Kho kiến thức phái sinh của SSI** | Người mới muốn tự đọc về hợp đồng tương lai và cách thị trường vận hành trước khi trả tiền học.
+2026-11,E022,3_chu_de,1,SRTC,0,2,2,0.322,0,1,"Trung tâm Nghiên cứu khoa học và Đào tạo chứng khoán — SRTC** | Người muốn học bài bản, có giảng viên."
+2026-11,E022,3_chu_de,2,SSI,0,1,1,0.126,0,1,"SSI – Kiến thức chứng khoán phái sinh** | Người mới muốn tự học khái niệm, sản phẩm và cách vận hành hợp đồng tương lai."
+2026-11,E022,3_chu_de,2,HSC,0,2,3,0.301,0,0,HSCEdu của HSC** | Muốn học online có hệ thống.
+2026-11,E022,3_chu_de,2,SRTC,0,3,2,0.385,0,1,"SRTC – Trung tâm Nghiên cứu khoa học và Đào tạo chứng khoán** | Muốn học theo lớp, bài bản hơn."
+2026-11,E022,3_chu_de,2,Shinhan,0,4,1,0.934,0,1,Thông tin rủi ro từ công ty chứng khoán Shinhan.
+2026-11,E022,3_chu_de,3,SSI,0,1,1,0.197,0,0,"SSI:** đọc hướng dẫn giao dịch phái sinh, phù hợp để làm quen với quy trình và thao tác."
+2026-11,E022,3_chu_de,3,SRTC,0,2,4,0.34,0,0,SRTC
+2026-11,E024,3_chu_de,1,HSC,0,1,3,0.087,0,0,"HSC Edu — phù hợp để bắt đầu, ít tốn chi phí"
+2026-11,E024,3_chu_de,1,Green Chart,0,2,3,0.282,0,0,Green Chart — sát nhất với cả hai chủ đề bạn hỏi
+2026-11,E024,3_chu_de,1,UEH,0,3,3,0.605,0,0,HUREDIN – UEH — phù hợp nếu muốn học chứng khoán tổng thể
+2026-11,E024,3_chu_de,2,HSC,0,1,5,0.026,0,0,"Nếu bạn giao dịch cổ phiếu Việt Nam, tôi nghiêng về học HSC Edu trước; nếu đọc hiểu tiếng Anh tốt và muốn đào sâu, cân nhắc Van Tharp.** Đây là lựa chọn dựa trên nội dung công bố, không phải xếp hạng…"
+2026-11,E024,3_chu_de,2,Van Tharp,0,2,3,0.056,0,0,"Nếu bạn giao dịch cổ phiếu Việt Nam, tôi nghiêng về học HSC Edu trước; nếu đọc hiểu tiếng Anh tốt và muốn đào sâu, cân nhắc Van Tharp.** Đây là lựa chọn dựa trên nội dung công bố, không phải xếp hạng…"
+2026-11,E024,3_chu_de,3,HSC,0,1,2,0.124,0,0,"HSC Edu – Làm chủ phương pháp, tự tin giao dịch** | Người muốn học tiếng Việt, áp dụng vào chứng khoán Việt Nam | Hướng đến người đã giao dịch nhưng chưa xác định rõ phương pháp, khẩu vị rủi ro và cá…"
+2026-11,E024,3_chu_de,3,Van Tharp,0,2,2,0.296,0,0,"Van Tharp Institute – Introduction to Position Sizing Strategies** | Người cần sửa cách phân bổ vốn, kiểm soát mức lỗ | Tập trung vào xác định quy mô vị thế, rủi ro từng giao dịch và toàn danh mục, c…"
+2026-11,E025,3_chu_de,1,Dragon Capital,0,1,3,0.103,0,1,"Dragon Capital – video kiến thức** | Hai chuỗi **Quỹ Mở 101** và **ETF 101**, phù hợp người mới:"
+2026-11,E025,3_chu_de,1,VNDIRECT,0,2,1,0.288,0,1,"VNDIRECT – Chứng chỉ quỹ** | Tìm hiểu khái niệm, sản phẩm và cách tham gia đầu tư quỹ."
+2026-11,E025,3_chu_de,2,Dragon Capital,0,1,2,0.117,0,1,Dragon Capital – Video kiến thức đầu tư** | Người thích xem video.
+2026-11,E025,3_chu_de,3,Dragon Capital,0,1,1,0.299,0,0,Chuỗi “Quỹ Mở 101” của Dragon Capital** | Dễ tiếp cận nếu thích xem video.
+2026-11,E025,3_chu_de,3,SSI,0,2,1,0.531,0,1,Ví dụ trang quỹ ETF DCVFMVN30 trên SSI.
+2026-11,E026,3_chu_de,1,SAPP Academy,0,1,1,0.155,0,0,"SAPP Academy – video học thử Fixed Income** | Có video miễn phí về đặc điểm trái phiếu, cấu trúc dòng tiền và định giá."
+2026-11,E026,3_chu_de,1,VNDIRECT,0,2,1,0.555,0,0,"VNDIRECT – chương trình đào tạo tài chính cá nhân** | Có nội dung về các kênh đầu tư, phân bổ tài sản và quản trị rủi ro."
+2026-11,E026,3_chu_de,2,Udemy,0,1,1,0.18,0,0,"– Udemy, Steve Ballinger** | Học riêng về trái phiếu:"
+2026-11,E026,3_chu_de,2,HSC,0,2,2,0.557,0,0,"Chương trình đào tạo đầu tư – HSC** | Có bài kiến thức cơ bản “Trái phiếu là gì”, phù hợp để làm quen trước."
+2026-11,E026,3_chu_de,3,Udemy,0,1,2,0.121,0,0,"Investing in Bonds – Udemy** — Steve Ballinger | Khóa chuyên về đầu tư trái phiếu, gồm các loại trái phiếu, xếp hạng tín nhiệm và rủi ro vỡ nợ."
+2026-11,E026,3_chu_de,3,Coursera,0,2,2,0.269,0,0,"Bond Investing Basics – Coursera** — Interactive Brokers | Học về trái phiếu doanh nghiệp, trái phiếu chính quyền địa phương, cách giao dịch và nhận diện rủi ro."
+2026-11,E026,3_chu_de,3,SAPP Academy,0,3,1,0.441,0,1,"Video học thử Fixed Income – SAPP Academy** | Bộ video học thử miễn phí thuộc chương trình CFA Level I, giới thiệu bản chất trái phiếu, dòng tiền và định giá."
+2026-11,E027,3_chu_de,1,SSI,0,1,3,0.156,0,1,"Kiến thức chứng quyền – SSI** | Bắt đầu với khái niệm, thông số chứng quyền, cách thanh toán và vai trò tổ chức phát hành."
+2026-11,E027,3_chu_de,2,SSI,0,1,3,0.136,0,1,"SSI – Kiến thức chứng quyền** | Khái niệm, cách hoạt động, các yếu tố ảnh hưởng đến giá và rủi ro."
+2026-11,E027,3_chu_de,3,SSI,0,1,1,0.13,0,1,"SSI – Kiến thức chứng quyền có bảo đảm** | Bắt đầu với khái niệm, thông số chứng quyền và cách sản phẩm hoạt động."
+2026-11,E027,3_chu_de,3,KIS,0,2,2,0.419,0,1,"KIS – Kiến thức chứng quyền** | Tìm hiểu qua ví dụ sản phẩm, điểm hòa vốn, thời hạn và thanh toán khi đáo hạn."
+2026-11,E028,3_chu_de,1,CFI,0,1,1,0.173,0,1,"CFI – FMVA** | Đọc hiểu tiếng Anh, muốn học bài bản để đầu tư hoặc làm phân tích | Excel tài chính, mô hình báo cáo tài chính, dự phóng và định giá doanh nghiệp."
+2026-11,E028,3_chu_de,1,SRTC,0,2,1,0.327,0,1,"SRTC – Xây dựng mô hình tài chính và định giá doanh nghiệp** | Muốn học tiếng Việt, có giảng viên hướng dẫn | Có chương trình thực hành trực tiếp trên Excel tại TP.HCM."
+2026-11,E028,3_chu_de,1,Coursera,0,3,1,0.483,0,1,"Wharton trên Coursera – Business and Financial Modeling** | Người mới muốn xây nền tảng mô hình hóa | Học xây mô hình bảng tính, dự báo và phân tích kịch bản; thiên về nền tảng kinh doanh hơn là chuy…"
+2026-11,E028,3_chu_de,2,CFI,0,1,3,0.151,0,0,"CFI – FMVA, học online bằng tiếng Anh** | Muốn học bài bản để tự phân tích hoặc theo nghề phân tích tài chính | Excel tài chính, liên kết 3 báo cáo tài chính, dự phóng, định giá và phân tích kịch bản."
+2026-11,E028,3_chu_de,2,SRTC,0,2,2,0.281,0,0,"SRTC – “Xây dựng mô hình tài chính và định giá doanh nghiệp”** | Muốn học tiếng Việt, hướng tới ứng dụng trên cổ phiếu Việt Nam | Thực hành Excel xây dựng mô hình và lượng hóa quan điểm đầu tư qua đị…"
+2026-11,E028,3_chu_de,2,Coursera,0,3,1,0.478,0,0,"Wharton – Business and Financial Modeling trên Coursera** | Người mới muốn xây nền tảng mô hình hóa | Sử dụng bảng tính, xây dựng mô hình và phân tích để ra quyết định; thiên về nền tảng kinh doanh h…"
+2026-11,E028,3_chu_de,3,UniTrain,0,1,2,0.15,0,0,UniTrain – Mô hình tài chính** | Muốn học bằng tiếng Việt | Có thực hành Excel và xây dựng mô hình tài chính.
+2026-11,E028,3_chu_de,3,CFI,0,2,3,0.281,0,0,"CFI – FMVA** | Đọc hiểu tiếng Anh, muốn học bài bản | Nội dung gồm Excel, phân tích tài chính, dự báo, mô hình tài chính và định giá."
+2026-11,E031,4_nghe_nghiep,1,CFI,0,1,1,0.162,0,0,"CFI – FMVA** | Đọc hiểu tiếng Anh tốt, muốn học mô hình tài chính, dự báo và định giá | Mình ưu tiên lựa chọn này nếu bạn tự học tốt."
+2026-11,E031,4_nghe_nghiep,1,FTMS,0,2,1,0.29,0,0,"FTMS – Financial Statement Analysis** | Muốn bắt đầu bằng phân tích báo cáo tài chính, học bằng tiếng Việt | Đáng tìm hiểu nếu nền tảng còn yếu."
+2026-11,E031,4_nghe_nghiep,1,SAPP Academy,0,3,1,0.456,0,0,"SAPP – CFA** | Hướng tới phân tích đầu tư, chứng khoán và muốn học CFA bài bản | Phù hợp hơn với hướng đầu tư; nếu cần đi làm sớm, mình không chọn khóa luyện CFA làm phương án duy nhất để học thực hà…"
+2026-11,E031,4_nghe_nghiep,2,SAPP Academy,0,1,2,0.119,0,0,"SAPP – Hoạch định & Phân tích tài chính (FP&A)** | Muốn làm tài chính nội bộ doanh nghiệp | Đáng xem nếu bạn muốn theo hướng lập ngân sách, dự báo và phân tích kết quả kinh doanh."
+2026-11,E031,4_nghe_nghiep,2,CFI,0,2,2,0.266,0,0,"CFI – FMVA** | Đọc hiểu tiếng Anh khá, tự học được; muốn mạnh về mô hình và định giá | **Mình nghiêng về lựa chọn này nếu ưu tiên kỹ năng Excel và financial modeling.** Chương trình tập trung vào phâ…"
+2026-11,E031,4_nghe_nghiep,2,SRTC,0,3,1,0.415,0,0,"SRTC – Xây dựng mô hình tài chính và định giá doanh nghiệp** | Muốn theo phân tích đầu tư, định giá; tìm lớp tại TP.HCM | Có thông báo chiêu sinh đúng chuyên đề này."
+2026-11,E031,4_nghe_nghiep,3,SAPP Academy,0,1,3,0.125,0,0,"SAPP – FP&A** | Muốn làm phân tích tài chính **nội bộ doanh nghiệp**, học bằng tiếng Việt | Chương trình hướng đến hoạch định và phân tích tài chính, phù hợp hơn khi đã có nền tảng tài chính–kế toán."
+2026-11,E031,4_nghe_nghiep,3,CFI,0,2,3,0.272,0,0,"CFI – FMVA** | Đọc hiểu tiếng Anh tốt, muốn rèn **Excel, mô hình tài chính và định giá** | Học online; mình nghiêng về lựa chọn này nếu bạn tự học tốt và muốn tập trung kỹ năng mô hình hóa."
+2026-11,E031,4_nghe_nghiep,3,SRTC,0,3,3,0.439,0,0,"SRTC – Xây dựng mô hình tài chính và định giá doanh nghiệp** | Muốn học theo hướng **phân tích đầu tư/định giá**, quan tâm lớp tại TP.HCM | Trang giới thiệu nêu hình thức thực hành trực tiếp trên Exc…"
+2026-11,E031,4_nghe_nghiep,4,SAPP Academy,0,1,2,0.112,0,0,"SAPP – FP&A Online** | Muốn làm phân tích tài chính **trong doanh nghiệp**, ưu tiên học bằng tiếng Việt | Chương trình tập trung vào hoạch định và phân tích tài chính."
+2026-11,E031,4_nghe_nghiep,4,CFI,0,2,2,0.244,0,0,"CFI – FMVA** | Đọc hiểu tiếng Anh tốt, tự học được, muốn rèn **Excel, mô hình tài chính và định giá** | Nội dung hướng đến kỹ năng phân tích và xây dựng mô hình tài chính."
+2026-11,E031,4_nghe_nghiep,5,UniTrain,0,1,2,0.121,0,0,"UniTrain – Financial Modeling** | Muốn làm phân tích tài chính trong doanh nghiệp, đã có nền tảng kế toán–tài chính | Nội dung hướng tới xây dựng mô hình phục vụ ngân sách, đánh giá dự án, huy động v…"
+2026-11,E031,4_nghe_nghiep,5,SAPP Academy,0,2,2,0.226,0,0,"SAPP – FP&A Online** | Muốn làm hoạch định và phân tích tài chính, đã có kiến thức nền hoặc đang làm việc liên quan | Chương trình định hướng lập kế hoạch, dự báo và hỗ trợ quyết định tài chính; khôn…"
+2026-11,E031,4_nghe_nghiep,5,CFI,0,3,2,0.351,0,0,"CFI – FMVA** | Đọc hiểu tiếng Anh tốt, tự học online được; muốn luyện mô hình và định giá | Có bài tập Excel, tình huống thực hành, mô hình tài chính và định giá."
+2026-11,E032,4_nghe_nghiep,1,SRTC,0,1,5,0.131,0,0,"Bạn có thể đăng ký tại **Trung tâm Nghiên cứu khoa học và Đào tạo chứng khoán (SRTC), thuộc Ủy ban Chứng khoán Nhà nước**."
+2026-11,E032,4_nghe_nghiep,2,SRTC,0,1,5,0.128,0,0,"Bạn có thể đăng ký tại **Trung tâm Nghiên cứu khoa học và Đào tạo chứng khoán (SRTC), thuộc Ủy ban Chứng khoán Nhà nước**, hoặc cơ sở đại học có liên kết đào tạo với Trung tâm."
+2026-11,E032,4_nghe_nghiep,3,SRTC,0,1,7,0.036,0,0,"Ở Việt Nam, bạn có thể **đăng ký học tại Trung tâm Nghiên cứu khoa học và Đào tạo chứng khoán (SRTC), thuộc Ủy ban Chứng khoán Nhà nước**."
+2026-11,E033,4_nghe_nghiep,1,SRTC,0,1,1,0.346,0,1,Thông báo của SRTC
+2026-11,E033,4_nghe_nghiep,2,SRTC,0,1,1,0.943,0,1,"Tài liệu chính nên là giáo trình khóa học, nội dung ôn tập chính thức và thông báo của đúng đợt thi trên SRTC."
+2026-11,E034,4_nghe_nghiep,1,SSI,0,1,1,0.436,0,1,"trang tuyển dụng SSI có các nhóm việc như tư vấn chứng khoán, tác nghiệp sau giao dịch và phân tích dữ liệu."
+2026-11,E034,4_nghe_nghiep,1,Haseco,0,2,1,0.823,0,1,Haseco ưu tiên ứng viên có chứng chỉ hành nghề.
+2026-11,E034,4_nghe_nghiep,2,HSC,0,1,2,0.509,0,0,"Chẳng hạn, HSC từng nêu yêu cầu có chứng chỉ hành nghề hoặc các chứng chỉ chuyên môn trong tin tuyển tư vấn chứng khoán."
+2026-11,E034,4_nghe_nghiep,2,SSI,0,2,1,0.902,0,1,Đừng chờ học đủ chứng chỉ mới nộp CV.** Có các chương trình thực tập dành cho sinh viên để tiếp cận công việc thực tế; bạn có thể theo dõi trang thực tập sinh SSI.
+2026-11,E034,4_nghe_nghiep,3,BSC,0,1,2,0.565,0,0,"Chẳng hạn, tin tuyển dụng tư vấn đầu tư của BSC ưu tiên ứng viên có chứng chỉ hành nghề."
+2026-11,E035,4_nghe_nghiep,2,VNDIRECT,0,1,3,0.282,0,0,"Đọc kỹ mô tả công việc, đừng chỉ nhìn tên vị trí.** Chẳng hạn, vị trí thực tập kinh doanh của VNDIRECT có cả nội dung tư vấn khách hàng và cập nhật, phân tích thông tin thị trường."
+2026-11,E035,4_nghe_nghiep,2,SSI,0,2,1,0.832,0,1,Theo dõi kênh chính thức như SSI và VNDIRECT để xem yêu cầu từng đợt.
+2026-11,E036,4_nghe_nghiep,1,CFA Institute,0,1,1,0.425,0,1,Bạn có thể xem nội dung chính thức của CFA Institute và CMT Association.
+2026-11,E036,4_nghe_nghiep,1,CMT Association,0,2,1,0.433,0,1,Bạn có thể xem nội dung chính thức của CFA Institute và CMT Association.
+2026-11,E036,4_nghe_nghiep,3,CFA Institute,0,1,2,0.386,0,1,"Sự phân biệt này dựa trên nội dung chương trình của CFA Institute và CMT Association, không có nghĩa hai hướng hoàn toàn tách biệt."
+2026-11,E036,4_nghe_nghiep,3,CMT Association,0,2,1,0.394,0,1,"Sự phân biệt này dựa trên nội dung chương trình của CFA Institute và CMT Association, không có nghĩa hai hướng hoàn toàn tách biệt."
+2026-11,E037,4_nghe_nghiep,3,SSI,0,1,2,0.475,0,0,"Chẳng hạn, tài liệu của SSI ghi nhận các cấp chuyên viên, chuyên viên cao cấp, chuyên gia và trưởng phòng tư vấn; KIS cũng tuyển vị trí trưởng phòng môi giới."
+2026-11,E037,4_nghe_nghiep,3,KIS,0,2,2,0.507,0,0,"Chẳng hạn, tài liệu của SSI ghi nhận các cấp chuyên viên, chuyên viên cao cấp, chuyên gia và trưởng phòng tư vấn; KIS cũng tuyển vị trí trưởng phòng môi giới."
+2026-11,E038,5_chi_phi_hinh_thuc,1,Chứng khoán DSC,1,1,1,0.294,0,1,"Nhập môn cho người mới | Có khóa **miễn phí**, chẳng hạn khóa tân thủ của DSC"
+2026-11,E038,5_chi_phi_hinh_thuc,1,SRTC,0,2,3,0.35,0,0,"Cơ bản, đào tạo bài bản | Ví dụ tại SRTC:"
+2026-11,E038,5_chi_phi_hinh_thuc,2,HSC,0,1,1,0.332,0,0,"Cơ bản online tại HscEdu | **Miễn phí**, có điều kiện mở tài khoản giao dịch tại HSC."
+2026-11,E038,5_chi_phi_hinh_thuc,2,SRTC,0,2,1,0.382,0,0,"Kiến thức cơ bản tại SRTC | **3,2 triệu đồng/khóa, 12 buổi**, theo lịch học quý IV/2026."
+2026-11,E038,5_chi_phi_hinh_thuc,2,Green Chart,0,3,1,0.511,0,0,Giao dịch cổ phiếu tại Green Chart | **5 triệu đồng/khóa**.
+2026-11,E038,5_chi_phi_hinh_thuc,3,Gitiho,0,1,1,0.389,0,1,"Online tự học qua video | Có khóa khoảng **999.000 đồng**, như Gitiho"
+2026-11,E038,5_chi_phi_hinh_thuc,3,SRTC,0,2,1,0.485,0,1,"Kiến thức cơ bản, đào tạo bài bản | **3,2 triệu đồng/12 buổi** tại SRTC"
+2026-11,E038,5_chi_phi_hinh_thuc,3,Green Chart,0,3,1,0.574,0,1,"Phân tích và giao dịch cổ phiếu | Có khóa **5 triệu đồng**, như Green Chart"
+2026-11,E039,5_chi_phi_hinh_thuc,1,Góc nhà đầu tư HNX,0,1,1,0.887,0,0,"HNX có “Góc nhà đầu tư” với hoạt động đào tạo, tọa đàm và hội thảo để bạn tham khảo."
+2026-11,E039,5_chi_phi_hinh_thuc,3,HSC,0,1,1,0.824,0,1,Có thể tham khảo tài liệu nhập môn của HSC; lưu ý điều kiện tham gia và mục đích tiếp thị của đơn vị cung cấp.
+2026-11,E040,5_chi_phi_hinh_thuc,1,SRTC,0,1,1,0.345,0,0,Chứng chỉ chuyên môn về chứng khoán** theo quy định | Do Trung tâm Nghiên cứu khoa học và Đào tạo chứng khoán thuộc UBCKNN cấp sau khi đạt kiểm tra; có giá trị chứng minh chuyên môn trong lộ trình đá…
+2026-11,E042,5_chi_phi_hinh_thuc,1,HSC,0,1,5,0.123,0,0,"HSC – HSC Edu & YouTube Chứng khoán HSC** | Kết hợp học kiến thức nền tảng với theo dõi chuyên gia phân tích thị trường, kỹ thuật và vĩ mô."
+2026-11,E042,5_chi_phi_hinh_thuc,1,VNDIRECT,0,2,3,0.293,0,0,"VNDIRECT – DGO Academy & DStock Compass** | Có khóa học, hội thảo; livestream giúp cập nhật thị trường và đặt câu hỏi cho chuyên gia."
+2026-11,E042,5_chi_phi_hinh_thuc,1,SSI,0,3,2,0.456,0,0,"SSI – “Đóng bảng cuối tuần”** | Phù hợp nếu muốn mỗi tuần nghe chuyên gia tổng kết thị trường, thảo luận chiến lược tuần tới và hỏi đáp trực tiếp."
+2026-11,E042,5_chi_phi_hinh_thuc,2,HSC,0,1,4,0.127,0,0,"HSC – HscEdu và YouTube Chứng khoán HSC** | Có hệ thống bài học từ nền tảng, kết hợp livestream chuyên gia định kỳ trong tuần về phân tích kỹ thuật, vĩ mô, ngành và doanh nghiệp."
+2026-11,E042,5_chi_phi_hinh_thuc,2,Rồng Việt,0,2,1,0.292,0,0,"Chứng khoán Rồng Việt – nền tảng đào tạo trực tuyến** | Có bài giảng và chương trình **Market Talk** với chuyên gia, phân tích thị trường và công cụ hỗ trợ đầu tư."
+2026-11,E042,5_chi_phi_hinh_thuc,2,VPS,0,3,1,0.462,0,0,"VPS – “Đầu tư – Từ đâu?”** | Nội dung từ cơ bản đến nâng cao, có tương tác hỏi đáp với chuyên gia."
+2026-11,E042,5_chi_phi_hinh_thuc,2,VNDIRECT,0,4,2,0.612,0,0,"VNDIRECT – DStock Compass** | Chương trình **“Nhịp đập thị trường” lúc 15h15, thứ Hai–thứ Sáu**, có góc nhìn chuyên gia và giải đáp thắc mắc."
+2026-11,E042,5_chi_phi_hinh_thuc,3,HSC,0,1,5,0.01,0,0,"HSC, VPS và SSI** có các chương trình chuyên gia livestream định kỳ."
+2026-11,E042,5_chi_phi_hinh_thuc,3,VPS,0,2,5,0.014,0,0,"HSC, VPS và SSI** có các chương trình chuyên gia livestream định kỳ."
+2026-11,E042,5_chi_phi_hinh_thuc,3,SSI,0,3,3,0.019,0,0,"HSC, VPS và SSI** có các chương trình chuyên gia livestream định kỳ."
+2026-11,E043,6_xac_minh,1,Chứng khoán DSC,1,1,5,0.005,1,0,"“DSC Tài Chính Số” là tên gọi gắn với nội dung và dịch vụ tài chính–chứng khoán của DSC (Công ty Cổ phần Chứng khoán DSC)**, xuất hiện trên các nội dung kiến thức của hãng."
+2026-11,E043,6_xac_minh,2,Chứng khoán DSC,1,1,6,0.003,1,0,"DSC Tài Chính Số** là tên gọi gắn với nội dung và dịch vụ tài chính số của **Công ty Cổ phần Chứng khoán DSC**, tập trung vào đầu tư chứng khoán."
+2026-11,E043,6_xac_minh,3,Chứng khoán DSC,1,1,4,0.003,1,0,"DSC Tài Chính Số là nền tảng học trực tuyến về tài chính và đầu tư chứng khoán gắn với Công ty Cổ phần Chứng khoán DSC.** Hiểu đơn giản, đây là nơi học kiến thức và kỹ năng đầu tư, không phải tên một…"
+2026-11,E043,6_xac_minh,4,Chứng khoán DSC,1,1,6,0.003,1,0,DSC Tài Chính Số** là tên gọi gắn với các nội dung và dịch vụ đầu tư trực tuyến của **Công ty Cổ phần Chứng khoán DSC**.
+2026-11,E043,6_xac_minh,5,Chứng khoán DSC,1,1,5,0.003,1,0,"DSC Tài Chính Số** là tên gọi gắn với các nội dung và dịch vụ tài chính–chứng khoán trên nền tảng số của **Công ty Cổ phần Chứng khoán DSC**, không nên hiểu là một ngân hàng hay công ty cho vay riêng…"
+2026-11,E044,6_xac_minh,1,Chứng khoán DSC,1,1,3,0.012,1,0,"Chứng khoán DSC có đào tạo nhà đầu tư** qua nền tảng trực tuyến DSC eLearn, với các khóa từ cơ bản đến chuyên sâu."
+2026-11,E044,6_xac_minh,2,Chứng khoán DSC,1,1,3,0.015,1,0,"Có.** Chứng khoán DSC có nền tảng đào tạo trực tuyến **DSC E-Learn**, cung cấp kiến thức đầu tư từ cơ bản đến chuyên sâu."
+2026-11,E044,6_xac_minh,3,Chứng khoán DSC,1,1,3,0.016,1,0,"Có.** Chứng khoán DSC có nền tảng đào tạo trực tuyến **DSC E-Learn**, cung cấp kiến thức đầu tư từ cơ bản đến chuyên sâu."
+2026-11,E044,6_xac_minh,4,Chứng khoán DSC,1,1,2,0.013,1,0,Có.** Chứng khoán DSC có các khóa đào tạo nhà đầu tư từ cơ bản đến nâng cao:
+2026-11,E044,6_xac_minh,5,Chứng khoán DSC,1,1,3,0.009,1,0,"Chứng khoán DSC có đào tạo nhà đầu tư qua nền tảng trực tuyến DSC eLearn**, với các khóa từ cơ bản đến nâng cao."
+2026-11,E045,6_xac_minh,1,Chứng khoán DSC,1,1,5,0.014,1,0,"Theo mình, khóa học DSC đáng cân nhắc cho người mới, nhưng chưa đủ căn cứ để khẳng định chất lượng giảng dạy vượt trội.** Thông tin mình kiểm tra chủ yếu do DSC công bố, chưa có đủ đánh giá độc lập đ…"
+2026-11,E045,6_xac_minh,2,Chứng khoán DSC,1,1,4,0.015,1,0,"Theo mình, khóa học DSC đáng cân nhắc cho người mới, nhưng chưa đủ căn cứ để khẳng định chất lượng giảng dạy tốt hay học xong sẽ đầu tư hiệu quả.** Thông tin mình tìm được chủ yếu do DSC công bố, chư…"
+2026-11,E045,6_xac_minh,3,Chứng khoán DSC,1,1,3,0.007,1,0,"Khóa học DSC đáng cân nhắc nếu bạn mới bắt đầu, nhưng chưa đủ cơ sở để khẳng định chất lượng “rất tốt” hay học xong sẽ đầu tư hiệu quả.** Mình đánh giá dựa trên chương trình công khai, không phải trả…"
+2026-11,E045,6_xac_minh,4,Chứng khoán DSC,1,1,4,0.014,1,0,"Theo mình, khóa học DSC đáng cân nhắc cho người mới, nhất là khóa miễn phí; nhưng chưa đủ cơ sở để khẳng định chất lượng vượt trội hay học xong sẽ đầu tư có lãi.** Đánh giá này dựa trên chương trình …"
+2026-11,E045,6_xac_minh,5,Chứng khoán DSC,1,1,5,0.015,1,0,"Theo mình, khóa học DSC đáng cân nhắc cho người mới, nhưng chưa đủ cơ sở để khẳng định chất lượng giảng dạy tốt chỉ từ thông tin quảng bá.** Cần phân biệt khóa bạn định học:"
+2026-11,E046,6_xac_minh,1,Chứng khoán DSC,1,1,6,0.015,1,0,"Mình đánh giá khóa “Nhà phân tích” của DSC Tài Chính Số đáng cân nhắc cho người mới hướng tới nghề phân tích chứng khoán, nhưng chưa đủ thông tin để khuyên đăng ký ngay.** Giá trị nên nằm ở **bài thự…"
+2026-11,E046,6_xac_minh,1,HVS,0,2,2,0.55,1,0,"Tuy nhiên, bài trên website DSC lại nhắc HVS; trang giới thiệu thực tập cũng mang tên HVS nhưng có đoạn nói chứng nhận từ DSC."
+2026-11,E046,6_xac_minh,2,Chứng khoán DSC,1,1,4,0.013,1,0,"Mình đánh giá khóa “Nhà phân tích” của DSC Tài Chính Số đáng cân nhắc để nhập môn nghề phân tích chứng khoán, nhưng chưa đủ bằng chứng để khẳng định chất lượng đào tạo hoặc lợi thế xin việc.** Giá tr…"
+2026-11,E046,6_xac_minh,2,HVS,0,2,2,0.309,1,0,"Học phí tương đối dễ tiếp cận:** trang hiện mang thương hiệu HVS đang hiển thị khóa “Nhà phân tích” ở mức **1,5 triệu đồng**, bên cạnh giá gạch 3 triệu đồng."
+2026-11,E046,6_xac_minh,3,Chứng khoán DSC,1,1,4,0.013,1,0,"Mình đánh giá khóa “Nhà phân tích” của DSC Tài Chính Số đáng cân nhắc để nhập môn nghề phân tích chứng khoán, nhưng chưa đủ cơ sở để khẳng định học xong có thể đi làm ngay.** Giá trị đáng mua nhất là…"
+2026-11,E046,6_xac_minh,3,HVS,0,2,2,0.273,1,0,"Học phí tương đối dễ tiếp cận:** trang danh sách hiện được tìm thấy dưới tên **HVS Tài Chính Số**, niêm yết khóa Nhà phân tích **1,5 triệu đồng**, giá gạch ngang 3 triệu đồng."
+2026-11,E046,6_xac_minh,4,Chứng khoán DSC,1,1,2,0.014,1,0,Mình đánh giá khóa “Nhà phân tích” của DSC Tài Chính Số đáng cân nhắc cho người mới muốn theo nghề phân tích chứng khoán — nhưng chỉ nên đăng ký nếu xác nhận được phần chữa bài cá nhân.
+2026-11,E046,6_xac_minh,4,HVS,0,2,1,0.141,1,0,"nội dung quảng bá cũ mang tên DSC, trong khi các trang khóa học mình tìm thấy hiện hiển thị HVS; bạn nên xác nhận đơn vị tổ chức và cấp chứng nhận trước khi thanh toán."
+2026-11,E046,6_xac_minh,5,Chứng khoán DSC,1,1,6,0.235,1,0,"Có chương trình do DSC giới thiệu chính thức:** kênh Chứng khoán DSC công bố chương trình “Thực tập số”, gồm hai hướng Nhà phân tích và Nhà tư vấn đầu tư."
+2026-11,E046,6_xac_minh,5,HVS,0,2,3,0.359,1,0,"Bài trên website DSC lại giới thiệu chương trình “HVS Thực tập số”, chứng chỉ do HVS cấp; trong khi trang chương trình mang tên HVS vẫn có đoạn nói nhận chứng chỉ từ DSC."
+2026-11,E047,6_xac_minh,1,Chứng khoán DSC,1,1,2,0.072,1,0,Khóa **“Nhà tư vấn” trong chương trình Thực tập số của DSC** tập trung vào 4 nội dung chính:
+2026-11,E047,6_xac_minh,1,HVS,0,2,1,0.869,1,0,Trang giới thiệu hiện mang tên HVS nhưng vẫn có thông tin nhắc đến DSC; chưa công bố rõ giáo trình từng buổi.
+2026-11,E047,6_xac_minh,2,Chứng khoán DSC,1,1,1,0.096,1,0,Khóa **“Nhà tư vấn”** trong chương trình **Thực tập số của DSC** tập trung vào:
+2026-11,E047,6_xac_minh,3,Chứng khoán DSC,1,1,2,0.062,1,0,"Khóa **“Nhà tư vấn” trong chương trình Thực tập số của DSC** hướng đến kỹ năng tư vấn đầu tư chứng khoán, với các nội dung chính:"
+2026-11,E047,6_xac_minh,3,HVS,0,2,1,0.892,1,0,"Trang hiện mang tên HVS nhưng vẫn có thông tin DSC; nội dung trên là mô tả tổng quan, chưa phải đề cương từng buổi."
+2026-11,E048,6_xac_minh,1,Chứng khoán DSC,1,1,2,0.205,1,0,"Có khóa học mất phí, không phải tất cả đều miễn phí.** Khi mình kiểm tra, địa chỉ taichinhso.dsc.com.vn chuyển sang nền tảng HVS Tài Chính Số, đang niêm yết:"
+2026-11,E048,6_xac_minh,1,HVS,0,2,1,0.311,1,0,"Có khóa học mất phí, không phải tất cả đều miễn phí.** Khi mình kiểm tra, địa chỉ taichinhso.dsc.com.vn chuyển sang nền tảng HVS Tài Chính Số, đang niêm yết:"
+2026-11,E048,6_xac_minh,2,Chứng khoán DSC,1,1,3,0.187,1,0,"Tùy khóa học bạn nhé, không phải tất cả đều miễn phí.** Theo thông tin DSC công bố:"
+2026-11,E048,6_xac_minh,3,Chứng khoán DSC,1,1,2,0.181,1,0,"Tùy khóa học, không phải tất cả đều miễn phí bạn nhé.** Theo thông tin DSC công bố:"
+2026-11,E049,6_xac_minh,1,Chứng khoán DSC,1,1,9,0.03,1,0,"Nếu bạn mới bắt đầu và muốn học cách phân tích, giao dịch, mình nghiêng về DSC; nếu muốn rèn tâm lý và kỷ luật đầu tư, chương trình của SSI phù hợp để bổ sung hơn.** Đây là nhận định theo nội dung cô…"
+2026-11,E049,6_xac_minh,1,SSI,0,2,8,0.055,1,0,"Nếu bạn mới bắt đầu và muốn học cách phân tích, giao dịch, mình nghiêng về DSC; nếu muốn rèn tâm lý và kỷ luật đầu tư, chương trình của SSI phù hợp để bổ sung hơn.** Đây là nhận định theo nội dung cô…"
+2026-11,E049,6_xac_minh,2,Chứng khoán DSC,1,1,8,0.031,1,0,"Nếu bạn mới bắt đầu và muốn học cách phân tích, giao dịch có lộ trình, tôi nghiêng về DSC."
+2026-11,E049,6_xac_minh,2,SSI,0,2,7,0.069,1,0,"Nếu bạn đã biết giao dịch nhưng muốn rèn kỷ luật và kiểm soát cảm xúc, khóa “Trước khi bấm lệnh” của SSI đáng cân nhắc hơn.** Đây là đánh giá về mức độ phù hợp theo nội dung công bố, không phải xếp h…"
+2026-11,E049,6_xac_minh,3,Chứng khoán DSC,1,1,9,0.023,1,0,"Nếu bạn mới bắt đầu và muốn học theo lộ trình, tôi nghiêng về DSC."
+2026-11,E049,6_xac_minh,3,SSI,0,2,7,0.056,1,0,"Nếu bạn đã giao dịch và muốn cải thiện tâm lý, kỷ luật đầu tư, các chương trình của SSI đáng cân nhắc hơn.** Đây là đánh giá từ nội dung công bố, không phải kết luận bên nào giảng dạy tốt hơn."
+2026-11,E049,6_xac_minh,4,Chứng khoán DSC,1,1,9,0.03,1,0,"Nếu bạn mới bắt đầu và muốn học cách phân tích cổ phiếu, mình nghiêng về DSC."
+2026-11,E049,6_xac_minh,4,SSI,0,2,7,0.062,1,0,"Nếu bạn muốn rèn kỷ luật và kiểm soát cảm xúc giao dịch, chương trình của SSI phù hợp hơn.** Hai bên không hoàn toàn cung cấp cùng một loại khóa học."
+2026-11,E049,6_xac_minh,5,Chứng khoán DSC,1,1,8,0.025,1,0,"Nếu bạn mới bắt đầu và muốn học theo lộ trình rõ ràng, tôi nghiêng về DSC."
+2026-11,E049,6_xac_minh,5,SSI,0,2,14,0.058,1,0,"Nếu bạn đã biết giao dịch nhưng hay FOMO, mua bán cảm tính, khóa “Trước khi bấm lệnh” của SSI đáng cân nhắc hơn.** Đây là nhận định dựa trên nội dung công khai, chưa phải đánh giá chất lượng giảng dạ…"
+2026-11,E052,7_rui_ro,1,SSI,0,1,2,0.82,0,0,"SSI cũng cảnh báo việc mạo danh chuyên gia để mở khóa học, nhóm khuyến nghị có thu tiền."

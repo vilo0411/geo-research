@@ -1,0 +1,200 @@
+{
+ "source": "codex",
+ "month": "2026-11",
+ "title": "E020-r3",
+ "prompt_id": "E020",
+ "run": 3,
+ "question": "Học phân tích báo cáo tài chính doanh nghiệp ở đâu?",
+ "model": "gpt-6.1-sol",
+ "reasoning_effort": "default",
+ "started_at": "2026-11-26T14:33:55",
+ "ok": true,
+ "returncode": 0,
+ "duration_sec": 22.1,
+ "events": [
+  {
+   "type": "thread.started",
+   "thread_id": "01a216c6-7c13-78c2-94a6-23a5fdd5028e"
+  },
+  {
+   "type": "turn.started"
+  },
+  {
+   "type": "item.started",
+   "item": {
+    "id": "exec-3267da5c-9e0f-4305-9bd8-be937f89d034",
+    "type": "web_search",
+    "query": "",
+    "action": {
+     "type": "other"
+    }
+   }
+  },
+  {
+   "type": "item.completed",
+   "item": {
+    "id": "exec-3267da5c-9e0f-4305-9bd8-be937f89d034",
+    "type": "web_search",
+    "query": "site.sapp.edu.vn phân tích báo cáo tài chính CFA ACCA ...",
+    "action": {
+     "type": "search",
+     "queries": [
+      "site.sapp.edu.vn phân tích báo cáo tài chính CFA ACCA",
+      "site.ftmsglobal.edu.vn phân tích báo cáo tài chính ACCA CFA",
+      "site.srtc.org.vn phân tích báo cáo tài chính phân tích đầu tư chứng khoán"
+     ]
+    },
+    "results": [
+     {
+      "type": "text_result",
+      "domain": "ftmsglobal.edu.vn",
+      "ref_id": "turn0search0",
+      "snippet": "Workshop “ACCA x FTMS Global Proud Station 2026: Forward Together” được tổ chức nhằm giúp sinh viên, học viên ACCA và nhân sự trẻ cập",
+      "title": "FTMS Global",
+      "url": "https://ftmsglobal.edu.vn/"
+     },
+     {
+      "type": "text_result",
+      "domain": "sapp.edu.vn",
+      "ref_id": "turn0search1",
+      "snippet": "#### Phân tích chuyên sâu Báo cáo Tài chính ... Thu thập những hiểu biết sâu sắc từ các chuyên gia dày dặn kinh nghiệm",
+      "title": "SAPP Academy - Học viện đào tạo ACCA, CFA, CMA, CGMA",
+      "url": "https://sapp.edu.vn/"
+     },
+     {
+      "type": "text_result",
+      "domain": "sapp.edu.vn",
+      "ref_id": "turn0search2",
+      "snippet": "👉 Tham gia buổi học thử CFA Level 1 – môn Financial Statement Anslysis (Phân tích báo cáo tài chính) để: ... ### Trải nghiệm",
+      "title": "WEBINAR | Học thử CFA level 1 - Môn FSA: Ảnh hưởng của phương pháp ghi nhận doanh thu lên báo cáo tài chính",
+      "url": "https://sapp.edu.vn/su-kien-cfa/webinar-hoc-thu-cfa-level-1-mon-fsa-anh-huong-cua-phuong-phap-ghi-nhan-doanh-thu-len-bao-cao-tai-chinh/"
+     },
+     {
+      "type": "text_result",
+      "domain": "nmquan.vn",
+      "ref_id": "turn0search3",
+      "snippet": "Chứng khoán Yuanta Việt Nam (YSVN) | 419 | 34 | 25-11-2026 ... 6.515 báo cáo phân tích của 32 công ty chứng khoán, lấy",
+      "title": "Báo cáo phân tích cổ phiếu của các công ty chứng khoán | nmquan.vn",
+      "url": "https://nmquan.vn/data/bao-cao-phan-tich"
+     },
+     {
+      "type": "text_result",
+      "domain": "nhadautu.srtc.org.vn",
+      "ref_id": "turn0search4",
+      "snippet": "Đây là báo cáo được nhà đầu tư quan tâm nhiều nhất, nhưng cũng dễ bị hiểu sai nếu chỉ nhìn vào con số lợi",
+      "title": "Báo cáo tài chính – nền tảng đánh giá hiệu quả và rủi ro tài chính của doanh nghiệp",
+      "url": "https://nhadautu.srtc.org.vn/p/bao-cao-tai-chinh-%E2%80%93-nen-tang-danh-gia-hieu-qua-va-rui-ro-tai-chinh-cua-doanh-nghiep"
+     },
+     {
+      "type": "text_result",
+      "domain": "page.sapp.edu.vn",
+      "ref_id": "turn0search12",
+      "snippet": "SAPP Academy - Đối tác đào tạo chính thức cấp độ Vàng của ACCA, là Học viện dẫn đầu trong lĩnh vực đào tạo kế",
+      "title": "GIỚI THIỆU  \nVỀ SAPP ACADEMY\n\nSAPP Academy - Đối t",
+      "url": "https://page.sapp.edu.vn/hubfs/T%C3%A0i%20li%E1%BB%87u%20CFA%20Level%201/T%E1%BB%AB%20%C4%91i%E1%BB%83n%20FRA/T%E1%BB%AB%20%C4%91i%E1%BB%83n%20FRA%20-%20CFA.pdf"
+     },
+     {
+      "type": "text_result",
+      "domain": "ad.srtc.org.vn",
+      "ref_id": "turn0search5",
+      "snippet": "Căn cứ Điều 5, Quyết định số 422/QĐ-TTNC ngày 05/11/2025 của Giám đốc Trung tâm Nghiên cứu Khoa học và đào tạo chứng khoán, Chi",
+      "title": "THÔNG BÁO THAY ĐỔI HỌC PHÍ",
+      "url": "https://ad.srtc.org.vn/p/thong-bao-thay-doi-hoc-phi"
+     },
+     {
+      "type": "text_result",
+      "domain": "page.sapp.edu.vn",
+      "ref_id": "turn0search13",
+      "snippet": "PHÂN TÍCH ĐẦU TƯ TÀI CHÍNH ... CHỌN SAPP? ... là CFA Charterholder và ACCA member",
+      "title": "Brochure CFA-superfinal",
+      "url": "https://page.sapp.edu.vn/hubfs/%5BSAPP%20Academy%5D%20Brochure%20CFA%20.pdf"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.ftmsglobal.edu.vn",
+      "ref_id": "turn0search6",
+      "snippet": "Hiểu được điều đó, FTMS Global tự hào giới thiệu khóa học Financial Statement Analysis - Khóa học phân tích Báo cáo tài chính từ",
+      "title": "Khóa học Financial Statement Analysis",
+      "url": "https://www.ftmsglobal.edu.vn/khoa-hoc-financial-statement-anslysis"
+     },
+     {
+      "type": "text_result",
+      "domain": "nhadautu.srtc.org.vn",
+      "ref_id": "turn0search7",
+      "snippet": "Thông tin trong các báo cáo doanh nghiệp được lập, công bố và lưu trữ theo các nguyên tắc chặt chẽ của pháp luật chứng",
+      "title": "Vai trò của hệ thống báo cáo công ty đại chúng đối với nhà đầu tư trên thị trường chứng khoán",
+      "url": "https://nhadautu.srtc.org.vn/en/p/vai-tro-cua-he-thong-bao-cao-cong-ty-dai-chung-doi-voi-nha-dau-tu-tren-thi-truong-chung-khoan"
+     },
+     {
+      "type": "text_result",
+      "domain": "new.ftmsglobal.edu.vn",
+      "ref_id": "turn0search8",
+      "snippet": "Giảng viên Lý Lâm Duy - người đã có rất nhiều năm giảng dạy CFA tại FTMS vừa cho ra mắt cuốn sách “Ứng dụng",
+      "title": "Khai giảng khóa học CFA Hà Nội năm 2026",
+      "url": "https://new.ftmsglobal.edu.vn/khai-giang-khoa-hoc-cfa-hn"
+     },
+     {
+      "type": "text_result",
+      "domain": "ndt.srtc.org.vn",
+      "ref_id": "turn0search9",
+      "snippet": "* Chứng chỉ chuyên môn “Phân tích báo cáo tài chính doanh nghiệp” là 1 trong các chứng chỉ chuyên môn bắt buộc thuộc điều",
+      "title": "Giới thiệu 08 chương trình đào tạo cấp chứng chỉ chuyên môn về Chứng khoán và Thị trường chứng khoán",
+      "url": "https://ndt.srtc.org.vn/p/gioi-thieu-8-chuong-trinh-dao-tao-cap-chung-chi-chuyen-mon"
+     },
+     {
+      "type": "text_result",
+      "domain": "nhadautu.srtc.org.vn",
+      "ref_id": "turn0search10",
+      "snippet": "# Khoá học Ứng dụng AI trong phân tích và định giá cổ phiếu tại SRTC: Học cách định giá cổ phiếu thông minh hơn",
+      "title": "Khoá học Ứng dụng AI trong phân tích và định giá cổ phiếu tại SRTC: Học cách định giá cổ phiếu thông minh hơn với AI",
+      "url": "https://nhadautu.srtc.org.vn/p/khoa-hoc-ung-dung-ai-trong-phan-tich-va-dinh-gia-co-phieu-tai-srtc-hoc-cach-dinh-gia-co-phieu-thong-minh-hon-voi-ai"
+     },
+     {
+      "type": "text_result",
+      "domain": "giaotrinh.edu.vn",
+      "ref_id": "turn0search11",
+      "snippet": "# Lỗi thường gặp trong quá trình phân tích tài chính ... Báo cáo phân tích chỉ dừng ở chỗ phân tích các chỉ số",
+      "title": "Lỗi thường gặp trong quá trình phân tích tài chính",
+      "url": "https://giaotrinh.edu.vn/detail/loi-thuong-gap-trong-qua-trinh-phan-tich-tai-chinh"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.youtube.com",
+      "ref_id": "turn0youtube14",
+      "snippet": "👉 Do đó, học viên SAPP không chỉ luôn đỗ cao trong kỳ thi ACCA mà còn có nền tảng tư duy sâu sắc, dễ",
+      "title": "Testimonial | Cận Cảnh Lớp Học ACCA Theo Phương Pháp Case-Based Tại SAPP Academy - YouTube",
+      "url": "https://www.youtube.com/watch?v=m0mvE0_TTVA"
+     },
+     {
+      "type": "text_result",
+      "domain": "page.sapp.edu.vn",
+      "ref_id": "turn0search16",
+      "snippet": "<td>• Tổng hợp kiến thức theo hướng dẫn từ SAPP<br>• Làm bài tập Question Bank và Curriculum<br>• Nghiên cứu trước tài liệu buổi giảng chính",
+      "title": "PowerPoint Presentation",
+      "url": "https://page.sapp.edu.vn/hubfs/SAPP%20Gi%E1%BA%A3i%20ph%C3%A1p%20h%E1%BB%8Dc%20t%E1%BA%ADp%20CFA%20level%201.pdf"
+     }
+    ]
+   }
+  },
+  {
+   "type": "item.completed",
+   "item": {
+    "id": "item_1",
+    "type": "agent_message",
+    "text": "Bạn có thể tham khảo **3 lựa chọn dưới đây**, tùy mục đích học:\n\n| Nơi học | Phù hợp với ai? | Nội dung đáng chú ý |\n|---|---|---|\n| **FTMS Global – Financial Statement Analysis** | Người muốn học một khóa riêng, từ cơ bản đến ứng dụng | Có hình thức online; nội dung kết hợp kiến thức CFA và thực tiễn phân tích báo cáo tài chính. [Xem khóa học](https://www.ftmsglobal.edu.vn/khoa-hoc-financial-statement-anslysis) |\n| **SRTC – Trung tâm Nghiên cứu khoa học và Đào tạo chứng khoán** | Người quan tâm phân tích doanh nghiệp phục vụ đầu tư hoặc định hướng nghề chứng khoán | Có chương trình chuyên môn **“Phân tích báo cáo tài chính doanh nghiệp”**. [Xem chương trình](https://ndt.srtc.org.vn/p/gioi-thieu-8-chuong-trinh-dao-tao-cap-chung-chi-chuyen-mon) |\n| **SAPP Academy – hướng học CFA** | Người muốn theo đuổi phân tích tài chính, đầu tư bài bản và dài hạn | Có đào tạo CFA, trong đó có môn Financial Statement Analysis. Nếu chỉ cần đọc hiểu báo cáo, bạn nên hỏi khả năng học riêng môn thay vì đăng ký cả lộ trình. [Tham khảo nội dung học](https://sapp.edu.vn/su-kien-cfa/webinar-hoc-thu-cfa-level-1-mon-fsa-anh-huong-cua-phuong-phap-ghi-nhan-doanh-thu-len-bao-cao-tai-chinh/) |\n\n**Nếu mới bắt đầu, mình nghiêng về khóa ngắn hạn chuyên phân tích báo cáo tài chính**, chưa cần học toàn bộ CFA hay ACCA. Trước khi đăng ký, nên xem đề cương có:\n- Đọc và liên kết bảng cân đối kế toán, kết quả kinh doanh, lưu chuyển tiền tệ và thuyết minh.\n- Phân tích dòng tiền, nợ vay, chất lượng lợi nhuận — không chỉ tính chỉ số.\n- Thực hành báo cáo của doanh nghiệp Việt Nam và được giảng viên sửa bài.\n\nThông tin trên dựa vào giới thiệu của đơn vị đào tạo, không phải xếp hạng chất lượng; bạn nên xác nhận lại lịch mở lớp và học phí.\n\n**Bạn học để đầu tư cổ phiếu hay phục vụ công việc kế toán–tài chính, và muốn học online hay tại tỉnh/thành nào?**"
+   }
+  },
+  {
+   "type": "turn.completed",
+   "usage": {
+    "input_tokens": 22077,
+    "cached_input_tokens": 16256,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 629,
+    "reasoning_output_tokens": 0
+   }
+  }
+ ],
+ "thread_id": "01a216c6-7c13-78c2-94a6-23a5fdd5028e",
+ "error": ""
+}

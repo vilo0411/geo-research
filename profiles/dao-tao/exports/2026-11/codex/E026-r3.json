@@ -1,0 +1,440 @@
+{
+ "source": "codex",
+ "month": "2026-11",
+ "title": "E026-r3",
+ "prompt_id": "E026",
+ "run": 3,
+ "question": "Có khóa học nào dạy đầu tư trái phiếu cho cá nhân không?",
+ "model": "gpt-6.1-sol",
+ "reasoning_effort": "default",
+ "started_at": "2026-11-26T14:36:27",
+ "ok": true,
+ "returncode": 0,
+ "duration_sec": 29.4,
+ "events": [
+  {
+   "type": "thread.started",
+   "thread_id": "01a216c8-ca68-7ef3-9a9e-a77287d2d472"
+  },
+  {
+   "type": "turn.started"
+  },
+  {
+   "type": "item.started",
+   "item": {
+    "id": "exec-ebdb8aa4-d570-40b4-9d9c-e0808d4f034e",
+    "type": "web_search",
+    "query": "",
+    "action": {
+     "type": "other"
+    }
+   }
+  },
+  {
+   "type": "item.completed",
+   "item": {
+    "id": "exec-ebdb8aa4-d570-40b4-9d9c-e0808d4f034e",
+    "type": "web_search",
+    "query": "khóa học đầu tư trái phiếu cá nhân HSC VNDIRECT SSI ...",
+    "action": {
+     "type": "search",
+     "queries": [
+      "khóa học đầu tư trái phiếu cá nhân HSC VNDIRECT SSI",
+      "khóa học trái phiếu nhà đầu tư cá nhân kiến thức trái phiếu"
+     ]
+    },
+    "results": [
+     {
+      "type": "text_result",
+      "domain": "ssc.gov.vn",
+      "ref_id": "turn0search0",
+      "snippet": "Trái phiếu doanh nghiệp chào bán ra công chúng, là việc chào bán trái phiếu được thực hiện theo một trong các phương thức: a)",
+      "title": "Hỏi - Đáp pháp luật || Hỏi/đáp Pháp luật cho nhà đầu tư: Theo quy định pháp luật hiện có các loại trái phiếu nào phát hành và giao dịch trên thị trường chứng khoán Việt Nam? Nhà đầu tư cá nhân có được đầu tư vào trái phiếu? (18/06/2026)",
+      "url": "https://ssc.gov.vn/webcenter/portal/ubck/pages_r/l/chitit?dDocName=APPSSCGOVVN1620167931"
+     },
+     {
+      "type": "text_result",
+      "domain": "ssc.gov.vn",
+      "ref_id": "turn0search1",
+      "snippet": "Khuyến nghị cho nhà đầu tư cá nhân khi tiếp cận thị trường trái phiếu doanh nghiệp riêng lẻ Kiến thức chứng khoán ... (i)",
+      "title": "Chi tiết tin - Ủy ban Chứng khoán Nhà nước",
+      "url": "https://ssc.gov.vn/webcenter/portal/ubck/pages_r/l/chitit?dDocName=APPSSCGOVVN1620157674"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.binance.bh",
+      "ref_id": "turn0search2",
+      "snippet": "Khóa học này giới thiệu các kiến thức cơ bản: trái phiếu là gì, tại sao chính phủ và doanh nghiệp lại phát hành trái",
+      "title": "Tìm hiểu về trái phiếu",
+      "url": "https://www.binance.bh/vi/academy/track/understanding-bonds"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.hsc.com.vn",
+      "ref_id": "turn0search3",
+      "snippet": "HSC cung cấp trọn bộ sản phẩm đầu tư bao gồm cổ phiếu, trái phiếu, phái sinh và chứng quyền có bảo đảm, giúp khách",
+      "title": "Khách hàng Cá nhân | HSC",
+      "url": "https://www.hsc.com.vn/vi/khach-hang-ca-nhan"
+     },
+     {
+      "type": "text_result",
+      "domain": "congbaocdn.chinhphu.vn",
+      "ref_id": "turn0search12",
+      "snippet": "Trên cơ sở tìm hiểu kỹ các thông tin về trái phiếu dự kiến mua theo các thông ... thể đánh giá của nhà đầu",
+      "title": "Microsoft Word - ML.doc",
+      "url": "https://congbaocdn.chinhphu.vn/CongBaoCP/CongBao/2022/9/37909/41856-1-735-736.pdf"
+     },
+     {
+      "type": "text_result",
+      "domain": "studyvn.academy",
+      "ref_id": "turn0search4",
+      "snippet": "Hiểu rõ tất cả các loại trái phiếu có thể đầu tư như trái phiếu chính phủ và doanh nghiệp, từ đó xác định loại",
+      "title": "Đầu Tư Trái Phiếu: Khóa Học Toàn Diện Về Đầu Tư Trái Phiếu! | Steve Ballinger, MBA | Khóa học online giá tốt - studyvn.academy",
+      "url": "https://studyvn.academy/investing-in-bonds-the-complete-bond-investing-course/"
+     },
+     {
+      "type": "text_result",
+      "domain": "sapp.edu.vn",
+      "ref_id": "turn0search5",
+      "snippet": "Khóa học CFA Level I Video bài giảng thật từ lớp CFA tại SAPP Academy giúp bạn hiểu bản chất trái phiếu, cấu trúc dòng",
+      "title": "Bộ video học thử Offline Fixed Income",
+      "url": "https://sapp.edu.vn/tai-lieu-cfa/bo-video-hoc-thu-offline-fixed-income/"
+     },
+     {
+      "type": "text_result",
+      "domain": "xdcs.cdnchinhphu.vn",
+      "ref_id": "turn0search13",
+      "snippet": "d) Trước khi mua trái phiếu (cả trên thị trường sơ cấp và thứ cấp), nhà đầu tư chứng khoán chuyên nghiệp là cá nhân",
+      "title": "2026-06-10 (1)",
+      "url": "https://xdcs.cdnchinhphu.vn/446259493575335936/2026/6/15/200-ndcp-signed-1781518747944676772087.pdf"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.vndirect.com.vn",
+      "ref_id": "turn0search14",
+      "snippet": "### Câu 1: Ai có thể đăng ký mua trái phiếu phát hành ra công chúng của VNDIRECT? ... **Đối với nhà đầu tư cá",
+      "title": "Microsoft Word - 20251202. FAQ  VND PO.docx",
+      "url": "https://www.vndirect.com.vn/Cau-hoi-thuong-gap-VND-PO.pdf"
+     },
+     {
+      "type": "text_result",
+      "domain": "support.vndirect.com.vn",
+      "ref_id": "turn0search6",
+      "snippet": "Một số Nhà đầu tư sẽ bán cổ phiếu khi đạt được một mục tiêu lợi nhuận cụ thể, trong khi những người khác có",
+      "title": "Hướng dẫn đầu tư chứng khoán cho người mới bắt đầu – TRUNG TÂM HỖ TRỢ VNDIRECT",
+      "url": "https://support.vndirect.com.vn/hc/vi/articles/38911970512025-H%C6%B0%E1%BB%9Bng-d%E1%BA%ABn-%C4%91%E1%BA%A7u-t%C6%B0-ch%E1%BB%A9ng-kho%C3%A1n-cho-ng%C6%B0%E1%BB%9Di-m%E1%BB%9Bi-b%E1%BA%AFt-%C4%91%E1%BA%A7u"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.vndirect.com.vn",
+      "ref_id": "turn0search15",
+      "snippet": "(ii) 02 (hai) Giấy Đăng Ký Mua Trái Phiếu đã được điền đầy đủ thông tin, ký đóng dấu và ghi rõ họ tên Người",
+      "title": "Microsoft Word - 2025 11 19 Huong dan dat mua trai phieu VND 2025",
+      "url": "https://www.vndirect.com.vn/Huong-dan-dat-mua-TP-VND-2025.pdf"
+     },
+     {
+      "type": "text_result",
+      "domain": "hipartner.hsc.com.vn",
+      "ref_id": "turn0search7",
+      "snippet": "* - Chuyên gia đào tạo hàng đầu của HSC với nhiều năm kinh nghiệm giảng dạy và đầu tư trên thị trường. ... *",
+      "title": "H.iPartner - Đối tác Phát triển Khách hàng HSC",
+      "url": "https://hipartner.hsc.com.vn/dau-tu-hieu-qua-cung-he-sinh-thai-Hipartner.html"
+     },
+     {
+      "type": "text_result",
+      "domain": "bidv.com.vn",
+      "ref_id": "turn0search16",
+      "snippet": "<br>- Đối với cá nhân là nhà đầu tư chứng khoán chuyên nghiệp chỉ được mua trái phiếu doanh nghiệp riêng lẻ (trên thị trường",
+      "title": "PowerPoint Presentation",
+      "url": "https://bidv.com.vn/wps/wcm/connect/9d83abf2-4d00-42bb-8f47-2d10bed96e36/220510_BCDK_BantinTPDN.pdf?CACHEID=ROOTWORKSPACE-9d83abf2-4d00-42bb-8f47-2d10bed96e36-ouixMuQ&MOD=AJPERES"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.vndirect.com.vn",
+      "ref_id": "turn0search8",
+      "snippet": "Dịch vụ tư vấn tài chính cá nhân cung cấp cho khách hàng các kiến thức đầu tư và kỹ năng Quản lý tài sản",
+      "title": "Tư vấn Lập kế hoạch tài chính đầu tư - Wealth Planning - VNDIRECTVNDIRECT",
+      "url": "https://www.vndirect.com.vn/san-pham-ca-nhan/dich-vu-dau-tu/tu-van-lap-ke-hoach-tai-chinh-dau-tu/"
+     },
+     {
+      "type": "text_result",
+      "domain": "support.vndirect.com.vn",
+      "ref_id": "turn0search9",
+      "snippet": "Để giao dịch mua/bán, theo dõi bảng giá trái phiếu, thông tin về trái phiếu, Quý khách đăng nhập tài khoản VNDIRECT tại https://mydgo.vndirect.com.vn/ ...",
+      "title": "HƯỚNG DẪN GIAO DỊCH TRÁI PHIẾU – TRUNG TÂM HỖ TRỢ VNDIRECT",
+      "url": "https://support.vndirect.com.vn/hc/vi/articles/4674349166745-H%C6%AF%E1%BB%9ANG-D%E1%BA%AAN-GIAO-D%E1%BB%8ACH-TR%C3%81I-PHI%E1%BA%BEU"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.agribank.com.vn",
+      "ref_id": "turn0search17",
+      "snippet": "☐ Nhà đầu tư chứng khoán chuyên nghiệp là cá nhân ... - Phương thức thanh toán gốc: Gốc Trái Phiếu được trả 01 (một)",
+      "title": "☐ Nhà đầu tư chứng khoán chuyên nghiệp là cá nhân",
+      "url": "https://www.agribank.com.vn/wcm/connect/d06990e0-c302-41e0-9b7a-706b54ccc928/10122%2Bthi%E1%BA%BFu.pdf?CVID=pwnxbod&MOD=AJPERES"
+     },
+     {
+      "type": "text_result",
+      "domain": "online.hsc.com.vn",
+      "ref_id": "turn0search10",
+      "snippet": "Đây là cản trở lớn nhất đối với nhà đầu tư cá nhân khi tham gia đầu tư trên thị trường trái phiếu, họ thường",
+      "title": "Kỳ hạn trái phiếu nào phù hợp với nhà đầu tư cá nhân?",
+      "url": "https://online.hsc.com.vn/amp/tin-tuc/huong-dan-dau-tu-hieu-qua/ky-han-trai-phieu-nao-phu-hop-voi-nha-dau-tu-ca-nhan.html"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.vndirect.com.vn",
+      "ref_id": "turn0search11",
+      "snippet": "Nhà đầu tư cá nhân nắm giữ TPDN có thể giao dịch, chuyển nhượng trái phiếu để đáp ứng mục tiêu về lợi nhuận, thanh",
+      "title": "Trái phiếu - VNDIRECT",
+      "url": "https://www.vndirect.com.vn/trai-phieu/"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.youtube.com",
+      "ref_id": "turn0youtube18",
+      "snippet": "QUYỀN VÀ TRÁCH NHIỆM CỦA NHÀ ĐẦU TƯ CÁ NHÂN KHI MUA TRÁI PHIẾU DOANH NGHIỆP RIÊNG LẺ HIỆN NAY ... Thực hiện giao dịch",
+      "title": "QUYỀN LỢI VÀ TRÁCH NHIỆM CỦA NĐT CÁ NHÂN KHI MUA TRÁI PHIẾU DOANH NGHIỆP RIÊNG LẺ THEO PL HIỆN NAY - YouTube",
+      "url": "https://www.youtube.com/watch?v=kjnJLbbNU9s"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.youtube.com",
+      "ref_id": "turn0youtube19",
+      "snippet": "Cùng với đó, khi đứng ở vị trí là nhà phân phối TPDN hàng đầu thị trường, TCBS mong muốn NĐT cá nhân hãy trang",
+      "title": "[TCBS] 8 Bước hướng dẫn đầu tư an toàn với trái phiếu doanh nghiệp - YouTube",
+      "url": "https://www.youtube.com/watch?v=zHukgNMGCtA"
+     }
+    ]
+   }
+  },
+  {
+   "type": "item.started",
+   "item": {
+    "id": "exec-f5b35c89-2e01-4420-86ba-3445e094a682",
+    "type": "web_search",
+    "query": "",
+    "action": {
+     "type": "other"
+    }
+   }
+  },
+  {
+   "type": "item.completed",
+   "item": {
+    "id": "exec-f5b35c89-2e01-4420-86ba-3445e094a682",
+    "type": "web_search",
+    "query": "site.udemy.com \"Investing In Bonds\" \"Steve\" ...",
+    "action": {
+     "type": "search",
+     "queries": [
+      "site.udemy.com \"Investing In Bonds\" \"Steve\"",
+      "site.coursera.org bonds fixed income course beginner"
+     ]
+    },
+    "results": [
+     {
+      "type": "text_result",
+      "domain": "www.udemy.com",
+      "ref_id": "turn1search0",
+      "snippet": "Investing In Bonds: The Complete Bond Investing Course! ... Created by Steve Ballinger, MBA ... Learn how bond ratings reflect creditworthiness and default risk, with",
+      "title": "Investing In Bonds: The Complete Bond Investing Course!",
+      "url": "https://www.udemy.com/course/investing-in-bonds-the-complete-bond-investing-course/"
+     },
+     {
+      "type": "text_result",
+      "domain": "csi.udemy.com",
+      "ref_id": "turn1search1",
+      "snippet": "Investing In Bonds: The Complete Bond Investing Course! ... Created by Steve Ballinger, MBA ... Learn how bond ratings reflect creditworthiness and default risk, with",
+      "title": "Investing In Bonds: The Complete Bond Investing Course!",
+      "url": "https://csi.udemy.com/course/investing-in-bonds-the-complete-bond-investing-course/"
+     },
+     {
+      "type": "text_result",
+      "domain": "publix.udemy.com",
+      "ref_id": "turn1search2",
+      "snippet": "Investing In Bonds: The Complete Bond Investing Course! ... Created by Steve Ballinger, MBA ... Access 28,000+ top-rated courses with Udemy Personal Plan.",
+      "title": "Investing In Bonds: The Complete Bond Investing Course!",
+      "url": "https://publix.udemy.com/course/investing-in-bonds-the-complete-bond-investing-course/"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.coursera.org",
+      "ref_id": "turn1search3",
+      "snippet": "In this fixed income course, you will learn to distinguish between different types of U.S. dollar-denominated corporate and municipal debt issuance, identify corporate and municipal",
+      "title": "U.S. Bond Investing Basics | Coursera",
+      "url": "https://www.coursera.org/learn/fixed-income"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.classcentral.com",
+      "ref_id": "turn1search4",
+      "snippet": "Interactive Brokers via Coursera [Button: Help ] ... Beginner ... In this fixed income course, you will learn to distinguish between different types of U.S.",
+      "title": "Online Course: U.S. Bond Investing Basics from Interactive Brokers | Class Central",
+      "url": "https://www.classcentral.com/course/coursera-fixed-income-37053"
+     },
+     {
+      "type": "text_result",
+      "domain": "tko.udemy.com",
+      "ref_id": "turn1search5",
+      "snippet": "Investing In Bonds: The Complete Bond Investing Course! ... Created by Steve Ballinger, MBA ... Learn how bond ratings reflect creditworthiness and default risk, with",
+      "title": "Investing In Bonds: The Complete Bond Investing Course!",
+      "url": "https://tko.udemy.com/course/investing-in-bonds-the-complete-bond-investing-course/"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.coursera.org",
+      "ref_id": "turn1search6",
+      "snippet": "Labor Day starts with $70+ in savings on Coursera Plus. ... It's a very good course for a beginner into Fixed Income Securities",
+      "title": "An Introduction to Fixed Income Securities | Coursera",
+      "url": "https://www.coursera.org/learn/an-introduction-to-fixed-income-securities"
+     },
+     {
+      "type": "text_result",
+      "domain": "cc-master-800843789351.us-central1.run.app",
+      "ref_id": "turn1search7",
+      "snippet": "EDUCBA via Coursera [Button: Help ] ... This course provides a structured introduction to fixed income instruments and bond valuation techniques. ... Learners also practice",
+      "title": "Online Course: Fixed Income Instruments and Bond Yields from EDUCBA | Class Central",
+      "url": "https://cc-master-800843789351.us-central1.run.app/course/coursera-fixed-income-instruments-bond-yields-537939"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.coursera.org",
+      "ref_id": "turn1search8",
+      "snippet": "Get $70+ in savings and build skills with Coursera Plus. ... Beginner level ... This course provides a comprehensive and practical introduction to the bond",
+      "title": "Analyze and Evaluate Bond Markets & Fixed Income Investing | Coursera",
+      "url": "https://www.coursera.org/learn/analyze-evaluate-bond-markets-fixed-income-investing"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.coursera.org",
+      "ref_id": "turn1search9",
+      "snippet": "Get $70+ in savings and build skills with Coursera Plus. ... By the end of the course, you’ll be able to confidently evaluate fixed income",
+      "title": "Fixed Income Instruments and Bond Yields | Coursera",
+      "url": "https://www.coursera.org/learn/fixed-income-instruments-bond-yields"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.coursera.org",
+      "ref_id": "turn1search10",
+      "snippet": "Beginner level ... In this course, you will learn about bonds, different types of bonds (Zero Coupon bonds, Government bonds). You will learn about bond",
+      "title": "Stocks and Bonds | Coursera",
+      "url": "https://www.coursera.org/learn/bonds-and-stocks"
+     },
+     {
+      "type": "text_result",
+      "domain": "nasdaq.udemy.com",
+      "ref_id": "turn1search11",
+      "snippet": "Steve Ballinger, MBA ... A VIP Udemy Instructor Partner who has helped more than 1 million learners in 220+ countries build practical skills for work.",
+      "title": "Investing In Bonds: The Complete Bond Investing Course!",
+      "url": "https://nasdaq.udemy.com/course/investing-in-bonds-the-complete-bond-investing-course/"
+     },
+     {
+      "type": "text_result",
+      "domain": "nsearchives.nseindia.com",
+      "ref_id": "turn1search12",
+      "snippet": "Fixed Income Securities ... This course provides a solid introduction to credit risk, bond-rating systems, bond trading terminology, techniques and strategies, yield curve and the",
+      "title": "# 06. Fixed Income Securities",
+      "url": "https://nsearchives.nseindia.com/web/sites/default/files/2025-01/N2_Global_Markets_Investment_Instruments_and_Portfolio_Management%20%282%29%20%281%29-compressed_1_0.pdf"
+     },
+     {
+      "type": "text_result",
+      "domain": "facultygovernance.charlotte.edu",
+      "ref_id": "turn1search13",
+      "snippet": "The purpose of this course is to introduce the students to various aspects of the fixed-income securities and markets. Topics include the basic concepts of",
+      "title": "# FINN 6211 Fixed Income Securities and Credit Risk",
+      "url": "https://facultygovernance.charlotte.edu/wp-content/uploads/sites/1223/2024/03/FINN_10-01-13_and_attachment_0.pdf"
+     },
+     {
+      "type": "text_result",
+      "domain": "kaplan.co.uk",
+      "ref_id": "turn1search14",
+      "snippet": "This course outlines the basic features of bonds and fixed income market, the benefits and potential risks of investing in them and the basic yield",
+      "title": "# Introduction to Bonds and Fixed Income",
+      "url": "https://kaplan.co.uk/docs/default-source/pdfs/banking-finance/financial-markets-in-company-training-curriculum.pdf"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.youtube.com",
+      "ref_id": "turn1youtube18",
+      "snippet": "Take the next step with SSEI's complete CFA course! ... Understanding Bonds, Debentures, and Indentures ... Students new to Fixed Income and Bond Markets",
+      "title": "Fixed-Income Instrument Features - Class 1 | CFA Level 1 - YouTube",
+      "url": "https://www.youtube.com/watch?v=kGg2bYThN00"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.youtube.com",
+      "ref_id": "turn1youtube19",
+      "snippet": "Enroll in the FULL course to earn your certificate and advance your career: URL... ... 1: Learn the key features of fixed-income securities and bonds.",
+      "title": "Fixed Income Fundamentals - YouTube",
+      "url": "https://www.youtube.com/watch?v=-rjPnMChdB0"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.kiplinger.com",
+      "ref_id": "turn1news20",
+      "snippet": "You pay an annual fee, of course, but the initial investment outlay is low, the fund offers instant diversification, and experts do all the work.",
+      "thumbnail_url": "https://images.openai.com/static-rsc-1/xndlq9JJdmNsYK8IuJ6ofdFgyHGkh8RrU86pv7EdvQp1m6Be-hhvvZ1KdSFrWR97VuPmjiBGyekNDnbasbbcQ2Lkughp_yB9oa2L3f-Md9NBHFIO-twvrIdo9A1aOR61",
+      "title": "Should You Buy Individual Bonds?",
+      "url": "https://www.kiplinger.com/investing/bonds/should-you-buy-individual-bonds"
+     },
+     {
+      "type": "text_result",
+      "domain": "moneyweek.com",
+      "ref_id": "turn1news21",
+      "snippet": "A well-balanced portfolio will likely include a mix of asset classes - some stocks and investment funds, some commodities such as gold or silver, perhaps",
+      "thumbnail_url": "https://images.openai.com/static-rsc-1/OFnegJZuDDnJ0nklcOkF42AkdQCNcw1CaTqfi40dCabSasbJtA1iBIcSB9nzAbDHx3YqT5nKZxFhgs4HB_fN0YirWBKdVPOyj2XAR9NhEzgcwag8HMhU3ATIbSilQ17G",
+      "title": "What is a bond?",
+      "url": "https://moneyweek.com/investments/investment-strategy/too-embarrassed-to-ask/602059/too-embarrassed-to-ask-what-is-a-bond"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.kiplinger.com",
+      "ref_id": "turn1news22",
+      "snippet": "Bonds obligate the issuing organization to pay a fixed amount of interest periodically (usually semiannually) and repay the full face amount on the maturity date,",
+      "thumbnail_url": "https://cdn.mos.cms.futurecdn.net/8KvDdJzEK9hR6qNuMoFYdJ-845-80.jpg",
+      "title": "What Are Bonds and How Do They Work?",
+      "url": "https://www.kiplinger.com/article/investing/t052-c000-s001-how-bonds-work.html"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.kiplinger.com",
+      "ref_id": "turn1news23",
+      "snippet": "In this way, \"bond prices are self-healing,\" says Collin Martin, the head of fixed-income research and strategy at the Schwab Center for Financial Research. ...",
+      "thumbnail_url": "https://images.openai.com/static-rsc-1/TZ3l3Syt5MBOz8VOFypkMH6ThMxpx3cRrsox1wUlndJRnshOzkSQD6AiWcVSRDhOcCvHgul2P3g2VVWCjmXGlhBJMiDCT7ZhY9X1X2OmRfoQjTcXoEkoScax9mGzyAEt",
+      "title": "What All Investors Should Know About The Life Cycle of a Bond",
+      "url": "https://www.kiplinger.com/investing/bonds/what-all-investors-should-know-about-the-life-cycle-of-a-bond"
+     },
+     {
+      "type": "text_result",
+      "domain": "sapp.edu.vn",
+      "ref_id": "turn1view0",
+      "snippet": "Total lines: 171",
+      "thumbnail_url": "https://images.openai.com/static-rsc-1/fLd8W9PyKE2Meb3EzMNXAB0JwINoERmNCvyQETo7vf2Y_eL2A39cDj-A6IAuexRcoiFLyjhynbOsE-Ziqks36uUQ3G-v-5XFsQhuCPMsNbK2IovBp43eMw38uMWSq3A8",
+      "title": "Bộ video học thử Offline Fixed Income",
+      "url": "https://sapp.edu.vn/tai-lieu-cfa/bo-video-hoc-thu-offline-fixed-income/"
+     }
+    ]
+   }
+  },
+  {
+   "type": "item.completed",
+   "item": {
+    "id": "item_2",
+    "type": "agent_message",
+    "text": "**Có nhé.** Bạn có thể tham khảo các lựa chọn sau, tùy mục tiêu và khả năng học bằng tiếng Anh:\n\n| Lựa chọn | Nội dung và mức độ phù hợp |\n|---|---|\n| **[Investing in Bonds – Udemy](https://www.udemy.com/course/investing-in-bonds-the-complete-bond-investing-course/)** — Steve Ballinger | Khóa chuyên về đầu tư trái phiếu, gồm các loại trái phiếu, xếp hạng tín nhiệm và rủi ro vỡ nợ. Phù hợp để tìm hiểu đầu tư cá nhân; nội dung tiếng Anh. |\n| **[U.S. Bond Investing Basics – Coursera](https://www.coursera.org/learn/fixed-income)** — Interactive Brokers | Học về trái phiếu doanh nghiệp, trái phiếu chính quyền địa phương, cách giao dịch và nhận diện rủi ro. **Thiên về thị trường Mỹ**, không thay thế kiến thức pháp lý tại Việt Nam. |\n| **[Video học thử Fixed Income – SAPP Academy](https://sapp.edu.vn/tai-lieu-cfa/bo-video-hoc-thu-offline-fixed-income/)** | Bộ video học thử miễn phí thuộc chương trình CFA Level I, giới thiệu bản chất trái phiếu, dòng tiền và định giá. Hợp để thử học sâu, nhưng **không phải khóa riêng về thực hành đầu tư cá nhân**. |\n\nHọc phí và quyền truy cập của Udemy/Coursera có thể thay đổi; bạn nên kiểm tra trực tiếp trước khi đăng ký.\n\n**Nếu mục tiêu là mua trái phiếu tại Việt Nam**, tôi gợi ý chọn chương trình có đủ: cách tính lợi suất thực nhận, đọc điều khoản trái phiếu, đánh giá khả năng trả nợ, rủi ro bán trước hạn và phân biệt trái phiếu với quỹ trái phiếu. Đừng chọn chỉ vì quảng cáo “lãi cao, an toàn”; UBCKNN cũng nhấn mạnh việc tự đánh giá rủi ro và tư cách được phép tham gia trái phiếu riêng lẻ. [Khuyến nghị của UBCKNN](https://ssc.gov.vn/webcenter/portal/ubck/pages_r/l/chitit?dDocName=APPSSCGOVVN1620157674)\n\nBạn ưu tiên **học bằng tiếng Việt để đầu tư ở Việt Nam**, hay có thể học tiếng Anh?"
+   }
+  },
+  {
+   "type": "turn.completed",
+   "usage": {
+    "input_tokens": 56368,
+    "cached_input_tokens": 42496,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 721,
+    "reasoning_output_tokens": 0
+   }
+  }
+ ],
+ "thread_id": "01a216c8-ca68-7ef3-9a9e-a77287d2d472",
+ "error": ""
+}

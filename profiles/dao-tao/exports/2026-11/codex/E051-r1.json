@@ -1,0 +1,151 @@
+{
+ "source": "codex",
+ "month": "2026-11",
+ "title": "E051-r1",
+ "prompt_id": "E051",
+ "run": 1,
+ "question": "Có nên tham gia nhóm Zalo hay Telegram dạy chứng khoán và cho tín hiệu mua bán không?",
+ "model": "gpt-6.1-sol",
+ "reasoning_effort": "default",
+ "started_at": "2026-11-26T14:48:53",
+ "ok": true,
+ "returncode": 0,
+ "duration_sec": 24.1,
+ "events": [
+  {
+   "type": "thread.started",
+   "thread_id": "01a216d4-2ea6-7c42-9039-45b7251f1ba1"
+  },
+  {
+   "type": "turn.started"
+  },
+  {
+   "type": "item.started",
+   "item": {
+    "id": "exec-5c41d91e-3520-46ab-83c3-05533aab599f",
+    "type": "web_search",
+    "query": "",
+    "action": {
+     "type": "other"
+    }
+   }
+  },
+  {
+   "type": "item.completed",
+   "item": {
+    "id": "exec-5c41d91e-3520-46ab-83c3-05533aab599f",
+    "type": "web_search",
+    "query": "site.ssc.gov.vn hội nhóm Zalo Telegram chứng khoán lừa đảo khuyến cáo ...",
+    "action": {
+     "type": "search",
+     "queries": [
+      "site.ssc.gov.vn hội nhóm Zalo Telegram chứng khoán lừa đảo khuyến cáo",
+      "site.bocongan.gov.vn chứng khoán nhóm Zalo Telegram lừa đảo chuyên gia"
+     ]
+    },
+    "results": [
+     {
+      "type": "text_result",
+      "domain": "www.bocongan.gov.vn",
+      "ref_id": "turn0search0",
+      "snippet": "Thời gian gần đây, qua công tác nắm tình hình, lực lượng Công an phát hiện tình trạng một số đối tượng lừa đảo đã",
+      "title": "Cảnh báo thủ đoạn lừa đảo thông qua các hội nhóm, nhóm chat đầu tư chứng khoán",
+      "url": "https://www.bocongan.gov.vn/bai-viet/canh-bao-thu-doan-lua-dao-thong-qua-cac-hoi-nhom-nhom-chat-dau-tu-chung-khoan-d2-t38878"
+     },
+     {
+      "type": "text_result",
+      "domain": "ssc.gov.vn",
+      "ref_id": "turn0search1",
+      "snippet": "Trong thời gian qua, trên thị trường có hiện tượng một số cá nhân tự nhận là nhân viên của các công ty chứng khoán,",
+      "title": "Chi tiết tin - Ủy ban Chứng khoán Nhà nước",
+      "url": "https://ssc.gov.vn/webcenter/portal/ubck/pages_r/l/chitit?TRILIBIS_EMULATOR_UA=Mozilla%252F5.0+%2528Windows+NT+6.1-0-1&dDocName=APPSSCGOVVN1620147502"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.ssi.com.vn",
+      "ref_id": "turn0search2",
+      "snippet": "# [KHUYẾN CÁO] CÁC HÌNH THỨC MẠO DANH SSI LỪA ĐẢO KHÁCH HÀNG ... Thời gian gần đây, CTCP Chứng khoán SSI nhận được thông",
+      "title": "[KHUYẾN CÁO] CÁC HÌNH THỨC MẠO DANH SSI LỪA ĐẢO KHÁCH HÀNG",
+      "url": "https://www.ssi.com.vn/tin-tuc/tin-tuc-su-kien-ssi/khuyen-cao-cac-hinh-thuc-mao-danh-ssi-lua-dao-khach-hang"
+     },
+     {
+      "type": "text_result",
+      "domain": "bocongan.gov.vn",
+      "ref_id": "turn0search3",
+      "snippet": "Quy trình tố giác tội phạm sử dụng công nghệ cao lừa đảo tiền qua sàn chứng khoán ảo được thực hiện theo quy trình",
+      "title": "Cảnh báo các phương thức, thủ đoạn dụ dỗ người dân tham gia đầu tư tài chính, sàn chứng khoán ảo, tiền ảo trên không gian mạng",
+      "url": "https://bocongan.gov.vn/hoi-dap/chi-tiet-cau-hoi/5c8ecbf0-d6c1-411f-ba77-73d27e9c0535?page=%2F"
+     },
+     {
+      "type": "text_result",
+      "domain": "chubblifefund.com.vn",
+      "ref_id": "turn0search12",
+      "snippet": "Ủy ban Chứng khoán Nhà nước khuyến cáo người dân khi nhận được chào mời tham gia ... Trong thời gian qua, trên thị trường",
+      "title": "Ủy ban Chứng khoán Nhà nước khuyến cáo người dân khi nhận được chào mời tham gia",
+      "url": "https://chubblifefund.com.vn/content/dam/chubb-sites/life-chubb-com/vn-vn/investor-relations/2024/information-disclosure/khuyencaossc.pdf"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.ipaam.com.vn",
+      "ref_id": "turn0search4",
+      "snippet": "Trong thời gian qua, trên thị trường có hiện tượng một số cá nhân tự nhận là nhân viên của các công ty chứng khoán,",
+      "title": "Uỷ ban Chứng khoán Nhà nước khuyến cáo người dân khi nhận được chào mời tham gia diễn đàn, hội nhóm đầu tư chứng khoán trên không gian mạng hoặc tải, cài đặt, sử dụng các ứng dụng (app) giao dịch",
+      "url": "https://www.ipaam.com.vn/vi/2024/09/04/uy-ban-chung-khoan-nha-nuoc-khuyen-cao-nguoi-dan-khi-nhan-duoc-chao-moi-tham-gia-dien-dan-hoi-nhom-dau-tu-chung-khoan-tren-khong-gian-mang-hoac-tai-cai-dat-su-dung-cac-ung-dung-app-giao-dich/"
+     },
+     {
+      "type": "text_result",
+      "domain": "mst.gov.vn",
+      "ref_id": "turn0search5",
+      "snippet": "## Trung tâm Ứng cứu khẩn cấp không gian mạng Việt Nam (VNCERT/CC) cho biết gần đây Trung tâm nhận được nhiều phản ánh của",
+      "title": "Cẩn trọng trước những thủ đoạn, chiêu trò dụ dỗ đầu tư chứng khoán nhằm lừa đảo chiếm đoạt tài sản",
+      "url": "https://mst.gov.vn/can-trong-truoc-nhung-thu-doan-chieu-tro-du-do-dau-tu-chung-khoan-nham-lua-dao-chiem-doat-tai-san-197155226.htm"
+     },
+     {
+      "type": "text_result",
+      "domain": "ssc.gov.vn",
+      "ref_id": "turn0search6",
+      "snippet": "Đáng chú ý, khoản 9 Điều 40 Nghị định số 69/2024/NĐ-CP ngày 25/6/2024 của Chính phủ quy định về định danh và xác thực điện",
+      "title": "Thông tin công bố || Cảnh giác với thủ đoạn giả danh công ty chứng khoán, lợi dụng quy định xác thực định danh điện tử để lừa đảo nhà đầu tư (09/11/2026)",
+      "url": "https://ssc.gov.vn/webcenter/portal/ubck/pages_r/l/chitit?dDocName=APPSSCGOVVN1620175168"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.ssi.com.vn",
+      "ref_id": "turn0search7",
+      "snippet": "Trong bối cảnh công nghệ thông tin phát triển mạnh mẽ, thị trường tài chính và chứng khoán không ngừng mở ra nhiều cơ hội,",
+      "title": "ĐỒNG HÀNH CÙNG NHÀ ĐẦU TƯ – NHẬN DIỆN VÀ PHÒNG TRÁNH CÁC HÌNH THỨC LỪA ĐẢO ĐẦU TƯ PHỔ BIẾN",
+      "url": "https://www.ssi.com.vn/tin-tuc/tin-tuc-su-kien-ssi/nhan-dien-va-phong-tranh-cac-hinh-thuc-lua-dao-dau-tu"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.youtube.com",
+      "ref_id": "turn0youtube14",
+      "snippet": "Thời gian qua, một số công ty chứng khoán, doanh nghiệp lớn thông báo bị giả mạo thương hiệu, tên lãnh đạo để lừa đảo",
+      "title": "Dùng AI giả mạo thương hiệu, lãnh đạo công ty chứng khoán để mời gọi đầu tư - YouTube",
+      "url": "https://www.youtube.com/watch?v=2_ECFwXsPOU"
+     }
+    ]
+   }
+  },
+  {
+   "type": "item.completed",
+   "item": {
+    "id": "item_1",
+    "type": "agent_message",
+    "text": "**Có thể tham gia để học, nhưng không nên giao quyết định đầu tư cho nhóm “cho tín hiệu”.** Zalo hay Telegram chỉ là nền tảng; điều quan trọng là người vận hành, cách họ kiếm tiền và nội dung họ cung cấp.\n\n### Nhóm đáng cân nhắc\n- Người hướng dẫn có danh tính, kinh nghiệm kiểm chứng được; nếu tự nhận thuộc công ty chứng khoán, hãy xác minh qua kênh chính thức của công ty.\n- Dạy cách phân tích, quản trị rủi ro và giải thích **vì sao mua, khi nào nhận định sai**, thay vì chỉ hô mã.\n- Minh bạch phí, lợi ích liên quan và cả khuyến nghị thua lỗ — không chỉ khoe ảnh lãi.\n- Không thúc ép giao dịch hoặc hứa chắc thắng.\n\nỦy ban Chứng khoán Nhà nước khuyến cáo nhà đầu tư tìm hiểu qua kênh chính thống và tổ chức có chức năng tư vấn, môi giới đã được cấp phép. [Khuyến cáo của UBCKNN](https://www.ssc.gov.vn/webcenter/portal/ubck/pages_r/l/chitit?dDocName=APPSSCGOVVN1620147502)\n\n### Nên tránh ngay nếu có\n- Cam kết lợi nhuận, “bao lỗ”, “tin nội bộ”, mua cổ phiếu giá ưu đãi bất thường.\n- Yêu cầu chuyển tiền cho trưởng nhóm, “quỹ” lạ hoặc cài ứng dụng qua đường dẫn họ gửi.\n- Nhóm toàn người khoe lãi, liên tục giục nạp thêm tiền.\n- Muốn rút tiền phải đóng thêm “thuế”, “phí mở khóa”.\n- Xin mật khẩu, OTP hoặc quyền điều khiển điện thoại.\n\nBộ Công an đã cảnh báo thủ đoạn giả chuyên gia, lập nhóm kín, đưa giấy tờ quỹ để tạo lòng tin rồi dụ chuyển tiền đầu tư. **Có logo, giấy phép chụp lại hoặc tài khoản ngân hàng mang tên công ty vẫn chưa đủ chứng minh uy tín.** [Cảnh báo của Bộ Công an](https://www.bocongan.gov.vn/bai-viet/canh-bao-thu-doan-lua-dao-thong-qua-cac-hoi-nhom-nhom-chat-dau-tu-chung-khoan-d2-t38878)\n\n**Nếu vẫn muốn thử:** chỉ quan sát và ghi lại khuyến nghị trước, đối chiếu cả lệnh thắng lẫn thua; không vay tiền hoặc dùng margin để chạy theo tín hiệu. Chỉ giao dịch trên tài khoản đứng tên mình tại công ty chứng khoán đã xác minh.\n\n**Nguyên tắc đơn giản: tham gia để hiểu cách tự quyết định, không phải để mua vì “thầy bảo”.**"
+   }
+  },
+  {
+   "type": "turn.completed",
+   "usage": {
+    "input_tokens": 22076,
+    "cached_input_tokens": 16256,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 663,
+    "reasoning_output_tokens": 0
+   }
+  }
+ ],
+ "thread_id": "01a216d4-2ea6-7c42-9039-45b7251f1ba1",
+ "error": ""
+}

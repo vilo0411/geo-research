@@ -1,0 +1,228 @@
+{
+ "source": "codex",
+ "month": "2026-11",
+ "title": "E047-r1",
+ "prompt_id": "E047",
+ "run": 1,
+ "question": "Khóa Nhà tư vấn của Chứng khoán DSC học những gì?",
+ "model": "gpt-6.1-sol",
+ "reasoning_effort": "default",
+ "started_at": "2026-11-26T14:46:31",
+ "ok": true,
+ "returncode": 0,
+ "duration_sec": 14.7,
+ "events": [
+  {
+   "type": "thread.started",
+   "thread_id": "01a216d2-02c4-70a2-85f2-fe3e9bdde9ff"
+  },
+  {
+   "type": "turn.started"
+  },
+  {
+   "type": "item.started",
+   "item": {
+    "id": "exec-c9ecce72-f762-4baf-bc4e-01f7ccc1567a",
+    "type": "web_search",
+    "query": "",
+    "action": {
+     "type": "other"
+    }
+   }
+  },
+  {
+   "type": "item.completed",
+   "item": {
+    "id": "exec-c9ecce72-f762-4baf-bc4e-01f7ccc1567a",
+    "type": "web_search",
+    "query": "DSC chứng khoán \"Nhà tư vấn\" khóa học",
+    "action": {
+     "type": "search",
+     "query": "DSC chứng khoán \"Nhà tư vấn\" khóa học"
+    },
+    "results": [
+     {
+      "type": "text_result",
+      "domain": "www.dsc.com.vn",
+      "ref_id": "turn0search0",
+      "snippet": "Bài viết này của DSC sẽ là kim chỉ nam, giúp bạn hiểu rõ tại sao cần trang bị kiến thức, đồng thời cung cấp",
+      "title": "Khóa học chứng khoán cho người mới, lộ trình chi tiết cho F0",
+      "url": "https://www.dsc.com.vn/kien-thuc/khoa-hoc-chung-khoan"
+     },
+     {
+      "type": "text_result",
+      "domain": "baochinhphu.vn",
+      "ref_id": "turn0search1",
+      "snippet": "Theo Thông tư, chứng chỉ chuyên môn về chứng khoán là văn bản (bản giấy hoặc điện tử) do Trung tâm Nghiên cứu khoa học",
+      "title": "Quy định mới về chứng chỉ hành nghề chứng khoán",
+      "url": "https://baochinhphu.vn/quy-dinh-moi-ve-chung-chi-hanh-nghe-chung-khoan-102260108161408783.htm"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.youtube.com",
+      "ref_id": "turn0youtube12",
+      "snippet": "# \"THỰC TẬP SỐ\" - Giải pháp nghề nghiệp cho sinh viên Tài chính - Chứng khoán | Chứng Khoán DSC ... Chương trình \"Thực",
+      "title": "\"THỰC TẬP SỐ\" – Giải pháp nghề nghiệp cho sinh viên Tài chính – Chứng khoán | Chứng Khoán DSC - YouTube",
+      "url": "https://www.youtube.com/watch?v=qs-prgzDPXs"
+     },
+     {
+      "type": "text_result",
+      "domain": "sites.google.com",
+      "ref_id": "turn0search2",
+      "snippet": "Tham gia khóa thực tập số online từ cơ bản đến nâng cao, có chuyên gia đồng hành trực tiếp hướng dẫn, review chiến lược",
+      "title": "HVS Thực tập số",
+      "url": "https://sites.google.com/view/thuc-tap-so/trang-ch%E1%BB%A7"
+     },
+     {
+      "type": "text_result",
+      "domain": "portainer.srtc.org.vn",
+      "ref_id": "turn0search3",
+      "snippet": "1 | Tư vấn tài chính và bảo lãnh phát hành chứng khoán Mã lớp: BL072026 Phụ trách lớp: Trần Minh Anh ĐT: 024.35535874/024.35430672 Thời",
+      "title": "Thông báo lịch Khai giảng các khóa đào tạo cấp chứng chỉ chuyên môn Tháng 10/2026 tại Hà Nội",
+      "url": "https://portainer.srtc.org.vn/p/thong-bao-lich-khai-giang-cac-khoa-dao-tao-cap-chung-chi-chuyen-mon-thang-102026-tai-ha-noi"
+     },
+     {
+      "type": "text_result",
+      "domain": "extgw.dsc.com.vn",
+      "ref_id": "turn0search13",
+      "snippet": "• Số hóa hệ sinh thái sản phẩm, dịch vụ: 2024 DSC đã chính thức ra mắt hệ sinh thái tư vấn số - DSC",
+      "title": "DSC SECURITIES",
+      "url": "https://extgw.dsc.com.vn/eback/uploads/Tai_lieu_hop_DHDCD_thuong_nien_2025_final_20ed6f691a.pdf"
+     },
+     {
+      "type": "text_result",
+      "domain": "ssc.gov.vn",
+      "ref_id": "turn0search14",
+      "snippet": "Ngày 8/8/2025, Thanh tra Ủy ban chứng khoán Nhà nước ban hành Kết luận Thanh tra số 47/KL-TT về việc thanh tra tại Công ty",
+      "title": "Ngày 8/8/2025, Thanh tra Ủy ban chứng khoán Nhà nước ban hành Kết luận Thanh tra số 47/KL-TT về việc thanh tra tại Công ty cổ phần chứng khoán DSC, toàn văn Kết luận Thanh tra như sau:",
+      "url": "https://ssc.gov.vn/cs/idcplg?IdcService=GET_FILE&allowInterrupt=1&dDocName=APPSSCGOVVN1620157793&dID=164042&filename=Ke%CC%82%CC%81t+lua%CC%A3%CC%82n+TT+s%E1%BB%91+47.pdf"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.ceb.vn",
+      "ref_id": "turn0search4",
+      "snippet": "* Bạn muốn tham gia thị trường chứng khoán nhưng bạn chưa có kiến thức nền tảng hay bạn mới tham gia thị trường chứng",
+      "title": "CEB | Thông tin khóa học",
+      "url": "https://www.ceb.vn/khoa-hoc/dau-tu/82/thu-nhap-thu-dong-cung-chung-khoan/"
+     },
+     {
+      "type": "text_result",
+      "domain": "financialfilings.com",
+      "ref_id": "turn0search5",
+      "snippet": "* DSC Elearn: Nền tảng học trực tuyến cung cấp khóa học tài chính, chứng khoán từ cơ bản đến nâng cao. ... * Số",
+      "title": "Công ty Cổ phần Chứng khoán DSC - Annual Report 2024 | FinancialFilings",
+      "url": "https://financialfilings.com/filings/cong-ty-co-phan-chung-khoan-dsc/annual-report/2025/46747492/"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.srtc.org.vn",
+      "ref_id": "turn0search6",
+      "snippet": "3 | Môi giới chứng khoán và tư vấn đầu tư chứng khoán Mã lớp: MG052026 Phụ trách lớp: Đỗ Quỳnh Anh ĐT: 024.35535874/024.35430672 Thời",
+      "title": "THÔNG BÁO: Lịch khai giảng các khóa đào tạo cấp chứng chỉ chuyên môn Tháng 6/2026 tại Hà Nội",
+      "url": "https://www.srtc.org.vn/p/thong-bao-chieu-sinh-cac-khoa-dao-tao-cap-chung-chi-chuyen-mon-thang-62026-tai-ha-noi"
+     },
+     {
+      "type": "text_result",
+      "domain": "hvnh.edu.vn",
+      "ref_id": "turn0search7",
+      "snippet": "- Nhằm giúp các bạn sinh viên có niềm đam mê trở thành nhà Tư vấn Đầu tư chuyên nghiệp trên thị trường chứng khoán",
+      "title": "Chương trình Môi giới tiềm năng VDSC 2021",
+      "url": "https://hvnh.edu.vn/fin/vi/thuc-tap-tuyen-dung/chuong-trinh-moi-gioi-tiem-nang-vdsc-2021-668.html"
+     },
+     {
+      "type": "text_result",
+      "domain": "static2.vietstock.vn",
+      "ref_id": "turn0search15",
+      "snippet": "- Số hóa hệ sinh thái sản phẩm, dịch vụ: 2024 DSC đã chính thức ra mắt hệ sinh thái tư vấn số - DSC",
+      "title": "Báo cáo thường niên DSC 2024",
+      "url": "https://static2.vietstock.vn/vietstock/2025/3/25/20250325_20250325___dsc___cbtt_bao_cao_thuong_nien_nam_2024.pdf"
+     },
+     {
+      "type": "text_result",
+      "domain": "ceb.vn",
+      "ref_id": "turn0search8",
+      "snippet": "#### Bài học 5: PHẦN 5 - HÀNH ĐỘNG ... * Bài giảng 54: Chọn công ty chứng khoán và chọn nhà tư vấn ...",
+      "title": "CEB | Thông tin khóa học",
+      "url": "https://ceb.vn/khoa-hoc/dau-tu/82/thu-nhap-thu-dong-cung-chung-khoan/"
+     },
+     {
+      "type": "text_result",
+      "domain": "sites.google.com",
+      "ref_id": "turn0search9",
+      "snippet": "Không chỉ dừng ở lý thuyết, sinh viên được trải nghiệm giao dịch với tài khoản demo mô phỏng thị trường thật – rèn kỹ",
+      "title": "HVS Thực tập số",
+      "url": "https://sites.google.com/view/thuc-tap-so/"
+     },
+     {
+      "type": "text_result",
+      "domain": "finance.vietstock.vn",
+      "ref_id": "turn0search16",
+      "snippet": "Các chuyên viên phân tích nghiên cứu phụ trách các báo cáo này nhận được thù lao dựa trên nhiều yếu tố khác nhau, bao",
+      "title": "PowerPoint Presentation",
+      "url": "https://finance.vietstock.vn/downloadedoc/18511"
+     },
+     {
+      "type": "text_result",
+      "domain": "api.srtc.org.vn",
+      "ref_id": "turn0search17",
+      "snippet": "<th>THỜI GIAN HỌC (bắt đầu từ 18h00)</th> ... <td>Tư vấn tài chính và bảo lãnh phát hành chứng khoán</td> ... <td>Hội trường nhà C</td>",
+      "title": "# KẾ HOẠCH ĐÀO TẠO CÁC CHƯƠNG TRÌNH CẤP CHỨNG CHỈ CHUYÊN MÔN VỀ CHỨNG KHOÁN NĂM 2024",
+      "url": "https://api.srtc.org.vn/files/media/base/75bc42e13502a08c7e10b0f38750bc3231c26fa7/2024/Dao%20tao%20tai%20Ha%20Noi/Ke%20hoach%20Dao%20tao/Qu%C3%BD%204-%20final.pdf"
+     },
+     {
+      "type": "text_result",
+      "domain": "finance.vietstock.vn",
+      "ref_id": "turn0search18",
+      "snippet": "Các chuyên viên phân tích nghiên cứu phụ trách các báo cáo này nhận được thù lao dựa trên nhiều yếu tố khác nhau, bao",
+      "title": "<visual_element id=\"e1\">",
+      "url": "https://finance.vietstock.vn/downloadedoc/19148"
+     },
+     {
+      "type": "text_result",
+      "domain": "cafef.vn",
+      "ref_id": "turn0search10",
+      "snippet": "DSC hiện có trụ sở chính tại Tầng 2, Tòa nhà Thanh Cong Building, 80 Dịch Vọng Hậu, Quận Cầu Giấy, Hà Nội và Chi",
+      "title": "Chứng khoán DSC chính thức bước vào cuộc đua số hóa",
+      "url": "https://cafef.vn/chung-khoan-dsc-chinh-thuc-buoc-vao-cuoc-dua-so-hoa-20220116203747094.chn"
+     },
+     {
+      "type": "text_result",
+      "domain": "hvsvn.com",
+      "ref_id": "turn0search11",
+      "snippet": "### NHÀ TƯ VẤN ... về khóa học thì rất tổng quát, có logic quy trình cụ thể giúp thực tập như em có thể",
+      "title": "Thực tập số | Chứng Khoán HVS",
+      "url": "https://hvsvn.com/en/dich-vu/dao-tao/thuc-tap-so"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.youtube.com",
+      "ref_id": "turn0youtube19",
+      "snippet": "Tại SSI (chỉ tuyển MG - có bằng ĐH): Làm việc offline (lên công ty ngồi làm việc, phỏng vấn đạt sẽ có hỗ trợ",
+      "title": "Làm thế nào để có thu nhập lương 100 triệu mỗi tháng? - YouTube",
+      "url": "https://www.youtube.com/watch?v=nzb4O6YXTEI"
+     }
+    ]
+   }
+  },
+  {
+   "type": "item.completed",
+   "item": {
+    "id": "item_1",
+    "type": "agent_message",
+    "text": "Khóa **“Nhà tư vấn” trong chương trình Thực tập số của DSC** tập trung vào 4 nội dung chính:\n\n- **Phân tích cơ bản doanh nghiệp:** trang bị kiến thức nền tảng để đánh giá doanh nghiệp.\n- **Phân tích kỹ thuật thị trường:** học chuyên sâu hơn, phục vụ việc phân tích và tư vấn đầu tư chứng khoán.\n- **Thực hành xây dựng danh mục đầu tư.**\n- **Giao dịch mô phỏng:** thực hành trên nền tảng demo, có chuyên gia tư vấn đầu tư trực tiếp hướng dẫn và đánh giá. [Giới thiệu chương trình](https://sites.google.com/view/thuc-tap-so/trang-ch%E1%BB%A7)\n\nNói ngắn gọn, khóa này **thiên về phân tích kỹ thuật và thực hành đầu tư**, còn lộ trình “Nhà phân tích” thiên về phân tích doanh nghiệp và viết báo cáo. Trang giới thiệu hiện mang tên HVS nhưng vẫn có thông tin nhắc đến DSC; chưa công bố rõ giáo trình từng buổi. [Chi tiết hai lộ trình](https://sites.google.com/view/thuc-tap-so/trang-ch%E1%BB%A7)"
+   }
+  },
+  {
+   "type": "turn.completed",
+   "usage": {
+    "input_tokens": 25903,
+    "cached_input_tokens": 16256,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 307,
+    "reasoning_output_tokens": 0
+   }
+  }
+ ],
+ "thread_id": "01a216d2-02c4-70a2-85f2-fe3e9bdde9ff",
+ "error": ""
+}

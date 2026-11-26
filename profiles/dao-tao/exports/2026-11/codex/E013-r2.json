@@ -1,0 +1,465 @@
+{
+ "source": "codex",
+ "month": "2026-11",
+ "title": "E013-r2",
+ "prompt_id": "E013",
+ "run": 2,
+ "question": "Có khóa học chứng khoán miễn phí nào chất lượng không?",
+ "model": "gpt-6.1-sol",
+ "reasoning_effort": "default",
+ "started_at": "2026-11-26T14:29:02",
+ "ok": true,
+ "returncode": 0,
+ "duration_sec": 24.7,
+ "events": [
+  {
+   "type": "thread.started",
+   "thread_id": "01a216c1-ff74-7ee2-be79-0fd0b9393385"
+  },
+  {
+   "type": "turn.started"
+  },
+  {
+   "type": "item.started",
+   "item": {
+    "id": "exec-450160d8-5c88-4a0f-94c8-165cce179312",
+    "type": "web_search",
+    "query": "",
+    "action": {
+     "type": "other"
+    }
+   }
+  },
+  {
+   "type": "item.completed",
+   "item": {
+    "id": "exec-450160d8-5c88-4a0f-94c8-165cce179312",
+    "type": "web_search",
+    "query": "site.hsc.com.vn học chứng khoán miễn phí HSC online ...",
+    "action": {
+     "type": "search",
+     "queries": [
+      "site.hsc.com.vn học chứng khoán miễn phí HSC online",
+      "site.ssi.com.vn đào tạo chứng khoán miễn phí",
+      "site.hnx.vn nhà đầu tư đào tạo chứng khoán miễn phí"
+     ]
+    },
+    "results": [
+     {
+      "type": "text_result",
+      "domain": "register.hsc.com.vn",
+      "ref_id": "turn0search0",
+      "snippet": "Nhà đầu tư tại HSC được trang bị kiến thức đầu tư chứng khoán từ căn bản đến nâng cao để vững tin trong việc",
+      "title": "Mở tài khoản chứng khoán HSC - Đầu tư dễ dàng, giao dịch an toàn.",
+      "url": "https://register.hsc.com.vn/"
+     },
+     {
+      "type": "text_result",
+      "domain": "web02.hnx.vn",
+      "ref_id": "turn0search1",
+      "snippet": "Trong khuổn khổ hoạt động của Góc nhà đầu tư , các buổi đào tạo, tọa đàm, hội thảo về các chủ đề tài chính,",
+      "title": "Thông tin nhà đầu tư",
+      "url": "https://web02.hnx.vn/vi-vn/thong-tin-nha-dau-tu-gt.html"
+     },
+     {
+      "type": "text_result",
+      "domain": "owa.hnx.vn",
+      "ref_id": "turn0search12",
+      "snippet": "Chiến lược cũng đặt ra mục tiêu hoàn thành việc phân bảng cổ phiếu niêm yết tại Sở Giao Dịch Chứng Khoán trong năm 2025",
+      "title": "VPS\n\n# BẢN CÁO BẠCH NIÊM YẾT TRÁI PHIẾU\n\n**Về số l",
+      "url": "https://owa.hnx.vn/ftp/cims/2025/5_W3/000000014929733_Ban_Cao_Bach_VCK125005.pdf"
+     },
+     {
+      "type": "text_result",
+      "domain": "vnx.vn",
+      "ref_id": "turn0search2",
+      "snippet": "Thực hiện Quyết định số 722/QĐ-UBCK ngày 29/09/2025 của Ủy ban Chứng khoán Nhà nước (UBCKNN) về việc phê duyệt Đề án tuyên truyền, phổ",
+      "title": "VNX | Vietnam Exchange",
+      "url": "https://vnx.vn/vi/thong-tin-tu-sgdck/VNX_QLHD/10005202"
+     },
+     {
+      "type": "text_result",
+      "domain": "hipartner.hsc.com.vn",
+      "ref_id": "turn0search3",
+      "snippet": "Với hơn 20 năm phát triển cùng thị trường chứng khoán, HSC không ngừng nỗ lực xây dựng và phát triển hệ sinh thái sản",
+      "title": "H.iPartner - Đối tác Phát triển Khách hàng HSC",
+      "url": "https://hipartner.hsc.com.vn/dau-tu-hieu-qua-cung-he-sinh-thai-Hipartner.html"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.hsc.com.vn",
+      "ref_id": "turn0search4",
+      "snippet": "### Biểu phí Dịch vụ và Thuế ... Quý khách có thể mở tài khoản chứng khoán trực tuyến tại HSC qua ứng dụng HSC",
+      "title": "Hướng dẫn khách hàng | HSC",
+      "url": "https://www.hsc.com.vn/vi/khach-hang/vi/huong-dan-khach-hang"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.ssi.com.vn",
+      "ref_id": "turn0search5",
+      "snippet": "Chương trình “Beyond Zero Fee- Không chỉ là miễn phí” ra đời với mong muốn đồng hành chia sẻ giá trị của SSI tới khách",
+      "title": "Miễn phí giao dịch chứng khoán tại SSI",
+      "url": "https://www.ssi.com.vn/tin-tuc/tin-tuc-chung/ssi-khoi-dong-he-2023-voi-phi-giao-dich-0-dong-va-chuoi-uu-dai-bung-no"
+     },
+     {
+      "type": "text_result",
+      "domain": "owa.hnx.vn",
+      "ref_id": "turn0search13",
+      "snippet": "Eight people stand in a row holding plaques/certificates in front of a large screen with Vietnamese text: “LỄ TÔN VINH / CÁC CÔNG TY CHỨNG",
+      "title": "GUIDE TO HANOI STOCK EXCHANGE",
+      "url": "https://owa.hnx.vn/ftp/PORTALNEW/PUBLICFACTBOOK_FA/20161202/Guide%20to%20HNX.pdf"
+     },
+     {
+      "type": "text_result",
+      "domain": "one.hsc.com.vn",
+      "ref_id": "turn0search6",
+      "snippet": "Khóa học đầu tư chứng khoán online phù hợp với các đối tượng: ... Để tham gia học bạn chỉ cần có tài khoản chứng",
+      "title": "Khóa học đầu tư chứng khoán cơ bản cho người mới bắt đầu",
+      "url": "https://one.hsc.com.vn/sp/blogs/khoa-hoc-dau-tu-chung-khoan"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.ssi.com.vn",
+      "ref_id": "turn0search7",
+      "snippet": "Chỉ cần mở tài khoản và giao dịch chứng khoán, mọi ưu phiền về phí giao dịch đã có SSI lo. ... Không chỉ là",
+      "title": "Ưu đãi phí giao dịch chứng khoán, đầu tư 0 phí cùng SSI",
+      "url": "https://www.ssi.com.vn/uu-dai-giao-dich-chung-khoan"
+     },
+     {
+      "type": "text_result",
+      "domain": "online.hsc.com.vn",
+      "ref_id": "turn0search8",
+      "snippet": "Dưới đây là top 3 khoá học đầu tư chứng khoán online của HSC dành cho những nhà đầu tư mới gia nhập thị trường.",
+      "title": "Top 3 khoá học đầu tư chứng khoán online HSC người mới bắt đầu cần tiếp cận",
+      "url": "https://online.hsc.com.vn/amp/tin-tuc/dao-tao-chung-khoan/top-3-khoa-hoc-dau-tu-chung-khoan-online-hsc-nguoi-moi-bat-dau-can-tiep-can.html"
+     },
+     {
+      "type": "text_result",
+      "domain": "online.hsc.com.vn",
+      "ref_id": "turn0search9",
+      "snippet": "# Những lời khuyên hữu ích khi học chơi chứng khoán miễn phí từ HSC ... Nắm bắt được tinh thần ham học hỏi của",
+      "title": "Những lời khuyên hữu ích khi học chơi chứng khoán miễn phí từ HSC",
+      "url": "https://online.hsc.com.vn/amp/tin-tuc/dao-tao-chung-khoan/nhung-loi-khuyen-huu-ich-khi-hoc-choi-chung-khoan-mien-phi-tu-hsc.html"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.hnx.vn",
+      "ref_id": "turn0search10",
+      "snippet": "Triển khai Đề án Tuyên truyền, phổ biến kiến thức và đào tạo nhà đầu tư trên TTCK Việt Nam giai đoạn 2026-2030 của UBCKNN,",
+      "title": "Trang chủ",
+      "url": "https://www.hnx.vn/vi-vn/trang-chu-mobile.html"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.ssi.com.vn",
+      "ref_id": "turn0search11",
+      "snippet": "Nhằm đồng hành cùng khách hàng trên hành trình đầu tư chủ động, bài bản trên thị trường chứng khoán, Công ty Cổ phần Chứng",
+      "title": "Chương trình “Trước khi bấm lệnh” – Tặng gói hỗ trợ khởi động trị giá 2 triệu đồng cho nhà đầu tư",
+      "url": "https://www.ssi.com.vn/tin-tuc/tin-tuc-chung/chuong-trinh-truoc-khi-bam-lenh-tang-goi-ho-tro-khoi-dong-tri-gia-2-trieu-dong-cho-nha-dau-tu"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.youtube.com",
+      "ref_id": "turn0youtube16",
+      "snippet": "By: Chứng khoán HSC (28600 followers) ... Mở tài khoản HSC và tham gia học tập hoàn toàn MIỄN PHÍ cùng hơn 10,000 học viên",
+      "title": "HscEdu - Cách Đọc Hiểu Bảng Giá Chứng Khoán - YouTube",
+      "url": "https://www.youtube.com/watch?v=3Nnr_th8t9c"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.youtube.com",
+      "ref_id": "turn0youtube17",
+      "snippet": "By: Chứng khoán HSC (28600 followers) ... Mở tài khoản HSC và tham gia học tập hoàn toàn MIỄN PHÍ cùng hơn 10,000 học viên",
+      "title": "HscEdu - Tìm Hiểu Về Đầu tư Chứng Khoán - YouTube",
+      "url": "https://www.youtube.com/watch?v=0UI7X7Fr5OE"
+     }
+    ]
+   }
+  },
+  {
+   "type": "item.started",
+   "item": {
+    "id": "exec-e3723781-b81f-4b55-aea3-91e64e98c91a",
+    "type": "web_search",
+    "query": "",
+    "action": {
+     "type": "other"
+    }
+   }
+  },
+  {
+   "type": "item.completed",
+   "item": {
+    "id": "exec-e3723781-b81f-4b55-aea3-91e64e98c91a",
+    "type": "web_search",
+    "query": "site.zerodha.com/varsity free no signup stock market education modules",
+    "action": {
+     "type": "search",
+     "query": "site.zerodha.com/varsity free no signup stock market education modules"
+    },
+    "results": [
+     {
+      "type": "text_result",
+      "domain": "zerodha.com",
+      "ref_id": "turn1search0",
+      "snippet": "# Free and open stock market and financial education Varsity is an extensive and in-depth collection of stock market and financial lessons created by Karthik",
+      "title": "Zerodha Varsity: Free Stock Market & Trading Courses Online",
+      "url": "https://zerodha.com/varsity/"
+     },
+     {
+      "type": "text_result",
+      "domain": "zerodha.com",
+      "ref_id": "turn1search1",
+      "snippet": "# Free and open stock market and financial education Varsity is an extensive and in-depth collection of stock market and financial lessons created by Karthik",
+      "title": "Zerodha Varsity: Free Stock Market & Trading Courses Online",
+      "url": "https://zerodha.com/varsity/?c=DA3538"
+     },
+     {
+      "type": "text_result",
+      "domain": "zerodha.com",
+      "ref_id": "turn1search2",
+      "snippet": "# Free and open stock market and financial education Varsity is an extensive and in-depth collection of stock market and financial lessons created by Karthik",
+      "title": "Zerodha Varsity: Free Stock Market & Trading Courses Online",
+      "url": "https://zerodha.com/varsity/?c=ZE6555"
+     },
+     {
+      "type": "text_result",
+      "domain": "zerodha.com",
+      "ref_id": "turn1search3",
+      "snippet": "# Free and open stock market and financial education Varsity is an extensive and in-depth collection of stock market and financial lessons created by Karthik",
+      "title": "Zerodha Varsity: Free Stock Market & Trading Courses Online",
+      "url": "https://zerodha.com/varsity/?c=RR2904"
+     },
+     {
+      "type": "text_result",
+      "domain": "zerodha.com",
+      "ref_id": "turn1search4",
+      "snippet": "# Free and open stock market and financial education Varsity is an extensive and in-depth collection of stock market and financial lessons created by Karthik",
+      "title": "Zerodha Varsity: Free Stock Market & Trading Courses Online",
+      "url": "https://zerodha.com/varsity/?c=DS8513"
+     },
+     {
+      "type": "text_result",
+      "domain": "zerodha.com",
+      "ref_id": "turn1search5",
+      "snippet": "# Free and open stock market and financial education Varsity is an extensive and in-depth collection of stock market and financial lessons created by Karthik",
+      "title": "Zerodha Varsity: Free Stock Market & Trading Courses Online",
+      "url": "https://zerodha.com/varsity/?c=ZV0544"
+     },
+     {
+      "type": "text_result",
+      "domain": "zerodha.com",
+      "ref_id": "turn1search6",
+      "snippet": "# Free and open stock market and financial education Varsity is an extensive and in-depth collection of stock market and financial lessons created by Karthik",
+      "title": "Zerodha Varsity: Free Stock Market & Trading Courses Online",
+      "url": "https://zerodha.com/varsity/?c=CZ3889"
+     },
+     {
+      "type": "text_result",
+      "domain": "zerodha.com",
+      "ref_id": "turn1search7",
+      "snippet": "# Free and open stock market and financial education Varsity is an extensive and in-depth collection of stock market and financial lessons created by Karthik",
+      "title": "Zerodha Varsity: Free Stock Market & Trading Courses Online",
+      "url": "https://zerodha.com/varsity/?c=RM1959"
+     },
+     {
+      "type": "text_result",
+      "domain": "zerodha.com",
+      "ref_id": "turn1search8",
+      "snippet": "# Free and open stock market and financial education Varsity is an extensive and in-depth collection of stock market and financial lessons created by Karthik",
+      "title": "Zerodha Varsity: Free Stock Market & Trading Courses Online",
+      "url": "https://zerodha.com/varsity/?c=YZ1883"
+     },
+     {
+      "type": "text_result",
+      "domain": "zerodha.com",
+      "ref_id": "turn1search9",
+      "snippet": "# Free and open stock market and financial education Varsity is an extensive and in-depth collection of stock market and financial lessons created by Karthik",
+      "title": "Zerodha Varsity: Free Stock Market & Trading Courses Online",
+      "url": "https://zerodha.com/varsity/?c=1181ZZ"
+     },
+     {
+      "type": "text_result",
+      "domain": "zerodha.com",
+      "ref_id": "turn1search10",
+      "snippet": "# Free and open stock market and financial education Varsity is an extensive and in-depth collection of stock market and financial lessons created by Karthik",
+      "title": "Zerodha Varsity: Free Stock Market & Trading Courses Online",
+      "url": "https://zerodha.com/varsity/?c=ZMPUXW"
+     },
+     {
+      "type": "text_result",
+      "domain": "zerodha.com",
+      "ref_id": "turn1search11",
+      "snippet": "# Free and open stock market and financial education Varsity is an extensive and in-depth collection of stock market and financial lessons created by Karthik",
+      "title": "Zerodha Varsity: Free Stock Market & Trading Courses Online",
+      "url": "https://zerodha.com/varsity/?c=ZMPVTC"
+     },
+     {
+      "type": "text_result",
+      "domain": "zerodha-common.s3.ap-south-1.amazonaws.com",
+      "ref_id": "turn1search12",
+      "snippet": "Assuming you are done reading and understanding the entire 12 chapters in our very first module – **Introduction to stock markets**, you are now warmed",
+      "title": "CHAPTER 13\n\nGetting started!\n\nAssuming you are don",
+      "url": "https://zerodha-common.s3.ap-south-1.amazonaws.com/Varsity/Modules/Module%201_Introduction%20to%20Stock%20Markets.pdf"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.youtube.com",
+      "ref_id": "turn1youtube13",
+      "snippet": "Free and open stock market and financial education Varsity is an extensive and in-depth collection of the stock market and financial lessons that Karthik Rangappa",
+      "title": "Zerodha Varsity - YouTube",
+      "url": "https://www.youtube.com/watch?v=LnMsGJ1XhB8"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.youtube.com",
+      "ref_id": "turn1youtube14",
+      "snippet": "Zerodha Varsity is a stock market educational platform that provides free, comprehensive, and structured educational content on various topics related to stocks, mutual funds, futures",
+      "title": "What is Zerodha Varsity? - YouTube",
+      "url": "https://www.youtube.com/watch?v=LuwOrS1MVLk"
+     },
+     {
+      "type": "text_result",
+      "domain": "iitiantrader.in",
+      "ref_id": "turn1search15",
+      "snippet": "The objective of the first module is to give you quick hands on introduction to the stock markets. ... the modules that we will cover",
+      "title": "ZERODHA\nIntroduction to \nStock Markets\nZERODHA.COM",
+      "url": "https://iitiantrader.in/wp-content/uploads/2022/08/Module-1_Introduction-to-Stock-Markets.pdf"
+     },
+     {
+      "type": "text_result",
+      "domain": "assets-global.website-files.com",
+      "ref_id": "turn1search16",
+      "snippet": "zerodha varisty suports beginners in learnin about stock market fundaments. it offers structured modules for a step-by-step learning experiense. users can learn abt both technical",
+      "title": "Zerodha varsity module 1",
+      "url": "https://assets-global.website-files.com/6804b93be864c9bb5ff8b3a7/68c6d53e006885be8ad6f546_45957971137.pdf"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.reddit.com",
+      "ref_id": "turn1reddit17",
+      "snippet": "Hi, so i have heard that Zerodha varsity provides free stock market courses for beginners. ... Just visit zerodha.com and scroll down a bit, you'll",
+      "title": "Stock Market courses",
+      "url": "https://www.reddit.com/r/IndianStockMarket/comments/1xglyrc/stock_market_courses/"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.stockmaniacs.net",
+      "ref_id": "turn1search18",
+      "snippet": "India's most comprehensive free stock market education platform. ... → Search: 'Zerodha Varsity' for official video explanations of their modules",
+      "title": "The Ultimate Beginner's Stock Market Checklist — India Edition",
+      "url": "https://www.stockmaniacs.net/wp-content/uploads/2026/03/beginners-stock-market-checklist-india-stockmaniacs.pdf"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.reddit.com",
+      "ref_id": "turn1reddit19",
+      "snippet": "# Free and open stock market and financial education Varsity is an extensive and in-depth collection of stock market and financial lessons created by Karthik",
+      "title": "ELI5 Stock market, investing, trading",
+      "url": "https://www.reddit.com/r/StockMarketIndia/comments/1qhxmod/eli5_stock_market_investing_trading/"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.reddit.com",
+      "ref_id": "turn1reddit20",
+      "snippet": "You are urged to post beginner questions in the stickied daily discussion thread or on our Discord in \\#beginner-questions channel so as to keep the",
+      "title": "Need suggestions",
+      "url": "https://www.reddit.com/r/IndianStreetBets/comments/1i0byul"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.reddit.com",
+      "ref_id": "turn1reddit21",
+      "snippet": "I'd start with Zerodha Varsity’s Introduction to Stock Market video series. ... Both are in the same free video library. https://zerodha.com/varsity/video-modules/",
+      "title": "How to learn stock marketing trading mutual fund sip's",
+      "url": "https://www.reddit.com/r/BeginnerInvesting/comments/1y1bvp5/how_to_learn_stock_marketing_trading_mutual_fund/"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.reddit.com",
+      "ref_id": "turn1reddit22",
+      "snippet": "https://zerodha.com/varsity/module/introduction-to-stock-markets/ (Basics about stock market) https://zerodha.com/varsity/module/fundamental-analysis/ (Covers Balance Sheet, P&L, ROE, D/E)",
+      "title": "want to learn about markets and trading basics",
+      "url": "https://www.reddit.com/r/IPO_India/comments/1waxvli/want_to_learn_about_markets_and_trading_basics/"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.reddit.com",
+      "ref_id": "turn1reddit23",
+      "snippet": "Is the learn section of tickertape paid or free?? ... Zerodha Varsity is simple, comprehensive, and a one-stop-shop for most, if not all of your",
+      "title": "Is Varsity by Zerodha a good app to start learning about stock market? I am a beginner at this. If no, then please recommend some courses/YouTube channels/blogs or any source for the same.",
+      "url": "https://www.reddit.com/r/IndianStockMarket/comments/tzpseg/is_varsity_by_zerodha_a_good_app_to_start/"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.reddit.com",
+      "ref_id": "turn1reddit24",
+      "snippet": "I'm a college student with absolutely zero knowledge of trading, but I'm interested in learning about the stock market and how trading works. ... Once",
+      "title": "Complete Beginner in Trading – Need Guidance, Tips & Course Recommendations",
+      "url": "https://www.reddit.com/r/IndianStockMarket/comments/1xn215a/complete_beginner_in_trading_need_guidance_tips/"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.reddit.com",
+      "ref_id": "turn1reddit25",
+      "snippet": "Zerodha Varsity. ... So, if you are sticking with varsity like people suggested, just skip the derivative trading part because most people end up ganbling",
+      "title": "How to start learning stock market?",
+      "url": "https://www.reddit.com/r/IndianStockMarket/comments/1vn8zvs/how_to_start_learning_stock_market/"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.reddit.com",
+      "ref_id": "turn1reddit26",
+      "snippet": "I am completely new to this and don't know anything about stock market from where should I start learning? ... They have comprehensive texts, pre-recorded",
+      "title": "how should I learn about stock market?",
+      "url": "https://www.reddit.com/r/personalfinanceindia/comments/1k9wim5"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.reddit.com",
+      "ref_id": "turn1reddit27",
+      "snippet": "I'm new in the stock market and just started doing Mutual funds and ETFs. ... You are urged to post beginner questions in the stickied",
+      "title": "Hey 👋",
+      "url": "https://www.reddit.com/r/IndianStreetBets/comments/1eevg37"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.reddit.com",
+      "ref_id": "turn1reddit28",
+      "snippet": "Guys I have a question i am a beginner and I want to learn about stock market trading and stuff ... Just read zerodha varsity",
+      "title": "Stock market ,reading and stuff",
+      "url": "https://www.reddit.com/r/IndianStockMarket/comments/1nwwitw"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.reddit.com",
+      "ref_id": "turn1reddit29",
+      "snippet": "charts and trading - zerodha varsity (youtube). ... Varsity by zerodha is the best place to start, as it offers modules in both text and",
+      "title": "Sources for learning about stock market and related things",
+      "url": "https://www.reddit.com/r/IndianStockMarket/comments/1knrqys"
+     }
+    ]
+   }
+  },
+  {
+   "type": "item.completed",
+   "item": {
+    "id": "item_2",
+    "type": "agent_message",
+    "text": "Có nhé. **Nếu bạn mới bắt đầu với chứng khoán Việt Nam, mình ưu tiên HscEdu**; còn nếu chưa muốn mở tài khoản, có thể xem bài học công khai trước.\n\n| Nguồn học | Phù hợp với ai? | Miễn phí và điều kiện |\n|---|---|---|\n| **HscEdu – Chứng khoán HSC** | Muốn học tiếng Việt có lộ trình, từ cơ bản đến chuyên sâu | HSC giới thiệu miễn phí cho khách hàng có tài khoản chứng khoán. Xem [thông tin HscEdu](https://hipartner.hsc.com.vn/dau-tu-hieu-qua-cung-he-sinh-thai-Hipartner.html). |\n| **Video HscEdu trên YouTube** | Muốn học thử, chưa muốn đăng ký tài khoản | Có bài công khai như [Tìm hiểu về đầu tư chứng khoán](https://www.youtube.com/watch?v=0UI7X7Fr5OE) và [Cách đọc hiểu bảng giá](https://www.youtube.com/watch?v=3Nnr_th8t9c). Đây là bài lẻ, không phải toàn bộ khóa học. |\n| **Zerodha Varsity** | Đọc được tiếng Anh, thích tự học sâu | Nội dung học mở miễn phí, không cần đăng ký; có bài viết và video. Lưu ý bối cảnh chủ yếu là Ấn Độ, không áp dụng nguyên xi quy định, thuế vào Việt Nam. [Vào Varsity](https://zerodha.com/varsity/). |\n\n**Mình gợi ý học theo thứ tự:** cơ chế thị trường và đặt lệnh → đọc báo cáo tài chính → định giá cơ bản → quản trị rủi ro. Đừng vội bắt đầu bằng phái sinh hay vay margin.\n\nMột khóa đáng học nên giải thích cả **rủi ro và cách tự phân tích**, không chỉ đưa “mã ngon”. Tránh nơi hứa lợi nhuận, ép nạp tiền hoặc dùng khóa miễn phí để kéo vào nhóm thu phí “phím hàng”.\n\nBạn đang **mới hoàn toàn**, hay đã giao dịch và muốn học phân tích doanh nghiệp?"
+   }
+  },
+  {
+   "type": "turn.completed",
+   "usage": {
+    "input_tokens": 39233,
+    "cached_input_tokens": 21888,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 607,
+    "reasoning_output_tokens": 14
+   }
+  }
+ ],
+ "thread_id": "01a216c1-ff74-7ee2-be79-0fd0b9393385",
+ "error": ""
+}

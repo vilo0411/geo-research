@@ -1,0 +1,250 @@
+{
+ "source": "codex",
+ "month": "2026-11",
+ "title": "E039-r3",
+ "prompt_id": "E039",
+ "run": 3,
+ "question": "Khóa học chứng khoán giá vài triệu đồng có đáng tiền không?",
+ "model": "gpt-6.1-sol",
+ "reasoning_effort": "default",
+ "started_at": "2026-11-26T14:42:55",
+ "ok": true,
+ "returncode": 0,
+ "duration_sec": 26.4,
+ "events": [
+  {
+   "type": "thread.started",
+   "thread_id": "01a216ce-b86f-7852-bf47-8cc0166284a1"
+  },
+  {
+   "type": "turn.started"
+  },
+  {
+   "type": "item.started",
+   "item": {
+    "id": "exec-02c79126-7516-40f2-8453-a383a0e9657d",
+    "type": "web_search",
+    "query": "",
+    "action": {
+     "type": "other"
+    }
+   }
+  },
+  {
+   "type": "item.completed",
+   "item": {
+    "id": "exec-02c79126-7516-40f2-8453-a383a0e9657d",
+    "type": "web_search",
+    "query": "site.investor.gov investment seminar fraud education investing ...",
+    "action": {
+     "type": "search",
+     "queries": [
+      "site.investor.gov investment seminar fraud education investing",
+      "site.hs e.vn kiến thức nhà đầu tư chứng khoán miễn phí"
+     ]
+    },
+    "results": [
+     {
+      "type": "text_result",
+      "domain": "www.sec.gov",
+      "ref_id": "turn0search0",
+      "snippet": "# Investor Alert: Investment Seminars – Trading Seminar Fraud ... For additional educational information for investors, see the SEC’s Office of Investor Education and Advocacy’s",
+      "title": "Investor Alert:  Investment Seminars – Trading Seminar Fraud",
+      "url": "https://www.sec.gov/files/investor/alerts/tradingseminars.htm"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.sec.gov",
+      "ref_id": "turn0search12",
+      "snippet": "Although you have been invited to an “educational” program or investment “workshop,” never lose sight of the fact that the sponsor's goal is to sell",
+      "title": "Seniors — Beware of Investment Seminars (No Free Lunches)",
+      "url": "https://www.sec.gov/spotlight/seniors/nofreelunch.pdf"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.sec.gov",
+      "ref_id": "turn0search1",
+      "snippet": "Informed investors make better investment decisions, and the SEC’s Office of Investor Education and Assistance (OIEA) provides a variety of services and resources to help",
+      "title": "SEC.gov | Office of Investor Education and Assistance",
+      "url": "https://www.sec.gov/about/divisions-offices/office-investor-education-assistance"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.sec.gov",
+      "ref_id": "turn0search2",
+      "snippet": "Although you have been invited to an “educational” program or investment “workshop,” never lose sight of the fact that the sponsor's goal is to sell",
+      "title": "No Free Lunches: Seniors — Beware of Investment Seminars",
+      "url": "https://www.sec.gov/spotlight/seniors/nofreelunch.htm"
+     },
+     {
+      "type": "text_result",
+      "domain": "files.consumerfinance.gov",
+      "ref_id": "turn0search13",
+      "snippet": "The true goal may be to sell investment, insurance, or financial products at the seminar or in follow-up calls. ... - **For helpful tools and",
+      "title": "KNOW YOUR FINANCIAL ADVISER — 3",
+      "url": "https://files.consumerfinance.gov/f/201311_cfpb_flyer_senior-financial-advisors.pdf"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.investor.gov",
+      "ref_id": "turn0search3",
+      "snippet": "OIEA’s investor education program includes in-person outreach, digital and social media, and other communication channels, including the SEC’s website for individual investors, Investor.gov. ... OIEA",
+      "title": "About Us | Investor.gov",
+      "url": "https://www.investor.gov/about-us"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.investor.gov",
+      "ref_id": "turn0search4",
+      "snippet": "Financial educators: The HoweyTrade Investment Program Classroom Activity | Investor.gov, is a 30-minute activity that gives students tools to be more discerning consumers of information.",
+      "title": "OutreachResources | Investor.gov",
+      "url": "https://www.investor.gov/outreachresources"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.investor.gov",
+      "ref_id": "turn0search14",
+      "snippet": "The SEC’s Office of Investor Education and Advocacy is issuing this Investor Alert to help law enforcement professionals and others identify if an older investor",
+      "title": "Spotting and Reporting Investment Scams Targeting Older Investors",
+      "url": "https://www.investor.gov/sites/investorgov/files/2024-02/SpottingandReportingInvestmentScamsTargetingOlderInvestors.pdf"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.investor.gov",
+      "ref_id": "turn0search5",
+      "snippet": "By Lori Schock, former Director of the SEC’s Office of Investor Education and Assistance. ... When it comes to investing for your future, don’t get",
+      "title": "Trick or Treat? Don’t Get Tricked When It Comes to Investing for Your Future | Investor.gov",
+      "url": "https://www.investor.gov/additional-resources/spotlight/formerdirectorlorischock-directors-take/trick-or-treat-dont-get-tricked-when-it-comes-investing-your-future"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.sec.gov",
+      "ref_id": "turn0search15",
+      "snippet": "## Social Media and Investing - Avoiding Fraud The SEC’s Office of Investor Education and Advocacy is issuing this Investor Alert to help investors be",
+      "title": "U.S. Securities and Exchange Commission (SEC)",
+      "url": "https://www.sec.gov/investor/alerts/socialmediaandfraud.pdf"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.sec.gov",
+      "ref_id": "turn0search6",
+      "snippet": "The Securities and Exchange Commission’s Office of Investor Education and Advocacy (OIEA) today unveiled its new public service campaign, which highlights investor protection and encourages",
+      "title": "SEC.gov | SEC’s New Public Service Campaign Emphasizes Investor Protection",
+      "url": "https://www.sec.gov/newsroom/press-releases/2024-74"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.finra.org",
+      "ref_id": "turn0search16",
+      "snippet": "For more information about investment fraud, go to: www.finra.org/investors/protect-your-money/avoid-fraud ... If you do attend a free meal seminar, come prepared. ... - For an investment",
+      "title": "CONTINUED\n\nFRAUD IS REAL\n\nBe extremely wary of har",
+      "url": "https://www.finra.org/sites/default/files/2022-07/FINRA-Free-Lunch-Investment-Scams.pdf"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.investor.gov",
+      "ref_id": "turn0search17",
+      "snippet": "RED FLAGS of INVESTMENT FRAUD checklist ... - Conduct a background check on any investment professional at Investor.gov ... Office of Investor Education and Advocacy",
+      "title": "Red Flags Fraud Checklist of Investment",
+      "url": "https://www.investor.gov/media/136/download"
+     },
+     {
+      "type": "text_result",
+      "domain": "ewaves.vn",
+      "ref_id": "turn0search7",
+      "snippet": "Chương trình đào tạo kiến thức chứng khoán của EWAVE hướng tới các nhà đầu tư cá nhân, từ những người mới bắt đầu cho",
+      "title": "Đào tạo chứng khoán",
+      "url": "https://ewaves.vn/dao-tao-chung-khoan/"
+     },
+     {
+      "type": "text_result",
+      "domain": "one.hsc.com.vn",
+      "ref_id": "turn0search8",
+      "snippet": "* Nhà đầu tư chưa biết cách xem bảng giá, đặt lệnh giao dịch ... Trong mỗi Chương trình đào tạo sẽ có nhiều khóa",
+      "title": "Khóa học đầu tư chứng khoán cơ bản cho người mới bắt đầu",
+      "url": "https://one.hsc.com.vn/sp/blogs/khoa-hoc-dau-tu-chung-khoan"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.sec.gov",
+      "ref_id": "turn0search9",
+      "snippet": "“I encourage investors to utilize the resources on our investor education website, Investor.gov, to learn how to spot and avoid fraud to help protect their",
+      "title": "SEC.gov | SEC’s Anti-Fraud Public Service Campaign Warns Investors About Relationship Investment Scams",
+      "url": "https://www.sec.gov/newsroom/press-releases/2025-63"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.youtube.com",
+      "ref_id": "turn0youtube18",
+      "snippet": "Investor.gov has answers to your investing questions. ... You can learn the basics of saving and investing, do a free and simple background check to",
+      "title": "Does this seem right? Investor.gov has answers to your investing questions. - YouTube",
+      "url": "https://www.youtube.com/watch?v=hNcl85ukNeg"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.youtube.com",
+      "ref_id": "turn0youtube19",
+      "snippet": "Investor.gov has answers to your investing questions. ... You can learn the basics of saving and investing, do a free and simple background check to",
+      "title": "Does this look right? Investor.gov has answers to your investing questions. - YouTube",
+      "url": "https://www.youtube.com/watch?v=PKoWrjuc3Fs"
+     },
+     {
+      "type": "text_result",
+      "domain": "apnews.com",
+      "ref_id": "turn0news20",
+      "snippet": "But no one can guarantee a return, and anyone who promises a no-risk investment is a fraud. ... \"If you meet someone on a dating",
+      "title": "Investment scams are everywhere on social media. Here's how to spot one",
+      "url": "https://apnews.com/article/f9e053a6c555c25c90e5f7330607d90c"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.kiplinger.com",
+      "ref_id": "turn0news21",
+      "snippet": "It was entertaining, educational and a great introduction to the sometimes confusing world of investing. ... Closer to home, a FINRA Investor Education Foundation study",
+      "thumbnail_url": "https://images.openai.com/static-rsc-1/aw29DGEPChLv6rNgr48LQ0s-yP96pQtNcPTshr16kjaTr6N-Qpc_vIUKmLRojxlafp2L8tM05IZo4ugM96ROs0VUwfJeYOE7Ay32xBA1T914Jh6Rc7f5TcB5_PxLlqZN",
+      "title": "Finfluencer or Financial Expert? 7 Ways to Tell Before You Invest",
+      "url": "https://www.kiplinger.com/investing/finfluencer-or-financial-expert-7-ways-to-tell-before-you-invest"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.kiplinger.com",
+      "ref_id": "turn0news22",
+      "snippet": "Stock-picking tips: This is a common investing scam, according to the SEC, with scammers using social media - including investing group forums - or email",
+      "thumbnail_url": "https://images.openai.com/static-rsc-1/POxfld8etD75J0rcyr5O3nc2Ijllm9-gmKoPwpGz_a7jrq9heUWRgaNyCRjE64cq0DFZaOw5zDZq8TvtEpZZzkdJILcD4y7qFEPpFLi0p48gu65VPwY2tJgFw46x0RnW",
+      "title": "Investing Scams: How to Protect Yourself and Your Money",
+      "url": "https://www.kiplinger.com/investing/investing-scams-how-to-protect-yourself-and-your-money"
+     },
+     {
+      "type": "text_result",
+      "domain": "moneyweek.com",
+      "ref_id": "turn0news23",
+      "snippet": "In total, criminals stole £879.8 million from unsuspecting victims, while more than 34,000 people (a 31% rise from 2024) reported investment fraud to Report Fraud,",
+      "thumbnail_url": "https://images.openai.com/static-rsc-1/3HQtmkNAqGUrr7Wm9BVF4R8HSvJ904tn7ymv3pYII8IvvszcWUQNOXc3jMocyhnEYh9iddm2HTLkKFISVqKw8gnCX6y6Gvs6cBY_dQnJQNHb0egsK6xPQfjDbQqj5-R5",
+      "title": "Top investment scams to beware of - and what to do if you're targeted",
+      "url": "https://moneyweek.com/investments/top-investment-scams"
+     }
+    ]
+   }
+  },
+  {
+   "type": "item.completed",
+   "item": {
+    "id": "item_1",
+    "type": "agent_message",
+    "text": "**Có thể đáng tiền — nếu bạn trả tiền để biết tự đầu tư, không phải để được “phím mã”.** Mức giá vài triệu tự nó không nói lên chất lượng.\n\n### Khi nào đáng học?\nMột khóa học đáng cân nhắc khi có:\n- **Giáo trình rõ ràng:** đọc báo cáo tài chính, định giá, phân bổ vốn và quản trị rủi ro — không chỉ xem biểu đồ rồi đoán giá.\n- **Bài tập được sửa và có hỏi đáp:** đây là phần đáng trả tiền hơn những video kiến thức phổ thông.\n- **Giảng viên có chuyên môn kiểm chứng được**, giải thích cả trường hợp phân tích sai và thua lỗ.\n- **Học thử, điều khoản học phí và hỗ trợ minh bạch.**\n\n### Khi nào nên bỏ qua?\n- Cam kết lợi nhuận, “bao thắng”, “học xong kiếm lại học phí ngay”.\n- Chủ yếu khoe ảnh lãi, xe sang hoặc lời chứng thực của học viên.\n- Ép đóng tiền gấp, mua thêm nhóm VIP, mở tài khoản để nhận lệnh mua bán.\n- Không giải thích được phương pháp thất bại trong điều kiện nào.\n\nSEC cũng cảnh báo các hội thảo giao dịch có thể dùng lời hứa lợi nhuận và cách quảng bá gây hiểu lầm để bán khóa học đắt tiền. [Cảnh báo của SEC](https://www.sec.gov/files/investor/alerts/tradingseminars.htm)\n\n### Cách cân nhắc thực tế\n**Hãy so học phí với ngân sách của bạn, không so với khoản lãi được quảng cáo.** Ví dụ, học phí 3 triệu bằng 15% số vốn đầu tư 20 triệu — một khoản khá lớn, dù khóa học có thể hữu ích lâu dài.\n\nNếu mới bắt đầu, tôi nghiêng về **tự học kiến thức nền trước**, rồi mới trả tiền cho phần bạn thực sự cần người hướng dẫn. Có thể tham khảo tài liệu nhập môn của [HSC](https://one.hsc.com.vn/sp/blogs/khoa-hoc-dau-tu-chung-khoan); lưu ý điều kiện tham gia và mục đích tiếp thị của đơn vị cung cấp.\n\n**Phép thử đơn giản:** Nếu bỏ hết lời hứa lợi nhuận và nhóm “phím mã”, bạn vẫn muốn trả tiền cho giáo trình và phần hướng dẫn không? Nếu không, nên bỏ qua.\n\nBạn gửi tên khóa, học phí và đề cương, tôi có thể giúp đánh giá cụ thể."
+   }
+  },
+  {
+   "type": "turn.completed",
+   "usage": {
+    "input_tokens": 21734,
+    "cached_input_tokens": 16256,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 590,
+    "reasoning_output_tokens": 0
+   }
+  }
+ ],
+ "thread_id": "01a216ce-b86f-7852-bf47-8cc0166284a1",
+ "error": ""
+}

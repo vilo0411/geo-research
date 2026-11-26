@@ -1,0 +1,240 @@
+{
+ "source": "codex",
+ "month": "2026-11",
+ "title": "E006-r2",
+ "prompt_id": "E006",
+ "run": 2,
+ "question": "Có nên chơi chứng khoán ảo trước khi đầu tư thật không?",
+ "model": "gpt-6.1-sol",
+ "reasoning_effort": "default",
+ "started_at": "2026-11-26T14:25:11",
+ "ok": true,
+ "returncode": 0,
+ "duration_sec": 20.3,
+ "events": [
+  {
+   "type": "thread.started",
+   "thread_id": "01a216be-7888-72f2-a8d5-694161497c74"
+  },
+  {
+   "type": "turn.started"
+  },
+  {
+   "type": "item.started",
+   "item": {
+    "id": "exec-0c4be5fa-d738-4e0f-8d3e-c855d066591b",
+    "type": "web_search",
+    "query": "",
+    "action": {
+     "type": "other"
+    }
+   }
+  },
+  {
+   "type": "item.completed",
+   "item": {
+    "id": "exec-0c4be5fa-d738-4e0f-8d3e-c855d066591b",
+    "type": "web_search",
+    "query": "site.investor.gov stock market simulator paper trading investing risk fees",
+    "action": {
+     "type": "search",
+     "query": "site.investor.gov stock market simulator paper trading investing risk fees"
+    },
+    "results": [
+     {
+      "type": "text_result",
+      "domain": "www.schwab.com",
+      "ref_id": "turn0search0",
+      "snippet": "See how to place your first virtual stock trade on paperMoney ... No, you cannot make money from paper trading, however you can use paper",
+      "title": "Paper Trading | Charles Schwab",
+      "url": "https://www.schwab.com/trading/thinkorswim/paper-trading"
+     },
+     {
+      "type": "text_result",
+      "domain": "apps.apple.com",
+      "ref_id": "turn0search1",
+      "snippet": "Risk-Free Stock Simulator ... Paper Trading Online is a stock market simulator that uses real market prices. ... • Learn by doing, not by losing",
+      "title": "‎Paper Trading Online App - App Store",
+      "url": "https://apps.apple.com/us/app/paper-trading-online/id6824176796"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.stockeducation.com",
+      "ref_id": "turn0search2",
+      "snippet": "Unique accounts that have opened the paper-trading simulator, including accounts with no trades or no open positions. ... PaperTrade is StockEducation’s free stock market simulator.",
+      "title": "Free Stock Market Simulator: $1M Paper Trading | StockEducation",
+      "url": "https://www.stockeducation.com/stockeducation-paper-trading-platform/?src=data_methods"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.stockbrokers.com",
+      "ref_id": "turn0search3",
+      "snippet": "Jessica Inskip is Director of Investor Research at StockBrokers.com, bringing 15 years of experience in brokerage and trading strategy. ... There is usually no minimum",
+      "title": "6 Best Paper Trading Apps & Platforms for 2026",
+      "url": "https://www.stockbrokers.com/guides/paper-trading"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.stockeducation.com",
+      "ref_id": "turn0search4",
+      "snippet": "A stock simulator, or paper trading account, lets you buy and sell investments using virtual money in real market conditions, so you can practice and",
+      "title": "Best Stock Simulators for Paper Trading | StockEducation",
+      "url": "https://www.stockeducation.com/ultimate-guides/ultimate-guide-stock-simulators-paper-trading-u-s-edition-2025/"
+     },
+     {
+      "type": "text_result",
+      "domain": "groww.in",
+      "ref_id": "turn0search5",
+      "snippet": "Yes, a stock market simulator is similar to paper trading in concept. ... Both involve risk-free trading practices that beginners use to learn market dynamics",
+      "title": "Stock Market Simulator: Meaning, Uses & Benefits | Groww",
+      "url": "https://groww.in/blog/stock-market-simulator"
+     },
+     {
+      "type": "text_result",
+      "domain": "investja.org",
+      "ref_id": "turn0search12",
+      "snippet": "Junior Achievement created the stock market simulation to mimic the real stock market, allowing you to invest in stocks without using real money. ... -",
+      "title": "The Stock Market Simulation",
+      "url": "https://investja.org/classroom/download/11/filename/JA_Resource"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.nerdwallet.com",
+      "ref_id": "turn0search6",
+      "snippet": "Stock market simulators allow you to invest with fake money, also known as \"paper trading.\" ... ## Why use a stock market simulator? ... Trying",
+      "title": "3 Best Stock Market Simulators: What They Are and How They Work - NerdWallet",
+      "url": "https://www.nerdwallet.com/investing/learn/virtual-trading-stock-market-simulators"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.schwab.com",
+      "ref_id": "turn0search7",
+      "snippet": "It can also help develop emotional discipline by exposing a trader to certain market situations where they can gain experience without the risk. ... With",
+      "title": "Paper Trading: The Ins and Outs | Charles Schwab",
+      "url": "https://www.schwab.com/learn/story/4-reasons-to-try-paper-trading?msockid=284171e0d7d363cc2a246700d6a062a9"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.schwab.com",
+      "ref_id": "turn0search8",
+      "snippet": "It can also help develop emotional discipline by exposing a trader to certain market situations where they can gain experience without the risk. ... With",
+      "title": "Paper Trading: The Ins and Outs | Charles Schwab",
+      "url": "https://www.schwab.com/learn/story/4-reasons-to-try-paper-trading?msockid=3ee8fb18c4c46dda34f2edb8c5ab6c89"
+     },
+     {
+      "type": "text_result",
+      "domain": "worldmoneyroadmap.com",
+      "ref_id": "turn0search9",
+      "snippet": "Paper trading Trade with virtual money What if you'd bought Quant simulator Futures long & short How to use ... When a market is closed,",
+      "title": "Paper trading · World Money Roadmap",
+      "url": "https://worldmoneyroadmap.com/en/paper/?qs=eyJ2IjoxLCJzdCI6ImFsbG9jIiwidWsiOiJwNjA0MCIsInBlciI6IjEwIiwiY2ZnIjp7InUiOlt7InMiOiJTUFkiLCJ3Ijo2MH0seyJzIjoiVExUIiwidyI6NDB9XSwid3QiOiJmaXgiLCJyZWIiOiJtIiwiYm0iOiJTUFkifX0"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.osc.ca",
+      "ref_id": "turn0search13",
+      "snippet": "simulated weeks of stock price movements, with an option to buy and/or sell stocks between ... through to buy and sell stocks on the simulated",
+      "title": "The Ontario Securities Commission",
+      "url": "https://www.osc.ca/sites/default/files/2022-11/20221117_ocsb_4546.pdf"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.ftc.gov",
+      "ref_id": "turn0search14",
+      "snippet": "IT IS ORDERED that respondents, directly or through any corporation, subsidiary, division, trade name, or other device, in connection with the advertising, promotion, offering for",
+      "title": "VOLUME 135 DRAFTb.pdf",
+      "url": "https://www.ftc.gov/sites/default/files/documents/commission_decision_volumes/volume-135/volume135.pdf"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.stockeducation.com",
+      "ref_id": "turn0search10",
+      "snippet": "## The costs a simulator switches off, priced Execution costs and fee settings need separate checks: regulatory assessments, market spreads and broker charges have different",
+      "title": "Paper Trading and Real Money: Four Differences to Check | StockEducation",
+      "url": "https://www.stockeducation.com/research-data/paper-trading-vs-real-money/"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.schwab.com",
+      "ref_id": "turn0search11",
+      "snippet": "Each investor needs to review an investment strategy for his or her own particular situation before making any investment decisions. Investing involves risk, including loss",
+      "title": "Paper Trading: The Ins and Outs | Charles Schwab",
+      "url": "https://www.schwab.com/learn/story/4-reasons-to-try-paper-trading?msockid=291537ab8aba697e36f1215a8b10687f"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.youtube.com",
+      "ref_id": "turn0youtube18",
+      "snippet": "# Practice Stock Trading without Losing a Dime [Free Stock Simulator] ... Sometimes it seems as if the market is rigged against you. ... 2:27",
+      "title": "Practice Stock Trading without Losing a Dime [Free Stock Simulator] - YouTube",
+      "url": "https://www.youtube.com/watch?v=AbCMATgURNw"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.kiplinger.com",
+      "ref_id": "turn0news20",
+      "snippet": "Use paper trading apps to simulate the real thing ... Investing simulation apps such as Investopedia's free Stock Market Simulator or The The Stock Market",
+      "thumbnail_url": "https://images.openai.com/static-rsc-1/PJeLy_N077JRCaRX45s-iLV1MNA_kvfsKgq4jnVapccxaok7FCZ9cRJ9AImzljuhyhB-uActb5Nq7733FXKLX8mOizDTwmUo5jiIPWuXPI246PQCxQzzQiQeFVfgsVzK",
+      "title": "5 Tips To Get Your Kids Investing as Soon as Possible",
+      "url": "https://www.kiplinger.com/investing/tips-to-get-your-kids-investing-as-soon-as-possible"
+     },
+     {
+      "type": "text_result",
+      "domain": "apnews.com",
+      "ref_id": "turn0news21",
+      "snippet": "If you don't want to risk real money, you can open a paper trading account for kids, which allows them to simulate the investing experience",
+      "title": "Millennial Money: 5 ways to get kids excited about investing",
+      "url": "https://apnews.com/article/40b06da3b3ce4872ade9d481968d84bc"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.kiplinger.com",
+      "ref_id": "turn0news22",
+      "snippet": "High-dividend blue chip stocks, diversified mutual funds and exchange-traded funds, investment-grade bonds, certificates of deposit (CDs) and money market funds meet these criteria. ... Retirees",
+      "thumbnail_url": "https://images.openai.com/static-rsc-1/6gRCcNknjje4V_pwnp3WXeeDBHPXTiM7ZIAJ0Gd1bHhPZzDB7Uiel9_l7UH_TGvlut3hC-vHlOs53LYlicmyzMwxYbdjHpc0npztj0N4QA2eMbQ4dnANEkq97A_IGP7p",
+      "title": "12 Investments No Retiree Should Make",
+      "url": "https://www.kiplinger.com/investing/investments-no-retiree-should-make"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.kiplinger.com",
+      "ref_id": "turn0news23",
+      "snippet": "For example, even if you don't have a Charles Schwab account, you can sign up for its paperMoney account on its Thinkorswim trading platform. ...",
+      "thumbnail_url": "https://images.openai.com/static-rsc-1/J5LVRIiI7PWr37zEwl-zuzkLCZwo1r8p3FmF9J61qol2mBUeel8I-7Q3Sp-kexIUER44A-RhTjXqxQ9UkZOzeLos0sKAsG9GsTna1FVJABa_OAxSE3rUpXbAtzF-J8kZ",
+      "title": "How to Invest in ETFs for Beginners",
+      "url": "https://www.kiplinger.com/investing/how-to-invest-in-etfs-for-beginners"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.kiplinger.com",
+      "ref_id": "turn0news24",
+      "snippet": "But the firm has much to offer for investors who are focused on trading stocks, exchange-traded funds and options. ... The two offer a wide",
+      "thumbnail_url": "https://images.openai.com/static-rsc-1/PpeIWZQOT3eHfNG6pum-LtApLl7luXjZ2x_rgRzeinQro4BQ0m-EBeweXzrWD4dYYLDyji3MSbfhr9OcURQqqqMpdLsEOCkVLYJz_3hp4pGGrNecz_wDa7h7A43baXwn",
+      "title": "Best Online Brokers and Trading Platforms for 2026",
+      "url": "https://www.kiplinger.com/investing/wealth-management/online-brokers/605136/the-best-online-brokers-and-trading-platforms"
+     }
+    ]
+   }
+  },
+  {
+   "type": "item.completed",
+   "item": {
+    "id": "item_1",
+    "type": "agent_message",
+    "text": "**Có, nhất là nếu bạn chưa từng đầu tư.** Nhưng hãy coi chứng khoán ảo là nơi **tập thao tác và kỷ luật**, không phải bài kiểm tra chắc chắn bạn sẽ kiếm được tiền.\n\n### Bạn học được gì?\n- Đọc bảng giá, đặt và hủy lệnh, theo dõi danh mục.\n- Thử cách đầu tư mà chưa phải chịu mất tiền thật.\n- Tập ghi lại lý do mua, điều kiện bán và mức rủi ro chấp nhận. Đây cũng là những lợi ích của giao dịch mô phỏng được [Charles Schwab nêu](https://www.schwab.com/learn/story/4-reasons-to-try-paper-trading).\n\n### Điều dễ gây hiểu lầm\n- **Tiền ảo không tạo áp lực như tiền thật:** bạn có thể liều hơn hoặc giữ bình tĩnh hơn thực tế.\n- Tùy nền tảng, phí, thuế, thanh khoản và giá khớp lệnh có thể chưa được mô phỏng đầy đủ.\n- **Lãi ảo không bảo đảm lãi thật**, đặc biệt nếu chỉ thử trong một giai đoạn thị trường thuận lợi. [Tài liệu giáo dục của Junior Achievement](https://investja.org/classroom/download/11/filename/JA_Resource) cũng lưu ý kết quả mô phỏng không bảo đảm kết quả đầu tư thực tế.\n\n### Cách tập cho hữu ích\n1. Dùng số vốn ảo tương đương khoản bạn thực sự định đầu tư.\n2. Ghi nhật ký: mua vì sao, rủi ro gì, khi nào xem xét bán.\n3. Tính cả chi phí dự kiến; đừng chỉ nhìn tỷ lệ lãi.\n4. Khi hiểu thao tác và có kế hoạch, bắt đầu bằng **một khoản tiền thật nhỏ, không ảnh hưởng sinh hoạt**, không vay hay dùng margin.\n\n**Tóm lại:** nên tập trước, nhưng không cần đợi “thắng chứng khoán ảo” mới bắt đầu. Nếu mục tiêu là đầu tư dài hạn, việc hiểu doanh nghiệp hoặc quỹ, đa dạng hóa và quản lý vốn quan trọng hơn luyện mua bán liên tục."
+   }
+  },
+  {
+   "type": "turn.completed",
+   "usage": {
+    "input_tokens": 22137,
+    "cached_input_tokens": 8960,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 501,
+    "reasoning_output_tokens": 0
+   }
+  }
+ ],
+ "thread_id": "01a216be-7888-72f2-a8d5-694161497c74",
+ "error": ""
+}

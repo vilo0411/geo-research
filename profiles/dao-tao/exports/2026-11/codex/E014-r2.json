@@ -1,0 +1,232 @@
+{
+ "source": "codex",
+ "month": "2026-11",
+ "title": "E014-r2",
+ "prompt_id": "E014",
+ "run": 2,
+ "question": "Công ty chứng khoán nào có chương trình đào tạo nhà đầu tư tốt?",
+ "model": "gpt-6.1-sol",
+ "reasoning_effort": "default",
+ "started_at": "2026-11-26T14:29:33",
+ "ok": true,
+ "returncode": 0,
+ "duration_sec": 21.4,
+ "events": [
+  {
+   "type": "thread.started",
+   "thread_id": "01a216c2-787f-7350-9f8c-b4ce446a11fe"
+  },
+  {
+   "type": "turn.started"
+  },
+  {
+   "type": "item.started",
+   "item": {
+    "id": "exec-8918602b-3b62-468b-8cb2-a6a297f79651",
+    "type": "web_search",
+    "query": "",
+    "action": {
+     "type": "other"
+    }
+   }
+  },
+  {
+   "type": "item.completed",
+   "item": {
+    "id": "exec-8918602b-3b62-468b-8cb2-a6a297f79651",
+    "type": "web_search",
+    "query": "site.ssi.com.vn đào tạo nhà đầu tư SSI Academy ...",
+    "action": {
+     "type": "search",
+     "queries": [
+      "site.ssi.com.vn đào tạo nhà đầu tư SSI Academy",
+      "site.hsc.com.vn đào tạo nhà đầu tư chứng khoán",
+      "site.vndirect.com.vn đào tạo nhà đầu tư DAcademy"
+     ]
+    },
+    "results": [
+     {
+      "type": "text_result",
+      "domain": "www.hsx.ssc.hsc.com.hnx.vn",
+      "ref_id": "turn0search0",
+      "snippet": "Trong khuổn khổ hoạt động của Góc nhà đầu tư , các buổi đào tạo, tọa đàm, hội thảo về các chủ đề tài chính,",
+      "title": "Thông tin nhà đầu tư",
+      "url": "https://www.hsx.ssc.hsc.com.hnx.vn/vi-vn/thong-tin-nha-dau-tu-gt.html"
+     },
+     {
+      "type": "text_result",
+      "domain": "dautu.vndirect.com.vn",
+      "ref_id": "turn0search1",
+      "snippet": "# Khóa học đầu tư ... * VNDIRECT Securities Corporation ... * DGO ACADEMY",
+      "title": "Khóa học đầu tư - Đầu tư tài chính cùng VNDIRECT",
+      "url": "https://dautu.vndirect.com.vn/khoa-hoc-dau-tu/"
+     },
+     {
+      "type": "text_result",
+      "domain": "hipartner.hsc.com.vn",
+      "ref_id": "turn0search2",
+      "snippet": "Với hơn 20 năm phát triển cùng thị trường chứng khoán, HSC không ngừng nỗ lực xây dựng và phát triển hệ sinh thái sản",
+      "title": "H.iPartner - Đối tác Phát triển Khách hàng HSC",
+      "url": "https://hipartner.hsc.com.vn/dau-tu-hieu-qua-cung-he-sinh-thai-Hipartner.html"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.ssi.com.vn",
+      "ref_id": "turn0search3",
+      "snippet": "(Nguồn: Dantri.com.vn) - Với vị thế là công ty chứng khoán đầu ngành, SSI đặt việc đào tạo kiến thức cho nhà đầu tư là",
+      "title": "SSI đồng hành cùng nhà đầu tư chứng khoán Việt",
+      "url": "https://www.ssi.com.vn/tin-tuc/tin-tuc-su-kien-ssi/ssi-dong-hanh-cung-nha-dau-tu-chung-khoan-viet"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.vndirect.com.vn",
+      "ref_id": "turn0search4",
+      "snippet": "Nhận thức được xây dựng sức khỏe tài chính và kĩ năng đầu tư là nhu cầu thiết yếu của tất cả mọi người, Học",
+      "title": "Học viện DGO - DGO ACADEMY - VNDIRECTVNDIRECT",
+      "url": "https://www.vndirect.com.vn/hoc-vien-dgo/"
+     },
+     {
+      "type": "text_result",
+      "domain": "edu.hsc.com.vn",
+      "ref_id": "turn0search5",
+      "snippet": "Dành cho nhà đầu tư đang tìm hiểu kiến thức nền tảng nhất về chứng khoán, cách thức giao dịch cũng như thông tin về",
+      "title": "HscEdu",
+      "url": "https://edu.hsc.com.vn/"
+     },
+     {
+      "type": "text_result",
+      "domain": "tbtcnext.mastercms.org",
+      "ref_id": "turn0search6",
+      "snippet": "Từ năm 2018 đến nay, VNDIRECT đã tổ chức trên 300 chương trình hội thảo, đào tạo quy mô lớn, nhỏ nhằm chia sẻ kiến",
+      "title": "Hướng đi cho nhà đầu tư mới gắn bó cùng thị trường chứng khoán | Thời báo Tài chính Việt Nam",
+      "url": "https://tbtcnext.mastercms.org/huong-di-cho-nha-dau-tu-moi-gan-bo-cung-thi-truong-chung-khoan-31603.html"
+     },
+     {
+      "type": "text_result",
+      "domain": "hoidap.edu.vn",
+      "ref_id": "turn0search7",
+      "snippet": "Nhận thức được ý nghĩa của con đường hướng đến Tích sản tài chính & An tâm đầu tư đối với tất cả mọi người,",
+      "title": "Giới thiệu Học viện - Dacademy - VNDIRECT",
+      "url": "https://hoidap.edu.vn/detail/gioi-thieu-hoc-vien-dacademy-vndirect"
+     },
+     {
+      "type": "text_result",
+      "domain": "register.hsc.com.vn",
+      "ref_id": "turn0search8",
+      "snippet": "Nhà đầu tư tại HSC được trang bị kiến thức đầu tư chứng khoán từ căn bản đến nâng cao để vững tin trong việc",
+      "title": "Mở tài khoản chứng khoán HSC - Đầu tư dễ dàng, giao dịch an toàn.",
+      "url": "https://register.hsc.com.vn/"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.hsc.com.vn",
+      "ref_id": "turn0search9",
+      "snippet": "Emerging Vietnam 2026: Vững vàng giữa biến động Ngày 10–11/6/2026, HSC đã tổ chức thành công Hội nghị Đầu tư thường niên Emerging Vietnam lần",
+      "title": "CTCP Chứng khoán Thành phố Hồ Chí Minh | HSC",
+      "url": "https://www.hsc.com.vn/vi"
+     },
+     {
+      "type": "text_result",
+      "domain": "dautu.vndirect.com.vn",
+      "ref_id": "turn0search10",
+      "snippet": "Để giúp khách hàng có thể khai thác tối đa được các tiện ích và sản phẩm dịch vụ đầu tư hiêu quả, VNDIRECT đã",
+      "title": "Nếp sống đầu tư | VNDIRECT",
+      "url": "https://dautu.vndirect.com.vn/"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.ssi.com.vn",
+      "ref_id": "turn0search11",
+      "snippet": "Luôn coi trọng việc xây dựng kiến thức cho nhà đầu tư, bất kể giai đoạn thăng hoa hay điều chỉnh, SSI luôn tập trung",
+      "title": "Sự biến động của thị trường chứng khoán và bài học từ câu chuyện đào tạo nhà đầu tư",
+      "url": "https://www.ssi.com.vn/tin-tuc/tin-tuc-su-kien-ssi/su-bien-dong-cua-thi-truong-chung-khoan-va-bai-hoc-tu-cau-chuyen-dao-tao-nha-dau-tu"
+     },
+     {
+      "type": "text_result",
+      "domain": "storage.googleapis.com",
+      "ref_id": "turn0search12",
+      "snippet": "Đồng thời, HSC đã hoàn thiện tất cả các khóa học trên nền tảng HSCEdu - Nền tảng đào tạo trực tuyến dành cho Nhà",
+      "title": "Báo cáo thường niên HSC 2022",
+      "url": "https://storage.googleapis.com/hsc-cweb/annual-report/2022/hsc-ar-2022-vn-20230409.pdf"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.ssi.com.vn",
+      "ref_id": "turn0search13",
+      "snippet": "Đặc biệt, Công ty luôn chú trọng đến sức khỏe tâm lý và cảm xúc của người lao động thông qua các chương trình hỗ",
+      "title": "PHẦN 4 - ĐÁNH GIÁ TÁC ĐỘNG CỦA SSI LIÊN QUAN TỚI PHÁT TRIỂN BỀN VỮNG",
+      "url": "https://www.ssi.com.vn/upload/files/IR/Reports/SSI_BCPTBV2024_VN.pdf"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.ssi.com.vn",
+      "ref_id": "turn0search14",
+      "snippet": "SSI cung cấp những khóa đào tạo cho nhân viên kể từ khi mới gia nhập, bởi SSI hiểu rằng thời điểm khởi đầu hành",
+      "title": "SSI cung cấp những khóa đào tạo cho nhân viên kể từ khi mới gia nhập, bởi SSI hiểu rằng thời điểm khởi đầu hành trình tại SSI chính là thời điểm nhân viên cần sự đào tạo, hướng dẫn sát sao nhất cả về chuyên môn lẫn những hiểu biết về Công ty. Công ty cũng tổ chức những khóa đào tạo cho nhiều phân khúc đối tượng riêng rẽ, không chỉ nhằm trang bị những kiến thức, kinh nghiệm cần thiết mà còn truyền cảm hứng để nhân viên tiếp thêm động lực nâng cao hiệu quả công việc. Các chứng chỉ hành nghề bắt buộc theo quy định của UBCKNN, hoặc các chứng chỉ chuyên môn như CFA, ACCA cũng được công ty tạo điều kiện để nhân viên đạt được.",
+      "url": "https://www.ssi.com.vn/upload/file/52ab3e4d-d18f-49bf-81c9-634fd0e5aece.pdf"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.youtube.com",
+      "ref_id": "turn0youtube15",
+      "snippet": "Khóa học DTRADE - Chương trình huấn luyện giao dịch nhà nghề của VNDIRECT dành cho đối tượng nhà đầu tư đi theo chiến lược",
+      "title": "VNDIRECT: Khóa học DTRADE - Chia sẻ & đánh giá của Học viên sau khóa học - YouTube",
+      "url": "https://www.youtube.com/watch?v=gaRFxteTHLY"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.youtube.com",
+      "ref_id": "turn0youtube16",
+      "snippet": "Khám phá \"Sức khỏe đầu tư\" cùng VNDIRECT- nơi bạn sẽ được hướng dẫn chi tiết về cách nhận diện và xây dựng nền tảng",
+      "title": "#1. La Bàn Định Vị Sức Khỏe Đầu Tư - YouTube",
+      "url": "https://www.youtube.com/watch?v=jesG5hFeTcs"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.vndirect.com.vn",
+      "ref_id": "turn0search17",
+      "snippet": "Cùng với đó, mỗi cá nhân làm việc tại VNDIRECT đều được quan tâm, đào tạo và định hướng để tìm ra con đường phát",
+      "title": "CÔNG TY CỔ PHẦN CHỨNG KHOÁN VNDIRECT",
+      "url": "https://www.vndirect.com.vn/5.-Ban-Cao-Bach-VND.pdf"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.vndirect.com.vn",
+      "ref_id": "turn0search18",
+      "snippet": "| 7 | HOẠT ĐỘNG THỂ THAO GẮN KẾT | Giải chạy SSC Run mùa 2 của Ủy ban chứng khoán nhà nước tổ chức",
+      "title": "BÁO CÁO THƯỜNG NIÊN 2025 – VNDIRECT",
+      "url": "https://www.vndirect.com.vn/BCTN240426-1_21mb.pdf"
+     },
+     {
+      "type": "text_result",
+      "domain": "static2.vietstock.vn",
+      "ref_id": "turn0search19",
+      "snippet": "Bên cạnh các khóa đào tạo nội bộ trong công ty, cán bộ nhân viên tại VNDIRECT còn được cử đi học ở các tổ",
+      "title": "# QUẢN TRỊ NGUỒN NHÂN LỰC HƯỚNG TỚI PHÁT TRIỂN BỀN VỮNG",
+      "url": "https://static2.vietstock.vn/vietstock/2020/4/20/20200420_20200420-VNDS-bao%20cao%20thuong%20nien%202019.pdf"
+     }
+    ]
+   }
+  },
+  {
+   "type": "item.completed",
+   "item": {
+    "id": "item_1",
+    "type": "agent_message",
+    "text": "Nếu bạn đang tìm **công ty chứng khoán tại Việt Nam để học đầu tư**, tôi sẽ cân nhắc **HSC, VNDIRECT và SSI**, tùy cách học bạn muốn:\n\n| Công ty | Phù hợp với ai? | Điểm đáng chú ý |\n|---|---|---|\n| **HSC – HscEdu** | Người mới muốn học theo lộ trình | Có các cấp độ từ kiến thức nền tảng đến phương pháp đầu tư và quản trị vốn. HSC giới thiệu nền tảng học trực tuyến miễn phí dành cho khách hàng có tài khoản. [Thông tin HscEdu](https://edu.hsc.com.vn/), [điều kiện tham gia](https://register.hsc.com.vn/). |\n| **VNDIRECT – DGO Academy** | Người muốn kết hợp đầu tư với quản lý tài chính cá nhân | Có khóa học, hội thảo và nội dung chuyên sâu về cổ phiếu, trái phiếu, quản lý danh mục. Một số chương trình gắn với gói dịch vụ, nên cần hỏi rõ điều kiện. [Thông tin DGO Academy](https://www.vndirect.com.vn/hoc-vien-dgo/). |\n| **SSI** | Người thích học qua tọa đàm, phân tích thị trường và doanh nghiệp | Có các hình thức chia sẻ như talkshow, hội thảo, workshop và nội dung trực tuyến. Nguồn giới thiệu này là bài năm 2022, nên cần kiểm tra lịch chương trình đang mở. [Thông tin đào tạo của SSI](https://www.ssi.com.vn/tin-tuc/tin-tuc-su-kien-ssi/ssi-dong-hanh-cung-nha-dau-tu-chung-khoan-viet). |\n\n**Nếu bạn mới bắt đầu, tôi nghiêng về HSC để tìm hiểu trước**, vì lộ trình học được công bố khá rõ. Đây là đánh giá dựa trên cấu trúc chương trình, **không phải xếp hạng độc lập về chất lượng giảng dạy**.\n\nTrước khi đăng ký, hãy kiểm tra:\n- Có dạy **đọc báo cáo tài chính, định giá và quản trị rủi ro**, hay chủ yếu giới thiệu sản phẩm, “phím mã”?\n- Có bài tập, giải đáp và buổi học thử không?\n- Học phí, điều kiện mở tài khoản và yêu cầu sử dụng dịch vụ là gì?\n\nBạn mới bắt đầu hay đã đầu tư rồi, và muốn học **đầu tư dài hạn hay giao dịch ngắn hạn**?"
+   }
+  },
+  {
+   "type": "turn.completed",
+   "usage": {
+    "input_tokens": 26168,
+    "cached_input_tokens": 16256,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 619,
+    "reasoning_output_tokens": 0
+   }
+  }
+ ],
+ "thread_id": "01a216c2-787f-7350-9f8c-b4ce446a11fe",
+ "error": ""
+}

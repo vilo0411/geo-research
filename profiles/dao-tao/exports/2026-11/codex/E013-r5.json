@@ -1,0 +1,240 @@
+{
+ "source": "codex",
+ "month": "2026-11",
+ "title": "E013-r5",
+ "prompt_id": "E013",
+ "run": 5,
+ "question": "Có khóa học chứng khoán miễn phí nào chất lượng không?",
+ "model": "gpt-6.1-sol",
+ "reasoning_effort": "default",
+ "started_at": "2026-11-26T14:29:23",
+ "ok": true,
+ "returncode": 0,
+ "duration_sec": 21.5,
+ "events": [
+  {
+   "type": "thread.started",
+   "thread_id": "01a216c2-541c-7972-a14f-10cbdf2a53fe"
+  },
+  {
+   "type": "turn.started"
+  },
+  {
+   "type": "item.started",
+   "item": {
+    "id": "exec-8cc7e142-8e40-424c-b3c1-e8ff8a875f39",
+    "type": "web_search",
+    "query": "",
+    "action": {
+     "type": "other"
+    }
+   }
+  },
+  {
+   "type": "item.completed",
+   "item": {
+    "id": "exec-8cc7e142-8e40-424c-b3c1-e8ff8a875f39",
+    "type": "web_search",
+    "query": "site.hsc.com.vn học chứng khoán miễn phí HSC online ...",
+    "action": {
+     "type": "search",
+     "queries": [
+      "site.hsc.com.vn học chứng khoán miễn phí HSC online",
+      "site.vndirect.com.vn khóa học chứng khoán miễn phí",
+      "site.ssi.com.vn đào tạo nhà đầu tư miễn phí chứng khoán"
+     ]
+    },
+    "results": [
+     {
+      "type": "text_result",
+      "domain": "dautu.vndirect.com.vn",
+      "ref_id": "turn0search0",
+      "snippet": "Bạn đọc đang quan tâm đầu tư chứng khoán và cần hỗ trợ tư vấn mở tài khoản, vui lòng để lại thông tin bên",
+      "title": "Đăng ký tư vấn mở tài khoản VNDIRECT - Đầu tư tài chính cùng VNDIRECT",
+      "url": "https://dautu.vndirect.com.vn/chung-khoan-cho-nguoi-moi-bat-dau/"
+     },
+     {
+      "type": "text_result",
+      "domain": "register.hsc.com.vn",
+      "ref_id": "turn0search1",
+      "snippet": "Nhà đầu tư tại HSC được trang bị kiến thức đầu tư chứng khoán từ căn bản đến nâng cao để vững tin trong việc",
+      "title": "Mở tài khoản chứng khoán HSC - Đầu tư dễ dàng, giao dịch an toàn.",
+      "url": "https://register.hsc.com.vn/"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.ssi.com.vn",
+      "ref_id": "turn0search2",
+      "snippet": "Nhằm đồng hành cùng khách hàng trên hành trình đầu tư chủ động, bài bản trên thị trường chứng khoán, Công ty Cổ phần Chứng",
+      "title": "Chương trình “Trước khi bấm lệnh” – Tặng gói hỗ trợ khởi động trị giá 2 triệu đồng cho nhà đầu tư",
+      "url": "https://www.ssi.com.vn/tin-tuc/tin-tuc-chung/chuong-trinh-truoc-khi-bam-lenh-tang-goi-ho-tro-khoi-dong-tri-gia-2-trieu-dong-cho-nha-dau-tu"
+     },
+     {
+      "type": "text_result",
+      "domain": "hipartner.hsc.com.vn",
+      "ref_id": "turn0search3",
+      "snippet": "Với hơn 20 năm phát triển cùng thị trường chứng khoán, HSC không ngừng nỗ lực xây dựng và phát triển hệ sinh thái sản",
+      "title": "H.iPartner - Đối tác Phát triển Khách hàng HSC",
+      "url": "https://hipartner.hsc.com.vn/dau-tu-hieu-qua-cung-he-sinh-thai-Hipartner.html"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.vndirect.com.vn",
+      "ref_id": "turn0search4",
+      "snippet": "## HỌC ĐẦU TƯ CHỨNG KHOÁN ... Hoàn toàn miễn phí ... \"Giá trị để lại sau mỗi buổi học là sự khác biệt và",
+      "title": "Tri thức cuối tuần - Học đầu tư chứng khoán miễn phí",
+      "url": "https://www.vndirect.com.vn/tri-thuc-cuoi-tuan-di-hoc-0-dong/"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.vndirect.com.vn",
+      "ref_id": "turn0search5",
+      "snippet": "Trong quá trình đầu tư, sinh viên có cơ hội được trải nghiệm thực tế và nhận được sự hỗ trợ tối đa từ phía",
+      "title": "VNDIRECT: Sinh viên khởi nghiệp từ chứng khoán - VNDIRECTVNDIRECT",
+      "url": "https://www.vndirect.com.vn/vndirect-sinh-vien-khoi-nghiep-tu-chung-khoan/"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.hsc.com.vn",
+      "ref_id": "turn0search6",
+      "snippet": "### Biểu phí Dịch vụ và Thuế ... Quý khách có thể mở tài khoản chứng khoán trực tuyến tại HSC qua ứng dụng HSC",
+      "title": "Hướng dẫn khách hàng | HSC",
+      "url": "https://www.hsc.com.vn/vi/khach-hang/vi/huong-dan-khach-hang"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.ssi.com.vn",
+      "ref_id": "turn0search7",
+      "snippet": "Công ty Cổ phần Chứng khoán SSI chính thức ra mắt chương trình khuyến mại đặc biệt “SSI BACK TO MARKET – TRỞ LẠI “CHỨNG”",
+      "title": "“BACK TO MARKET” - TRỞ LẠI “CHỨNG” TRƯỜNG CÙNG SSI",
+      "url": "https://www.ssi.com.vn/tin-tuc/tin-tuc-su-kien-ssi/%E2%80%9Cback-to-market%E2%80%9D-tro-lai-%E2%80%9Cchung%E2%80%9D-truong-cung-ssi"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.vndirect.com.vn",
+      "ref_id": "turn0search8",
+      "snippet": "### Liên lạc với VNDIRECT ... – Được tham gia các khóa học đào tạo kỹ năng giao dịch chứng khoán nâng cao của Chuyên",
+      "title": "Tư vấn giao dịch chứng khoán - Dịch vụ giúp khách hàng An tâm đầu tưVNDIRECT",
+      "url": "https://www.vndirect.com.vn/san-pham-ca-nhan/dich-vu-dau-tu/quan-ly-tai-san-dau-tu/tu-van-giao-dich-chung-khoan/"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.vndirect.com.vn",
+      "ref_id": "turn0search9",
+      "snippet": "### Miễn phí vận chuyển cho khách hàng tại tất cả tỉnh/ thành trên cả nước ... VỀ VNDIRECT ... VỀ VNDIRECT ... ### Lưu",
+      "title": "HỒ SƠ MỞ TÀI KHOẢN CHỨNG KHOÁN",
+      "url": "https://www.vndirect.com.vn/huong-dan-van-chuyen-ho-so-ve-VNDIRECT/"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.vndirect.com.vn",
+      "ref_id": "turn0search10",
+      "snippet": "### Khi giao dịch chứng khoán tại VNDIRECT ... ###### Đầy đủ lựa chọn các gói giao dịch chủ động hay có hỗ trợ của",
+      "title": "Mở tài khoản chứng khoán VNDIRECT",
+      "url": "https://www.vndirect.com.vn/mo-tai-khoan-chung-khoan/"
+     },
+     {
+      "type": "text_result",
+      "domain": "online.hsc.com.vn",
+      "ref_id": "turn0search11",
+      "snippet": "Dưới đây là top 3 khoá học đầu tư chứng khoán online của HSC dành cho những nhà đầu tư mới gia nhập thị trường.",
+      "title": "Top 3 khoá học đầu tư chứng khoán online HSC người mới bắt đầu cần tiếp cận",
+      "url": "https://online.hsc.com.vn/amp/tin-tuc/dao-tao-chung-khoan/top-3-khoa-hoc-dau-tu-chung-khoan-online-hsc-nguoi-moi-bat-dau-can-tiep-can.html"
+     },
+     {
+      "type": "text_result",
+      "domain": "storage.googleapis.com",
+      "ref_id": "turn0search12",
+      "snippet": "Trong năm 2022, HSC tung ra nhiều gói ưu đãi phí dịch vụ và các chương trình đi kèm như chọn số tài khoản như",
+      "title": "Báo cáo thường niên HSC 2022",
+      "url": "https://storage.googleapis.com/hsc-cweb/annual-report/2022/hsc-ar-2022-vn-20230409.pdf"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.youtube.com",
+      "ref_id": "turn0youtube13",
+      "snippet": "By: Chứng khoán HSC (28600 followers) ... Mở tài khoản HSC và tham gia học tập hoàn toàn MIỄN PHÍ cùng hơn 10,000 học viên",
+      "title": "HscEdu - Cách Đọc Hiểu Bảng Giá Chứng Khoán - YouTube",
+      "url": "https://www.youtube.com/watch?v=3Nnr_th8t9c"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.youtube.com",
+      "ref_id": "turn0youtube14",
+      "snippet": "By: Chứng khoán HSC (28600 followers) ... Mở tài khoản HSC và tham gia học tập hoàn toàn MIỄN PHÍ cùng hơn 10,000 học viên",
+      "title": "HscEdu - Tìm Hiểu Về Đầu tư Chứng Khoán - YouTube",
+      "url": "https://www.youtube.com/watch?v=0UI7X7Fr5OE"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.ssi.com.vn",
+      "ref_id": "turn0search15",
+      "snippet": "**Hàng hóa, dịch vụ khuyến mại:** Dịch vụ mở tài khoản giao dịch chứng khoán được cung cấp trên các nền tảng giao dịch của",
+      "title": "<visual_element id=\"e1\">",
+      "url": "https://www.ssi.com.vn/upload/files/News/DS%20Th%E1%BB%83%20l%E1%BB%87%20Investor%20type%2020260528_Final%201.pdf"
+     },
+     {
+      "type": "text_result",
+      "domain": "storage.googleapis.com",
+      "ref_id": "turn0search16",
+      "snippet": "*Thời gian cung cấp các Dịch Vụ Tiện Ích, bao gồm việc nhận các lệnh của Khách Hàng thông qua các Dịch Vụ Tiện Ích,",
+      "title": "HĐMTK CNNN.cdr",
+      "url": "https://storage.googleapis.com/hsc-cweb/knowledge/2-hdmtk-cnnn-10-10-2025.pdf"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.ssi.com.vn",
+      "ref_id": "turn0search17",
+      "snippet": "Điều này không chỉ thể hiện sự cam kết của SSI trong việc xây dựng đội ngũ tư vấn chứng khoán chuyên nghiệp, đáp ứng",
+      "title": "PHẦN 2 - BÁO CÁO HOẠT ĐỘNG 2024",
+      "url": "https://www.ssi.com.vn/upload/files/IR/Reports/SSI_BCTN2024_VN.pdf"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.vndirect.com.vn",
+      "ref_id": "turn0search18",
+      "snippet": "| 7 | HOẠT ĐỘNG THỂ THAO GẮN KẾT | Giải chạy SSC Run mùa 2 của Ủy ban chứng khoán nhà nước tổ chức",
+      "title": "BÁO CÁO THƯỜNG NIÊN 2025 – VNDIRECT",
+      "url": "https://www.vndirect.com.vn/BCTN240426-1_21mb.pdf"
+     },
+     {
+      "type": "text_result",
+      "domain": "storage.googleapis.com",
+      "ref_id": "turn0search19",
+      "snippet": "Nền tảng giao dịch trực tuyến mới **HSC ONE** được xây dựng dựa trên ứng dụng giao dịch trực tuyến **myhsc**, kế thừa những tính",
+      "title": "# GIỚI THIỆU CHUNG",
+      "url": "https://storage.googleapis.com/hsc-cweb/services-file/huong-dan-su-dung-hsc-one-web.pdf"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.reddit.com",
+      "ref_id": "turn0reddit20",
+      "snippet": "Vào vndirect.com.vn mở tài khoản, y như đăng ký account google thôi. ... Học về các đầu tư chứng khoán thực dụng Mình khuyên bạn",
+      "title": "Chứng khoán",
+      "url": "https://www.reddit.com/r/vozforums/comments/1m8ty9e"
+     }
+    ]
+   }
+  },
+  {
+   "type": "item.completed",
+   "item": {
+    "id": "item_1",
+    "type": "agent_message",
+    "text": "**Có nhé.** Nếu bạn mới bắt đầu với chứng khoán Việt Nam, mình gợi ý các lựa chọn sau — lưu ý phân biệt **miễn phí công khai** với **miễn phí có điều kiện**:\n\n| Lựa chọn | Phù hợp với ai? | Điều kiện |\n|---|---|---|\n| **HscEdu – Chứng khoán HSC** | Người muốn học có lộ trình, từ kiến thức nền tảng đến phương pháp đầu tư | Miễn phí cho khách hàng có tài khoản HSC. [Thông tin chương trình](https://hipartner.hsc.com.vn/dau-tu-hieu-qua-cung-he-sinh-thai-Hipartner.html) |\n| **Video HscEdu trên YouTube chính thức** | Người muốn học thử ngay, chưa muốn mở tài khoản | Xem công khai; có bài về nhập môn và đọc bảng giá. Bắt đầu với [Tìm hiểu về đầu tư chứng khoán](https://www.youtube.com/watch?v=0UI7X7Fr5OE), rồi [Cách đọc hiểu bảng giá](https://www.youtube.com/watch?v=3Nnr_th8t9c). |\n| **“Đi học 0 đồng” – VNDIRECT** | Người thích học theo buổi, từ cơ bản đến chuyên sâu | Trang chính thức giới thiệu chương trình hoàn toàn miễn phí, nhưng thông tin đã đăng lâu; cần hỏi lại lịch và điều kiện tham gia hiện tại. [Xem chương trình](https://www.vndirect.com.vn/tri-thuc-cuoi-tuan-di-hoc-0-dong/) |\n\n**Mình nghiêng về việc xem các bài công khai của HscEdu trước**, rồi mới quyết định có cần đăng ký học đầy đủ không. Đây là gợi ý dựa trên nội dung và đơn vị tổ chức, không phải bảo đảm chất lượng từng buổi học.\n\nMột khóa đáng học nên có: cách vận hành thị trường, đọc báo cáo tài chính, định giá và quản trị rủi ro — **không chỉ dạy nhìn biểu đồ hoặc “phím mã”**. Tránh nơi cam kết lợi nhuận, ép nạp tiền hay bán nhóm tín hiệu VIP.\n\nBạn **chưa biết gì về chứng khoán**, hay đã giao dịch rồi và muốn học bài bản hơn?"
+   }
+  },
+  {
+   "type": "turn.completed",
+   "usage": {
+    "input_tokens": 26219,
+    "cached_input_tokens": 16256,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 569,
+    "reasoning_output_tokens": 0
+   }
+  }
+ ],
+ "thread_id": "01a216c2-541c-7972-a14f-10cbdf2a53fe",
+ "error": ""
+}

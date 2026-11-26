@@ -1,0 +1,14 @@
+attribute,label,description
+hoc_phi,Học phí,"Mức học phí, giá khóa, khuyến mãi học phí, hoàn tiền"
+mien_phi,Khóa miễn phí,"Có khóa hoặc tài liệu học miễn phí"
+giang_vien,Giảng viên & chuyên gia,"Trình độ, kinh nghiệm của giảng viên, chuyên viên phân tích, trainer"
+noi_dung,Nội dung & lộ trình,"Giáo trình, độ bao phủ kiến thức, lộ trình từ cơ bản đến nâng cao"
+thuc_hanh,Thực hành & thực chiến,"Bài tập, case thật, tài khoản ảo, giao dịch thử, chữa bài"
+hinh_thuc,Hình thức học,"Online, offline, video, livestream, lớp tại chi nhánh, thời lượng"
+chung_nhan,Chứng nhận,"Cấp chứng nhận hoàn thành, giá trị của chứng nhận, liên quan chứng chỉ hành nghề"
+nghe_nghiep,Cơ hội nghề nghiệp,"Hướng nghiệp, thực tập, tuyển dụng, làm môi giới hoặc chuyên viên phân tích"
+cong_dong_ho_tro,Cộng đồng & hỗ trợ,"Mentor, nhóm học, hỏi đáp, hỗ trợ sau khóa học"
+gan_mo_tai_khoan,Gắn với mở tài khoản,"Khóa học là ưu đãi khi mở tài khoản, yêu cầu mở tài khoản để học"
+uy_tin_quy_mo,Uy tín & quy mô,"Thương hiệu, số học viên, được cấp phép, đánh giá của học viên"
+rui_ro_lua_dao,Rủi ro & lừa đảo,"Cam kết lợi nhuận, phím hàng, nhóm tín hiệu, khóa học kém chất lượng"
+khac,Khác,Thuộc tính không thuộc nhóm nào ở trên

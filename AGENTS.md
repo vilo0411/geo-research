@@ -27,6 +27,7 @@ GEO tracker for a Vietnamese securities company (CTCK). It measures how ChatGPT 
 - `python geo.py report --month M [--source codex|chatgpt]`, `python geo.py calibrate --month M`
 - `python geo.py judge --month M [--only Q009] [--limit N]` (resumable, cached in `exports/M/<source>/judge/`), `python geo.py judge-check --month M`, `python geo.py messages --month M` (theme clustering of judged positioning), `python geo.py entity <name>... --month M` (per-firm drill-down)
 - Test without touching real data: set `GEO_WORKDIR` to a temp dir.
+- Profiles: `python geo.py --profile dao-tao <cmd>` (or `GEO_PROFILE`). Config lookup via `config_path()`: `profiles/<name>/config/<file>` first, then `config/`. Outputs go to `profiles/<name>/{data,exports,reports,review}`. Prompt ids are any capital letter + 3 digits (Q001, E001). Branded prompts = question contains a `{BRAND...}` placeholder.
 
 ## Formats
 - Codex `--json` events: `item.completed` with `item.type == "web_search"` (`action.queries`, `results[].url/ref_id`) and `agent_message` (`text`). Parsed by `extract_codex()`.

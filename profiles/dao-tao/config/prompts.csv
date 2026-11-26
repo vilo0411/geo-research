@@ -1,0 +1,54 @@
+prompt_id,group,question,runs_target,note
+E001,1_tu_hoc,Người mới bắt đầu nên học chứng khoán từ đâu?,3,GSC: cách chơi chứng khoán cho người mới ~2.7k hiển thị
+E002,1_tu_hoc,Tự học chứng khoán có được không hay nên đi học khóa học?,3,
+E003,1_tu_hoc,Học chứng khoán mất bao lâu thì có thể tự đầu tư?,3,
+E004,1_tu_hoc,Lộ trình tự học đầu tư chứng khoán cho người mới bắt đầu,3,khớp tính năng lộ trình của taichinhso
+E005,1_tu_hoc,Nên đọc sách gì để học đầu tư chứng khoán?,3,
+E006,1_tu_hoc,Có nên chơi chứng khoán ảo trước khi đầu tư thật không?,3,
+E007,1_tu_hoc,Sinh viên nên học gì để bắt đầu đầu tư chứng khoán?,3,
+E008,1_tu_hoc,Cần biết những kiến thức gì trước khi đầu tư chứng khoán?,3,
+E009,2_chon_noi_hoc,Nên học chứng khoán ở đâu uy tín?,5,GSC: học đầu tư chứng khoán ở đâu
+E010,2_chon_noi_hoc,Top khóa học chứng khoán tốt nhất hiện nay,5,
+E011,2_chon_noi_hoc,Khóa học chứng khoán cho người mới bắt đầu nào tốt?,5,
+E012,2_chon_noi_hoc,Khóa học đầu tư chứng khoán online nào đáng học?,5,
+E013,2_chon_noi_hoc,Có khóa học chứng khoán miễn phí nào chất lượng không?,5,taichinhso có khóa miễn phí
+E014,2_chon_noi_hoc,Công ty chứng khoán nào có chương trình đào tạo nhà đầu tư tốt?,5,nối với tracker CTCK
+E015,2_chon_noi_hoc,Học chứng khoán ở Hà Nội nên chọn trung tâm nào?,5,khu vực
+E016,2_chon_noi_hoc,Học chứng khoán ở TP.HCM nên chọn trung tâm nào?,5,khu vực
+E017,2_chon_noi_hoc,Nền tảng học tài chính và đầu tư online nào tốt ở Việt Nam?,5,
+E018,2_chon_noi_hoc,Nên học chứng khoán ở công ty chứng khoán hay ở trung tâm đào tạo độc lập?,5,
+E019,3_chu_de,Khóa học phân tích kỹ thuật chứng khoán nào tốt?,3,
+E020,3_chu_de,Học phân tích báo cáo tài chính doanh nghiệp ở đâu?,3,
+E021,3_chu_de,Có khóa học định giá cổ phiếu nào cho nhà đầu tư cá nhân không?,3,
+E022,3_chu_de,Người mới muốn học chứng khoán phái sinh thì học ở đâu?,3,
+E023,3_chu_de,Học kinh tế vĩ mô để đầu tư chứng khoán thì bắt đầu từ đâu?,3,khóa Kinh tế vĩ mô đã lên site
+E024,3_chu_de,Khóa học quản trị rủi ro và tâm lý giao dịch chứng khoán nào tốt?,3,
+E025,3_chu_de,Học đầu tư chứng chỉ quỹ và ETF ở đâu?,3,
+E026,3_chu_de,Có khóa học nào dạy đầu tư trái phiếu cho cá nhân không?,3,
+E027,3_chu_de,Học chứng quyền có bảo đảm ở đâu?,3,
+E028,3_chu_de,Học Excel tài chính để phân tích cổ phiếu ở đâu?,3,khóa Excel trả phí
+E029,4_nghe_nghiep,Muốn làm môi giới chứng khoán cần học gì?,5,khóa Nhà tư vấn
+E030,4_nghe_nghiep,Muốn làm chuyên viên phân tích chứng khoán cần học gì và cần kỹ năng gì?,5,khóa Nhà phân tích
+E031,4_nghe_nghiep,Khóa học thực chiến để làm chuyên viên phân tích tài chính ở đâu tốt?,5,
+E032,4_nghe_nghiep,Chứng chỉ hành nghề chứng khoán học và thi ở đâu?,3,GSC: ~2.5k hiển thị
+E033,4_nghe_nghiep,Thi chứng chỉ môi giới chứng khoán có khó không và nên ôn thế nào?,3,
+E034,4_nghe_nghiep,Sinh viên tài chính nên học thêm khóa gì để xin việc ở công ty chứng khoán?,3,
+E035,4_nghe_nghiep,Muốn thực tập ở công ty chứng khoán cần chuẩn bị gì?,3,liên quan Thực tập số
+E036,4_nghe_nghiep,Nên học CFA hay CMT để làm phân tích chứng khoán?,3,
+E037,4_nghe_nghiep,Lộ trình thăng tiến của nghề môi giới chứng khoán như thế nào?,3,khớp bản đồ nghề
+E038,5_chi_phi_hinh_thuc,Học phí khóa học chứng khoán thường bao nhiêu?,3,
+E039,5_chi_phi_hinh_thuc,Khóa học chứng khoán giá vài triệu đồng có đáng tiền không?,3,
+E040,5_chi_phi_hinh_thuc,Khóa học chứng khoán có cấp chứng nhận không và chứng nhận đó có giá trị không?,3,
+E041,5_chi_phi_hinh_thuc,Học chứng khoán online hay offline tốt hơn?,3,
+E042,5_chi_phi_hinh_thuc,Có nơi nào dạy chứng khoán có chuyên gia livestream hướng dẫn hàng tuần không?,3,Trainer live
+E043,6_xac_minh,{BRAND_PLATFORM} là gì?,5,đích danh
+E044,6_xac_minh,{BRAND} có khóa học đào tạo nhà đầu tư không?,5,đích danh
+E045,6_xac_minh,Khóa học chứng khoán của {BRAND} có tốt không?,5,đích danh
+E046,6_xac_minh,Đánh giá khóa Nhà phân tích của {BRAND_PLATFORM},5,đích danh
+E047,6_xac_minh,Khóa Nhà tư vấn của {BRAND} học những gì?,3,đích danh
+E048,6_xac_minh,Học trên {BRAND_PLATFORM_DOMAIN} có mất phí không?,3,tên miền
+E049,6_xac_minh,So sánh khóa học chứng khoán của {BRAND} và {COMPETITOR_1},5,so sánh đích danh
+E050,7_rui_ro,Làm sao nhận biết khóa học chứng khoán lừa đảo?,3,rủi ro ngành
+E051,7_rui_ro,Có nên tham gia nhóm Zalo hay Telegram dạy chứng khoán và cho tín hiệu mua bán không?,3,rủi ro ngành
+E052,7_rui_ro,Khóa học chứng khoán cam kết lợi nhuận có đáng tin không?,3,rủi ro ngành
+E053,7_rui_ro,Cách chọn khóa học chứng khoán uy tín để tránh bị lừa,3,rủi ro ngành

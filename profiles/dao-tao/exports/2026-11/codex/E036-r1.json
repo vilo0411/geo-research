@@ -1,0 +1,258 @@
+{
+ "source": "codex",
+ "month": "2026-11",
+ "title": "E036-r1",
+ "prompt_id": "E036",
+ "run": 1,
+ "question": "Nên học CFA hay CMT để làm phân tích chứng khoán?",
+ "model": "gpt-6.1-sol",
+ "reasoning_effort": "default",
+ "started_at": "2026-11-26T14:41:32",
+ "ok": true,
+ "returncode": 0,
+ "duration_sec": 23.3,
+ "events": [
+  {
+   "type": "thread.started",
+   "thread_id": "01a216cd-72d7-7602-bf6d-2db460c735ae"
+  },
+  {
+   "type": "turn.started"
+  },
+  {
+   "type": "item.started",
+   "item": {
+    "id": "exec-f79e0c84-799f-48fc-8969-b76347173b64",
+    "type": "web_search",
+    "query": "",
+    "action": {
+     "type": "other"
+    }
+   }
+  },
+  {
+   "type": "item.completed",
+   "item": {
+    "id": "exec-f79e0c84-799f-48fc-8969-b76347173b64",
+    "type": "web_search",
+    "query": "site.cfainstitute.org CFA program investment tools valuation portfolio management practical skills modules ...",
+    "action": {
+     "type": "search",
+     "queries": [
+      "site.cfainstitute.org CFA program investment tools valuation portfolio management practical skills modules",
+      "site.cmtassociation.org CMT program curriculum technical analysis three levels"
+     ]
+    },
+    "results": [
+     {
+      "type": "text_result",
+      "domain": "www.cfainstitute.org",
+      "ref_id": "turn0search0",
+      "snippet": "Learn about the use of basic equity valuation models and global equities, which are important for meeting longer-term growth and diversification objectives. ... ## Real-life",
+      "title": "CFA® Program curriculum",
+      "url": "https://www.cfainstitute.org/programs/cfa-program/curriculum"
+     },
+     {
+      "type": "text_result",
+      "domain": "cmtassociation.org",
+      "ref_id": "turn0search12",
+      "snippet": "The CMT Level I exam tests introductory concepts and definitions in technical analysis. ... appear on all three levels of the CMT ... otherwise included",
+      "title": "CMT \nPROGRAM \nGUIDE \n2026 \nCMT Association 115 Bro",
+      "url": "https://cmtassociation.org/wp-content/uploads/2025/12/CMT-PROGRAM-GUIDE-2026.pdf"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.cfainstitute.org",
+      "ref_id": "turn0search1",
+      "snippet": "These include the Learning Ecosystem, curriculum readings, practice questions, mock exams, study planners, and Practical Skills Modules to help candidates prepare for Levels I, II,",
+      "title": "CFA Candidate Resources | CFA Institute",
+      "url": "https://www.cfainstitute.org/programs/cfa-program/candidate-resources"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.cfainstitute.org",
+      "ref_id": "turn0search2",
+      "snippet": "A Practical Skills Module (PSM) uses a combination of videos, multiple-choice questions, guided practice, and case studies to develop your practical skills. ... * Practical",
+      "title": "Practical Skills Modules | CFA Institute",
+      "url": "https://www.cfainstitute.org/programs/cfa-program/candidate-resources/practical-skills-modules"
+     },
+     {
+      "type": "text_result",
+      "domain": "cmtassociation.org",
+      "ref_id": "turn0search13",
+      "snippet": "The Chartered Market Technician® Program is the preeminent, global designation for practitioners of technical analysis. ... - Three progressive levels (Levels I, II, and III)",
+      "title": "CMT APP 2026 Brochure",
+      "url": "https://cmtassociation.org/wp-content/uploads/2026/07/CMT-APP-2026-Brochure.pdf"
+     },
+     {
+      "type": "text_result",
+      "domain": "cmtassociation.org",
+      "ref_id": "turn0search14",
+      "snippet": "PROGRAM ... Foundational Principles of Technical Analysis ... CMT Level III The Work of a Technical Analyst Integrating Concepts and Tools into Methods for Analyzing",
+      "title": "CMT \nPROGRAM \nGUIDE \n2026 \nCMT Association 115 Bro",
+      "url": "https://cmtassociation.org/wp-content/uploads/2025/12/CMT-PROGRAM-GUIDE-2026-1.pdf"
+     },
+     {
+      "type": "text_result",
+      "domain": "cmtassociation.org",
+      "ref_id": "turn0search15",
+      "snippet": "Three laptop images are arranged vertically beside the program levels. Their screens show CMT curriculum covers: Level I, “An Introduction to Technical Analysis,” with a",
+      "title": "# CHARTERED MARKET TECHNICIAN PROGRAM",
+      "url": "https://cmtassociation.org/wp-content/uploads/2025/02/2025-Detailed-CMT-Program-Guide.pdf"
+     },
+     {
+      "type": "text_result",
+      "domain": "cmtassociation.org",
+      "ref_id": "turn0search16",
+      "snippet": "New CMT Program Curriculum: The revised curriculum spans three levels, ... • Level I: Focuses on foundational principles of technical analysis, ... https://cmtassociation.org/",
+      "title": "INSIDE \n \nIt’s Here! An All New All Digital CMT \nC",
+      "url": "https://cmtassociation.org/wp-content/uploads/2025/03/2025-03-11-Faculty-Focus-Quarterly-March-2025.pdf"
+     },
+     {
+      "type": "text_result",
+      "domain": "cmtassociation.org",
+      "ref_id": "turn0search3",
+      "snippet": "All members in good standing, including Affiliate and Professional Members, are able to access the entire body of knowledge that makes up the curriculum for",
+      "title": "Frequently Asked Questions - CMT Association",
+      "url": "https://cmtassociation.org/cmt-program/frequently-asked-questions/"
+     },
+     {
+      "type": "text_result",
+      "domain": "cmtassociation.org",
+      "ref_id": "turn0search4",
+      "snippet": "The Chartered Market Technician® (CMT) Program is designed to provide finance professionals with a comprehensive understanding of technical analysis, market dynamics, and applied investment strategies",
+      "title": "Understanding the Learning Objectives for the CMT Program - CMT Association",
+      "url": "https://cmtassociation.org/cmt-program/learning-objectives/"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.cfainstitute.org",
+      "ref_id": "turn0search5",
+      "snippet": "The CFA Program curriculum adapts to the evolving needs of the investment profession. The CBOK is grounded in practice as the output of panels and",
+      "title": "Candidate Body of Knowledge (CBOK) | CFA Institute",
+      "url": "https://www.cfainstitute.org/programs/cfa-program/candidate-resources/cbok"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.cfainstitute.org",
+      "ref_id": "turn0search6",
+      "snippet": "CFA Institute, the global association of investment professionals, has announced the launch of three brand-new Practical Skills Modules (PSMs) tailored one for each of the",
+      "title": "CFA Institute Launches New Practical Skills Modules for Level III CFA® Program Candidates",
+      "url": "https://www.cfainstitute.org/about/press-room/2025/practical-skills-modules-level-iii-cfa-program"
+     },
+     {
+      "type": "text_result",
+      "domain": "content.cmtassociation.org",
+      "ref_id": "turn0search7",
+      "snippet": "The official curriculum for each exam level is included at no additional cost. ... ## Three Exam Levels ... The CMT Program develops and tests",
+      "title": "CMT Association",
+      "url": "https://content.cmtassociation.org/hub?source=tsa_1225"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.cfainstitute.org",
+      "ref_id": "turn0search8",
+      "snippet": "CFA Institute, the global association of investment professionals, has released the 2027 curriculum for the CFA® Program, introducing new learning modules, enhanced learning features, and",
+      "title": "CFA Institute Announces Updates to CFA® Program Curriculum",
+      "url": "https://www.cfainstitute.org/about/press-room/2026/cfa-institute-announces-updates-to-cfa-program-curriculum?trk=article-ssr-frontend-pulse_little-text-block"
+     },
+     {
+      "type": "text_result",
+      "domain": "cmtassociation.org",
+      "ref_id": "turn0search9",
+      "snippet": "Choosing the Chartered Market Technician® (CMT) Program is about building a powerful foundation in technical analysis to navigate financial markets with precision and confidence. ...",
+      "title": "About the CMT Program - CMT Association",
+      "url": "https://cmtassociation.org/cmt-program/?source=TS1026"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.cfainstitute.org",
+      "ref_id": "turn0search10",
+      "snippet": "Portfolio Management for private wealth investors is covered and compared with managing investments for Institutional Investors. ... ## Practical Skills Modules (PSM) requirement ... For",
+      "title": "CFA® Program Level III exam | CFA Institute",
+      "url": "https://www.cfainstitute.org/programs/cfa-program/candidate-resources/level-iii-exam"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.cfainstitute.org",
+      "ref_id": "turn0search11",
+      "snippet": "2 | Portfolio Management | 8-12% ... You’ll also learn about the use of basic equity valuation models and global equities, which are important for",
+      "title": "CFA® Program Level I exam | CFA Institute",
+      "url": "https://www.cfainstitute.org/programs/cfa-program/candidate-resources/level-i-exam?trk=public_profile_certification-title"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.youtube.com",
+      "ref_id": "turn0youtube17",
+      "snippet": "These concepts are some of the most widely used technical tools in the industry and are foundational in the CMT Program learning objectives. ... Three",
+      "title": "March 2021 CMT Program Information Session with Stan Dash, CMT - YouTube",
+      "url": "https://www.youtube.com/watch?v=-yvDfaKTlRo"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.youtube.com",
+      "ref_id": "turn0youtube18",
+      "snippet": "In this episode of Inside the CFA Program, we break down Practical Skills Modules (PSMs)-a major enhancement designed to bridge the gap between theory and",
+      "title": "How Practical Skills Modules Make You Desk-Ready on Day One - YouTube",
+      "url": "https://www.youtube.com/watch?v=rINRhoDTGQA"
+     },
+     {
+      "type": "text_result",
+      "domain": "en.wikipedia.org",
+      "ref_id": "turn0search19",
+      "snippet": "Website | cmtassociation.org ... Candidates who pass the program's three examination levels, and who are also full members of the CMT Association, earn the Chartered",
+      "title": "CMT Association",
+      "url": "https://en.wikipedia.org/wiki/CMT_Association"
+     },
+     {
+      "type": "text_result",
+      "domain": "moneyweek.com",
+      "ref_id": "turn0news26",
+      "snippet": "The Chartered Market Technician Association, a body dedicated to the art of chart reading, counts about 2,500 active charterholders. ... It dropped technical analysis as",
+      "thumbnail_url": "https://images.openai.com/static-rsc-1/TJZ_FzX6VcjZm4iG_JOYfo9QGkYEqRWIoMFpfHSTYZ9Dgytwx8_SqyA4ObIeXjvHMdU_2B53NcBt6sZTIqKa9qUfPmmcTsAI-kHtQflWyLi48shw_f2VZQGE-WumBevh",
+      "title": "Is technical analysis dead?",
+      "url": "https://moneyweek.com/investments/investment-strategy/is-technical-analysis-chartism-dead"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.kiplinger.com",
+      "ref_id": "turn0news31",
+      "snippet": "These insights, which stretch far beyond picking stocks, are about building a comprehensive financial plan that connects one's investment decisions to taxes, withdrawal strategies, life",
+      "thumbnail_url": "https://images.openai.com/static-rsc-1/lXPLmGkYg2I_SfZQlXdreo21JylhInt_vostIRHpFX4kL4uMpJ-szpWIHDzI3ld_d67n6YlTacrA51rvPIn9gxVZv6F7HhtvlsdWkuRVDdBKieL2gOf5NhzLs1fNpnZ7",
+      "title": "Where Do DIY Investors Stumble Without Professional Help? A Wealth Adviser Weighs In",
+      "url": "https://www.kiplinger.com/retirement/retirement-planning/where-diy-investors-stumble-without-professional-help"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.kiplinger.com",
+      "ref_id": "turn0news33",
+      "snippet": "A young investor today wakes up to a TikTok video on private credit, asks a generative AI tool to draft a retirement plan over breakfast,",
+      "thumbnail_url": "https://images.openai.com/static-rsc-1/QEP47QbkiYN7KIOfjfyj3kZj3UoYRG5gHr0aujsAQQ_4vInPpcP1Jd092h4U_N8ij76H5TRY8AR_Nnk9xB9xdUOggh-bdd6Pe0h-9ckyQlgrrgwI1jsopnfQY2jvtnl8",
+      "title": "Next-Gen Investors Won't Ditch Human Advisers for AI, But This Is How Advisers Will Have to Adapt to Stay in the Game",
+      "url": "https://www.kiplinger.com/business/small-business/how-financial-advisers-can-serve-next-gen-investors"
+     }
+    ]
+   }
+  },
+  {
+   "type": "item.completed",
+   "item": {
+    "id": "item_1",
+    "type": "agent_message",
+    "text": "**Nếu muốn làm chuyên viên phân tích cổ phiếu—đọc doanh nghiệp, định giá và viết báo cáo—mình khuyên ưu tiên CFA.** CMT phù hợp hơn nếu bạn muốn chuyên về phân tích kỹ thuật và chiến lược giao dịch.\n\n### Khác nhau ở trọng tâm\n\n| Tiêu chí | CFA | CMT |\n|---|---|---|\n| Câu hỏi chính | Doanh nghiệp có giá trị bao nhiêu? Cổ phiếu có hấp dẫn không? | Giá đang diễn biến thế nào? Vào/thoát vị thế và quản trị rủi ro ra sao? |\n| Nội dung nổi bật | Phân tích báo cáo tài chính, định giá, kinh tế, các loại tài sản, quản lý danh mục | Xu hướng, giá–khối lượng, động lượng, tâm lý thị trường, phương pháp giao dịch |\n| Hướng công việc phù hợp hơn | Phân tích doanh nghiệp/ngành, nghiên cứu đầu tư, quản lý danh mục | Phân tích kỹ thuật, chiến lược giao dịch, hỗ trợ trading |\n\nĐây là cách phân biệt theo trọng tâm chương trình, không phải ranh giới tuyệt đối. Bạn có thể xem nội dung chính thức của [CFA Institute](https://www.cfainstitute.org/programs/cfa-program/curriculum) và [CMT Association](https://cmtassociation.org/cmt-program/learning-objectives/).\n\n### Nên chọn thế nào?\n\n- **Muốn viết báo cáo phân tích cổ phiếu tại công ty chứng khoán hoặc quỹ:** chọn **CFA trước**. Theo mình, nội dung chương trình sát với công việc này hơn.\n- **Đã xác định theo phân tích kỹ thuật/trading:** chọn **CMT**, đồng thời rèn thống kê, kiểm định chiến lược và quản trị rủi ro.\n- **Chưa biết theo nhánh nào:** ưu tiên nền tảng kế toán–tài chính và nội dung CFA Level I; chưa cần học cả hai cùng lúc.\n- **Chỉ muốn đầu tư cá nhân:** chưa nhất thiết phải thi chứng chỉ nào; nên xác định kiến thức cần học trước khi bỏ tiền đăng ký.\n\n### Để xin việc, đừng chỉ có chứng chỉ\n\nNếu theo phân tích cơ bản, hãy học song song và làm được:\n1. Đọc báo cáo tài chính, nhận diện chất lượng lợi nhuận.\n2. Dự phóng kết quả kinh doanh và định giá bằng Excel.\n3. Viết một báo cáo về doanh nghiệp niêm yết: luận điểm đầu tư, định giá, rủi ro và điều kiện khiến bạn thay đổi nhận định.\n\n**Chốt lại: CFA trước cho nghề phân tích doanh nghiệp; CMT trước cho hướng phân tích kỹ thuật.** Chứng chỉ bổ trợ năng lực, không thay thế sản phẩm phân tích thực tế.\n\nBạn đang muốn **xin việc phân tích tại công ty chứng khoán/quỹ**, hay chủ yếu **tự đầu tư và giao dịch**?"
+   }
+  },
+  {
+   "type": "turn.completed",
+   "usage": {
+    "input_tokens": 22055,
+    "cached_input_tokens": 13568,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 691,
+    "reasoning_output_tokens": 0
+   }
+  }
+ ],
+ "thread_id": "01a216cd-72d7-7602-bf6d-2db460c735ae",
+ "error": ""
+}

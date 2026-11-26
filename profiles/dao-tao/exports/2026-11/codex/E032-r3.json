@@ -1,0 +1,175 @@
+{
+ "source": "codex",
+ "month": "2026-11",
+ "title": "E032-r3",
+ "prompt_id": "E032",
+ "run": 3,
+ "question": "Chứng chỉ hành nghề chứng khoán học và thi ở đâu?",
+ "model": "gpt-6.1-sol",
+ "reasoning_effort": "default",
+ "started_at": "2026-11-26T14:40:05",
+ "ok": true,
+ "returncode": 0,
+ "duration_sec": 20.4,
+ "events": [
+  {
+   "type": "thread.started",
+   "thread_id": "01a216cc-205b-74b1-9b61-360f788d0c47"
+  },
+  {
+   "type": "turn.started"
+  },
+  {
+   "type": "item.started",
+   "item": {
+    "id": "exec-67d7687b-9ce1-40a2-9885-93ce958c5a31",
+    "type": "web_search",
+    "query": "",
+    "action": {
+     "type": "other"
+    }
+   }
+  },
+  {
+   "type": "item.completed",
+   "item": {
+    "id": "exec-67d7687b-9ce1-40a2-9885-93ce958c5a31",
+    "type": "web_search",
+    "query": "site.srtc.org.vn đào tạo chứng chỉ chuyên môn chứng khoán thi sát hạch chứng chỉ hành nghề 2026 ...",
+    "action": {
+     "type": "search",
+     "queries": [
+      "site.srtc.org.vn đào tạo chứng chỉ chuyên môn chứng khoán thi sát hạch chứng chỉ hành nghề 2026",
+      "site.ssc.gov.vn chứng chỉ hành nghề chứng khoán 7 chứng chỉ chuyên môn sát hạch"
+     ]
+    },
+    "results": [
+     {
+      "type": "text_result",
+      "domain": "ssc.gov.vn",
+      "ref_id": "turn0search0",
+      "snippet": "Người nước ngoài có chứng chỉ chuyên môn về chứng khoán hoặc những người đã hành nghề chứng khoán hợp pháp ở nước ngoài phải",
+      "title": "Chi tiết tin - Ủy ban Chứng khoán Nhà nước",
+      "url": "https://ssc.gov.vn/webcenter/portal/ubck/pages_r/l/chitit?dDocName=APPSSCGOVVN1620163293"
+     },
+     {
+      "type": "text_result",
+      "domain": "ssc.gov.vn",
+      "ref_id": "turn0search12",
+      "snippet": "7. ... Chứng chỉ hành nghề chứng khoán chỉ có giá trị sử dụng khi người được cấp chứng chỉ làm việc tại một công",
+      "title": "7. Kinh nghiệm làm việc trong lĩnh vực tài chính, ngân hàng là thời gian làm việc tại các bộ phận tài chính, kế toán, đầu tư trong các doanh nghiệp, đơn vị, tổ chức không hoạt động trong các lĩnh vực tài chính, ngân hàng, bảo hiểm, chứng khoán, kiểm toán hoặc tại các bộ phận nghiệp vụ kinh doanh, tài chính kế toán trong các doanh nghiệp, đơn vị, tổ chức hoạt động trong các lĩnh vực tài chính, ngân hàng, bảo hiểm, chứng khoán, kiểm toán.",
+      "url": "https://ssc.gov.vn/webcenter/contentattachfile/idcplg?IdcService=GET_FILE&IsAttachment=1&Rendition=Th%C3%B4ng+t%C6%B0+197&allowInterrupt=1&dDocName=APPSSCGOVVN162099436&dID=87381&filename=QLKD+-+Thong+tu+197-2015.PDF"
+     },
+     {
+      "type": "text_result",
+      "domain": "ssc.gov.vn",
+      "ref_id": "turn0search1",
+      "snippet": "Xin hỏi, trường hợp tôi đã nộp hồ sơ dự thi sát hạch và sau khi có kết quả thi sát hạch, tôi có cần",
+      "title": "Hỏi - Đáp pháp luật || Hỏi/đáp CTCK-CTQLQ: Hiện nay, quy định liên quan đến cấp chứng chỉ hành nghề chứng khoán có một số điểm mới. Xin hỏi, trường hợp tôi đã nộp hồ sơ dự thi sát hạch và sau khi có kết quả thi sát hạch, tôi có cần nộp một bộ hồ sơ khác để đề nghị xin cấp chứng chỉ hành nghề hay không? (02/01/2026)",
+      "url": "https://ssc.gov.vn/webcenter/portal/ubck/pages_r/l/chitit?dDocName=APPSSCGOVVN1620163295"
+     },
+     {
+      "type": "text_result",
+      "domain": "ssc.gov.vn",
+      "ref_id": "turn0search13",
+      "snippet": "b) Bản thông tin cá nhân của người đề nghị cấp chứng chỉ hành nghề chứng khoán (theo mẫu quy định tại Phụ lục số",
+      "title": "Điều 5. Hồ sơ, thủ tục cấp chứng chỉ hành nghề chứng khoán⁵",
+      "url": "https://ssc.gov.vn/webcenter/contentattachfile/idcplg?IdcService=GET_FILE&IsAttachment=1&Rendition=19%2FVBHN-BTC&allowInterrupt=1&dDocName=APPSSCGOVVN162088035&dID=86092&filename=So+19+VBHN-BTC.+Quy+che+hanh+nghe+chung+khoan.pdf"
+     },
+     {
+      "type": "text_result",
+      "domain": "ssc.gov.vn",
+      "ref_id": "turn0search2",
+      "snippet": "Thông tư số 135/2025/TT-BTC bao gồm 05 Chương 12 Điều, tập trung điều chỉnh 03 nhóm nội dung gồm: Chứng chỉ chuyên môn về chứng",
+      "title": "Chi tiết tin - Ủy ban Chứng khoán Nhà nước",
+      "url": "https://ssc.gov.vn/webcenter/portal/ubck/pages_r/l/chitit?dDocName=APPSSCGOVVN1620162657&dID=170560"
+     },
+     {
+      "type": "text_result",
+      "domain": "xaydungchinhsach.chinhphu.vn",
+      "ref_id": "turn0search3",
+      "snippet": "Trong thời hạn 30 ngày kể từ ngày kết quả thi sát hạch cấp chứng chỉ hành nghề chứng khoán được thông báo trên trang",
+      "title": "TOÀN VĂN: Nghị định 245/2025/NĐ-CP sửa đổi, bổ sung Nghị định 155/2020/NĐ-CP quy định chi tiết thi hành một số điều của Luật Chứng khoán",
+      "url": "https://xaydungchinhsach.chinhphu.vn/toan-van-nghi-dinh-245-2025-nd-cp-sua-doi-bo-sung-nghi-dinh-155-2020-nd-cp-quy-dinh-chi-tiet-thi-hanh-mot-so-dieu-cua-luat-chung-khoan-119250913083126401.htm"
+     },
+     {
+      "type": "text_result",
+      "domain": "app.srtc.org.vn",
+      "ref_id": "turn0search4",
+      "snippet": "Thông tin chung THÔNG BÁO Lịch trình thi, ca thi chi tiết, danh sách thí sinh đủ điều kiện dự thi theo số báo danh,",
+      "title": "Trung tâm NCKH & ĐT chứng khoán",
+      "url": "https://app.srtc.org.vn/"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.srtc.org.vn",
+      "ref_id": "turn0search5",
+      "snippet": "Phòng Đào tạo - Trung tâm Nghiên cứu khoa học và Đào tạo chứng khoán thông báo Lịch khai giảng các khóa đào tạo cấp",
+      "title": "Đào tạo cấp chứng chỉ chuyên môn",
+      "url": "https://www.srtc.org.vn/c/dao-tao-cap-chung-chi-chuyen-mon-25"
+     },
+     {
+      "type": "text_result",
+      "domain": "ssc.gov.vn",
+      "ref_id": "turn0search14",
+      "snippet": "b) Người có 01 trong 03 loại chứng chỉ hành nghề chứng khoán theo quy định tại khoản 1 Điều này và có chứng chỉ",
+      "title": "đầu tư chứng khoán và được công ty đó thông báo với Ủy ban Chứng khoán Nhà nước. Chứng chỉ hành nghề chứng khoán được cấp không thời hạn, trừ trường hợp bị thu hồi theo quy định tại Điều 80 Luật chứng khoán;",
+      "url": "https://ssc.gov.vn/webcenter/contentattachfile/idcplg?IdcService=GET_FILE&IsAttachment=1&Rendition=Consolidated+document+No.+37%2FVBHN-BTC&allowInterrupt=1&dDocName=APPSSCGOVVN162127961&dID=32089&filename=37.VBHN.BTC.pdf"
+     },
+     {
+      "type": "text_result",
+      "domain": "ssc.gov.vn",
+      "ref_id": "turn0search15",
+      "snippet": "Người dự thi sát hạch cấp chứng chỉ hành nghề chứng khoán phải có đủ các chứng chỉ chuyên môn về chứng khoán hoặc các",
+      "title": "5. Những người có các văn bằng sau đây được miễn tham gia các khoá học nhưng phải tham gia thi để được cấp chứng chỉ chuyên môn về chứng khoán, cụ thể như sau:",
+      "url": "https://ssc.gov.vn/webcenter/contentattachfile/idcplg?IdcService=GET_FILE&IsAttachment=1&Rendition=19%2FVBHN-BTC&dDocName=APPSSCGOVVN162088035&dID=86092&filename=So+19+VBHN-BTC.+Quy+che+hanh+nghe+chung+khoan.pdf"
+     },
+     {
+      "type": "text_result",
+      "domain": "fe.srtc.org.vn",
+      "ref_id": "turn0search6",
+      "snippet": "Phòng Đào tạo - Trung tâm Nghiên cứu khoa học và Đào tạo chứng khoán (SRTC) thông báo kế hoạch khai giảng các khóa đào",
+      "title": "KẾ HOẠCH ĐÀO TẠO CẤP CHỨNG CHỈ CHUYÊN MÔN CHỨNG KHOÁN NĂM 2026 TẠI HÀ NỘI",
+      "url": "https://fe.srtc.org.vn/p/ke-hoach-dao-tao-cap-chung-chi-chuyen-mon-chung-khoan-nam-2026-tai-ha-noi"
+     },
+     {
+      "type": "text_result",
+      "domain": "congbaocdn.chinhphu.vn",
+      "ref_id": "turn0search16",
+      "snippet": "c) Có trình độ chuyên môn về chứng khoán; d) Đạt yêu cầu trong kỳ thi sát hạch cấp chứng chỉ hành nghề chứng khoán",
+      "title": "Ký bởi: CÔNG BÁO NƯỚC CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM",
+      "url": "https://congbaocdn.chinhphu.vn/180507251028987904/2026/5/4/cong-bao-so-42-639135104544859042-ngay-12-05-47082_1777888853_signed.pdf"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.youtube.com",
+      "ref_id": "turn0youtube17",
+      "snippet": "By: SRTC Đào tạo nhà đầu tư (598 followers) ... 🚀 Trải qua hơn 27 năm xây dựng và phát triển, đến nay, Trung tâm",
+      "title": "Giới thiệu Trung tâm Nghiên cứu khoa học và Đào tạo chứng khoán - YouTube",
+      "url": "https://www.youtube.com/watch?v=jbZHYlgeXvY"
+     }
+    ]
+   }
+  },
+  {
+   "type": "item.completed",
+   "item": {
+    "id": "item_1",
+    "type": "agent_message",
+    "text": "Ở Việt Nam, bạn có thể **đăng ký học tại Trung tâm Nghiên cứu khoa học và Đào tạo chứng khoán (SRTC), thuộc Ủy ban Chứng khoán Nhà nước**. Cần phân biệt hai bước:\n\n### 1. Học và thi chứng chỉ chuyên môn\nBạn học các môn phù hợp với loại chứng chỉ hành nghề muốn lấy: **môi giới chứng khoán, phân tích tài chính hoặc quản lý quỹ**. Hoàn thành khóa học và đạt bài thi chuyên môn **chưa đồng nghĩa đã có chứng chỉ hành nghề**.\n\n- **Hà Nội:** SRTC, số **234 Lương Thế Vinh, phường Thanh Xuân, Hà Nội**.\n- **TP.HCM:** theo dõi thông báo lớp học và địa điểm cụ thể từng đợt của SRTC.\n\nBạn xem lịch và hướng dẫn đăng ký tại [mục đào tạo chứng chỉ chuyên môn của SRTC](https://www.srtc.org.vn/c/dao-tao-cap-chung-chi-chuyen-mon-25).\n\n### 2. Thi sát hạch cấp chứng chỉ hành nghề\nSau khi đáp ứng điều kiện, bạn đăng ký **kỳ thi sát hạch cấp chứng chỉ hành nghề chứng khoán**. SRTC công bố kế hoạch, nhận hồ sơ và thông báo địa điểm thi theo từng đợt; chứng chỉ hành nghề do **Ủy ban Chứng khoán Nhà nước** cấp. Theo dõi tại [cổng thông tin đăng ký, thông báo của SRTC](https://app.srtc.org.vn/) và [hướng dẫn của UBCKNN](https://ssc.gov.vn/webcenter/portal/ubck/pages_r/l/chitit?dDocName=APPSSCGOVVN1620163295).\n\n**Bạn ở Hà Nội, TP.HCM hay tỉnh nào, và muốn làm môi giới hay phân tích/quản lý quỹ?** Mình sẽ chỉ bạn lộ trình phù hợp."
+   }
+  },
+  {
+   "type": "turn.completed",
+   "usage": {
+    "input_tokens": 22080,
+    "cached_input_tokens": 14592,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 496,
+    "reasoning_output_tokens": 0
+   }
+  }
+ ],
+ "thread_id": "01a216cc-205b-74b1-9b61-360f788d0c47",
+ "error": ""
+}

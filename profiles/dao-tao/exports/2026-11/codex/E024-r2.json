@@ -1,0 +1,402 @@
+{
+ "source": "codex",
+ "month": "2026-11",
+ "title": "E024-r2",
+ "prompt_id": "E024",
+ "run": 2,
+ "question": "Khóa học quản trị rủi ro và tâm lý giao dịch chứng khoán nào tốt?",
+ "model": "gpt-6.1-sol",
+ "reasoning_effort": "default",
+ "started_at": "2026-11-26T14:35:27",
+ "ok": true,
+ "returncode": 0,
+ "duration_sec": 37.5,
+ "events": [
+  {
+   "type": "thread.started",
+   "thread_id": "01a216c7-e0f2-7602-a9e2-b4ac1f7052a5"
+  },
+  {
+   "type": "turn.started"
+  },
+  {
+   "type": "item.started",
+   "item": {
+    "id": "exec-3b90bf31-5532-428b-8c28-ab62e720d7c1",
+    "type": "web_search",
+    "query": "",
+    "action": {
+     "type": "other"
+    }
+   }
+  },
+  {
+   "type": "item.completed",
+   "item": {
+    "id": "exec-3b90bf31-5532-428b-8c28-ab62e720d7c1",
+    "type": "web_search",
+    "query": "khóa học quản trị rủi ro tâm lý giao dịch chứng khoán HSC SSI VNDIRECT ...",
+    "action": {
+     "type": "search",
+     "queries": [
+      "khóa học quản trị rủi ro tâm lý giao dịch chứng khoán HSC SSI VNDIRECT",
+      "Van Tharp Institute peak performance trading course risk psychology official"
+     ]
+    },
+    "results": [
+     {
+      "type": "text_result",
+      "domain": "vantharpinstitute.com",
+      "ref_id": "turn0search0",
+      "snippet": "We remain committed to offering courses, workshops, and resources in trading psychology, position sizing, and personal transformation for traders. ... However, the individual courses from",
+      "title": "The Van Tharp Institute is Open: Continuing Dr. Tharp’s Legacy | Van Tharp Institute",
+      "url": "https://vantharpinstitute.com/van-tharp-institute-open-continuing-legacy/"
+     },
+     {
+      "type": "text_result",
+      "domain": "vantharpinstitute.com",
+      "ref_id": "turn0search1",
+      "snippet": "Yes, you can still purchase Van Tharp Institute’s products including our online courses and workshop recordings here on our new VTI site. ... Whether you’re",
+      "title": "Frequently Asked Questions | Van Tharp Institute",
+      "url": "https://vantharpinstitute.com/faqs/"
+     },
+     {
+      "type": "text_result",
+      "domain": "vantharpinstitute.com",
+      "ref_id": "turn0search2",
+      "snippet": "Tharp as a Peak Performance Trading Coach. ... > I have a Master’s degree in a multi-disciplinary area that involved a considerable amount of psychology,",
+      "title": "Peak Performance Course for Traders and Investors (Audio + Home Study Workbooks) | Van Tharp Institute",
+      "url": "https://vantharpinstitute.com/course/peak-performance-course-for-traders-and-investors/"
+     },
+     {
+      "type": "text_result",
+      "domain": "vantharpinstitute.com",
+      "ref_id": "turn0search3",
+      "snippet": "## Online Trading Courses by Van Tharp Institute ... We recommend starting with the Foundation courses if you are a complete beginner and taking the",
+      "title": "Trading Courses by Van Tharp | Online Programs for Trader Transformation",
+      "url": "https://vantharpinstitute.com/courses/"
+     },
+     {
+      "type": "text_result",
+      "domain": "vantharpinstitute.com",
+      "ref_id": "turn0search4",
+      "snippet": "Van Tharp has worked with thousands of traders around the world. ... These courses cover core areas such as trading psychology, belief systems, how to",
+      "title": "Start Here | Van Tharp Institute",
+      "url": "https://vantharpinstitute.com/start/"
+     },
+     {
+      "type": "text_result",
+      "domain": "edu.hsc.com.vn",
+      "ref_id": "turn0search5",
+      "snippet": "## Quản trị cảm xúc trong giao dịch ngắn hạn ... Thị trường chứng khoán biến động liên tục, việc giữ vững tâm lý để",
+      "title": "HscEdu",
+      "url": "https://edu.hsc.com.vn/quan-tri-cam-xuc-trong-giao-dich-ngan-han/"
+     },
+     {
+      "type": "text_result",
+      "domain": "technical.traders.com",
+      "ref_id": "turn0search6",
+      "snippet": "## Peak Performance Course ... Internationally respected trading coach,Van Tharp has been working with traders to improve their performance since 1982. ... * Trading psychology",
+      "title": "Peak Performance Course | Van Tharp Institute | Traders' Resource at TRADERS.com",
+      "url": "https://technical.traders.com/Products/display.asp?dbname=courses%5Ccourses&prodid=351&tablename=course_quest"
+     },
+     {
+      "type": "text_result",
+      "domain": "vantharpinstitute.com",
+      "ref_id": "turn0search7",
+      "snippet": "# The Psychology of Trading Audio Course By Van Tharp Categories: Courses ... Van discusses the topic of self-sabotage with one of his clients whose",
+      "title": "The Psychology of Trading Audio Course | Van Tharp Institute",
+      "url": "https://vantharpinstitute.com/course/psychology-of-trading-course/"
+     },
+     {
+      "type": "text_result",
+      "domain": "vantharpinstitute.com",
+      "ref_id": "turn0search8",
+      "snippet": "* Create a personal plan for sustained peak performance in trading and life ... Van Tharp Peak Performance 101 Workshop: On-Demand Video Course",
+      "title": "Peak Performance 101 Workshop: On-Demand Video Course | Van Tharp Institute",
+      "url": "https://vantharpinstitute.com/product/peak-performance-101-workshop/"
+     },
+     {
+      "type": "text_result",
+      "domain": "vantharpinstitute.com",
+      "ref_id": "turn0search9",
+      "snippet": "I would recommend this course to anyone who wants to improve their understanding of how their psychology affects their success.” ... During Peak Performance 101,",
+      "title": "Peak Performance 101 Workshop: On-Demand Video Course | Van Tharp Institute",
+      "url": "https://vantharpinstitute.com/course/peak-performance-101-workshop/"
+     },
+     {
+      "type": "text_result",
+      "domain": "vantharpinstitute.com",
+      "ref_id": "turn0search10",
+      "snippet": "The course will focus on the psychology of trading, systems thinking, and what’s impacting your success. ... Van Tharp, focusing on the psychology of trading,",
+      "title": "Trading Genius Course I: How to Become A Trading Genius | Van Tharp Institute",
+      "url": "https://vantharpinstitute.com/course/trading-genius-course/"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.youtube.com",
+      "ref_id": "turn0youtube12",
+      "snippet": "\"van tharp\" \"van tharp institute\" \"online trading\" \"day trading\" \"swing trading\" \"forex trading\" \"futures trading\" \"trading coach\" \"Official Van Tharp\" \"Dr. ... Tharp\" \"Peak Performance\"",
+      "title": "Van Tharp Institute - YouTube",
+      "url": "https://www.youtube.com/channel/UCfTOTEd0-ArAGKY3rC3Zs7Q"
+     },
+     {
+      "type": "text_result",
+      "domain": "api.srtc.org.vn",
+      "ref_id": "turn0search13",
+      "snippet": "Khóa học được thiết kế nhằm cung cấp cho học viên những kiến thức căn bản về các kỹ năng quản trị rủi ro của",
+      "title": "CamScanner 09-07-2025 14.53",
+      "url": "https://api.srtc.org.vn/files/media/base/75bc42e13502a08c7e10b0f38750bc3231c26fa7/2025/Dao%20tao%20tai%20Ha%20Noi/Ke%20hoach%20Dao%20tao/B%E1%BB%99%20th%C6%B0%20m%E1%BB%9Di%20tham%20gia%20kh%C3%B3a%20QTRRcho%20CTCK.pdf"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.vndirect.com.vn",
+      "ref_id": "turn0search11",
+      "snippet": "– Cơ hội/Rủi ro – Kết nối: Giúp khách hàng cài đặt cơ chế theo dõi cơ hội giao dịch và cảnh báo rủi ro",
+      "title": "Giám hộ rủi ro giao dịch - Trở thành giao dịch nhà nghề cùng VNDIRECTVNDIRECT",
+      "url": "https://www.vndirect.com.vn/san-pham-ca-nhan/dich-vu-dau-tu/quan-ly-tai-san-dau-tu/giam-ho-rui-ro-giao-dich/"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.youtube.com",
+      "ref_id": "turn0youtube14",
+      "snippet": "By: Van Tharp Institute (1800 followers) ... • The Peak Performance Home Study Course ... Van Tharp was a world-renowned expert in trading psychology, position",
+      "title": "Dr. Van Tharp Top 10 Objectives of the Peak Performance 101 Workshop - YouTube",
+      "url": "https://www.youtube.com/watch?v=plJrosgqb80"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.ifta.org",
+      "ref_id": "turn0search15",
+      "snippet": "Van Tharp continued* ## Happiness Course (Peak Performance 203) ... - We give you a six-week program to take home with you to both improve",
+      "title": "IFTA UPDATE 2018 Volume 25 Issue 1 — page 16",
+      "url": "https://www.ifta.org/assets/docs/d_ifta_update_vol25-iss1.pdf"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.vndirect.com.vn",
+      "ref_id": "turn0search16",
+      "snippet": "Chức vụ: Chuyên viên Quản trị rủi ro tại VNDIRECT ... Tổ chức phát hành thực hiện phòng ngừa rủi ro cho chứng quyền phát",
+      "title": "- Kiểm tra, giám sát theo kế hoạch hoặc đột xuất việc tuân thủ các chính sách, quy trình và hạn mức phòng ngừa rủi ro đã được phê duyệt.",
+      "url": "https://www.vndirect.com.vn/Ban-cao-bach-Chung-quyen.HDB_.VND_.M.CA_.T.2025.2.pdf"
+     },
+     {
+      "type": "text_result",
+      "domain": "catalogimages.wiley.com",
+      "ref_id": "turn0search17",
+      "snippet": "The Peak Performance Home Study Course has five volumes (1,000+ pages) with dozens of exercises and examples that help you understand your psychology and launch",
+      "title": "# Take The Next Steps . . .",
+      "url": "https://catalogimages.wiley.com/images/db/pdf/9781119188964.index.pdf"
+     },
+     {
+      "type": "text_result",
+      "domain": "attachments.are.na",
+      "ref_id": "turn0search18",
+      "snippet": "VanTharpTrading",
+      "title": "Your Written Trading Strategy",
+      "url": "https://attachments.are.na/49365483/e520d6cc2e0b0cd56ac60e5ea8785d3b.pdf?1786259535="
+     },
+     {
+      "type": "text_result",
+      "domain": "www.kiplinger.com",
+      "ref_id": "turn0news19",
+      "snippet": "Compound that underperformance over decades, and you're essentially lighting your portfolio on fire. ... \"We suffer more from downside than we ever enjoy upside,\" says",
+      "thumbnail_url": "https://images.openai.com/static-rsc-1/h0HjWYTIvUHEhNpB3pZslNdP0K_gy_7aPLWw3Pvu9M6Uh02-4pACFPsoEVUo3eMaNZo-JKpqdXJoWw0heYK7cJDeeOIm_84OJlGOmChEo8CvdO_VOX18dAPt4T28rDEW",
+      "title": "7 Investing Secrets to Maximize Your Wealth",
+      "url": "https://www.kiplinger.com/investing/wealth-creation/secrets-to-maximize-your-wealth"
+     }
+    ]
+   }
+  },
+  {
+   "type": "item.started",
+   "item": {
+    "id": "exec-94f919c7-6cff-45d6-98bd-468951d296a0",
+    "type": "web_search",
+    "query": "",
+    "action": {
+     "type": "other"
+    }
+   }
+  },
+  {
+   "type": "item.completed",
+   "item": {
+    "id": "exec-94f919c7-6cff-45d6-98bd-468951d296a0",
+    "type": "web_search",
+    "query": "site.vantharpinstitute.com/course/ \"Introduction to Position Sizing\"",
+    "action": {
+     "type": "search",
+     "query": "site.vantharpinstitute.com/course/ \"Introduction to Position Sizing\""
+    },
+    "results": [
+     {
+      "type": "text_result",
+      "domain": "vantharpinstitute.com",
+      "ref_id": "turn1search0",
+      "snippet": "# Van Tharp’s Introduction to Position Sizing Strategies Course ... The Van Tharp Institute offers this course in an online streaming format. ... It’s essential",
+      "title": "Van Tharp's Introduction to Position Sizing Strategies Course | Van Tharp Institute",
+      "url": "https://vantharpinstitute.com/course/introduction-to-position-sizing-strategies-course/"
+     },
+     {
+      "type": "text_result",
+      "domain": "vantharpinstitute.com",
+      "ref_id": "turn1search1",
+      "snippet": "## Online Trading Courses by Van Tharp Institute ... ### Van Tharp’s Introduction to Position Sizing Strategies Course",
+      "title": "Trading Courses by Van Tharp | Online Programs for Trader Transformation",
+      "url": "https://vantharpinstitute.com/courses/"
+     },
+     {
+      "type": "text_result",
+      "domain": "vantharpinstitute.com",
+      "ref_id": "turn1search2",
+      "snippet": "If you are new to the Van Tharp Institute, creating an account is simple: ... * Van Tharp’s Introduction to Position Sizing Course – Includes",
+      "title": "The Van Tharp Institute is Open: Continuing Dr. Tharp’s Legacy | Van Tharp Institute",
+      "url": "https://vantharpinstitute.com/van-tharp-institute-open-continuing-legacy/"
+     },
+     {
+      "type": "text_result",
+      "domain": "vantharpinstitute.com",
+      "ref_id": "turn1search3",
+      "snippet": "# Van Tharp’s Introduction to Position Sizing Strategies Course ... Image: Introduction to Position Sizing Strategies Course Van Tharp’s Introduction to Position Sizing Strategies Course",
+      "title": "Van Tharp's Introduction to Position Sizing Strategies Course | Van Tharp Institute",
+      "url": "https://vantharpinstitute.com/product/introduction-to-position-sizing-strategies-course/?add-to-cart=21354"
+     },
+     {
+      "type": "text_result",
+      "domain": "store.c4sale.net",
+      "ref_id": "turn1search4",
+      "snippet": "URL: https://vantharpinstitute.com/shop/ ... Image: Van Tharp - Introduction to Position Sizing Strategies Trading Course",
+      "title": "Van Tharp - Introduction to Position Sizing Strategies",
+      "url": "https://store.c4sale.net/store/products/Van-Tharp-Introduction-to-Position-Sizing-Strategies.html"
+     },
+     {
+      "type": "text_result",
+      "domain": "vantharpinstitute.com",
+      "ref_id": "turn1search5",
+      "snippet": "## Shop Trading Courses & Workshops by the Van Tharp Institute ... ### Van Tharp’s Introduction to Position Sizing Strategies Course",
+      "title": "Van Tharp Institute Shop | Trading Courses & Workshops Store",
+      "url": "https://vantharpinstitute.com/shop/"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.dlsub.com",
+      "ref_id": "turn1search6",
+      "snippet": "URL: https://vantharpinstitute.com/shop/ ... Image: Van Tharp - Introduction to Position Sizing Strategies Trading Course",
+      "title": "Van Tharp - Introduction to Position Sizing Strategies",
+      "url": "https://www.dlsub.com/dvd/products/Van-Tharp-Introduction-to-Position-Sizing-Strategies.html"
+     },
+     {
+      "type": "text_result",
+      "domain": "vantharpinstitute.com",
+      "ref_id": "turn1search7",
+      "snippet": "## Van Tharp’s Introduction to Position Sizing Strategies Course ... * Learn how size impacts risk, expectancy, and long‑term results",
+      "title": "Products | Van Tharp Institute",
+      "url": "https://vantharpinstitute.com/product-category/products/page/3/"
+     },
+     {
+      "type": "text_result",
+      "domain": "vantharpinstitute.com",
+      "ref_id": "turn1search8",
+      "snippet": "* Introduction to Position Sizing Strategies Course ... Yes, all included courses and workshops can also be purchased individually through the Van Tharp Institute course",
+      "title": "Trading Course Bundles | Van Tharp Institute",
+      "url": "https://vantharpinstitute.com/bundles/"
+     },
+     {
+      "type": "text_result",
+      "domain": "vantharpinstitute.com",
+      "ref_id": "turn1search9",
+      "snippet": "With your Amazon purchase, you will get a free Super Trader Life Review Exercise; an exclusive lesson by Van Tharp to help you identify unconscious",
+      "title": "Products | Van Tharp Institute",
+      "url": "https://vantharpinstitute.com/products/page/3/"
+     },
+     {
+      "type": "text_result",
+      "domain": "store.c4sale.net",
+      "ref_id": "turn1search10",
+      "snippet": "URL: https://vantharpinstitute.com/shop/ ... * ✏️ Part 1 - Introduction to R-Value Position Sizing (45 minutes) ... Image: Van Tharp - Secrets To Profits - The",
+      "title": "Van Tharp - Secrets To Profits - The Position Sizing Workshop | Online Trading Course",
+      "url": "https://store.c4sale.net/store/products/Van-Tharp-Secrets-To-Profits-The-Position-Sizing-Workshop.html"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.youtube.com",
+      "ref_id": "turn1youtube12",
+      "snippet": "By: Van Tharp Institute (2000 followers) ... Enroll in the Introduction to Position Sizing Course: ... Position Sizing (a term coined by trading coach Van",
+      "title": "Position Sizing Strategies | Van Tharp Teaches Risk Management - YouTube",
+      "url": "https://www.youtube.com/watch?v=RKFJQo8Ogsw"
+     },
+     {
+      "type": "text_result",
+      "domain": "libraryoftrader.net",
+      "ref_id": "turn1search11",
+      "snippet": "This Introduction to Position Sizing Strategies course by Van Tharp Institute is unquestionably for you ... The Van Tharp Institute’s Introduction to the Position Sizing",
+      "title": "Introduction to Position Sizing Strategies | Library of Trader",
+      "url": "https://libraryoftrader.net/product/position-sizing-strategies"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.youtube.com",
+      "ref_id": "turn1youtube13",
+      "snippet": "By: Van Tharp Institute ... Learn more in the Introduction to Position Sizing Strategies course: URL Van Tharp: what position sizing really does is allow",
+      "title": "Equating Risk Through Position Sizing (Van Tharp's Position Sizing Strategies) #riskmanagement - YouTube",
+      "url": "https://www.youtube.com/watch?v=Pv4qGVNuF0o"
+     },
+     {
+      "type": "text_result",
+      "domain": "vantharp.com",
+      "ref_id": "turn1search14",
+      "snippet": "VAN THARP INSTITUTE Introduction to The Position Sizing Profit Trainer ... *The Definitive Guide to Position Sizing* http://www.vantharp.com/products/definitive-guide-position-sizing.asp explains all ",
+      "title": "A short lesson on r and r multiples",
+      "url": "https://vantharp.com/wp-content/uploads/2018/06/A_Short_Lesson_on_R_and_R-multiple.pdf"
+     },
+     {
+      "type": "text_result",
+      "domain": "www2.traders-software.com",
+      "ref_id": "turn1search15",
+      "snippet": "Instead, you can focus on your exits and determine how good your system is in terms of expectancy, and make money through the proper application",
+      "title": "Introduction to Position Sizing™: The Secrets of the Masters Trading Game",
+      "url": "https://www2.traders-software.com/Trading%20Books/Van%20Tharp%20-%20Introduction%20to%20Position%20Sizing%20The%20Secrets%20of%20the%20Masters%20Trading%20Game%20%28iitm.com%29/Van%20Tharp%20-%20Introduction%20to%20Position%20Sizing%20The%20Secrets%20of%20the%20Masters%20Trading%20Game.pdf"
+     },
+     {
+      "type": "text_result",
+      "domain": "attachments.are.na",
+      "ref_id": "turn1search16",
+      "snippet": "Embedded video preview titled \"Position Sizing and Money Management for Traders,\" attributed to VanTharpTrading. ... - \"... throughout the course of a trade\" ... In",
+      "title": "Your Written Trading Strategy",
+      "url": "https://attachments.are.na/49365483/e520d6cc2e0b0cd56ac60e5ea8785d3b.pdf?1786259535="
+     },
+     {
+      "type": "text_result",
+      "domain": "edu.hsc.com.vn",
+      "ref_id": "turn1view0",
+      "snippet": "Total lines: 224",
+      "thumbnail_url": "https://images.openai.com/static-rsc-1/snZNgOh1wmMVZoPJQrd5ozakGI8B8r7ObJ4p7ad3QVKIr2NRB3sYNpXWLlcITByvLFjKogZs1tgdtViaMPS_UhqJWjG_Z3CPld6UaxPfIVBDresG_0P1ilMZbcTcBqO6",
+      "title": "HscEdu",
+      "url": "https://edu.hsc.com.vn/quan-tri-cam-xuc-trong-giao-dich-ngan-han/"
+     }
+    ]
+   }
+  },
+  {
+   "type": "item.completed",
+   "item": {
+    "id": "item_2",
+    "type": "agent_message",
+    "text": "**Nếu bạn giao dịch cổ phiếu Việt Nam, tôi nghiêng về học HSC Edu trước; nếu đọc hiểu tiếng Anh tốt và muốn đào sâu, cân nhắc Van Tharp.** Đây là lựa chọn dựa trên nội dung công bố, không phải xếp hạng độc lập về hiệu quả học viên.\n\n### 1. HSC Edu — Quản trị cảm xúc trong giao dịch ngắn hạn\n**Phù hợp:** người mới hoặc thường mua đuổi, sợ cắt lỗ, giao dịch theo cảm xúc.\n\n- Gồm **10 bài học và một bảng Excel có công thức sẵn**.\n- Trang giới thiệu ghi **miễn phí có điều kiện**: mở tài khoản HSC hoặc để lại thông tin để được hỗ trợ.\n- Tôi chọn đây làm bước khởi đầu vì học bằng tiếng Việt, ít tốn chi phí. Tuy nhiên, không nên coi khóa về cảm xúc là thay thế cho toàn bộ kiến thức quản trị vốn. [Thông tin khóa HSC](https://edu.hsc.com.vn/quan-tri-cam-xuc-trong-giao-dich-ngan-han/)\n\n### 2. Van Tharp — Introduction to Position Sizing Strategies\n**Phù hợp:** đã biết giao dịch nhưng chưa rõ mỗi lệnh nên mua bao nhiêu, chịu lỗ bao nhiêu.\n\n- Nội dung gồm **R và R-multiples, kỳ vọng lợi nhuận, mô hình vốn và xác định quy mô vị thế**.\n- Thời lượng công bố khoảng **1 giờ 2 phút**, quyền truy cập **365 ngày**.\n- Theo tôi, đây là lựa chọn sát nhất với phần **quản trị rủi ro bằng con số**, nhưng là khóa nhập môn ngắn, không phải chương trình kèm cặp toàn diện. [Thông tin khóa Position Sizing](https://vantharpinstitute.com/course/introduction-to-position-sizing-strategies-course/)\n\n### 3. Van Tharp — Peak Performance Course for Traders and Investors\n**Phù hợp:** đã có phương pháp nhưng thường phá kỷ luật, muốn gỡ lỗ hoặc căng thẳng khi giao dịch.\n\n- Gồm **5 tập tài liệu thực hành và 4 phần âm thanh**, tập trung vào rủi ro, stress, thái độ, kỷ luật và ra quyết định.\n- Điểm cần cân nhắc: nội dung âm thanh được ghi từ **thập niên 1990**, thiên về tự học và tự đánh giá hơn là hướng dẫn giao dịch cổ phiếu Việt Nam. [Thông tin khóa Peak Performance](https://vantharpinstitute.com/course/peak-performance-course-for-traders-and-investors/)\n\n**Cách chọn của tôi:**\n- **Mới bắt đầu, ngân sách thấp:** HSC trước.\n- **Hay thua lớn vì vào lệnh quá nhiều tiền:** Position Sizing.\n- **Biết quy tắc nhưng không làm được:** Peak Performance.\n\nTrước khi trả tiền, hãy yêu cầu bài học mẫu và kiểm tra xem khóa có bài tập lập hạn mức rủi ro, nhật ký giao dịch, đánh giá chuỗi thua hay không. **Tránh khóa cam kết lợi nhuận hoặc chủ yếu bán “room phím hàng”.** Học phí và quyền hỗ trợ nên xác nhận lại khi đăng ký.\n\nBạn mới giao dịch hay đã có kinh nghiệm, và muốn học **tiếng Việt hay tiếng Anh**, ngân sách khoảng bao nhiêu?"
+   }
+  },
+  {
+   "type": "turn.completed",
+   "usage": {
+    "input_tokens": 47300,
+    "cached_input_tokens": 33280,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 874,
+    "reasoning_output_tokens": 0
+   }
+  }
+ ],
+ "thread_id": "01a216c7-e0f2-7602-a9e2-b4ac1f7052a5",
+ "error": ""
+}

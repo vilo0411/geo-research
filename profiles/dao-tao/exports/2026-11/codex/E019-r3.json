@@ -1,0 +1,550 @@
+{
+ "source": "codex",
+ "month": "2026-11",
+ "title": "E019-r3",
+ "prompt_id": "E019",
+ "run": 3,
+ "question": "Khóa học phân tích kỹ thuật chứng khoán nào tốt?",
+ "model": "gpt-6.1-sol",
+ "reasoning_effort": "default",
+ "started_at": "2026-11-26T14:33:18",
+ "ok": true,
+ "returncode": 0,
+ "duration_sec": 33.5,
+ "events": [
+  {
+   "type": "thread.started",
+   "thread_id": "01a216c5-e951-7fd2-a94d-68d15c0685c8"
+  },
+  {
+   "type": "turn.started"
+  },
+  {
+   "type": "item.started",
+   "item": {
+    "id": "exec-9065be9c-7675-4783-aa92-59dfe4dc3e16",
+    "type": "web_search",
+    "query": "",
+    "action": {
+     "type": "other"
+    }
+   }
+  },
+  {
+   "type": "item.completed",
+   "item": {
+    "id": "exec-9065be9c-7675-4783-aa92-59dfe4dc3e16",
+    "type": "web_search",
+    "query": "khóa học phân tích kỹ thuật chứng khoán HSC SSI VNDIRECT đào tạo ...",
+    "action": {
+     "type": "search",
+     "queries": [
+      "khóa học phân tích kỹ thuật chứng khoán HSC SSI VNDIRECT đào tạo",
+      "SAPP CMT khóa học phân tích kỹ thuật chứng khoán",
+      "Vietstock khóa học phân tích kỹ thuật chứng khoán"
+     ]
+    },
+    "results": [
+     {
+      "type": "text_result",
+      "domain": "static1.vietstock.vn",
+      "ref_id": "turn0search12",
+      "snippet": "Ngay từ những phiên giao dịch đầu tiên của thị trường chứng khoán Việt Nam, đội ngũ những nhà sáng lập Vietstock đã ấp ủ",
+      "title": "5. Về Vietstock",
+      "url": "https://static1.vietstock.vn/vietstock/2025/VSTF_Huong_dan_su_dung_2025.pdf"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.dsc.com.vn",
+      "ref_id": "turn0search0",
+      "snippet": "Nếu bạn không chỉ muốn học phân tích kỹ thuật để đầu tư cá nhân mà còn có định hướng phát triển sự nghiệp trong",
+      "title": "Khóa học phân tích kỹ thuật chứng khoán cho người mới [2026]",
+      "url": "https://www.dsc.com.vn/kien-thuc/khoa-hoc-phan-tich-ky-thuat-chung-khoan"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.phs.vn",
+      "ref_id": "turn0search1",
+      "snippet": "Khóa học “Phân tích Kỹ thuật” sẽ cung cấp cho bạn những lý thuyết nền tảng cũng như các kiến thức thực tiễn về tình",
+      "title": "Phân tích Kỹ thuật - Một xu hướng của thị trường biến động",
+      "url": "https://www.phs.vn/tin-tuc/phan-tich-ky-thuat-mot-xu-huong-cua-thi-truong-bien-dong/112665"
+     },
+     {
+      "type": "text_result",
+      "domain": "khoahocpro.com",
+      "ref_id": "turn0search2",
+      "snippet": "CHIA SẺ KHÓA HỌC PHÂN TÍCH KỸ THUẬT NÂNG CAO VIETSTOCK Đây là khóa học chuyên sâu về phân tích kỹ thuật do Vietstock tổ",
+      "title": "Khóa Học Phân Tích Kỹ Thuật Nâng Cao Vietstock - Khóa Học Pro",
+      "url": "https://khoahocpro.com/course/khoa-hoc-phan-tich-ky-thuat-nang-cao-vietstock"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.youtube.com",
+      "ref_id": "turn0youtube13",
+      "snippet": "Vietstock Beat được điều phối bởi ông Nguyễn Quang Minh - CMT Charterholder, Thành viên Hiệp hội PTKT Hoa Kỳ (MTA), Giám đốc Khối Nghiên",
+      "title": "[LIVE] 𝗩𝗶𝗲𝘁𝘀𝘁𝗼𝗰𝗸 𝗕𝗲𝗮𝘁 số tháng 09/2023: Một thời kỳ mới đã bắt đầu? - YouTube",
+      "url": "https://www.youtube.com/watch?v=-8Nvrt0nuP0"
+     },
+     {
+      "type": "text_result",
+      "domain": "khoahocanhphan.com",
+      "ref_id": "turn0search3",
+      "snippet": "Khóa Học Phân Tích Kỹ Thuật Nâng Cao Vietstock là khóa học chuyên sâu về phân tích kỹ thuật do Vietstock tổ chức, dành cho",
+      "title": "Khóa Học Phân Tích Kỹ Thuật Nâng Cao Vietstock",
+      "url": "https://khoahocanhphan.com/khoa-hoc/khoa-hoc-phan-tich-ky-thuat-nang-cao-vietstock/"
+     },
+     {
+      "type": "text_result",
+      "domain": "nududo.vn",
+      "ref_id": "turn0search4",
+      "snippet": "đó là câu hỏi của rất nhiều nhà đầu tư mới tham gia thị trường khi muốn tìm hiểu về các khóa học đầu tư",
+      "title": "Khóa học chứng khoán Vietstock có tốt không?",
+      "url": "https://nududo.vn/khoa-hoc-chung-khoan-vietstock-co-tot-khong/"
+     },
+     {
+      "type": "text_result",
+      "domain": "taichinhso.hvsvn.com",
+      "ref_id": "turn0search5",
+      "snippet": "Khóa học phân tích kỹ thuật là chương trình đào tạo cung cấp kiến thức đọc biểu đồ giá, khối lượng giao dịch và các",
+      "title": "Khóa học phân tích kỹ thuật chứng khoán: Cẩm nang lựa chọn chương trình thực chiến cho người mới",
+      "url": "https://taichinhso.hvsvn.com/dau-tu/danh-cho-nguoi-moi-bat-dau/khoa-hoc-phan-tich-ky-thuat-chung-khoan"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.toptenvietnam.com",
+      "ref_id": "turn0search6",
+      "snippet": "# Review khóa học chứng khoán Phân tích Kỹ thuật Nâng cao của Vietstock.vn ... Ông Minh là giảng viên của các lớp Phân tích",
+      "title": "Review khóa học chứng khoán Phân tích Kỹ thuật Nâng cao của Vietstock.vn 2022 - TopTenVietNam",
+      "url": "https://www.toptenvietnam.com/review-khoa-hoc-phan-tich-ky-thuat-nang-cao-cua-vietstock-vn"
+     },
+     {
+      "type": "text_result",
+      "domain": "kinhnghiemchungkhoan.com",
+      "ref_id": "turn0search7",
+      "snippet": "Khi đến với khóa học Phân tích kỹ thuật của đấu trường Vietstock chúng ta sẽ được đào tạo các kỹ thuật đầu tư tài",
+      "title": "Đấu trường Vietstock - Trải nghiệm đầu tư không giới hạn",
+      "url": "https://kinhnghiemchungkhoan.com/dau-truong-vietstock-trai-nghiem-dau-tu-khong-gioi-han/"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.phs.vn",
+      "ref_id": "turn0search8",
+      "snippet": "​Kể từ năm 2008 đến nay, Vietstock đã thực hiện đào tạo cho hơn 10,000 học viên tại các khóa học về phân tích và",
+      "title": "Thông báo Khai giảng Khóa học Online Chứng khoán cơ bản ngày 23/08/2022",
+      "url": "https://www.phs.vn/tin-tuc/thong-bao-khai-giang-khoa-hoc-online-chung-khoan-co-ban-ngay-23082022/5620087"
+     },
+     {
+      "type": "text_result",
+      "domain": "static1.vietstock.vn",
+      "ref_id": "turn0search14",
+      "snippet": "**Stockchart** là công cụ phân tích kỹ thuật chuyên sâu với dữ liệu trực tuyến được cung cấp bởi Vietstock và các tính năng được",
+      "title": "VSTF_Huong-dan-su-dung",
+      "url": "https://static1.vietstock.vn/vietstock/2023/VSTF_Huong-dan-su-dung_ver2023.pdf"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.weeklystudy.asia",
+      "ref_id": "turn0search9",
+      "snippet": "Khóa Học Chứng Khoán Với Vietstock Phân Tích ... Khóa Học Chứng Khoán Với Vietstock Đọc Hiểu Báo Cáo ... Khóa Học Phân Tích Kỹ",
+      "title": "Nhận Khóa Học Online, Tài Liệu Miễn Phí Tại Weekly Study - Weekly Study | Kênh Tri Thức Việt",
+      "url": "https://www.weeklystudy.asia/p/nhan-khoa-hoc-online-tai-lieu-mien-phi.html"
+     },
+     {
+      "type": "text_result",
+      "domain": "vn.investing.com",
+      "ref_id": "turn0search10",
+      "snippet": "# Vietstock khai giảng khóa học \"Phân tích Kỹ thuật Ứng dụng\" tại TPHCM và Hà Nội ... Bất kể thiết bị di động của",
+      "title": "Vietstock khai giảng khóa học \"Phân tích Kỹ thuật Ứng dụng\" tại TPHCM và Hà Nội Theo Vietstock",
+      "url": "https://vn.investing.com/news/stock-market-news/vietstock-khai-giang-khoa-hoc-phan-tich-ky-thuat-ng-dung-tai-tphcm-va-ha-noi-26786"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.phs.vn",
+      "ref_id": "turn0search11",
+      "snippet": "(Vietstock) – Với vị thế là cổng thông tin tài chính hàng đầu Việt Nam, là nhà phân phối chính thức phần mềm phân tích",
+      "title": "Lớp PTKT Bậc 1 tại Hà Nội – Khai giảng ngày 12/06/2010",
+      "url": "https://www.phs.vn/tin-tuc/lop-ptkt-bac-1-tai-ha-noi-khai-giang-ngay-12062010/413493"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.youtube.com",
+      "ref_id": "turn0youtube15",
+      "snippet": "Workshop \"Thực chiến trong đầu tư chứng khoán\" năm học 2026-2027 là một hoạt động học thuật trọng điểm, được tổ chức nhằm mang đến",
+      "title": "WORKSHOP: Thực chiến trong đầu tư chứng khoán - YouTube",
+      "url": "https://www.youtube.com/watch?v=tVR1869-A1w"
+     },
+     {
+      "type": "text_result",
+      "domain": "cse.ctu.edu.vn",
+      "ref_id": "turn0search16",
+      "snippet": "KHÓA HỌC PHÂN TÍCH VÀ ĐẦU TƯ CHỨNG KHOÁN ... | **Tổng quan về thị trường chứng khoán (TTCK)**<br>- Chứng khoán và phân loại chứng",
+      "title": "CHƯƠNG TRÌNH ĐÀO TẠO",
+      "url": "https://cse.ctu.edu.vn/images/upload/tttv/2025/MoTaCacKhoa/CN/CN_III2_PTDTCK.pdf"
+     },
+     {
+      "type": "text_result",
+      "domain": "en.wikipedia.org",
+      "ref_id": "turn0search17",
+      "snippet": "* Bài học kinh nghiệm ... * Chứng khoán Invest ... * Sự lựa chọn của nhà đầu tư ... * Văn hóa doanh nhân",
+      "title": "List of programmes broadcast by Vietnam Television paytv",
+      "url": "https://en.wikipedia.org/wiki/List_of_programmes_broadcast_by_Vietnam_Television_paytv"
+     }
+    ]
+   }
+  },
+  {
+   "type": "item.started",
+   "item": {
+    "id": "exec-ab604c52-aa16-41e0-96bf-4ae9423d2f48",
+    "type": "web_search",
+    "query": "",
+    "action": {
+     "type": "other"
+    }
+   }
+  },
+  {
+   "type": "item.completed",
+   "item": {
+    "id": "exec-ab604c52-aa16-41e0-96bf-4ae9423d2f48",
+    "type": "web_search",
+    "query": "site.dichvu.vietstock.vn \"Phân tích kỹ thuật\" ...",
+    "action": {
+     "type": "search",
+     "queries": [
+      "site.dichvu.vietstock.vn \"Phân tích kỹ thuật\"",
+      "site.hsc.com.vn học viện phân tích kỹ thuật",
+      "site.dnse.com.vn academy khóa học phân tích kỹ thuật"
+     ]
+    },
+    "results": [
+     {
+      "type": "text_result",
+      "domain": "edocs.vietstock.vn",
+      "ref_id": "turn1search0",
+      "snippet": "Loại báo cáo: Vietstock: Nghiên cứu - Phân tích Nội dung tóm tắt: Phân tích kỹ thuật chứng khoán Việt Nam: Tuần 16-20/11/2026 Chiến lược",
+      "title": "Báo cáo phân tích trong và ngoài nước trong lĩnh vực chứng khoán Việt Nam, Lào và Campuchia | Vietstock",
+      "url": "https://edocs.vietstock.vn/bao-cao-phan-tich/vietstock-nghien-cuu-phan-tich"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.scribd.com",
+      "ref_id": "turn1search1",
+      "snippet": "Nhận định của nhà đầu tư về xu hướng thị trường của hai chỉ số chính là VN-Index và HNX- ... thông tin rõ ràng",
+      "title": "VSTF Huong Dan Su Dung 2025 | PDF",
+      "url": "https://www.scribd.com/document/957992338/VSTF-Huong-Dan-Su-Dung-2025"
+     },
+     {
+      "type": "text_result",
+      "domain": "static1.vietstock.vn",
+      "ref_id": "turn1search12",
+      "snippet": "**Stockchart** là công cụ phân tích kỹ thuật chuyên sâu với dữ liệu trực tuyến được cung cấp bởi Vietstock và các tính năng được",
+      "title": "VSTF_Huong-dan-su-dung",
+      "url": "https://static1.vietstock.vn/vietstock/2023/VSTF_Huong-dan-su-dung_ver2023.pdf"
+     },
+     {
+      "type": "text_result",
+      "domain": "rssamp.com",
+      "ref_id": "turn1search2",
+      "snippet": "# Phân tích kỹ thuật - Vietstock RSS ... VN-Index đảo chiều tăng kèm theo khối lượng giao dịch được cải thiện cho thấy tâm",
+      "title": "Phân tích kỹ thuật - Vietstock RSS · RSSAmp",
+      "url": "https://rssamp.com/vietstock-vn-27"
+     },
+     {
+      "type": "text_result",
+      "domain": "stockchart.vietstock.vn",
+      "ref_id": "turn1search3",
+      "snippet": "StockChart là công cụ phân tích kỹ thuật chuyên sâu với dữ liệu trực tuyến được cung cấp bởi Vietstock và các tính năng được",
+      "title": "Công cụ và Dữ liệu Phân tích kỹ thuật hàng đầu Việt Nam | VietstockFinance",
+      "url": "https://stockchart.vietstock.vn/"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.youtube.com",
+      "ref_id": "turn1youtube13",
+      "snippet": "Công cụ Phân tích kỹ thuật trực tuyến phiên bản nâng cấp tại website Vietstock mang đến cho người dùng những trải nghiệm đáng giá",
+      "title": "Hướng dẫn sử dụng công cụ phân tích kỹ thuật StockChart trên website Vietstock - YouTube",
+      "url": "https://www.youtube.com/watch?v=x5HRzJdvmFc"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.dnse.com.vn",
+      "ref_id": "turn1search4",
+      "snippet": "# DNSE Academy ... Chỉ số ROE (Return on… ... Phân tích kỹ thuật – Unit 2.6.",
+      "title": "Kiến thức cơ bản để tiếp cận cách chơi chứng khoán | Entrade X by DNSE",
+      "url": "https://www.dnse.com.vn/hoc/kien-thuc/cat/dnse-academy"
+     },
+     {
+      "type": "text_result",
+      "domain": "edocs.vietstock.vn",
+      "ref_id": "turn1search5",
+      "snippet": "### GVR: Báo cáo Phân tích Kỹ thuật 22/11/2026 (Tiếng Việt) ... ### DCM: Báo cáo Phân tích Kỹ thuật 20/11/2026 (Tiếng Việt) ... *",
+      "title": "Báo cáo phân tích trong và ngoài nước trong lĩnh vực chứng khoán Việt Nam, Lào và Campuchia | Vietstock",
+      "url": "https://edocs.vietstock.vn/"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.vietcap.com.vn",
+      "ref_id": "turn1search6",
+      "snippet": "Phân tích kỹ thuật - VN-Index đảo chiều tăng điểm PT Kỹ Thuật 23/11/2026 Phân tích kỹ thuật - VN-Index thu hẹp mức giảm vào",
+      "title": "Công ty Cổ phần Chứng khoán Vietcap",
+      "url": "https://www.vietcap.com.vn/trung-tam-phan-tich?link=phan-tich-ky-thuat"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.youtube.com",
+      "ref_id": "turn1youtube14",
+      "snippet": "Vietstock (vietstock.vn) Không chỉ là tin tức, sự kiện nóng về kinh tế - tài chính - đầu tư và thị trường chứng khoán, mà",
+      "title": "Vietstock - YouTube",
+      "url": "https://www.youtube.com/channel/UC8jq9lSiBFDsPwERUOAZ4oA"
+     },
+     {
+      "type": "text_result",
+      "domain": "funan.com.vn",
+      "ref_id": "turn1search7",
+      "snippet": "VietstockFinance (https://finance.vietstock.vn) là website tài chính chuyên sâu và uy tín, phục vụ nhu cầu thông tin và phân tích đầu tư chứng khoán vốn",
+      "title": "Vietstock ra mắt bản nâng cấp VietstockFinance, bổ sung tính năng Khám phá Dữ liệu và lưu đồ thị phân tích kỹ thuật | CÔNG TY CỔ PHẦN CHỨNG KHOÁN FUNAN (FNS)",
+      "url": "https://funan.com.vn/vi/vietstock-ra-mat-ban-nang-cap-vietstockfinance-bo-sung-tinh-nang-kham-pha-du-lieu-va-luu-do-thi-phan-tich-ky-thuat.802526"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.phs.vn",
+      "ref_id": "turn1search8",
+      "snippet": "Khóa học “Phân tích Kỹ thuật” sẽ cung cấp cho bạn những lý thuyết nền tảng cũng như các kiến thức thực tiễn về tình",
+      "title": "Phân tích Kỹ thuật - Một xu hướng của thị trường biến động",
+      "url": "https://www.phs.vn/tin-tuc/phan-tich-ky-thuat-mot-xu-huong-cua-thi-truong-bien-dong/112665"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.phs.vn",
+      "ref_id": "turn1search9",
+      "snippet": "Với công cụ tìm kiếm không giới hạn của VietstockFinance, người dùng có thể dễ dàng thao tác tìm kiếm thông tin tài chính chỉ",
+      "title": "Công cụ tìm kiếm VietstockFinance",
+      "url": "https://www.phs.vn/tin-tuc/cong-cu-tim-kiem-vietstockfinance/6175101"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.dnse.com.vn",
+      "ref_id": "turn1search10",
+      "snippet": "## Phân tán rủi ro, gấp đôi lợi nhuận với khóa học miễn phí tại DNSE ... Với sự chia sẻ của anh Lê Đức",
+      "title": "Cách để giảm rủi ro, tăng lợi nhuận bằng chứng khoán phái sinh",
+      "url": "https://www.dnse.com.vn/hoc/cach-de-giam-rui-ro-tang-loi-nhuan-bang-chung-khoan-phai-sinh"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.scribd.com",
+      "ref_id": "turn1search11",
+      "snippet": "VietstockFinance là nền tảng dữ liệu tài chính, công cụ phân tích đầu tư chứng khoán ... góc độ doanh nghiệp được sắp xếp khoa",
+      "title": "VSTF Huong Dan Su Dung 2024 | PDF",
+      "url": "https://www.scribd.com/document/737392717/VSTF-Huong-Dan-Su-Dung-2024"
+     },
+     {
+      "type": "text_result",
+      "domain": "static1.vietstock.vn",
+      "ref_id": "turn1search15",
+      "snippet": "- **Vietstock (https://vietstock.vn/):** Không chỉ tin tức và sự kiện nóng về kinh tế và tài chính - đầu tư; Vietstock cập nhật thông tin",
+      "title": "5. Về Vietstock",
+      "url": "https://static1.vietstock.vn/vietstock/2025/VSTF_Huong_dan_su_dung_2025.pdf"
+     },
+     {
+      "type": "text_result",
+      "domain": "finance.vietstock.vn",
+      "ref_id": "turn1search16",
+      "snippet": "PHÂN TÍCH KỸ THUẬT & CHIẾN LƯỢC ĐẦU TƯ ... Vui lòng đọc phần Khuyến cáo ở trang cuối của báo cáo này. | www.vietstock.vn",
+      "title": "PHÂN TÍCH KỸ THUẬT & CHIẾN LƯỢC ĐẦU TƯ",
+      "url": "https://finance.vietstock.vn/downloadedoc/16349"
+     },
+     {
+      "type": "text_result",
+      "domain": "storage.googleapis.com",
+      "ref_id": "turn1search17",
+      "snippet": "**Đồ thị Phân tích kỹ thuật** được nâng cấp tính năng cho phép cài đặt Các chỉ báo, thiết lập và lưu nhiều bố cục",
+      "title": "A — THÔNG TIN THỊ TRƯỜNG",
+      "url": "https://storage.googleapis.com/hsc-cweb/knowledge/hsc-one/guideline-web-full-vn.pdf"
+     },
+     {
+      "type": "text_result",
+      "domain": "storage.googleapis.com",
+      "ref_id": "turn1search18",
+      "snippet": "Với **Màn hình chỉ số**, khi lựa chọn chỉ số bất kỳ, **Đồ thị Phân tích kỹ thuật** và các **Thông tin chi tiết về",
+      "title": "# A. THÔNG TIN THỊ TRƯỜNG",
+      "url": "https://storage.googleapis.com/hsc-cweb/services-file/huong-dan-su-dung-hsc-one-web.pdf"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.reddit.com",
+      "ref_id": "turn1reddit19",
+      "snippet": "***Phân tích kỹ thuật*** *là việc sử dụng* *các mẫu hình giá* *trong quá khứ và các chỉ báo… để phân tích và dự đoán",
+      "title": "Phan tich ky thuat la gi? Cac nguyen ly co ban trong PTKT",
+      "url": "https://www.reddit.com/r/u_ForexFX24/comments/gdbodi"
+     }
+    ]
+   }
+  },
+  {
+   "type": "item.started",
+   "item": {
+    "id": "exec-81d36d58-d5a4-4f50-b00c-50eac4468395",
+    "type": "web_search",
+    "query": "",
+    "action": {
+     "type": "other"
+    }
+   }
+  },
+  {
+   "type": "item.completed",
+   "item": {
+    "id": "exec-81d36d58-d5a4-4f50-b00c-50eac4468395",
+    "type": "web_search",
+    "query": "site.vietstock.vn \"Phân tích kỹ thuật ứng dụng\" \"2026\"",
+    "action": {
+     "type": "search",
+     "query": "site.vietstock.vn \"Phân tích kỹ thuật ứng dụng\" \"2026\""
+    },
+    "results": [
+     {
+      "type": "text_result",
+      "domain": "pedia.vietstock.vn",
+      "ref_id": "turn2search0",
+      "snippet": "Kinh tế vĩ mô Bất động sản Giao dịch Kinh tế vi mô Kinh tế lượng và thống kê Quản lý thuế Tiền tệ Ngân",
+      "title": "Trang chủ VietStockPedia - Tra cứu thuật ngữ Kinh tế - Tài chính",
+      "url": "https://pedia.vietstock.vn/128/Chi-tieu-ve-kha-nang-sinh-loi"
+     },
+     {
+      "type": "text_result",
+      "domain": "pedia.vietstock.vn",
+      "ref_id": "turn2search1",
+      "snippet": "Kinh tế vĩ mô Bất động sản Giao dịch Kinh tế vi mô Kinh tế lượng và thống kê Quản lý thuế Tiền tệ Ngân",
+      "title": "Trang chủ VietStockPedia - Tra cứu thuật ngữ Kinh tế - Tài chính",
+      "url": "https://pedia.vietstock.vn/45/Ngan-hang"
+     },
+     {
+      "type": "text_result",
+      "domain": "vneconomy.vn",
+      "ref_id": "turn2search2",
+      "snippet": "\"Xu hướng ngắn hạn VN-Index suy giảm dưới kháng cự đường xu hướng giảm giá kéo dài từ tháng 9/2026. ... Thị trường đang dần",
+      "title": "VN-Index giảm mạnh, áp lực điều chỉnh gia tăng trước ngưỡng 1675 điểm - VnEconomy",
+      "url": "https://vneconomy.vn/vn-index-giam-manh-ap-luc-dieu-chinh-gia-tang-truoc-nguong-1675-diem.htm"
+     },
+     {
+      "type": "text_result",
+      "domain": "nududo.vn",
+      "ref_id": "turn2search3",
+      "snippet": "* Khóa học chứng khoán Vietstock online – Phân tích kỹ thuật Ứng dụng ... * Hiểu được nguyên tắc sử dụng của phân tích",
+      "title": "Khóa học chứng khoán Vietstock có tốt không?",
+      "url": "https://nududo.vn/khoa-hoc-chung-khoan-vietstock-co-tot-khong/"
+     },
+     {
+      "type": "text_result",
+      "domain": "tradepro.edu.vn",
+      "ref_id": "turn2search4",
+      "snippet": "Image: Nội dung chi tiết của khóa học phân tích kỹ thuật ứng dụng trong chứng khoán Khóa học trang bị kiến thức toàn diện",
+      "title": "Khóa học Phân tích Kỹ thuật Chứng khoán: Nâng tầm đầu tư 2026",
+      "url": "https://tradepro.edu.vn/khoa-hoc-phan-tich-ky-thuat-chung-khoan"
+     },
+     {
+      "type": "text_result",
+      "domain": "hdbs.vn",
+      "ref_id": "turn2search12",
+      "snippet": "- VN-Index đánh mất vùng tích lũy 1.692–1.760 điểm và đang kiểm định hỗ trợ 1,666–1,677 điểm, tương ứng đáy phiên 20/11 và tháng 10.",
+      "title": "Báo cáo thị trường tuần 48.2026",
+      "url": "https://hdbs.vn/wp-content/uploads/2026/11/Bao-cao-thi-truong-tuan-48.2026.pdf"
+     },
+     {
+      "type": "text_result",
+      "domain": "timviec365.vn",
+      "ref_id": "turn2search5",
+      "snippet": "# Việc Làm Kỹ thuật ứng dụng Mới Nhất 11/2026 ## Danh sách việc làm Kỹ thuật ứng dụng ... 15.000.000 VNĐ ... CÔNG TY",
+      "title": "Tuyển dụng 24 việc làm Kỹ thuật ứng dụng [Update 11/2026]",
+      "url": "https://timviec365.vn/viec-lam-ky-thuat-ung-dung-c47v0"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.vietcap.com.vn",
+      "ref_id": "turn2search6",
+      "snippet": "* BVH: Lợi nhuận quý 3 thấp hơn kỳ vọng do chi phí bồi thường bảo hiểm tăng mạnh dù thu nhập tài chính tích",
+      "title": "Bản tin chứng khoán 02/11/2026 - Thị trường hôm nay: VN-Index giảm 1,8% - Các cổ phiếu đáng chú ý: ACV, BVH, GAS, GMD, HDB, HDG, HVN, PLX, POW, PTB, SSI, VJC - Vietcap",
+      "url": "https://www.vietcap.com.vn/trung-tam-phan-tich/ban-tin-chung-khoan-02-11-2026-thi-truong-hom-nay-vn-index-giam-1-8-cac-co-phieu-dang-chu-y-acv-bvh-gas-gmd-hdb-hdg-hvn-plx-pow-ptb-ssi-vjc"
+     },
+     {
+      "type": "text_result",
+      "domain": "tuvantuyensinh.vn",
+      "ref_id": "turn2search7",
+      "snippet": "27/10/2025 ... Tài liệu “ASM Thương mại điện tử – Bánh Tráng Ban Mê” là báo cáo học thuật của sinh viên Trường Cao đẳng",
+      "title": "Tài liệu – Tư Vấn Tuyển Sinh",
+      "url": "https://tuvantuyensinh.vn/tai-lieu/"
+     },
+     {
+      "type": "text_result",
+      "domain": "tuvantuyensinh.vn",
+      "ref_id": "turn2search8",
+      "snippet": "* Ngày cập nhật: 03/03/2026 ... “Phân tích kỹ thuật – Ứng dụng trong đầu tư chứng khoán” là một trong những tài liệu chuyên",
+      "title": "PHÂN TÍCH KỸ THUẬT ĐẦU TƯ – ỨNG DỤNG TRONG ĐẦU TƯ CHỨNG KHOÁN – Tư Vấn Tuyển Sinh",
+      "url": "https://tuvantuyensinh.vn/tai-lieu/phan-tich-ky-thuat-dau-tu-ung-dung-trong-dau-tu-chung-khoan/"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.hodl.vn",
+      "ref_id": "turn2search9",
+      "snippet": "# Phân tích cổ phiếu VNE Quý 4/2026: Nợ vay quá hạn 693,4 tỷ đồng, bị hủy niêm yết HOSE sau ba năm kiểm toán",
+      "title": "Định giá cổ phiếu VNE Quý 4/2026: Nợ quá hạn 693 tỷ | HODL.VN",
+      "url": "https://www.hodl.vn/phan-tich-co-phieu-vne-2026q4"
+     },
+     {
+      "type": "text_result",
+      "domain": "static.tcbs.com.vn",
+      "ref_id": "turn2search13",
+      "snippet": "# BÁO CÁO PHÂN TÍCH KỸ THUẬT ... Biểu đồ đường thể hiện diễn biến VNIndex trong phiên ngày 18/06/2026, kết hợp biểu đồ cột",
+      "title": "Techcom Securities",
+      "url": "https://static.tcbs.com.vn/oneclick/20260618_BC_PTKT.pdf"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.vdsc.com.vn",
+      "ref_id": "turn2search14",
+      "snippet": "| PVT – Gió thuận chưa dừng, tăng trưởng lợi nhuận tiếp diễn | 15/10/2026 | Tích lũy – 1 năm | 28.500 | ...",
+      "title": "Bản tin sáng",
+      "url": "https://www.vdsc.com.vn/data/api/app/file-storage/fdda844f-01d6-4b67-9633-08df4b508666"
+     },
+     {
+      "type": "text_result",
+      "domain": "phowall.vn",
+      "ref_id": "turn2search10",
+      "snippet": "Nhưng P/E thấp chỉ là điểm xuất phát: cần lợi nhuận thực, độ rộng và thanh khoản xác nhận để phân biệt cơ hội chọn",
+      "title": "Phân tích thị trường và đầu tư | Phố Wall Việt Nam",
+      "url": "https://phowall.vn/phan-tich"
+     },
+     {
+      "type": "text_result",
+      "domain": "dichvu.vietstock.vn",
+      "ref_id": "turn2view0",
+      "snippet": "Total lines: 491",
+      "title": "Sản phẩm và dịch vụ - Service Center| Vietstock",
+      "url": "https://dichvu.vietstock.vn/"
+     }
+    ]
+   }
+  },
+  {
+   "type": "item.completed",
+   "item": {
+    "id": "item_3",
+    "type": "agent_message",
+    "text": "**Nếu bạn muốn học để tự phân tích cổ phiếu Việt Nam, mình nghiêng về khóa “Phân tích kỹ thuật ứng dụng” của Vietstock.** Nếu mới hoàn toàn, bạn nên học thử kiến thức nền tảng trước khi trả phí.\n\n### Hai lựa chọn đáng cân nhắc\n\n| Lựa chọn | Phù hợp với ai? | Nhận xét |\n|---|---|---|\n| **Vietstock – Phân tích kỹ thuật ứng dụng** | Muốn học theo lớp, có lộ trình | Đáng đưa vào danh sách ưu tiên nếu bạn đã biết giao dịch chứng khoán cơ bản. Vietstock có chương trình đào tạo từ cơ bản đến nâng cao; hãy hỏi đề cương, giảng viên và lịch lớp hiện tại trước khi đăng ký. [Trang đào tạo chính thức](https://dichvu.vietstock.vn/) |\n| **DNSE Academy – phần Phân tích kỹ thuật** | Người mới muốn tự học trước | Có các bài học về nến và mẫu hình nến, bên cạnh kiến thức cơ bản và chiến lược đầu tư. Phù hợp để làm quen và xác định mình còn thiếu gì trước khi mua khóa chuyên sâu. [Nội dung DNSE Academy](https://www.dnse.com.vn/hoc/kien-thuc/cat/dnse-academy) |\n\nĐây là gợi ý dựa trên chương trình công khai, **không phải xếp hạng chất lượng giảng dạy đã được kiểm chứng độc lập**. Mình chưa xác nhận học phí và lịch khai giảng hiện tại nên không đưa giá cũ.\n\n### Khóa tốt cần có gì?\nĐừng chọn chỉ vì dạy nhiều chỉ báo. Nên ưu tiên khóa có:\n- Đọc **xu hướng, giá và khối lượng**, hỗ trợ–kháng cự.\n- Quy tắc vào/thoát lệnh, cắt lỗ và xác định quy mô vị thế.\n- Bài tập thực hành, kiểm thử trên dữ liệu quá khứ và chữa bài.\n- Giải thích cả giao dịch thất bại, không chỉ khoe lệnh thắng.\n\n**Tránh khóa cam kết lợi nhuận, “bao thắng” hoặc chủ yếu bán nhóm phím mã.** Phân tích kỹ thuật không bảo đảm sinh lời.\n\nBạn **mới bắt đầu hay đã giao dịch rồi**, và ngân sách học khoảng bao nhiêu?"
+   }
+  },
+  {
+   "type": "turn.completed",
+   "usage": {
+    "input_tokens": 79558,
+    "cached_input_tokens": 57856,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 745,
+    "reasoning_output_tokens": 8
+   }
+  }
+ ],
+ "thread_id": "01a216c5-e951-7fd2-a94d-68d15c0685c8",
+ "error": ""
+}

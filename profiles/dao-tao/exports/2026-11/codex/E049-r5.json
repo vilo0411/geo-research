@@ -1,0 +1,422 @@
+{
+ "source": "codex",
+ "month": "2026-11",
+ "title": "E049-r5",
+ "prompt_id": "E049",
+ "run": 5,
+ "question": "So sánh khóa học chứng khoán của Chứng khoán DSC và SSI",
+ "model": "gpt-6.1-sol",
+ "reasoning_effort": "default",
+ "started_at": "2026-11-26T14:48:09",
+ "ok": true,
+ "returncode": 0,
+ "duration_sec": 40.6,
+ "events": [
+  {
+   "type": "thread.started",
+   "thread_id": "01a216d3-8104-7781-afdc-dde65798db2b"
+  },
+  {
+   "type": "turn.started"
+  },
+  {
+   "type": "item.started",
+   "item": {
+    "id": "exec-2189880b-8a66-4d55-b06a-32a70a7c9c3e",
+    "type": "web_search",
+    "query": "",
+    "action": {
+     "type": "other"
+    }
+   }
+  },
+  {
+   "type": "item.completed",
+   "item": {
+    "id": "exec-2189880b-8a66-4d55-b06a-32a70a7c9c3e",
+    "type": "web_search",
+    "query": "site.dsc.com.vn khóa học chứng khoán đào tạo ...",
+    "action": {
+     "type": "search",
+     "queries": [
+      "site.dsc.com.vn khóa học chứng khoán đào tạo",
+      "site.ssi.com.vn khóa học chứng khoán đào tạo SSI learning"
+     ]
+    },
+    "results": [
+     {
+      "type": "text_result",
+      "domain": "elearn.dsc.com.vn",
+      "ref_id": "turn0search0",
+      "snippet": "Hướng dẫn đăng ký khóa học DSC eLearn ... Quý khách có thể theo dõi các khóa học đã đăng ký tại mục “Khóa học",
+      "title": "Hướng dẫn đăng ký khóa học chứng khoán tại DSC E-Learn",
+      "url": "https://elearn.dsc.com.vn/huong-dan/huong-dan-dang-ky-khoa-hoc-tren-dsc-elearn"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.dsc.com.vn",
+      "ref_id": "turn0search1",
+      "snippet": "Khóa học dành cho người mới bắt đầu: hiểu cách thị trường chứng khoán vận hành, biết đọc một cổ phiếu và tự lập kế",
+      "title": "Khóa học tân thủ chứng khoán miễn phí",
+      "url": "https://www.dsc.com.vn/kien-thuc/khoa-hoc-chung-khoan-tan-thu"
+     },
+     {
+      "type": "text_result",
+      "domain": "elearn.dsc.com.vn",
+      "ref_id": "turn0search2",
+      "snippet": "Đánh giá kiến thức khi kết thúc khóa học ... info@dsc.com.vn",
+      "title": "Khóa học chứng khoán online từ cơ bản đến nâng cao cho người mới - DSC",
+      "url": "https://elearn.dsc.com.vn/"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.dsc.com.vn",
+      "ref_id": "turn0search3",
+      "snippet": "Sau khi chuyển khoản, gửi ảnh xác nhận giao dịch qua Zalo DSC để được kích hoạt khóa học. ... Tham khảo ngay khóa học",
+      "title": "Khóa học kỹ thuật thực chiến chứng khoán cho nhà đầu tư",
+      "url": "https://www.dsc.com.vn/kien-thuc/khoa-hoc-ky-thuat-thuc-chien"
+     },
+     {
+      "type": "text_result",
+      "domain": "play.google.com",
+      "ref_id": "turn0search4",
+      "snippet": "SSI E-Learning - Hệ thống đào tạo trực tuyến của Công ty Cổ phần Chứng khoán SSI. ... Với giao diện thân thiện và dễ",
+      "title": "SSI E-Learning - Ứng dụng trên Google Play",
+      "url": "https://play.google.com/store/apps/details?hl=vi&id=com.ssi.elearning"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.dsc.com.vn",
+      "ref_id": "turn0search5",
+      "snippet": "Bài viết này của DSC sẽ là kim chỉ nam, giúp bạn hiểu rõ tại sao cần trang bị kiến thức, đồng thời cung cấp",
+      "title": "Khóa học chứng khoán cho người mới, lộ trình chi tiết cho F0",
+      "url": "https://www.dsc.com.vn/kien-thuc/khoa-hoc-chung-khoan"
+     },
+     {
+      "type": "text_result",
+      "domain": "app.srtc.org.vn",
+      "ref_id": "turn0search6",
+      "snippet": "Phòng Đào tạo - Trung tâm Nghiên cứu khoa học và Đào tạo chứng khoán thông báo Lịch khai giảng các khóa đào tạo cấp",
+      "title": "Thông báo Chiêu sinh các khóa đào tạo cấp chứng chỉ chuyên môn chứng khoán Quý III/2026 tại Hà Nội",
+      "url": "https://app.srtc.org.vn/p/thong-bao-chieu-sinh-cac-khoa-dao-tao-cap-chung-chi-chuyen-mon-chung-khoan-quy-iii2026-tai-ha-noi"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.ssi.com.vn",
+      "ref_id": "turn0search7",
+      "snippet": "Công ty Cổ phần Chứng khoán SSI chính thức ra mắt chương trình khuyến mại đặc biệt “SSI BACK TO MARKET – TRỞ LẠI “CHỨNG”",
+      "title": "“BACK TO MARKET” - TRỞ LẠI “CHỨNG” TRƯỜNG CÙNG SSI",
+      "url": "https://www.ssi.com.vn/tin-tuc/tin-tuc-su-kien-ssi/%E2%80%9Cback-to-market%E2%80%9D-tro-lai-%E2%80%9Cchung%E2%80%9D-truong-cung-ssi"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.ssi.com.vn",
+      "ref_id": "turn0search12",
+      "snippet": "SSI cung cấp những khóa đào tạo cho nhân viên kể từ khi mới gia nhập, bởi SSI hiểu rằng thời điểm khởi đầu hành",
+      "title": "SSI cung cấp những khóa đào tạo cho nhân viên kể từ khi mới gia nhập, bởi SSI hiểu rằng thời điểm khởi đầu hành trình tại SSI chính là thời điểm nhân viên cần sự đào tạo, hướng dẫn sát sao nhất cả về chuyên môn lẫn những hiểu biết về Công ty. Công ty cũng tổ chức những khóa đào tạo cho nhiều phân khúc đối tượng riêng rẽ, không chỉ nhằm trang bị những kiến thức, kinh nghiệm cần thiết mà còn truyền cảm hứng để nhân viên tiếp thêm động lực nâng cao hiệu quả công việc. Các chứng chỉ hành nghề bắt buộc theo quy định của UBCKNN, hoặc các chứng chỉ chuyên môn như CFA, ACCA cũng được công ty tạo điều kiện để nhân viên đạt được.",
+      "url": "https://www.ssi.com.vn/upload/file/52ab3e4d-d18f-49bf-81c9-634fd0e5aece.pdf"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.ssi.com.vn",
+      "ref_id": "turn0search13",
+      "snippet": "Năm 2021, Công ty bổ sung thêm trên 20 khóa đào tạo mới trên hệ thống SSI E-Learning, thuộc ... SSI E-learning đã trở thành",
+      "title": "CÔNG TY CỔ PHẦN CHỨNG KHOÁN SSI",
+      "url": "https://www.ssi.com.vn/upload/files/IR/Reports/SSI_BCTN2021.pdf"
+     },
+     {
+      "type": "text_result",
+      "domain": "extgw.dsc.com.vn",
+      "ref_id": "turn0search14",
+      "snippet": "▪ DSC Elearn: Nền tảng học trực tuyến cung cấp khóa học tài chính, chứng khoán từ cơ ... giao dịch nộp tiền vào tài",
+      "title": "CÔNG TY \nCỔ PHẦN \nCHỨNG \nKHOÁN \nDSC\nDigitally sign",
+      "url": "https://extgw.dsc.com.vn/eback/uploads/Tai_lieu_hop_DHDCD_thuong_nien_2025_ver_2_5_d0001c5c3c.pdf"
+     },
+     {
+      "type": "text_result",
+      "domain": "cafef1.mediacdn.vn",
+      "ref_id": "turn0search15",
+      "snippet": "** Thông tin này đã được công bố trên trang thông tin điện tử của công ty vào ngày 12/08/2026 tại đường dẫn: https://dsc.com.vn/ của",
+      "title": "CÔNG TY CỔ PHẦN",
+      "url": "https://cafef1.mediacdn.vn/download/140826/dsc-bao-cao-ty-le-an-toan-tai-chinh-giua-nien-do-da-duoc-soat-xet-tai-ngay-30-06-2026-0.pdf"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.ssi.com.vn",
+      "ref_id": "turn0search16",
+      "snippet": "Điều này không chỉ thể hiện sự cam kết của SSI trong việc xây dựng đội ngũ tư vấn chứng khoán chuyên nghiệp, đáp ứng",
+      "title": "PHẦN 2 - BÁO CÁO HOẠT ĐỘNG 2024",
+      "url": "https://www.ssi.com.vn/upload/files/IR/Reports/SSI_BCTN2024_VN.pdf"
+     },
+     {
+      "type": "text_result",
+      "domain": "elearn.dsc.com.vn",
+      "ref_id": "turn0search8",
+      "snippet": "Cách 1: Mở tài khoản giao dịch chứng khoán tại DSC hệ thống sẽ trực tiếp sinh ra một tài khoản Dịch vụ Tư vấn",
+      "title": "Hướng dẫn đăng ký tài khoản đào tạo DSC E-Learn",
+      "url": "https://elearn.dsc.com.vn/huong-dan"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.ssi.com.vn",
+      "ref_id": "turn0search17",
+      "snippet": "HỌC TẬP LIÊN TỤCNăm 2023, số lượng cán bộ lãnh đạo (từ cấp quản lý sơ cấp trở lên) là 191 người, chiếm xấp xỉ",
+      "title": "Công ty Cổ phần Chứng khoán SSICHUYÊN MÌNH",
+      "url": "https://www.ssi.com.vn/upload/files/IR/Reports/SSI_BCPTBV2023.pdf"
+     },
+     {
+      "type": "text_result",
+      "domain": "financialfilings.com",
+      "ref_id": "turn0search9",
+      "snippet": "Năm 2023, các khóa đào tạo mới tiếp tục được bổ sung trên hệ thống SS E-learning, chủ yếu tập trung vào các nhóm đào",
+      "title": "Công ty Cổ phần Chứng khoán SSI - Environmental & Social Information 2024 | FinancialFilings",
+      "url": "https://financialfilings.com/filings/cong-ty-co-phan-chung-khoan-ssi/environmental-social-information/2024/46869554/"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.ssi.com.vn",
+      "ref_id": "turn0search10",
+      "snippet": "Giao dịch OTC với những cổ phiếu chuẩn bị niêm yết rất sôi động và giao dịch ngay tại sảnh của các công ty chứng",
+      "title": "MỖI SÁNG THỨC DẬY LÀ MỘT CÂU CHUYỆN “CỔ TÍCH” VỚI THỊ TRƯỜNG CHỨNG KHOÁN",
+      "url": "https://www.ssi.com.vn/tin-tuc/tin-tuc-chung/moi-sang-thuc-day-la-mot-cau-chuyen-%E2%80%9Cco-tich%E2%80%9D-voi-thi-truong-chung-khoan"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.ssi.com.vn",
+      "ref_id": "turn0search11",
+      "snippet": "Mô tả khóa học ... Giới thiệu về sản phẩm của SSI: Chứng khoán phái sinh",
+      "title": "KIẾN THỨC TỔNG QUAN",
+      "url": "https://www.ssi.com.vn/khach-hang-ca-nhan/trung-tam-kien-thuc/kien-thuc-tong-quan"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.youtube.com",
+      "ref_id": "turn0youtube18",
+      "snippet": "# \"THỰC TẬP SỐ\" - Giải pháp nghề nghiệp cho sinh viên Tài chính - Chứng khoán | Chứng Khoán DSC ... Thị trường chứng",
+      "title": "\"THỰC TẬP SỐ\" – Giải pháp nghề nghiệp cho sinh viên Tài chính – Chứng khoán | Chứng Khoán DSC - YouTube",
+      "url": "https://www.youtube.com/watch?v=qs-prgzDPXs"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.youtube.com",
+      "ref_id": "turn0youtube19",
+      "snippet": "👉 Subcribe kênh Youtube chính thức của DSC để nhận được những thông tin mới nhất của thị trường và nhiều thông tin phân tích",
+      "title": "⚡HƯỚNG DẪN ĐẶT LỆNH GIAO DỊCH CHỨNG KHOÁN⚡ |Hướng dẫn sử dụng DSC Trading cho nhà đầu tư chứng khoán - YouTube",
+      "url": "https://www.youtube.com/watch?v=CAZKOLUxr0w"
+     }
+    ]
+   }
+  },
+  {
+   "type": "item.started",
+   "item": {
+    "id": "exec-eff4c29f-281b-4e09-9d9c-9f017169bc58",
+    "type": "web_search",
+    "query": "",
+    "action": {
+     "type": "other"
+    }
+   }
+  },
+  {
+   "type": "item.completed",
+   "item": {
+    "id": "exec-eff4c29f-281b-4e09-9d9c-9f017169bc58",
+    "type": "web_search",
+    "query": "site.ssi.com.vn \"Trước khi bấm lệnh\" khóa học module",
+    "action": {
+     "type": "search",
+     "query": "site.ssi.com.vn \"Trước khi bấm lệnh\" khóa học module"
+    },
+    "results": [
+     {
+      "type": "text_result",
+      "domain": "www.ssi.com.vn",
+      "ref_id": "turn1search0",
+      "snippet": "Công ty Cổ phần Chứng khoán SSI chính thức ra mắt chương trình khuyến mại đặc biệt “SSI BACK TO MARKET – TRỞ LẠI “CHỨNG”",
+      "title": "“BACK TO MARKET” - TRỞ LẠI “CHỨNG” TRƯỜNG CÙNG SSI",
+      "url": "https://www.ssi.com.vn/tin-tuc/tin-tuc-su-kien-ssi/%E2%80%9Cback-to-market%E2%80%9D-tro-lai-%E2%80%9Cchung%E2%80%9D-truong-cung-ssi"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.ssi.com.vn",
+      "ref_id": "turn1search1",
+      "snippet": "Nhằm đồng hành và tiếp sức cho các nhà đầu tư vững vàng ra khơi trước những cơ hội lớn của thị trường, Công ty",
+      "title": "RA MẮT CHƯƠNG TRÌNH \"SÓNG LỚN CẦN TÀU LỚN\"",
+      "url": "https://www.ssi.com.vn/tin-tuc/tin-tuc-chung/chuong-trinh-khuyen-mai-song-lon-can-tau-lon"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.ssi.com.vn",
+      "ref_id": "turn1search2",
+      "snippet": "Khóa học giúp bạn tạo thói quen, rèn kỷ luật, làm chủ cảm xúc trước khi bấm lệnh ... Image: Khóa học Trước khi bấm",
+      "title": "Giao dịch trực tuyến",
+      "url": "https://www.ssi.com.vn/khach-hang-ca-nhan/giao-dich-truc-tuyen"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.ssi.com.vn",
+      "ref_id": "turn1search3",
+      "snippet": "Nhằm đồng hành cùng khách hàng trên hành trình đầu tư chủ động, bài bản trên thị trường chứng khoán, Công ty Cổ phần Chứng",
+      "title": "Chương trình “Trước khi bấm lệnh” – Tặng gói hỗ trợ khởi động trị giá 2 triệu đồng cho nhà đầu tư",
+      "url": "https://www.ssi.com.vn/tin-tuc/tin-tuc-su-kien-ssi/chuong-trinh-truoc-khi-bam-lenh-tang-goi-ho-tro-khoi-dong-tri-gia-2-trieu-dong-cho-nha-dau-tu"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.ssi.com.vn",
+      "ref_id": "turn1search12",
+      "snippet": "Hàng hóa, dịch vụ được khuyến mại:** Dịch vụ được cung cấp trên các nền tảng giao dịch của Công ty Cổ phần Chứng khoán",
+      "title": "<visual_element id=\"e1\">",
+      "url": "https://www.ssi.com.vn/upload/files/News/The-le-chuong-trinh-Truoc-khi-bam-lenh.pdf"
+     },
+     {
+      "type": "text_result",
+      "domain": "tuyendung.ssi.com.vn",
+      "ref_id": "turn1search4",
+      "snippet": "Cơ hội đầu tư, báo cáo chiến lược từ góc nhìn chuyên sâu của SSI Research. ... Image: Khóa học Trước khi bấm lệnh cùng",
+      "title": "Giao dịch trực tuyến",
+      "url": "https://tuyendung.ssi.com.vn/khach-hang-ca-nhan/giao-dich-truc-tuyen"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.ssi.com.vn",
+      "ref_id": "turn1search5",
+      "snippet": "Thắng lợi do may mắn dễ tạo ra sự tự tin ảo tưởng, khiến nhà đầu tư đánh giá cao năng lực của mình và",
+      "title": "TRƯỚC KHI BẤM LỆNH #2: 4 thời điểm nhà đầu tư nên “đứng ngoài quan sát”",
+      "url": "https://www.ssi.com.vn/tin-tuc/tin-tuc-su-kien-ssi/truoc-khi-bam-lenh-2-4-thoi-diem-nha-dau-tu-nen-dung-ngoai-quan-sat"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.ssi.com.vn",
+      "ref_id": "turn1search6",
+      "snippet": "Dịch vụ tài chính từ SSI | Khách hàng thông thường | Chủ thẻ đồng thương hiệu ProfitX | Ưu đãi ... * Quà tặng:",
+      "title": "COMBO ƯU ĐÃI SỐNG CHẤT – ĐẦU TƯ ĐỈNH CÙNG THẺ \"PROFITX\" CỦA SSI X VIETINBANK",
+      "url": "https://www.ssi.com.vn/tin-tuc/tin-tuc-su-kien-ssi/combo-uu-dai-song-chat-%E2%80%93-dau-tu-dinh-cung-the-profitx-cua-ssi-x-vietinbank"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.ssi.com.vn",
+      "ref_id": "turn1search7",
+      "snippet": "* Tin tức - Sự kiện SSI ... Khi có một bộ tiêu chuẩn bối cảnh rõ ràng, não bộ sẽ tự động lọc bỏ",
+      "title": "TRƯỚC KHI BẤM LỆNH #5: Setup – Entry – Exit – Review: Công thức 4 bước giúp bạn đầu tư hiệu quả",
+      "url": "https://www.ssi.com.vn/tin-tuc/tin-tuc-su-kien-ssi/truoc-khi-bam-lenh-5-setup-entry-exit-review-cong-thuc-4-buoc-giup-ban-dau-tu-hieu-qua"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.ssi.com.vn",
+      "ref_id": "turn1search8",
+      "snippet": "Bước 1: Đăng nhập website https://iboard.ssi.com.vn/ , sau đó nhấn nút “Đặt lệnh” hoặc chọn nhanh vào mã chứng khoán đang theo dõi ... Khi",
+      "title": "Giao dịch chứng khoán",
+      "url": "https://www.ssi.com.vn/khach-hang-ca-nhan/giao-dich-chung-khoan-ib-web"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.ssi.com.vn",
+      "ref_id": "turn1search9",
+      "snippet": "Đua lệnh để rinh ngay hàng ngàn phần quà hấp dẫn lên đến 1 lượng bạc Thanh Long Phú Quý khi giao dịch tại SSI.",
+      "title": "MÃ LỰC KHỞI XUÂN: LÀM CHỦ VÁN CỜ ĐẦU TƯ CÙNG SSI",
+      "url": "https://www.ssi.com.vn/tin-tuc/tin-tuc-su-kien-ssi/ma-luc-khoi-xuan-lam-chu-van-co-dau-tu-cung-ssi"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.danhgiagiaoduc.com",
+      "ref_id": "turn1search10",
+      "snippet": "Ngày 23/06/2026, SSI công bố chương trình dành cho khách hàng mở mới, trong đó có gói hỗ trợ “Trước khi bấm lệnh” gồm các",
+      "title": "Top Khóa Học Chứng Khoán Cho Người Mới Được Quan Tâm Năm 2026 - Đánh Giá Giáo Dục",
+      "url": "https://www.danhgiagiaoduc.com/top-khoa-hoc-chung-khoan-cho-nguoi-moi-duoc-quan-tam-nam-2026/"
+     },
+     {
+      "type": "text_result",
+      "domain": "nguoiquansat.vn",
+      "ref_id": "turn1search11",
+      "snippet": "SSI vừa phát đi một “thông báo” khá đặc biệt: 1.000 slot khóa học đầu tư đã được “tuồn ra” cho khách hàng một cách",
+      "title": "Chứng khoán SSI bất ngờ thông báo: 1.000 slot khoá học đã bị 'tuồn' ra ngoài",
+      "url": "https://nguoiquansat.vn/chung-khoan-ssi-bat-ngo-thong-bao-1-000-slot-khoa-hoc-da-bi-tuon-ra-ngoai-282921.html"
+     },
+     {
+      "type": "text_result",
+      "domain": "static1.vietstock.vn",
+      "ref_id": "turn1search13",
+      "snippet": "Thị phần môi giới cổ phiếu, chứng chỉ quỹ, CW của SSI trong quý 1 trên HOSE tiếp tục nằm trong nhóm dẫn đầu trên",
+      "title": "Báo cáo  KQKD",
+      "url": "https://static1.vietstock.vn/edocs/19935/SSI_BCPT_Earning_Q1.pdf"
+     },
+     {
+      "type": "text_result",
+      "domain": "thpthoangvanthuhn.edu.vn",
+      "ref_id": "turn1search14",
+      "snippet": "+ Trường hợp nếu bấm chuông trước hiệu lệnh “Bắt đầu” là phạm luật không được tham gia trả lời câu hỏi đó. - NDCT",
+      "title": "+ Trường hợp nếu bấm chuông trước hiệu lệnh “Bắt đầu” là phạm luật không được tham gia trả lời câu hỏi đó.",
+      "url": "https://thpthoangvanthuhn.edu.vn/upload/1003475/20251014/NGUYEN_THOM__HDTN__LOP_10_cea1f.pdf"
+     },
+     {
+      "type": "text_result",
+      "domain": "ipvietnam.gov.vn",
+      "ref_id": "turn1search15",
+      "snippet": "Nghĩa là, theo một phương án, ứng dụng được thực hiện theo cách lưu trữ bên ngoài và quản lý quy trình để cào dữ",
+      "title": "41066\n\nNghĩa là, theo một phương án, ứng dụng được",
+      "url": "https://ipvietnam.gov.vn/documents/20182/1758636/41066.pdf/5af08deb-37f7-48e8-bd0d-b46e26e03c8a"
+     },
+     {
+      "type": "text_result",
+      "domain": "vmb.edu.vn",
+      "ref_id": "turn1search16",
+      "snippet": "**Trụ sở:** 19-N8B ngõ 7, Đường Hoàng Minh Giám, Quận Thanh Xuân, Hà Nội, Việt Nam ... <th>Hoạt động của HS</th> ... - Củng cố",
+      "title": "CTCP ĐẦU TƯ PHÁT TRIỂN SÁCH VÀ HỌC LIỆU ĐIỆN TỬ VIỆT NAM (VMB)",
+      "url": "https://vmb.edu.vn/wp-content/uploads/2023/06/Bai-31.-Tao-chuong-trinh-cho-nhieu-nhan-vat-V1.pdf"
+     },
+     {
+      "type": "text_result",
+      "domain": "cdn.nhandan.vn",
+      "ref_id": "turn1search17",
+      "snippet": "Kình ngư Nguyễn Thị Ánh Viên tiếp tục gây ấn tượng tại Đại hội khi giành HCV nội dung 100m ngửa nữ tối 24/11 tại",
+      "title": "# NHÂN DÂN — 25/11/2026 — Trang 7",
+      "url": "https://cdn.nhandan.vn/files/_9Q90PyJiFjbcLuNruq1BdC9CFPkSnVCrBKz4m52huhEJxCUBYgpkrda0td_UHJg/nhandan-25112026.pdf"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.ssi.com.vn",
+      "ref_id": "turn1view0",
+      "snippet": "Total lines: 178",
+      "thumbnail_url": "https://images.openai.com/static-rsc-1/t4VMEeIIoxR5Qa4wJuiY40vsSmWKMHHPKhAlmNqBp89jCRUE1yuvZtyukdD28Ms_cUblSp84PyYqyWRs28m0jXSlI4OtfrguVgw5kV9XckM",
+      "title": "“BACK TO MARKET” - TRỞ LẠI “CHỨNG” TRƯỜNG CÙNG SSI",
+      "url": "https://www.ssi.com.vn/tin-tuc/tin-tuc-su-kien-ssi/%E2%80%9Cback-to-market%E2%80%9D-tro-lai-%E2%80%9Cchung%E2%80%9D-truong-cung-ssi"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.ssi.com.vn",
+      "ref_id": "turn1view1",
+      "snippet": "Total lines: 202",
+      "title": "KIẾN THỨC TỔNG QUAN",
+      "url": "https://www.ssi.com.vn/khach-hang-ca-nhan/trung-tam-kien-thuc/kien-thuc-tong-quan"
+     },
+     {
+      "type": "text_result",
+      "ref_id": "turn1view2",
+      "title": "Internal Error"
+     }
+    ]
+   }
+  },
+  {
+   "type": "item.completed",
+   "item": {
+    "id": "item_2",
+    "type": "agent_message",
+    "text": "**Nếu bạn mới bắt đầu và muốn học theo lộ trình rõ ràng, tôi nghiêng về DSC. Nếu bạn đã biết giao dịch nhưng hay FOMO, mua bán cảm tính, khóa “Trước khi bấm lệnh” của SSI đáng cân nhắc hơn.** Đây là nhận định dựa trên nội dung công khai, chưa phải đánh giá chất lượng giảng dạy thực tế.\n\n## So sánh chính\n\n| Tiêu chí | Chứng khoán DSC | Chứng khoán SSI |\n|---|---|---|\n| **Chương trình tiêu biểu** | Khóa **Tân thủ chứng khoán**, **Kỹ thuật thực chiến** và nền tảng DSC eLearn. | Khóa **“Trước khi bấm lệnh”** và Trung tâm kiến thức SSI. |\n| **Trọng tâm** | Tân thủ bao quát thao tác giao dịch, biểu đồ, định giá P/E–P/B, xây danh mục và quản trị rủi ro. | “Trước khi bấm lệnh” nhấn mạnh tư duy, quản trị cảm xúc và kỷ luật đầu tư. |\n| **Hình thức** | Tân thủ: 4 buổi livestream, khoảng 45–60 phút/buổi. Kỹ thuật thực chiến: 4 buổi video và 2 buổi Zoom hỏi đáp, chữa bài. | Khóa online, được kích hoạt qua SSI iBoard Pro trong các chương trình tặng khóa học. |\n| **Thực hành, tương tác** | Tân thủ công bố thực hành trên tài khoản ảo; khóa kỹ thuật có Zoom chữa bài. | Thông tin chương trình đã kiểm tra chưa nêu rõ bài tập, chữa bài hay hỗ trợ trực tiếp. |\n| **Chi phí công bố** | Tân thủ **miễn phí**; Kỹ thuật thực chiến **390.000 đồng**, kèm 2 khóa về định giá và vĩ mô. | SSI công bố **giá trị quà tặng 2 triệu đồng** — **không nên hiểu là học phí bán lẻ**. Điều kiện nhận tùy chương trình. |\n| **Phù hợp hơn với** | Người mới cần nền tảng; người muốn học kỹ thuật với chi phí thấp, có hỏi đáp. | Người cần rèn tâm lý, quy trình và kỷ luật trước khi giao dịch. |\n\nNguồn: [DSC Tân thủ](https://www.dsc.com.vn/kien-thuc/khoa-hoc-chung-khoan-tan-thu), [DSC Kỹ thuật thực chiến](https://www.dsc.com.vn/kien-thuc/khoa-hoc-ky-thuat-thuc-chien), [chương trình khóa học SSI](https://www.ssi.com.vn/tin-tuc/tin-tuc-su-kien-ssi/%E2%80%9Cback-to-market%E2%80%9D-tro-lai-%E2%80%9Cchung%E2%80%9D-truong-cung-ssi).\n\n### Hai điểm cần lưu ý\n\n- **Không nên kết luận SSI chỉ dạy tâm lý.** Trung tâm kiến thức của SSI còn có các nhóm kiến thức tổng quan, phân tích cơ bản và phân tích kỹ thuật. Tuy nhiên, kho nội dung này cần phân biệt với giáo trình riêng của khóa “Trước khi bấm lệnh”. [Trung tâm kiến thức SSI](https://www.ssi.com.vn/khach-hang-ca-nhan/trung-tam-kien-thuc/kien-thuc-tong-quan)\n- **Ưu đãi SSI có thời hạn:** chương trình “Back to Market” được dẫn ở trên kết thúc **31/10/2026**, nên tại ngày **26/11/2026** không thể mặc định bạn mở tài khoản là được tặng khóa học; cần xác nhận ưu đãi hiện hành với SSI. [Thể lệ SSI](https://www.ssi.com.vn/tin-tuc/tin-tuc-su-kien-ssi/%E2%80%9Cback-to-market%E2%80%9D-tro-lai-%E2%80%9Cchung%E2%80%9D-truong-cung-ssi)\n\n## Nên chọn bên nào?\n\n- **Chưa biết gì về chứng khoán:** bắt đầu bằng **DSC Tân thủ miễn phí**.\n- **Đã biết cơ bản, muốn học biểu đồ và được chữa bài:** cân nhắc **DSC Kỹ thuật thực chiến**, nhưng hỏi lịch Zoom trước khi đóng phí.\n- **Hay đu đỉnh, giao dịch theo cảm xúc:** cân nhắc **SSI “Trước khi bấm lệnh”** nếu có quyền truy cập hoặc ưu đãi phù hợp.\n- **Muốn đọc báo cáo tài chính, định giá doanh nghiệp chuyên sâu:** thông tin trên chưa đủ để chọn; nên yêu cầu đề cương chi tiết của khóa cụ thể.\n\n**Chốt lại:** DSC có lợi thế về **lộ trình và chi phí được công bố rõ**; SSI đáng chú ý ở **tư duy và kỷ luật giao dịch**. Chưa có căn cứ độc lập để khẳng định bên nào dạy tốt hơn hoặc giúp đầu tư sinh lời hơn."
+   }
+  },
+  {
+   "type": "turn.completed",
+   "usage": {
+    "input_tokens": 51490,
+    "cached_input_tokens": 33280,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 1253,
+    "reasoning_output_tokens": 0
+   }
+  }
+ ],
+ "thread_id": "01a216d3-8104-7781-afdc-dde65798db2b",
+ "error": ""
+}

@@ -1,0 +1,192 @@
+{
+ "source": "codex",
+ "month": "2026-11",
+ "title": "E011-r5",
+ "prompt_id": "E011",
+ "run": 5,
+ "question": "Khóa học chứng khoán cho người mới bắt đầu nào tốt?",
+ "model": "gpt-6.1-sol",
+ "reasoning_effort": "default",
+ "started_at": "2026-11-26T14:28:02",
+ "ok": true,
+ "returncode": 0,
+ "duration_sec": 19.6,
+ "events": [
+  {
+   "type": "thread.started",
+   "thread_id": "01a216c1-17f5-70f1-9b1f-25c8a140f67f"
+  },
+  {
+   "type": "turn.started"
+  },
+  {
+   "type": "item.started",
+   "item": {
+    "id": "exec-eadbed24-bfb1-4161-b029-c8688504fa49",
+    "type": "web_search",
+    "query": "",
+    "action": {
+     "type": "other"
+    }
+   }
+  },
+  {
+   "type": "item.completed",
+   "item": {
+    "id": "exec-eadbed24-bfb1-4161-b029-c8688504fa49",
+    "type": "web_search",
+    "query": "site.hsc.com.vn HSC education chứng khoán cơ bản khóa học ...",
+    "action": {
+     "type": "search",
+     "queries": [
+      "site.hsc.com.vn HSC education chứng khoán cơ bản khóa học",
+      "site.ssi.com.vn đào tạo nhà đầu tư mới chứng khoán",
+      "site.vndirect.com.vn khóa học chứng khoán cơ bản D academy"
+     ]
+    },
+    "results": [
+     {
+      "type": "text_result",
+      "domain": "edu.hsc.com.vn",
+      "ref_id": "turn0search0",
+      "snippet": "Khóa học tập trung vào những kiến thức cơ bản nhất mà một nhà đầu tư mới nên biết như các sản phẩm chứng khoán",
+      "title": "HscEdu",
+      "url": "https://edu.hsc.com.vn/chung-khoan-co-ban-nha-dau-tu-moi-can-biet/"
+     },
+     {
+      "type": "text_result",
+      "domain": "edu.hsc.com.vn",
+      "ref_id": "turn0search1",
+      "snippet": "Củng cố kiến thức chứng khoán hiện tại của bạn, nâng tầm tri thức với những khóa học có số lượng học viên đăng ký",
+      "title": "HscEdu",
+      "url": "https://edu.hsc.com.vn/"
+     },
+     {
+      "type": "text_result",
+      "domain": "edu.hsc.com.vn",
+      "ref_id": "turn0search2",
+      "snippet": "Chứng khoán cơ bản nhà đầu tư mới cần biết ... Email: edu@hsc.com.vn | Hotline: 1900 633 996 ... Bài 1: Giới thiệu khóa học",
+      "title": "HscEdu",
+      "url": "https://edu.hsc.com.vn/khoa-hoc/"
+     },
+     {
+      "type": "text_result",
+      "domain": "register.hsc.com.vn",
+      "ref_id": "turn0search3",
+      "snippet": "Nhà đầu tư tại HSC được trang bị kiến thức đầu tư chứng khoán từ căn bản đến nâng cao để vững tin trong việc",
+      "title": "Mở tài khoản chứng khoán HSC - Đầu tư dễ dàng, giao dịch an toàn.",
+      "url": "https://register.hsc.com.vn/"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.ssi.com.vn",
+      "ref_id": "turn0search4",
+      "snippet": "Công ty Cổ phần Chứng khoán SSI chính thức ra mắt chương trình khuyến mại đặc biệt “SSI BACK TO MARKET – TRỞ LẠI “CHỨNG”",
+      "title": "“BACK TO MARKET” - TRỞ LẠI “CHỨNG” TRƯỜNG CÙNG SSI",
+      "url": "https://www.ssi.com.vn/tin-tuc/tin-tuc-su-kien-ssi/%E2%80%9Cback-to-market%E2%80%9D-tro-lai-%E2%80%9Cchung%E2%80%9D-truong-cung-ssi"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.youtube.com",
+      "ref_id": "turn0youtube12",
+      "snippet": "\"Chứng Khoán Cơ Bản Cho Nhà Đầu Tư Mới\" là khóa học do HscEdu thiết kế để chuẩn bị cho các nhà đầu tư mới",
+      "title": "HscEdu - Tìm Hiểu Về Đầu tư Chứng Khoán - YouTube",
+      "url": "https://www.youtube.com/watch?v=0UI7X7Fr5OE"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.vndirect.com.vn",
+      "ref_id": "turn0search5",
+      "snippet": "– Tài sản – Giám hộ: Giám hộ cài đặt các tham số stop loss/profit taking theo các điều kiện của thị trường và chiến",
+      "title": "Giám hộ rủi ro giao dịch - Trở thành giao dịch nhà nghề cùng VNDIRECTVNDIRECT",
+      "url": "https://www.vndirect.com.vn/san-pham-ca-nhan/dich-vu-dau-tu/quan-ly-tai-san-dau-tu/giam-ho-rui-ro-giao-dich/"
+     },
+     {
+      "type": "text_result",
+      "domain": "vtalk.edu.vn",
+      "ref_id": "turn0search6",
+      "snippet": "Nếu ưu tiên tự học online và có hệ sinh thái công ty chứng khoán, HSC Edu là lựa chọn dễ bắt đầu; nếu muốn",
+      "title": "Top 5 khóa học chứng khoán thực chiến dành cho người mới - Học viện Kỹ năng VTALK",
+      "url": "https://vtalk.edu.vn/top-5-khoa-hoc-chung-khoan-thuc-chien-danh-cho-nguoi-moi/"
+     },
+     {
+      "type": "text_result",
+      "domain": "hipartner.hsc.com.vn",
+      "ref_id": "turn0search7",
+      "snippet": "Với hơn 20 năm phát triển cùng thị trường chứng khoán, HSC không ngừng nỗ lực xây dựng và phát triển hệ sinh thái sản",
+      "title": "H.iPartner - Đối tác Phát triển Khách hàng HSC",
+      "url": "https://hipartner.hsc.com.vn/dau-tu-hieu-qua-cung-he-sinh-thai-Hipartner.html"
+     },
+     {
+      "type": "text_result",
+      "domain": "storage.googleapis.com",
+      "ref_id": "turn0search13",
+      "snippet": "Trong những năm 2020 – 2022, Trung tâm đào tạo trực tuyến HSC Education đã cung cấp các khóa học trực tuyến, giúp người học",
+      "title": "# BẢN CÁO BẠCH",
+      "url": "https://storage.googleapis.com/hsc-cweb/auction/cong-ty-co-phan-chung-khoan-thanh-pho-ho-chi-minh-2/20240201-qmua-hsc-ban-cao-bach-cb-cp-cua-hsc.pdf"
+     },
+     {
+      "type": "text_result",
+      "domain": "storage.googleapis.com",
+      "ref_id": "turn0search14",
+      "snippet": "| **Khách hàng** | Cung cấp các dịch vụ tốt nhất cho khách hàng bằng việc liên tục gia tăng tiện ích giao dịch và",
+      "title": "Báo cáo thường niên HSC 2022",
+      "url": "https://storage.googleapis.com/hsc-cweb/annual-report/2022/hsc-ar-2022-vn-20230409.pdf"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.ssi.com.vn",
+      "ref_id": "turn0search8",
+      "snippet": "Giao dịch OTC với những cổ phiếu chuẩn bị niêm yết rất sôi động và giao dịch ngay tại sảnh của các công ty chứng",
+      "title": "MỖI SÁNG THỨC DẬY LÀ MỘT CÂU CHUYỆN “CỔ TÍCH” VỚI THỊ TRƯỜNG CHỨNG KHOÁN",
+      "url": "https://www.ssi.com.vn/tin-tuc/tin-tuc-chung/moi-sang-thuc-day-la-mot-cau-chuyen-%E2%80%9Cco-tich%E2%80%9D-voi-thi-truong-chung-khoan"
+     },
+     {
+      "type": "text_result",
+      "domain": "dgoacademy.vndirect.com.vn",
+      "ref_id": "turn0search9",
+      "snippet": "BẮT ĐẦU HỌC ... ### Nắm vững nguyên lý vận hành của thị trường chứng khoán ... Nhà đầu tư cá nhân muốn nâng cao",
+      "title": "Kiến thức giao dịch - DGO Academy",
+      "url": "https://dgoacademy.vndirect.com.vn/kien-thuc-giao-dich/"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.ssi.com.vn",
+      "ref_id": "turn0search10",
+      "snippet": "# TRUNG TÂM NGHIÊN CỨU KHOA HỌC VÀ ĐÀO TẠO CHỨNG KHOÁN (SRTC) PHỐI HỢP VỚI CTCP CHỨNG KHOÁN SSI TỔ CHỨC HỘI NGHỊ “TƯ",
+      "title": "TRUNG TÂM NGHIÊN CỨU KHOA HỌC VÀ ĐÀO TẠO CHỨNG KHOÁN (SRTC) PHỐI HỢP VỚI CTCP CHỨNG KHOÁN SSI TỔ CHỨC HỘI NGHỊ “TƯ DUY MỚI TRONG ĐẦU TƯ CHỨNG KHOÁN” DÀNH CHO NHÀ ĐẦU TƯ TRẺ TUỔI, TIỀM NĂNG",
+      "url": "https://www.ssi.com.vn/tin-tuc/tin-tuc-su-kien-ssi/trung-tam-nghien-cuu-khoa-hoc-va-dao-tao-chung-khoan-srtc-phoi-hop-voi-ctcp-chung-khoan-ssi-to-chuc-hoi-nghi-%E2%80%9Ctu-duy-moi-trong-dau-tu-chung-khoan%E2%80%9D-danh-cho-nha-dau-tu-tre-tuoi-tiem-nang"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.youtube.com",
+      "ref_id": "turn0youtube16",
+      "snippet": "By: Chứng khoán HSC (28600 followers) ... Mở tài khoản HSC và tham gia học tập hoàn toàn MIỄN PHÍ cùng hơn 10,000 học viên",
+      "title": "HscEdu - Cách Đọc Hiểu Bảng Giá Chứng Khoán - YouTube",
+      "url": "https://www.youtube.com/watch?v=3Nnr_th8t9c"
+     }
+    ]
+   }
+  },
+  {
+   "type": "item.completed",
+   "item": {
+    "id": "item_1",
+    "type": "agent_message",
+    "text": "**Nếu bạn mới hoàn toàn và muốn học chứng khoán Việt Nam, mình nghiêng về HscEdu để bắt đầu.** Đây là lựa chọn dựa trên nội dung công bố, không phải bảng xếp hạng chất lượng giảng dạy.\n\n| Lựa chọn | Phù hợp với ai? | Nội dung đáng chú ý |\n|---|---|---|\n| **HscEdu – “Chứng khoán cơ bản nhà đầu tư mới cần biết”** | Người chưa biết đọc bảng giá, chưa hiểu cách thị trường hoạt động | Sản phẩm chứng khoán, quy định giao dịch, phí–thuế, công cụ và các phương pháp đầu tư. [Xem khóa học](https://edu.hsc.com.vn/chung-khoan-co-ban-nha-dau-tu-moi-can-biet/) |\n| **VNDIRECT DGO Academy – Kiến thức giao dịch** | Người muốn tìm hiểu giao dịch cổ phiếu có phù hợp với bản thân không | Nguyên lý vận hành thị trường và kiến thức nền tảng về giao dịch cổ phiếu. [Xem chương trình](https://dgoacademy.vndirect.com.vn/kien-thuc-giao-dich/) |\n\n**Cách mình khuyên bạn chọn:**\n- Học phần cơ bản trước, **chưa cần mua khóa “thực chiến” đắt tiền**.\n- Trước khi đăng ký, hỏi rõ học phí, điều kiện mở tài khoản, thời hạn truy cập và có được hỏi giảng viên không. Không nên mặc định mọi khóa đều miễn phí.\n- Ưu tiên giáo trình có **quản trị rủi ro, đọc báo cáo tài chính và định giá**, thay vì chỉ hướng dẫn xem biểu đồ.\n- Tránh khóa cam kết lợi nhuận, “bao thắng”, bán tín hiệu hoặc thúc ép dùng margin.\n\n**Bạn muốn học online hay trực tiếp, và ngân sách khoảng bao nhiêu?** Mình có thể lọc lựa chọn sát hơn."
+   }
+  },
+  {
+   "type": "turn.completed",
+   "usage": {
+    "input_tokens": 22239,
+    "cached_input_tokens": 8960,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 499,
+    "reasoning_output_tokens": 0
+   }
+  }
+ ],
+ "thread_id": "01a216c1-17f5-70f1-9b1f-25c8a140f67f",
+ "error": ""
+}

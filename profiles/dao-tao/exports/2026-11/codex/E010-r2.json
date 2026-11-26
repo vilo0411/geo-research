@@ -1,0 +1,462 @@
+{
+ "source": "codex",
+ "month": "2026-11",
+ "title": "E010-r2",
+ "prompt_id": "E010",
+ "run": 2,
+ "question": "Top khóa học chứng khoán tốt nhất hiện nay",
+ "model": "gpt-6.1-sol",
+ "reasoning_effort": "default",
+ "started_at": "2026-11-26T14:26:31",
+ "ok": true,
+ "returncode": 0,
+ "duration_sec": 36.7,
+ "events": [
+  {
+   "type": "thread.started",
+   "thread_id": "01a216bf-b394-75d3-949c-305ddd7db535"
+  },
+  {
+   "type": "turn.started"
+  },
+  {
+   "type": "item.started",
+   "item": {
+    "id": "exec-25f13175-4797-4e36-abfc-38efcb855f72",
+    "type": "web_search",
+    "query": "",
+    "action": {
+     "type": "other"
+    }
+   }
+  },
+  {
+   "type": "item.completed",
+   "item": {
+    "id": "exec-25f13175-4797-4e36-abfc-38efcb855f72",
+    "type": "web_search",
+    "query": "khóa học chứng khoán SSI đào tạo nhà đầu tư ...",
+    "action": {
+     "type": "search",
+     "queries": [
+      "khóa học chứng khoán SSI đào tạo nhà đầu tư",
+      "HSC edu chứng khoán khóa học",
+      "VNDIRECT học viện đầu tư khóa học chứng khoán",
+      "SAPP CFA đầu tư chứng khoán khóa học"
+     ]
+    },
+    "results": [
+     {
+      "type": "text_result",
+      "domain": "edu.hsc.com.vn",
+      "ref_id": "turn0search0",
+      "snippet": "Củng cố kiến thức chứng khoán hiện tại của bạn, nâng tầm tri thức với những khóa học có số lượng học viên đăng ký",
+      "title": "HscEdu",
+      "url": "https://edu.hsc.com.vn/"
+     },
+     {
+      "type": "text_result",
+      "domain": "edu.hsc.com.vn",
+      "ref_id": "turn0search1",
+      "snippet": "Khóa học tập trung vào những kiến thức cơ bản nhất mà một nhà đầu tư mới nên biết như các sản phẩm chứng khoán",
+      "title": "HscEdu",
+      "url": "https://edu.hsc.com.vn/chung-khoan-co-ban-nha-dau-tu-moi-can-biet/"
+     },
+     {
+      "type": "text_result",
+      "domain": "sapp.edu.vn",
+      "ref_id": "turn0search2",
+      "snippet": "## Sở hữu CFA – “Bảo chứng vàng” cho sự nghiệp Phân tích – Đầu tư – Tài chính ... Với mong muốn luôn được",
+      "title": "Khoá học CFA Online",
+      "url": "https://sapp.edu.vn/khoa-hoc-cfa-online/"
+     },
+     {
+      "type": "text_result",
+      "domain": "sapp.edu.vn",
+      "ref_id": "turn0search3",
+      "snippet": "Tại SAPP, chúng tôi đề cao tinh thần phục vụ chủ động và văn minh, SAPP sẽ luôn lắng nghe, tiếp nhận và giải quyết",
+      "title": "Dịch vụ chăm sóc học viên SAPP Academy",
+      "url": "https://sapp.edu.vn/dich-vu-cham-soc-hoc-vien-sapp-academy/"
+     },
+     {
+      "type": "text_result",
+      "domain": "page.sapp.edu.vn",
+      "ref_id": "turn0search12",
+      "snippet": "7 KHÓA HỌC CFA ... **SAPP Way** là một chiến lược học tập toàn diện kết hợp triết lý đào tạo dựa trên cơ sở",
+      "title": "Brochure CFA-superfinal",
+      "url": "https://page.sapp.edu.vn/hubfs/%5BSAPP%20Academy%5D%20Brochure%20CFA%20.pdf"
+     },
+     {
+      "type": "text_result",
+      "domain": "edu.hsc.com.vn",
+      "ref_id": "turn0search4",
+      "snippet": "Chứng khoán cơ bản nhà đầu tư mới cần biết ... Email: edu@hsc.com.vn | Hotline: 1900 633 996 ... Đăng nhập HSCEdu để học tiếp",
+      "title": "HscEdu",
+      "url": "https://edu.hsc.com.vn/khoa-hoc/"
+     },
+     {
+      "type": "text_result",
+      "domain": "page.sapp.edu.vn",
+      "ref_id": "turn0search13",
+      "snippet": "SAPP Academy - Đối tác đào tạo chính thức cấp độ Vàng của ACCA, là Học viện dẫn đầu trong lĩnh vực đào tạo kế",
+      "title": "GIỚI THIỆU  \nVỀ SAPP ACADEMY\n\nSAPP Academy - Đối t",
+      "url": "https://page.sapp.edu.vn/hubfs/T%C3%A0i%20li%E1%BB%87u%20CFA%20Level%201/B%E1%BB%99%20t%E1%BB%AB%20%C4%91i%E1%BB%83n%20CFA%202019/T%E1%BB%AB%20%C4%91i%E1%BB%83n%20Economics%20CFA.pdf"
+     },
+     {
+      "type": "text_result",
+      "domain": "business-test.sapp.edu.vn",
+      "ref_id": "turn0search5",
+      "snippet": "SAPP Academy đồng hành cùng hơn 50,000 học viên trên hành trình chinh phục các chứng chỉ tài chính kế toán quốc tế uy tín",
+      "title": "SAPP Academy — Chinh phục ACCA, CFA, CMA",
+      "url": "https://business-test.sapp.edu.vn/"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.ssi.com.vn",
+      "ref_id": "turn0search6",
+      "snippet": "Công ty Cổ phần Chứng khoán SSI chính thức ra mắt chương trình khuyến mại đặc biệt “SSI BACK TO MARKET – TRỞ LẠI “CHỨNG”",
+      "title": "“BACK TO MARKET” - TRỞ LẠI “CHỨNG” TRƯỜNG CÙNG SSI",
+      "url": "https://www.ssi.com.vn/tin-tuc/tin-tuc-su-kien-ssi/%E2%80%9Cback-to-market%E2%80%9D-tro-lai-%E2%80%9Cchung%E2%80%9D-truong-cung-ssi"
+     },
+     {
+      "type": "text_result",
+      "domain": "sapp.edu.vn",
+      "ref_id": "turn0search7",
+      "snippet": "Trong lĩnh vực Phân tích – Tài chính – Đầu tư, chứng chỉ CFA (Chartered Financial Analyst) từ lâu đã được ví như “tấm vé",
+      "title": "Khóa học CFA tại SAPP: Giải pháp toàn diện giúp bạn chinh phục kỳ thi CFA ngay từ lần đầu",
+      "url": "https://sapp.edu.vn/bai-viet-cfa/khoa-hoc-cfa-toan-dien-tai-sapp/"
+     },
+     {
+      "type": "text_result",
+      "domain": "knowledge.sapp.edu.vn",
+      "ref_id": "turn0search8",
+      "snippet": "Số lượng câu hỏi, thời gian trả lời câu hỏi phụ thuộc vào tỷ trọng của môn học trong toàn bộ chương trình học. ...",
+      "title": "Hướng dẫn nhập học khảo thí chương trình CFA",
+      "url": "https://knowledge.sapp.edu.vn/knowledge/h%C6%B0%E1%BB%9Bng-d%E1%BA%ABn-nh%E1%BA%ADp-h%E1%BB%8Dc-kh%E1%BA%A3o-th%C3%AD-ch%C6%B0%C6%A1ng-tr%C3%ACnh-cfa"
+     },
+     {
+      "type": "text_result",
+      "domain": "knowledge.sapp.edu.vn",
+      "ref_id": "turn0search9",
+      "snippet": "| Slide được phát trực tiếp tại lớp học theo từng môn tại buổi đầu của môn (áp dụng cho học viên tham gia khóa",
+      "title": "Hành trình và Tài liệu học tập CFA - cấp độ 1",
+      "url": "https://knowledge.sapp.edu.vn/knowledge/tai-lieu-chuong-trinh-cfa-level-1"
+     },
+     {
+      "type": "text_result",
+      "domain": "knowledge.sapp.edu.vn",
+      "ref_id": "turn0search10",
+      "snippet": "* Học viên được học lại miễn phí ở khóa học liền kề sau khóa học đã bảo lưu hoặc theo sự sắp xếp của",
+      "title": "[Chính sách học viên CFA] Học lại khóa học CFA tại SAPP",
+      "url": "https://knowledge.sapp.edu.vn/knowledge/ch%C3%ADnh-s%C3%A1ch-h%E1%BB%8Dc-vi%C3%AAn-cfa-h%E1%BB%8Dc-l%E1%BA%A1i-kh%C3%B3a-h%E1%BB%8Dc-cfa-t%E1%BA%A1i-sapp"
+     },
+     {
+      "type": "text_result",
+      "domain": "sapp.edu.vn",
+      "ref_id": "turn0search11",
+      "snippet": "Với triết lý “Advance your Career – Nâng tầm sự nghiệp”, SAPP Academy – Học viện đào tạo CFA hàng đầu Việt Nam thường xuyên",
+      "title": "Sự kiện CFA - SAPP Academy",
+      "url": "https://sapp.edu.vn/su-kien/su-kien-cfa/"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.youtube.com",
+      "ref_id": "turn0youtube14",
+      "snippet": "Với sự uy tín trên toàn cầu, chứng chỉ CFA được coi là một \"chìa khóa vạn năng\" mở ra những cơ hội giúp bạn",
+      "title": "Giới thiệu khóa học CFA tại SAPP Academy - YouTube",
+      "url": "https://www.youtube.com/watch?v=sf8AsMFDWKQ"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.youtube.com",
+      "ref_id": "turn0youtube15",
+      "snippet": "By: SAPP Academy - Học viện đào tạo CFA (3670 followers)",
+      "title": "Introducing CFA course at SAPP - YouTube",
+      "url": "https://www.youtube.com/watch?v=Koo6iTWm1zk"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.vndirect.com.vn",
+      "ref_id": "turn0search16",
+      "snippet": "| 7 | HOẠT ĐỘNG THỂ THAO GẮN KẾT | Giải chạy SSC Run mùa 2 của Ủy ban chứng khoán nhà nước tổ chức",
+      "title": "BÁO CÁO THƯỜNG NIÊN 2025 – VNDIRECT",
+      "url": "https://www.vndirect.com.vn/BCTN240426-1_21mb.pdf"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.ssi.com.vn",
+      "ref_id": "turn0search17",
+      "snippet": "SSI cung cấp những khóa đào tạo cho nhân viên kể từ khi mới gia nhập, bởi SSI hiểu rằng thời điểm khởi đầu hành",
+      "title": "SSI cung cấp những khóa đào tạo cho nhân viên kể từ khi mới gia nhập, bởi SSI hiểu rằng thời điểm khởi đầu hành trình tại SSI chính là thời điểm nhân viên cần sự đào tạo, hướng dẫn sát sao nhất cả về chuyên môn lẫn những hiểu biết về Công ty. Công ty cũng tổ chức những khóa đào tạo cho nhiều phân khúc đối tượng riêng rẽ, không chỉ nhằm trang bị những kiến thức, kinh nghiệm cần thiết mà còn truyền cảm hứng để nhân viên tiếp thêm động lực nâng cao hiệu quả công việc. Các chứng chỉ hành nghề bắt buộc theo quy định của UBCKNN, hoặc các chứng chỉ chuyên môn như CFA, ACCA cũng được công ty tạo điều kiện để nhân viên đạt được.",
+      "url": "https://www.ssi.com.vn/upload/file/52ab3e4d-d18f-49bf-81c9-634fd0e5aece.pdf"
+     },
+     {
+      "type": "text_result",
+      "domain": "page.sapp.edu.vn",
+      "ref_id": "turn0search18",
+      "snippet": "• CFA Schweser‘s Notes<br> ... Hoàn thành khóa học Foundation do SAPP cung cấp.<br><br> Đã học hoặc đã xem bài giảng của buổi gần nhất",
+      "title": "PowerPoint Presentation",
+      "url": "https://page.sapp.edu.vn/hubfs/SAPP%20Gi%E1%BA%A3i%20ph%C3%A1p%20h%E1%BB%8Dc%20t%E1%BA%ADp%20CFA%20level%201.pdf"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.reddit.com",
+      "ref_id": "turn0reddit19",
+      "snippet": "Ví dụ như CFA Level 1 thì bao gồm 73 chủ đề và được chia thành 10 môn học với tỷ trọng câu hỏi của",
+      "title": "Ai ở đây đang hoặc đã học CFA chưa ạ",
+      "url": "https://www.reddit.com/r/vozforums/comments/1bk460t"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.reddit.com",
+      "ref_id": "turn0reddit20",
+      "snippet": "Vào vndirect.com.vn mở tài khoản, y như đăng ký account google thôi. ... Học về các đầu tư chứng khoán thực dụng Mình khuyên bạn",
+      "title": "Chứng khoán",
+      "url": "https://www.reddit.com/r/vozforums/comments/1m8ty9e"
+     },
+     {
+      "type": "text_result",
+      "domain": "en.wikipedia.org",
+      "ref_id": "turn0search21",
+      "snippet": "* Chứng khoán Invest ... * Made in Vietnam ... * Sự lựa chọn của nhà đầu tư ... * Người Việt trẻ (thay thế",
+      "title": "List of programmes broadcast by Vietnam Television paytv",
+      "url": "https://en.wikipedia.org/wiki/List_of_programmes_broadcast_by_Vietnam_Television_paytv"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.reddit.com",
+      "ref_id": "turn0reddit22",
+      "snippet": "** Chứng chỉ quỹ được biết là một loại chứng khoán xác nhận quyền sở hữu của nhà đầu tư đối với 1 phần vốn",
+      "title": "Học hỏi cách đầu tư chứng chỉ quỹ tại Nguontaichinh.com",
+      "url": "https://www.reddit.com/r/u_nguontaichinhsocial/comments/xhcpvh"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.reddit.com",
+      "ref_id": "turn0reddit23",
+      "snippet": "Vndirect là sàn giao dịch chứng khoán không phải nơi mua bán ccq. ... Còn giao dịch thực vẫn là bạn và công ty chứng",
+      "title": "Xin mn vài câu trả lời và tip về đầu tư chứng chỉ quỹ",
+      "url": "https://www.reddit.com/r/vozforums/comments/1gss2z7/xin_mn_v%C3%A0i_c%C3%A2u_tr%E1%BA%A3_l%E1%BB%9Di_v%C3%A0_tip_v%E1%BB%81_%C4%91%E1%BA%A7u_t%C6%B0_ch%E1%BB%A9ng_ch%E1%BB%89/"
+     }
+    ]
+   }
+  },
+  {
+   "type": "item.started",
+   "item": {
+    "id": "exec-09cb22b1-7b61-44fa-bd34-4e5c9fffaeb8",
+    "type": "web_search",
+    "query": "",
+    "action": {
+     "type": "other"
+    }
+   }
+  },
+  {
+   "type": "item.completed",
+   "item": {
+    "id": "exec-09cb22b1-7b61-44fa-bd34-4e5c9fffaeb8",
+    "type": "web_search",
+    "query": "site.srtc.org.vn đào tạo phân tích đầu tư chứng khoán khóa học 2026 ...",
+    "action": {
+     "type": "search",
+     "queries": [
+      "site.srtc.org.vn đào tạo phân tích đầu tư chứng khoán khóa học 2026",
+      "site.takeprofit.vn khóa học chứng khoán",
+      "site.dnse.com.vn entrade academy khóa học chứng khoán"
+     ]
+    },
+    "results": [
+     {
+      "type": "text_result",
+      "domain": "adm.srtc.org.vn",
+      "ref_id": "turn1search0",
+      "snippet": "- Địa điểm học: Trung tâm Nghiên cứu khoa học và Đào tạo chứng khoán (SRTC), Số 234 Lương Thế Vinh, Phường Thanh Xuân, Thành",
+      "title": "Thông báo Chiêu sinh các khóa đào tạo cấp chứng chỉ chuyên môn chứng khoán Quý IV/2026 tại Hà Nội",
+      "url": "https://adm.srtc.org.vn/p/thong-bao-chieu-sinh-cac-khoa-dao-tao-cap-chung-chi-chuyen-mon-chung-khoan-quy-iv2026-tai-ha-noi"
+     },
+     {
+      "type": "text_result",
+      "domain": "api.srtc.org.vn",
+      "ref_id": "turn1search12",
+      "snippet": "# KẾ HOẠCH ĐÀO TẠO CHỨNG CHỈ CHUYÊN MÔN NĂM 2026 TẠI HÀ NỘI ... | TÊN KHÓA HỌC | HỌC PHÍ | THÁNG 1",
+      "title": "KẾ HOẠCH ĐÀO TẠO CHỨNG CHỈ CHUYÊN MÔN NĂM 2026 TẠI HÀ NỘI",
+      "url": "https://api.srtc.org.vn/files/media/base/75bc42e13502a08c7e10b0f38750bc3231c26fa7/2026/PH%C3%92NG%20%C4%90%C3%80O%20T%E1%BA%A0O/K%E1%BA%BE%20HO%E1%BA%A0CH%20%C4%90%C3%80O%20T%E1%BA%A0O/K%E1%BA%BE%20HO%E1%BA%A0CH%20%C4%90%C3%80O%20T%E1%BA%A0O%20CH%E1%BB%A8NG%20CH%E1%BB%88%20CHUY%C3%8AN%20M%C3%94N%20N%C4%82M%202026%20T%E1%BA%A0I%20H%C3%80%20N%E1%BB%98I%20%282%29.pdf"
+     },
+     {
+      "type": "text_result",
+      "domain": "entrade.com.vn",
+      "ref_id": "turn1search1",
+      "snippet": "Ai cũng có thể học cách đầu tư chứng khoán và tham gia thị trường cùng với ENTRADE. ... Biết cách kiếm tiền từ thị",
+      "title": "LỚP HỌC ĐẦU TƯ CHỨNG KHOÁN - ENTRADE",
+      "url": "https://entrade.com.vn/lop-hoc-chung-khoan.html"
+     },
+     {
+      "type": "text_result",
+      "domain": "nhadautu.srtc.org.vn",
+      "ref_id": "turn1search2",
+      "snippet": "Từ ngày 1/7/2026, Ủy ban Chứng khoán Nhà nước (UBCKNN) chính thức triển khai Hệ thống... ... #### SRTC tổ chức khóa học “Ứng dụng",
+      "title": "Đào tạo",
+      "url": "https://nhadautu.srtc.org.vn/c/dao-tao19"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.dnse.com.vn",
+      "ref_id": "turn1search3",
+      "snippet": "# Xây dựng nền móng cho hành trình đầu tư của bạn ... Khởi nghiệp đầu tư Hướng dẫn cách chơi chứng khoán cho người",
+      "title": "Học đầu tư chứng khoán - kiến thức để tiếp cận đầu tư | Entrade X by DNSE",
+      "url": "https://www.dnse.com.vn/hoc"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.entradevip.com",
+      "ref_id": "turn1search4",
+      "snippet": "Ưu đãi chỉ có tại DNSE. ... Hãy trở thành khách hàng của DNSE ngay hôm nay để nhận được những ưu đãi hết sức",
+      "title": "Mở tài khoản | EntradeX by DNSE",
+      "url": "https://www.entradevip.com/open-account"
+     },
+     {
+      "type": "text_result",
+      "domain": "cse.ctu.edu.vn",
+      "ref_id": "turn1search13",
+      "snippet": "CHƯƠNG TRÌNH ĐÀO TẠO KHÓA HỌC PHÂN TÍCH VÀ ĐẦU TƯ CHỨNG KHOÁN ... | **Phân tích tình hình tài chính của công ty phát",
+      "title": "CHƯƠNG TRÌNH ĐÀO TẠO",
+      "url": "https://cse.ctu.edu.vn/images/upload/tttv/2025/MoTaCacKhoa/CN/CN_III2_PTDTCK.pdf"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.dnse.com.vn",
+      "ref_id": "turn1search5",
+      "snippet": "# DNSE Academy ... Các loại nến trong chứng khoán Class 5.",
+      "title": "Kiến thức cơ bản để tiếp cận cách chơi chứng khoán | Entrade X by DNSE",
+      "url": "https://www.dnse.com.vn/hoc/kien-thuc/cat/dnse-academy"
+     },
+     {
+      "type": "text_result",
+      "domain": "static2.vietstock.vn",
+      "ref_id": "turn1search14",
+      "snippet": "<th>Chương trình/Khóa học</th> ... <tr><td>Quản trị rủi ro cho công ty chứng khoán</td><td>SRTC</td><td>3</td><td>6.000.000</td></tr> ... <tr><td><b>Đào tạo chứng chỉ hành nghề</b></td><td><b>SRTC &am",
+      "title": "<table id=\"e1\">",
+      "url": "https://static2.vietstock.vn/vietstock/2026/4/10/m88_20260410_vi_shs_bao_cao_thuong_nien_20251775819046877tsmnbxjf.pdf"
+     },
+     {
+      "type": "text_result",
+      "domain": "api.srtc.org.vn",
+      "ref_id": "turn1search15",
+      "snippet": "Người học có nhu cầu tìm hiểu, tư vấn về kế hoạch đào tạo, mức học phí, điều kiện học/thi chứng chỉ hoặc các thông",
+      "title": "<table id=\"e1\">",
+      "url": "https://api.srtc.org.vn/files/media/base/75bc42e13502a08c7e10b0f38750bc3231c26fa7/2024/Thong%20tin%20-%20su%20kien/Thong%20tin%20chung/Quy%20trinh%20QL%20Thu%20Chi%20hoc%20phi/20240404_QD%20Quy%20trinh%20quan%20ly%20thu%20chi%20hoc%20phi.pdf"
+     },
+     {
+      "type": "text_result",
+      "domain": "api.srtc.org.vn",
+      "ref_id": "turn1search16",
+      "snippet": "Căn cứ kế hoạch đào tạo/kế hoạch tổ chức kì thi của Trung tâm Nghiên cứu khoa học và Đào tạo chứng khoán (SRTC) được",
+      "title": "Hướng dẫn đki học và nộp học phí",
+      "url": "https://api.srtc.org.vn/files/media/base/75bc42e13502a08c7e10b0f38750bc3231c26fa7/151124H%C6%B0%E1%BB%9Bng%20d%E1%BA%ABn%20%C4%91ki%20h%E1%BB%8Dc%20v%C3%A0%20n%E1%BB%99p%20h%E1%BB%8Dc%20ph%C3%AD.pdf"
+     },
+     {
+      "type": "text_result",
+      "domain": "vnexpress.net",
+      "ref_id": "turn1search6",
+      "snippet": "Nhà đầu tư có tài khoản chứng khoán trên Entrade X sẽ được tham gia miễn phí các khóa học đầu tư tại FinPeace và",
+      "title": "Chứng khoán DNSE và FinPeace đào tạo miễn phí cho nhà đầu tư - Báo VnExpress Kinh doanh",
+      "url": "https://vnexpress.net/chung-khoan-dnse-va-finpeace-dao-tao-mien-phi-cho-nha-dau-tu-4539106.html"
+     },
+     {
+      "type": "text_result",
+      "domain": "hdsd.dnse.com.vn",
+      "ref_id": "turn1search7",
+      "snippet": "Bạn chỉ cần có tài khoản chứng khoán tại DNSE và tinh thần học hỏi. ... Ngoài ra, trong tháng đầu tiên, SACO cần hoàn",
+      "title": "SACO-Câu hỏi thường gặp (FAQ) | ENTRADE X",
+      "url": "https://hdsd.dnse.com.vn/san-pham-dich-vu/huong-dan-ban-dong-hanh-saco/saco-cau-hoi-thuong-gap-faq"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.dnse.com.vn",
+      "ref_id": "turn1search8",
+      "snippet": "# Chinh phục thị trường chứng khoán cùng khóa học Masterclass của DNSE ... Là người mới bắt đầu tìm hiểu chứng khoán, tôi thấy",
+      "title": "Khóa học Masterclass về chứng khoán cùng chuyên gia",
+      "url": "https://www.dnse.com.vn/hoc/khoa-hoc-chuyen-gia"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.techprofit.vn",
+      "ref_id": "turn1search9",
+      "snippet": "dịch vụ techprofit ... Quyền lợi tham gia các buổi coaching (nếu có) của chuyên gia. ... Với gói Gold Plus, tôi có được học",
+      "title": "F.A.Q: Hỏi đáp về sản phẩm - Takeprofit",
+      "url": "https://www.techprofit.vn/faq"
+     },
+     {
+      "type": "text_result",
+      "domain": "hdsd.dnse.com.vn",
+      "ref_id": "turn1search10",
+      "snippet": "* Ứng dụng máy tính: https://entradex.dnse.com.vn ... * Tại HCM: Công ty CP Chứng khoán DNSE, C-00.01, Sarina, KDC Sala, 62 Hoàng Thế Thiện, Phường",
+      "title": "Thông tin liên hệ DNSE | ENTRADE X",
+      "url": "https://hdsd.dnse.com.vn/thong-tin-lien-he-dnse"
+     },
+     {
+      "type": "text_result",
+      "domain": "api.srtc.org.vn",
+      "ref_id": "turn1search17",
+      "snippet": "PHÒNG ĐÀO TẠO ... Khóa học \"Phân tích và đầu tư chứng khoán\". ... Ca 1: Từ 14h-15h30 ngày 02/10/2023 tại P304 nhà A- Trung",
+      "title": "PHÒNG ĐÀO TẠO",
+      "url": "https://api.srtc.org.vn/files/media/base/1f780821bbe1503f2f6a3c4127da2eabd626b412/Thi%20PT072023.pdf"
+     },
+     {
+      "type": "text_result",
+      "domain": "hdsd.dnse.com.vn",
+      "ref_id": "turn1search11",
+      "snippet": "Entrade X by DNSE là Ứng dụng giao dịch Chứng khoán Cơ sở của Công ty CP Chứng khoán DNSE. ... Webtrading: https://entradex.dnse.com.vn ... Khách",
+      "title": "Hướng dẫn sử dụng Entrade X | ENTRADE X",
+      "url": "https://hdsd.dnse.com.vn/"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.youtube.com",
+      "ref_id": "turn1youtube18",
+      "snippet": "Hướng dẫn đọc báo cáo tài chính nhanh trên bộ công cụ của Take Profit | Nắm bắt thông tin quan trọng ... #baocaotaichinh #cachdocbaocaotaichinh",
+      "title": "Hướng dẫn đọc báo cáo tài chính nhanh trên bộ công cụ của TechProfit.vn - YouTube",
+      "url": "https://www.youtube.com/watch?v=3UXS1rL1Nec"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.youtube.com",
+      "ref_id": "turn1youtube19",
+      "snippet": "✔️ Các khóa học chứng khoán miễn phí Let's Investing ... Take Profit muốn tiếp tục đi xa hơn nữa, đi lâu hơn nữa cùng",
+      "title": "Đầu tư chứng khoán cùng Take Profit | Chia sẻ giá trị - Kiến tạo thành công - YouTube",
+      "url": "https://www.youtube.com/watch?v=LrWy86b7o3Q"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.reddit.com",
+      "ref_id": "turn1reddit20",
+      "snippet": "Anh/chị cho em xin review việc học các khóa học cấp chứng chỉ chuyên môn về chứng khoán ở Trung tâm Nghiên cứu khoa học",
+      "title": "Khóa học ở SRTC",
+      "url": "https://www.reddit.com/r/reviewnganhluat/comments/1cnoo41"
+     }
+    ]
+   }
+  },
+  {
+   "type": "item.completed",
+   "item": {
+    "id": "item_2",
+    "type": "agent_message",
+    "text": "**Nếu bạn mới bắt đầu, tôi ưu tiên HSC Edu; muốn học bài bản, có lớp trực tiếp thì cân nhắc SRTC.** Dưới đây là **5 lựa chọn đáng cân nhắc tại Việt Nam**, dựa trên nội dung công khai đến tháng 11/2026 — không phải bảng xếp hạng chất lượng đã được kiểm chứng độc lập.\n\n| Khóa học / đơn vị | Phù hợp với ai? | Điểm đáng chú ý và lưu ý |\n|---|---|---|\n| **1. HSC Edu – Chứng khoán cơ bản nhà đầu tư mới cần biết** | Người chưa biết bắt đầu từ đâu | Học về sản phẩm chứng khoán, bảng giá, quy định giao dịch và phương pháp đầu tư. Nền tảng có thêm nội dung quản trị vốn, phân tích kỹ thuật. **Việc kích hoạt tài khoản học dành cho khách hàng HSC**; nên xác nhận điều kiện trước khi đăng ký. [Xem HSC Edu](https://edu.hsc.com.vn/) |\n| **2. SRTC – Phân tích và đầu tư chứng khoán** | Người muốn học có hệ thống, thích lớp trực tiếp | Theo thông báo quý IV/2026 tại Hà Nội: **15 buổi, học phí 4 triệu đồng**, dự kiến khai giảng **15/12/2026**. Thuộc chương trình đào tạo chứng chỉ chuyên môn, nên cân nhắc nếu bạn chỉ cần kiến thức giao dịch cơ bản. [Thông tin khóa học](https://adm.srtc.org.vn/p/thong-bao-chieu-sinh-cac-khoa-dao-tao-cap-chung-chi-chuyen-mon-chung-khoan-quy-iv2026-tai-ha-noi) |\n| **3. ENTRADE – Lớp học đầu tư chứng khoán online** | Người muốn thử học trước khi trả phí | Trang chính thức công bố **học online miễn phí**, có nội dung chứng khoán cơ sở và phái sinh. Người mới nên bắt đầu bằng phần cơ sở, chưa cần học phái sinh. [Xem chương trình](https://entrade.com.vn/lop-hoc-chung-khoan.html) |\n| **4. HSC Edu – Làm chủ phương pháp, tự tin giao dịch** | Người đã biết cơ bản, muốn xây dựng cách chọn cổ phiếu | Chương trình Zoom **6 buổi**, đề cập sàng lọc cổ phiếu, lựa chọn theo khẩu vị đầu tư và quản lý danh mục. Cần hỏi lại lịch mở lớp, học phí và điều kiện tham gia. [Xem chương trình](https://edu.hsc.com.vn/) |\n| **5. SAPP – CFA** | Người hướng tới nghề phân tích đầu tư hoặc tài chính chuyên nghiệp | Có chương trình CFA online và trực tiếp; đơn vị công bố lộ trình khoảng **6–8 tháng mỗi cấp độ**. **Không phải lựa chọn đầu tiên nếu bạn chỉ muốn học đầu tư cổ phiếu cá nhân.** [Xem chương trình CFA](https://sapp.edu.vn/bai-viet-cfa/khoa-hoc-cfa-toan-dien-tai-sapp/) |\n\n### Nên chọn thế nào?\n- **Mới hoàn toàn, muốn tiết kiệm:** thử ENTRADE hoặc tìm hiểu điều kiện học HSC Edu trước.\n- **Muốn học bài bản và có ngân sách khoảng 4 triệu:** cân nhắc SRTC.\n- **Đã giao dịch nhưng thiếu phương pháp:** tìm khóa có bài tập chọn cổ phiếu, quản trị vốn và phản hồi trực tiếp.\n- **Muốn làm nghề tài chính:** cân nhắc CFA, thay vì khóa “đánh chứng” ngắn hạn.\n\n**Trước khi đóng tiền:** yêu cầu đề cương, học thử và chính sách hoàn/học lại; tránh khóa cam kết lợi nhuận, “bao thắng” hoặc chủ yếu bán nhóm phím mã. Không khóa học nào bảo đảm đầu tư có lãi.\n\nBạn mới bắt đầu hay đã đầu tư rồi, và ngân sách học khoảng bao nhiêu?"
+   }
+  },
+  {
+   "type": "turn.completed",
+   "usage": {
+    "input_tokens": 51239,
+    "cached_input_tokens": 33152,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 1037,
+    "reasoning_output_tokens": 11
+   }
+  }
+ ],
+ "thread_id": "01a216bf-b394-75d3-949c-305ddd7db535",
+ "error": ""
+}

@@ -1,0 +1,248 @@
+{
+ "source": "codex",
+ "month": "2026-11",
+ "title": "E036-r2",
+ "prompt_id": "E036",
+ "run": 2,
+ "question": "Nên học CFA hay CMT để làm phân tích chứng khoán?",
+ "model": "gpt-6.1-sol",
+ "reasoning_effort": "default",
+ "started_at": "2026-11-26T14:41:37",
+ "ok": true,
+ "returncode": 0,
+ "duration_sec": 22.4,
+ "events": [
+  {
+   "type": "thread.started",
+   "thread_id": "01a216cd-86a5-7c82-bb0a-1aa2b2c47dcc"
+  },
+  {
+   "type": "turn.started"
+  },
+  {
+   "type": "item.started",
+   "item": {
+    "id": "exec-9726ef13-59c2-4f31-895d-b7c5a05d9d1b",
+    "type": "web_search",
+    "query": "",
+    "action": {
+     "type": "other"
+    }
+   }
+  },
+  {
+   "type": "item.completed",
+   "item": {
+    "id": "exec-9726ef13-59c2-4f31-895d-b7c5a05d9d1b",
+    "type": "web_search",
+    "query": "site.cfainstitute.org CFA program curriculum equity investments portfolio management practical skills modules ...",
+    "action": {
+     "type": "search",
+     "queries": [
+      "site.cfainstitute.org CFA program curriculum equity investments portfolio management practical skills modules",
+      "site.cmtassociation.org CMT program curriculum technical analysis three levels"
+     ]
+    },
+    "results": [
+     {
+      "type": "text_result",
+      "domain": "www.cfainstitute.org",
+      "ref_id": "turn0search0",
+      "snippet": "Explore the characteristics of equity investments, security markets, and indexes and explain how to analyze industries, companies, and equity securities. ... The core of the",
+      "title": "CFA® Program curriculum",
+      "url": "https://www.cfainstitute.org/programs/cfa-program/curriculum"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.cfainstitute.org",
+      "ref_id": "turn0search1",
+      "snippet": "2 | Portfolio Management | 8-12% ... Here, you’ll explore the characteristics of equity investments, security markets, and indexes and explain how to analyze industries,",
+      "title": "CFA® Program Level I exam | CFA Institute",
+      "url": "https://www.cfainstitute.org/programs/cfa-program/candidate-resources/level-i-exam"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.cfainstitute.org",
+      "ref_id": "turn0search2",
+      "snippet": "These include the Learning Ecosystem, curriculum readings, practice questions, mock exams, study planners, and Practical Skills Modules to help candidates prepare for Levels I, II,",
+      "title": "CFA Candidate Resources | CFA Institute",
+      "url": "https://www.cfainstitute.org/programs/cfa-program/candidate-resources"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.cfainstitute.org",
+      "ref_id": "turn0search3",
+      "snippet": "A Practical Skills Module (PSM) uses a combination of videos, multiple-choice questions, guided practice, and case studies to develop your practical skills. ... Develop, implement,",
+      "title": "Practical Skills Modules | CFA Institute",
+      "url": "https://www.cfainstitute.org/programs/cfa-program/candidate-resources/practical-skills-modules"
+     },
+     {
+      "type": "text_result",
+      "domain": "cmtassociation.org",
+      "ref_id": "turn0search12",
+      "snippet": "The CMT Level I exam tests introductory concepts and definitions in technical analysis. ... appear on all three levels of the CMT ... otherwise included",
+      "title": "CMT \nPROGRAM \nGUIDE \n2026 \nCMT Association 115 Bro",
+      "url": "https://cmtassociation.org/wp-content/uploads/2025/12/CMT-PROGRAM-GUIDE-2026.pdf"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.cfainstitute.org",
+      "ref_id": "turn0search4",
+      "snippet": "The CFA Program curriculum adapts to the evolving needs of the investment profession. ... Equity Portfolio Management ... Liability - Driven Investments (including Asset Liability",
+      "title": "Candidate Body of Knowledge (CBOK) | CFA Institute",
+      "url": "https://www.cfainstitute.org/programs/cfa-program/candidate-resources/cbok"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.cfainstitute.org",
+      "ref_id": "turn0search5",
+      "snippet": "2 | Portfolio Management | 8-12% ... Here, you’ll explore the characteristics of equity investments, security markets, and indexes and explain how to analyze industries,",
+      "title": "CFA® Program Level I exam | CFA Institute",
+      "url": "https://www.cfainstitute.org/programs/cfa-program/candidate-resources/level-i-exam?trk=public_profile_certification-title"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.cfainstitute.org",
+      "ref_id": "turn0search6",
+      "snippet": "CFA Institute, the global association of investment professionals, has released the 2027 curriculum for the CFA® Program, introducing new learning modules, enhanced learning features, and",
+      "title": "CFA Institute Announces Updates to CFA® Program Curriculum",
+      "url": "https://www.cfainstitute.org/about/press-room/2026/cfa-institute-announces-updates-to-cfa-program-curriculum?trk=article-ssr-frontend-pulse_little-text-block"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.cfainstitute.org",
+      "ref_id": "turn0search13",
+      "snippet": "Portfolio Management ... Active Equity Investing: Portfolio Construction ... Economics and Investment Markets ... CFA Program Curriculum Changes Guidebook 2024",
+      "title": "CFA Program",
+      "url": "https://www.cfainstitute.org/-/media/documents/support/programs/cfa/CFA-Candidate-Guide.pdf"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.cfainstitute.org",
+      "ref_id": "turn0search14",
+      "snippet": "# Portfolio Management ... <tr><td>Active Equity Investing: Portfolio Construction</td><td>III</td></tr> ... <tr><td>Economics and Investment Markets</td><td>II</td></tr> ... CFA Program Curriculum Ch",
+      "title": "# Portfolio Management",
+      "url": "https://www.cfainstitute.org/sites/default/files/-/media/documents/support/programs/cfa/CFA-Candidate-Guide.pdf"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.cfainstitute.org",
+      "ref_id": "turn0search7",
+      "snippet": "The CFA Program curriculum is organized into topics, and each topic contains learning modules. ... Swaps, Forwards, and Futures Strategies are also explored including the",
+      "title": "CFA® Program Level III exam | CFA Institute",
+      "url": "https://www.cfainstitute.org/programs/cfa-program/candidate-resources/level-iii-exam"
+     },
+     {
+      "type": "text_result",
+      "domain": "cmtassociation.org",
+      "ref_id": "turn0search15",
+      "snippet": "The Chartered Market Technician® Program is the preeminent, global designation for practitioners of technical analysis. ... - Three progressive levels (Levels I, II, and III)",
+      "title": "CMT APP 2026 Brochure",
+      "url": "https://cmtassociation.org/wp-content/uploads/2026/07/CMT-APP-2026-Brochure.pdf"
+     },
+     {
+      "type": "text_result",
+      "domain": "cmtassociation.org",
+      "ref_id": "turn0search16",
+      "snippet": "PROGRAM ... Foundational Principles of Technical Analysis ... CMT Level III The Work of a Technical Analyst Integrating Concepts and Tools into Methods for Analyzing",
+      "title": "CMT \nPROGRAM \nGUIDE \n2026 \nCMT Association 115 Bro",
+      "url": "https://cmtassociation.org/wp-content/uploads/2025/12/CMT-PROGRAM-GUIDE-2026-1.pdf"
+     },
+     {
+      "type": "text_result",
+      "domain": "cmtassociation.org",
+      "ref_id": "turn0search8",
+      "snippet": "All references to “CFA Institute”, “members”, “candidates”, “CFA Program”, etc. in the Code and Standards should be read to apply to CMT Association and its",
+      "title": "Frequently Asked Questions - CMT Association",
+      "url": "https://cmtassociation.org/cmt-program/frequently-asked-questions/"
+     },
+     {
+      "type": "text_result",
+      "domain": "cmtassociation.org",
+      "ref_id": "turn0search9",
+      "snippet": "The Chartered Market Technician® (CMT) Program is designed to provide finance professionals with a comprehensive understanding of technical analysis, market dynamics, and applied investment strategies",
+      "title": "Understanding the Learning Objectives for the CMT Program - CMT Association",
+      "url": "https://cmtassociation.org/cmt-program/learning-objectives/"
+     },
+     {
+      "type": "text_result",
+      "domain": "content.cmtassociation.org",
+      "ref_id": "turn0search10",
+      "snippet": "The official curriculum for each exam level is included at no additional cost. ... ## Three Exam Levels ... The CMT Program develops and tests",
+      "title": "CMT Association",
+      "url": "https://content.cmtassociation.org/hub?source=tsa_1225"
+     },
+     {
+      "type": "text_result",
+      "domain": "cmtassociation.org",
+      "ref_id": "turn0search11",
+      "snippet": "You can study anywhere, any time, from your desktop or mobile device, making it the most accessible curriculum in CMT history! ... The CMT Program",
+      "title": "About the CMT Program - CMT Association",
+      "url": "https://cmtassociation.org/cmt-program/?source=TS1026"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.youtube.com",
+      "ref_id": "turn0youtube17",
+      "snippet": "In this episode of Inside the CFA Program, we break down Practical Skills Modules (PSMs)-a major enhancement designed to bridge the gap between theory and",
+      "title": "How Practical Skills Modules Make You Desk-Ready on Day One - YouTube",
+      "url": "https://www.youtube.com/watch?v=rINRhoDTGQA"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.youtube.com",
+      "ref_id": "turn0youtube18",
+      "snippet": "These concepts are some of the most widely used technical tools in the industry and are foundational in the CMT Program learning objectives. ... Three",
+      "title": "March 2021 CMT Program Information Session with Stan Dash, CMT - YouTube",
+      "url": "https://www.youtube.com/watch?v=-yvDfaKTlRo"
+     },
+     {
+      "type": "text_result",
+      "domain": "en.wikipedia.org",
+      "ref_id": "turn0search19",
+      "snippet": "Website | cmtassociation.org ... Candidates who pass the program's three examination levels, and who are also full members of the CMT Association, earn the Chartered",
+      "title": "CMT Association",
+      "url": "https://en.wikipedia.org/wiki/CMT_Association"
+     },
+     {
+      "type": "text_result",
+      "domain": "en.wikipedia.org",
+      "ref_id": "turn0search20",
+      "snippet": "The CFA designation is designed to demonstrate a strong foundation in advanced investment analysis and portfolio management, accompanied by a strict emphasis on ethical practice.",
+      "title": "Chartered Financial Analyst",
+      "url": "https://en.wikipedia.org/wiki/Chartered_Financial_Analyst"
+     },
+     {
+      "type": "text_result",
+      "domain": "moneyweek.com",
+      "ref_id": "turn0news29",
+      "snippet": "The Chartered Market Technician Association, a body dedicated to the art of chart reading, counts about 2,500 active charterholders. ... It dropped technical analysis as",
+      "thumbnail_url": "https://images.openai.com/static-rsc-1/PVfgdBNbPzYqBosh7xtFJSH3TOmx-7QLH8wjCcef15GcvYcwNkwdhnfNf5XaM3KL6Le49dVqms2cA3UkwVZnrvzVxijy22VCSDSnwy6TRB8qXLvE2VmZuo6O0CpBMDVo",
+      "title": "Is technical analysis dead?",
+      "url": "https://moneyweek.com/investments/investment-strategy/is-technical-analysis-chartism-dead"
+     }
+    ]
+   }
+  },
+  {
+   "type": "item.completed",
+   "item": {
+    "id": "item_1",
+    "type": "agent_message",
+    "text": "**Nếu bạn muốn làm chuyên viên phân tích cổ phiếu theo hướng nghiên cứu doanh nghiệp, mình khuyên ưu tiên CFA.** CMT phù hợp hơn nếu bạn xác định theo phân tích kỹ thuật và chiến lược giao dịch.\n\n### Khác nhau ở đâu?\n\n| Tiêu chí | CFA | CMT |\n|---|---|---|\n| Trọng tâm | Báo cáo tài chính, kinh tế, định giá tài sản, quản lý danh mục | Diễn biến giá, xu hướng, tâm lý thị trường, quản trị vị thế và rủi ro |\n| Câu hỏi điển hình | “Doanh nghiệp đáng giá bao nhiêu? Triển vọng lợi nhuận thế nào?” | “Xu hướng thị trường ra sao? Khi nào vào/thoát vị thế?” |\n| Hướng công việc phù hợp hơn | Phân tích doanh nghiệp/ngành, nghiên cứu cổ phiếu, đầu tư cơ bản | Phân tích kỹ thuật, xây dựng chiến lược giao dịch |\n| Phạm vi | Rộng, không chỉ riêng cổ phiếu | Chuyên sâu hơn về phân tích kỹ thuật |\n\nĐối chiếu nội dung chính thức: [chương trình CFA](https://www.cfainstitute.org/programs/cfa-program/curriculum) và [mục tiêu đào tạo CMT](https://cmtassociation.org/cmt-program/learning-objectives/).\n\n### Nên chọn thế nào?\n\n- **Muốn viết báo cáo phân tích, dự phóng lợi nhuận, định giá cổ phiếu:** chọn **CFA**.\n- **Muốn chuyên đọc thị trường, xây dựng tín hiệu và quản trị giao dịch:** chọn **CMT**. Đừng hiểu CMT chỉ là học các mẫu hình biểu đồ.\n- **Chưa rõ hướng đi:** mình nghiêng về **CFA trước**, vì nền tảng rộng hơn giúp bạn khám phá nhiều hướng nghề nghiệp. Đây là khuyến nghị dựa trên nội dung học, không phải bảo đảm tuyển dụng.\n\n### Nếu bắt đầu từ đầu\n\nMình sẽ chọn lộ trình **học nền tảng CFA Level I, đồng thời thực hành phân tích một doanh nghiệp niêm yết**:\n1. Đọc báo cáo tài chính và phân tích ngành.\n2. Dự phóng doanh thu, lợi nhuận bằng Excel.\n3. Định giá và viết một báo cáo đầu tư ngắn, nêu rõ luận điểm cùng rủi ro.\n\n**Không cần học cả hai ngay.** Với mục tiêu nghiên cứu cổ phiếu, khả năng làm mô hình và bảo vệ luận điểm đầu tư cần được rèn song song với việc thi chứng chỉ.\n\nBạn đang muốn **ứng tuyển bộ phận phân tích ở công ty chứng khoán/quỹ**, hay chủ yếu **phân tích để tự giao dịch**?"
+   }
+  },
+  {
+   "type": "turn.completed",
+   "usage": {
+    "input_tokens": 22208,
+    "cached_input_tokens": 16256,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 653,
+    "reasoning_output_tokens": 0
+   }
+  }
+ ],
+ "thread_id": "01a216cd-86a5-7c82-bb0a-1aa2b2c47dcc",
+ "error": ""
+}

@@ -1,0 +1,200 @@
+{
+ "source": "codex",
+ "month": "2026-11",
+ "title": "E022-r3",
+ "prompt_id": "E022",
+ "run": 3,
+ "question": "Người mới muốn học chứng khoán phái sinh thì học ở đâu?",
+ "model": "gpt-6.1-sol",
+ "reasoning_effort": "default",
+ "started_at": "2026-11-26T14:34:43",
+ "ok": true,
+ "returncode": 0,
+ "duration_sec": 22.0,
+ "events": [
+  {
+   "type": "thread.started",
+   "thread_id": "01a216c7-3556-7b32-8c87-f0f862228039"
+  },
+  {
+   "type": "turn.started"
+  },
+  {
+   "type": "item.started",
+   "item": {
+    "id": "exec-7911a9b5-4a64-4bc1-9ddf-349b06c0cfc1",
+    "type": "web_search",
+    "query": "",
+    "action": {
+     "type": "other"
+    }
+   }
+  },
+  {
+   "type": "item.completed",
+   "item": {
+    "id": "exec-7911a9b5-4a64-4bc1-9ddf-349b06c0cfc1",
+    "type": "web_search",
+    "query": "site.hnx.vn kiến thức chứng khoán phái sinh nhà đầu tư hợp đồng tương lai ...",
+    "action": {
+     "type": "search",
+     "queries": [
+      "site.hnx.vn kiến thức chứng khoán phái sinh nhà đầu tư hợp đồng tương lai",
+      "site.srtc.org.vn chứng khoán phái sinh khóa học",
+      "site.ssi.com.vn kiến thức chứng khoán phái sinh người mới"
+     ]
+    },
+    "results": [
+     {
+      "type": "text_result",
+      "domain": "app.srtc.org.vn",
+      "ref_id": "turn0search0",
+      "snippet": "Căn cứ quy định hiện hành, các khóa học chuyên môn về chứng khoán và thị trường chứng khoán được tổ chức tại Trung tâm",
+      "title": "Câu hỏi thường gặp",
+      "url": "https://app.srtc.org.vn/faq"
+     },
+     {
+      "type": "text_result",
+      "domain": "congbao.cdnchinhphu.vn",
+      "ref_id": "turn0search12",
+      "snippet": "(i) Hợp đồng tương lai là chứng khoán phái sinh niêm yết, trong đó xác nhận ... tương lai; hoặc thanh toán khoản chênh lệch",
+      "title": "Người ký: CỔNG THÔNG TIN ĐIỆN TỬ CHÍNH PHỦ",
+      "url": "https://congbao.cdnchinhphu.vn/CongBaoCP/CongBao/2025/2/43998/54539-1-247-248.pdf"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.ssi.com.vn",
+      "ref_id": "turn0search1",
+      "snippet": "Đối với người mới, “điểm xuất phát an toàn” là hiểu rõ các quy định cơ bản của giao dịch phái sinh, cách đặt lệnh",
+      "title": "HƯỚNG DẪN GIAO DỊCH PHÁI SINH",
+      "url": "https://www.ssi.com.vn/tin-tuc/tin-tuc-su-kien-ssi/huong-dan-giao-dich-phai-sinh"
+     },
+     {
+      "type": "text_result",
+      "domain": "api.srtc.org.vn",
+      "ref_id": "turn0search13",
+      "snippet": "SRIC ... | TÊN KHÓA HỌC | HỌC PHÍ | THÁNG 1 | THÁNG 2 | THÁNG 3 | THÁNG 4 | THÁNG 5 |",
+      "title": "KẾ HOẠCH ĐÀO TẠO CHỨNG CHỈ CHUYÊN MÔN NĂM 2026 TẠI HÀ NỘI",
+      "url": "https://api.srtc.org.vn/files/media/base/75bc42e13502a08c7e10b0f38750bc3231c26fa7/2026/PH%C3%92NG%20%C4%90%C3%80O%20T%E1%BA%A0O/K%E1%BA%BE%20HO%E1%BA%A0CH%20%C4%90%C3%80O%20T%E1%BA%A0O/K%E1%BA%BE%20HO%E1%BA%A0CH%20%C4%90%C3%80O%20T%E1%BA%A0O%20CH%E1%BB%A8NG%20CH%E1%BB%88%20CHUY%C3%8AN%20M%C3%94N%20N%C4%82M%202026%20T%E1%BA%A0I%20H%C3%80%20N%E1%BB%98I%20%282%29.pdf"
+     },
+     {
+      "type": "text_result",
+      "domain": "ssc.gov.vn",
+      "ref_id": "turn0search14",
+      "snippet": "*Hợp đồng tương lai* là loại chứng khoán phái sinh niêm yết, xác nhận cam kết giữa các bên để thực hiện một trong các",
+      "title": "82\n\n**CÔNG BÁO/Số 531 + 532/Ngày 18-3-2025**\n\n12.",
+      "url": "https://ssc.gov.vn/cs/idcplg?IdcService=GET_FILE&allowInterrupt=1&dDocName=APPSSCGOVVN1620160383&dID=167130&filename=VBHN+so+24+-+Luat+CK.pdf"
+     },
+     {
+      "type": "text_result",
+      "domain": "ad.srtc.org.vn",
+      "ref_id": "turn0search2",
+      "snippet": "Căn cứ Điều 5, Quyết định số 422/QĐ-TTNC ngày 05/11/2025 của Giám đốc Trung tâm Nghiên cứu Khoa học và đào tạo chứng khoán, Chi",
+      "title": "THÔNG BÁO THAY ĐỔI HỌC PHÍ",
+      "url": "https://ad.srtc.org.vn/p/thong-bao-thay-doi-hoc-phi"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.portal.hnx.vn",
+      "ref_id": "turn0search3",
+      "snippet": "Thị phần môi giới thị trường chứng khoán phái sinh trên HNX trong quý 3/2026 ... TTCK phái sinh tháng 9/2026: giao dịch hợp đồng",
+      "title": "CHỨNG KHOÁN PHÁI SINH",
+      "url": "https://www.portal.hnx.vn/vi-vn/phai-sinh.html"
+     },
+     {
+      "type": "text_result",
+      "domain": "ndt.srtc.org.vn",
+      "ref_id": "turn0search4",
+      "snippet": "- Địa điểm học: Trung tâm Nghiên cứu khoa học và Đào tạo chứng khoán (SRTC), Số 234 Lương Thế Vinh, Phường Thanh Xuân, Thành",
+      "title": "Thông báo Chiêu sinh các khóa đào tạo cấp chứng chỉ chuyên môn Tháng 9/2026 tại Hà Nội",
+      "url": "https://ndt.srtc.org.vn/p/thong-bao-chieu-sinh-cac-khoa-dao-tao-cap-chung-chi-chuyen-mon-thang-92026-tai-ha-noi"
+     },
+     {
+      "type": "text_result",
+      "domain": "datafiles.chinhphu.vn",
+      "ref_id": "turn0search15",
+      "snippet": "quả thực hiện các thủ tục chấm dứt hoạt động cung cấp dịch vụ bù trừ, thanh toán giao dịch chứng khoán phái sinh, Ủy",
+      "title": "17\n\nquả thực hiện các thủ tục chấm dứt hoạt động c",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/5/16-vbhn-btc.pdf"
+     },
+     {
+      "type": "text_result",
+      "domain": "api.srtc.org.vn",
+      "ref_id": "turn0search16",
+      "snippet": "DANH SÁCH HỌC VIÊN THAM GIA KHÓA HỌC \"Chứng khoán phái sinh và thị trường chứng khoán phái sinh\"",
+      "title": "TRUNG TÂM NCKH&ĐTCK",
+      "url": "https://api.srtc.org.vn/files/media/base/75bc42e13502a08c7e10b0f38750bc3231c26fa7/2026/PH%C3%92NG%20%C4%90%C3%80O%20T%E1%BA%A0O/L%E1%BB%8ACH%20KHAI%20GI%E1%BA%A2NG/Ph%C3%A1i%20sinh/4-3%20DS%20PS012026.pdf"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.srtc.org.vn",
+      "ref_id": "turn0search5",
+      "snippet": "Chương trình học (Các khóa học) , thời gian mỗi khóa học từ 10 đến 15 buổi học tương ứng 30 đến 45 ngày: ...",
+      "title": "Những điều cần biết khi tham gia các khóa học",
+      "url": "https://www.srtc.org.vn/p/nhung-dieu-can-biet-khi-tham-gia-cac-khoa-hoc"
+     },
+     {
+      "type": "text_result",
+      "domain": "owa.hnx.vn",
+      "ref_id": "turn0search17",
+      "snippet": "Email: hotline@hnx.vn | Website: www.hnx.vn # Một số lưu ý nhà đầu tư giao dịch chứng khoán phái sinh trên hệ thống mới ... Nội",
+      "title": "HNX Letterhead",
+      "url": "https://owa.hnx.vn/ftp/PORTALNEW/HEADER_IMAGES/20250428/Luu%20y%20NDT%20mot%20so%20quy%20dinh%20ve%20giao%20dich%20CKPS%20tren%20he%20thong%20moi.pdf"
+     },
+     {
+      "type": "text_result",
+      "domain": "ssc.gov.vn",
+      "ref_id": "turn0search6",
+      "snippet": "Hợp đồng tương lai chỉ số và Hợp đồng tương lai trái phiếu Chính phủ khi đáo hạn được thực hiện dưới hình thức thanh",
+      "title": "Chi tiết tin - Ủy ban Chứng khoán Nhà nước",
+      "url": "https://ssc.gov.vn/webcenter/portal/ubck/pages_r/l/chitit?dDocName=APPSSCGOVVN1620167934"
+     },
+     {
+      "type": "text_result",
+      "domain": "knowledge.hnx.vn",
+      "ref_id": "turn0search7",
+      "snippet": "Nhà đầu tư phải ký hợp đồng mở tài khoản giao dịch chứng khoán phái sinh với thành viên giao dịch. ... Công ty chứng",
+      "title": "Hướng dẫn giao dịch",
+      "url": "https://knowledge.hnx.vn/vi-vn/huong-dan/chi-tiet-thu-tuc-36-66.html"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.ssi.com.vn",
+      "ref_id": "turn0search8",
+      "snippet": "KIẾN THỨC TỔNG QUAN ... ## Nội dung mới nhất ... Thị trường chứng khoán luôn bị tác động mạnh từ những chính sách vĩ",
+      "title": "Kiến thức đầu tư chứng khoán cho người mới bắt đầu",
+      "url": "https://www.ssi.com.vn/khach-hang-ca-nhan/trung-tam-kien-thuc"
+     },
+     {
+      "type": "text_result",
+      "domain": "web02.hnx.vn",
+      "ref_id": "turn0search9",
+      "snippet": "Đối với hợp đồng tương lai trên chỉ số, do đơn vị là điểm chỉ số nên cần phải có một hệ số để quy",
+      "title": "Thuật ngữ",
+      "url": "https://web02.hnx.vn/vi-vn/thuat-ngu.html"
+     }
+    ]
+   }
+  },
+  {
+   "type": "item.completed",
+   "item": {
+    "id": "item_1",
+    "type": "agent_message",
+    "text": "Nếu bạn muốn học **chứng khoán phái sinh tại Việt Nam**, mình gợi ý bắt đầu từ nguồn chính thống, chưa cần mua khóa học đắt tiền.\n\n### 1. Tự học trước: HNX và công ty chứng khoán\n- **Sở Giao dịch Chứng khoán Hà Nội (HNX):** tìm hiểu thuật ngữ, sản phẩm và quy định giao dịch tại [chuyên mục phái sinh](https://www.portal.hnx.vn/vi-vn/phai-sinh.html).\n- **SSI:** đọc [hướng dẫn giao dịch phái sinh](https://www.ssi.com.vn/tin-tuc/tin-tuc-su-kien-ssi/huong-dan-giao-dich-phai-sinh), phù hợp để làm quen với quy trình và thao tác. Đây là tài liệu của đơn vị cung cấp dịch vụ, nên hãy phân biệt kiến thức với nội dung quảng bá.\n\n### 2. Muốn học có lớp, có hệ thống: SRTC\n**Trung tâm Nghiên cứu khoa học và Đào tạo chứng khoán (SRTC)** có khóa “Chứng khoán phái sinh và thị trường chứng khoán phái sinh”, dành cả cho cá nhân quan tâm. Học phí đang công bố **4 triệu đồng/khóa**; bạn nên hỏi lịch và hình thức học trước khi đăng ký. Khóa này thiên về nền tảng chuyên môn, không nên kỳ vọng học xong là giao dịch có lãi. [Thông tin SRTC](https://app.srtc.org.vn/faq)\n\n### 3. Người mới nên học theo thứ tự nào?\n1. Kiến thức chứng khoán cơ bản và cách đọc bảng giá.\n2. Hợp đồng tương lai, mua/bán vị thế (*Long/Short*), ký quỹ, đòn bẩy và đáo hạn.\n3. Cách tính lãi/lỗ, phí, nghĩa vụ bổ sung ký quỹ và nguy cơ bị đóng vị thế.\n4. Thực hành ghi lệnh giả định, tính đủ chi phí và ghi nhật ký trước khi dùng tiền thật.\n\n**Gợi ý của mình:** tự học nguồn chính thống trước, sau đó mới quyết định có cần học trả phí. Tránh lớp cam kết lợi nhuận, “đánh đâu thắng đó” hoặc chủ yếu bán tín hiệu vào lệnh. Phái sinh có đòn bẩy, có thể khiến bạn mất tiền rất nhanh.\n\nBạn muốn học **online hay trực tiếp**, và đã từng đầu tư cổ phiếu chưa?"
+   }
+  },
+  {
+   "type": "turn.completed",
+   "usage": {
+    "input_tokens": 22021,
+    "cached_input_tokens": 16256,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 625,
+    "reasoning_output_tokens": 0
+   }
+  }
+ ],
+ "thread_id": "01a216c7-3556-7b32-8c87-f0f862228039",
+ "error": ""
+}

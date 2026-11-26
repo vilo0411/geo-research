@@ -1,0 +1,230 @@
+{
+ "source": "codex",
+ "month": "2026-11",
+ "title": "E026-r1",
+ "prompt_id": "E026",
+ "run": 1,
+ "question": "Có khóa học nào dạy đầu tư trái phiếu cho cá nhân không?",
+ "model": "gpt-6.1-sol",
+ "reasoning_effort": "default",
+ "started_at": "2026-11-26T14:36:22",
+ "ok": true,
+ "returncode": 0,
+ "duration_sec": 21.3,
+ "events": [
+  {
+   "type": "thread.started",
+   "thread_id": "01a216c8-b6ba-7023-8123-af025322a5e5"
+  },
+  {
+   "type": "turn.started"
+  },
+  {
+   "type": "item.started",
+   "item": {
+    "id": "exec-572c661f-5b2d-4b9c-b96e-e89e3eb9eee9",
+    "type": "web_search",
+    "query": "",
+    "action": {
+     "type": "other"
+    }
+   }
+  },
+  {
+   "type": "item.completed",
+   "item": {
+    "id": "exec-572c661f-5b2d-4b9c-b96e-e89e3eb9eee9",
+    "type": "web_search",
+    "query": "khóa học đầu tư trái phiếu cá nhân HSC VNDIRECT trái phiếu khóa học ...",
+    "action": {
+     "type": "search",
+     "queries": [
+      "khóa học đầu tư trái phiếu cá nhân HSC VNDIRECT trái phiếu khóa học",
+      "khóa học trái phiếu nhà đầu tư cá nhân bond academy Việt Nam"
+     ]
+    },
+    "results": [
+     {
+      "type": "text_result",
+      "domain": "www.hsc.com.vn",
+      "ref_id": "turn0search0",
+      "snippet": "HSC cung cấp trọn bộ sản phẩm đầu tư bao gồm cổ phiếu, trái phiếu, phái sinh và chứng quyền có bảo đảm, giúp khách",
+      "title": "Khách hàng Cá nhân | HSC",
+      "url": "https://www.hsc.com.vn/vi/khach-hang-ca-nhan"
+     },
+     {
+      "type": "text_result",
+      "domain": "dautu.vndirect.com.vn",
+      "ref_id": "turn0search1",
+      "snippet": "# Khóa học đầu tư ... * VNDIRECT Securities Corporation",
+      "title": "Khóa học đầu tư - Đầu tư tài chính cùng VNDIRECT",
+      "url": "https://dautu.vndirect.com.vn/khoa-hoc-dau-tu/"
+     },
+     {
+      "type": "text_result",
+      "domain": "studyvn.academy",
+      "ref_id": "turn0search2",
+      "snippet": "Investing In Bonds: The Complete Bond Investing Course! ... Phụ đề Việt chất lượng cao Phụ đề tiếng Anh Bán chạy Đánh giá cao ...",
+      "title": "Đầu Tư Trái Phiếu: Khóa Học Toàn Diện Về Đầu Tư Trái Phiếu! | Steve Ballinger, MBA | Khóa học online giá tốt - studyvn.academy",
+      "url": "https://studyvn.academy/investing-in-bonds-the-complete-bond-investing-course/"
+     },
+     {
+      "type": "text_result",
+      "domain": "support.vndirect.com.vn",
+      "ref_id": "turn0search3",
+      "snippet": "Lợi nhuận từ trái phiếu đến từ lãi suất mà doanh nghiệp trả hàng năm cho nhà đầu tư. ... Khi trái phiếu đáo hạn,",
+      "title": "Hướng dẫn đầu tư chứng khoán cho người mới bắt đầu – TRUNG TÂM HỖ TRỢ VNDIRECT",
+      "url": "https://support.vndirect.com.vn/hc/vi/articles/38911970512025-H%C6%B0%E1%BB%9Bng-d%E1%BA%ABn-%C4%91%E1%BA%A7u-t%C6%B0-ch%E1%BB%A9ng-kho%C3%A1n-cho-ng%C6%B0%E1%BB%9Di-m%E1%BB%9Bi-b%E1%BA%AFt-%C4%91%E1%BA%A7u"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.vndirect.com.vn",
+      "ref_id": "turn0search12",
+      "snippet": "### Câu 1: Ai có thể đăng ký mua trái phiếu phát hành ra công chúng của VNDIRECT? ... **Đối với nhà đầu tư cá",
+      "title": "Microsoft Word - 20251202. FAQ  VND PO.docx",
+      "url": "https://www.vndirect.com.vn/Cau-hoi-thuong-gap-VND-PO.pdf"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.vndirect.com.vn",
+      "ref_id": "turn0search4",
+      "snippet": "Dịch vụ tư vấn tài chính cá nhân cung cấp cho khách hàng các kiến thức đầu tư và kỹ năng Quản lý tài sản",
+      "title": "Tư vấn Lập kế hoạch tài chính đầu tư - Wealth Planning - VNDIRECTVNDIRECT",
+      "url": "https://www.vndirect.com.vn/san-pham-ca-nhan/dich-vu-dau-tu/tu-van-lap-ke-hoach-tai-chinh-dau-tu/"
+     },
+     {
+      "type": "text_result",
+      "domain": "vbma.org.vn",
+      "ref_id": "turn0search5",
+      "snippet": "# Vietnam Bond Market Association ... Khóa học Nền tảng cơ bản của thị trường trái phiếu được VBMA tổ chức vào ngày 11, 12",
+      "url": "https://vbma.org.vn/vi/event/training-course-fixed-income-fundamentals"
+     },
+     {
+      "type": "text_result",
+      "domain": "sapp.edu.vn",
+      "ref_id": "turn0search6",
+      "snippet": "Video bài giảng thật từ lớp CFA tại SAPP Academy giúp bạn hiểu bản chất trái phiếu, cấu trúc dòng tiền và cách thị trường",
+      "title": "Bộ video học thử Offline Fixed Income",
+      "url": "https://sapp.edu.vn/tai-lieu-cfa/bo-video-hoc-thu-offline-fixed-income/"
+     },
+     {
+      "type": "text_result",
+      "domain": "online.hsc.com.vn",
+      "ref_id": "turn0search7",
+      "snippet": "Bước 1: Khách hàng đăng nhập vào hệ thống giao dịch trái phiếu bond.hsc.com.vn và lựa chọn trái phiếu muốn mua. ... Bước 3: Sau",
+      "title": "Hướng dẫn đặt lệnh mua trái phiếu",
+      "url": "https://online.hsc.com.vn/amp/tin-tuc/trai-phieu/huong-dan-dat-lenh-mua-trai-phieu.html"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.hsc.com.vn",
+      "ref_id": "turn0search8",
+      "snippet": "Giao dịch từ thứ Hai đến thứ Sáu hàng tuần, trừ các ngày nghỉ theo quy định của Bộ luật Lao động và những ngày",
+      "title": "Hướng dẫn khách hàng | HSC",
+      "url": "https://www.hsc.com.vn/vi/huong-dan-khach-hang?article=quy-dinh-giao-dich-trai-phieu-rieng-le"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.vndirect.com.vn",
+      "ref_id": "turn0search13",
+      "snippet": "(ii) 02 (hai) Giấy Đăng Ký Mua Trái Phiếu đã được điền đầy đủ thông tin, ký đóng dấu và ghi rõ họ tên Người",
+      "title": "Microsoft Word - 2025 11 19 Huong dan dat mua trai phieu VND 2025",
+      "url": "https://www.vndirect.com.vn/Huong-dan-dat-mua-TP-VND-2025.pdf"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.vndirect.com.vn",
+      "ref_id": "turn0search9",
+      "snippet": "Nhà đầu tư cá nhân nắm giữ TPDN có thể giao dịch, chuyển nhượng trái phiếu để đáp ứng mục tiêu về lợi nhuận, thanh",
+      "title": "Trái phiếu - VNDIRECT",
+      "url": "https://www.vndirect.com.vn/trai-phieu/"
+     },
+     {
+      "type": "text_result",
+      "domain": "support.vndirect.com.vn",
+      "ref_id": "turn0search10",
+      "snippet": "* VBOND là sản phẩm đầu tư trái phiếu của các doanh nghiệp uy tín, do VNDIRECT phân phối. ... * Trái phiếu doanh nghiệp",
+      "title": "Dịch vụ đầu tư VNDGO – TRUNG TÂM HỖ TRỢ VNDIRECT",
+      "url": "https://support.vndirect.com.vn/hc/vi/articles/38689743115161-D%E1%BB%8Bch-v%E1%BB%A5-%C4%91%E1%BA%A7u-t%C6%B0-VNDGO"
+     },
+     {
+      "type": "text_result",
+      "domain": "vnexpress.net",
+      "ref_id": "turn0search11",
+      "snippet": "Dòng tiền từ các \"nhà đầu tư số không\" góp phần giữ cho thị trường cân bằng trước áp lực bán ròng của khối ngoại",
+      "title": "VNDirect hỗ trợ kiến thức quản lý tài chính cho nhà đầu tư - Báo VnExpress Kinh doanh",
+      "url": "https://vnexpress.net/vndirect-ho-tro-kien-thuc-quan-ly-tai-chinh-cho-nha-dau-tu-4124812.html"
+     },
+     {
+      "type": "text_result",
+      "domain": "vbma.org.vn",
+      "ref_id": "turn0search14",
+      "snippet": "Trong hai ngày 3 và 4 tháng 6 năm 2025 tại Hà Nội, Hiệp hội Thị trường Trái phiếu Việt Nam (VBMA) đã tổ chức",
+      "title": "Bản tin hoạt động VBMA - 6/2025",
+      "url": "https://vbma.org.vn/storage/reports/July2025/VIE%20-%20VBMA%20Ban%20tin%20hoat%20dong%20thang%206.2025.pdf"
+     },
+     {
+      "type": "text_result",
+      "domain": "vbma.org.vn",
+      "ref_id": "turn0search15",
+      "snippet": "VBMA sẽ phối hợp với Ngân hàng Phát triển châu Á (ADB), Ban Thư ký ASEAN và NRI Consulting & Solutions (Thailand) dự kiến tổ",
+      "title": "Bản tin hoạt động VBMA - 08/2023",
+      "url": "https://vbma.org.vn/storage/reports/September2023/VIE%20-%20VBMA%20Ban%20tin%20hoat%20dong%20thang%2008.2023.pdf"
+     },
+     {
+      "type": "text_result",
+      "domain": "static2.vietstock.vn",
+      "ref_id": "turn0search16",
+      "snippet": "- Trước khi mua Trái Phiếu (cả trên thị trường sơ cấp và thứ cấp), nhà đầu tư chứng khoán chuyên nghiệp là cá nhân",
+      "title": "- Tiếp cận đầy đủ nội dung công bố thông tin của Tổ Chức Phát Hành; hiểu rõ điều kiện, điều khoản Trái Phiếu và các cam kết khác của Tổ Chức Phát Hành trước khi quyết định mua và giao dịch trái phiếu.",
+      "url": "https://static2.vietstock.vn/vietstock/2026/10/30/20261029___cre___nqhdqt_thong_qua_phuong_an_phat_hanh_trai_phieu_rieng_le.pdf"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.vndirect.com.vn",
+      "ref_id": "turn0search17",
+      "snippet": "Cùng với đó, mỗi cá nhân làm việc tại VNDIRECT đều được quan tâm, đào tạo và định hướng để tìm ra con đường phát",
+      "title": "CÔNG TY CỔ PHẦN CHỨNG KHOÁN VNDIRECT",
+      "url": "https://www.vndirect.com.vn/5.-Ban-Cao-Bach-VND.pdf"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.youtube.com",
+      "ref_id": "turn0youtube18",
+      "snippet": "\"Chứng Khoán Cơ Bản Cho Nhà Đầu Tư Mới\" là khóa học do HscEdu thiết kế để chuẩn bị cho các nhà đầu tư mới",
+      "title": "HscEdu - Tìm Hiểu Về Đầu tư Chứng Khoán - YouTube",
+      "url": "https://www.youtube.com/watch?v=0UI7X7Fr5OE"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.youtube.com",
+      "ref_id": "turn0youtube19",
+      "snippet": "Chỉ trong vài phút, bạn sẽ hiểu tại sao trái phiếu được ví như \"người cho vay thông minh\" với thu nhập ổn định, trong",
+      "title": "#7. Phân Biệt Cổ Phiếu và Trái Phiếu - YouTube",
+      "url": "https://www.youtube.com/watch?v=5X1jVQ8DI6o"
+     }
+    ]
+   }
+  },
+  {
+   "type": "item.completed",
+   "item": {
+    "id": "item_1",
+    "type": "agent_message",
+    "text": "**Có nhé.** Với mục tiêu đầu tư cá nhân, bạn có thể tham khảo các lựa chọn sau — nhưng cần phân biệt khóa chuyên về trái phiếu với khóa tài chính tổng quát:\n\n| Lựa chọn | Nội dung và mức độ phù hợp |\n|---|---|\n| **SAPP Academy – video học thử Fixed Income** | Có video miễn phí về đặc điểm trái phiếu, cấu trúc dòng tiền và định giá. Phù hợp học thử kiến thức nền; đây là một phần chương trình CFA, không phải khóa riêng hướng dẫn đầu tư cá nhân. [Xem chương trình](https://sapp.edu.vn/tai-lieu-cfa/bo-video-hoc-thu-offline-fixed-income/) |\n| **VBMA – Nền tảng cơ bản của thị trường trái phiếu** | Học về thị trường, trái phiếu chính phủ, trái phiếu doanh nghiệp và phân tích công cụ thu nhập cố định. **Thông báo mình tìm được là khóa tháng 11/2024, đã kết thúc**; cần hỏi VBMA về đợt mới và việc nhận học viên cá nhân. [Thông tin khóa](https://vbma.org.vn/vi/event/training-course-fixed-income-fundamentals) |\n| **VNDIRECT – chương trình đào tạo tài chính cá nhân** | Có nội dung về các kênh đầu tư, phân bổ tài sản và quản trị rủi ro. Phù hợp người mới, nhưng trang giới thiệu **không xác nhận có khóa trái phiếu độc lập**; cần hỏi lịch học, học phí và đề cương. [Thông tin chương trình](https://www.vndirect.com.vn/san-pham-ca-nhan/dich-vu-dau-tu/tu-van-lap-ke-hoach-tai-chinh-dau-tu/) |\n\n**Theo mình, nên học thử miễn phí trước.** Khi chọn khóa trả phí, hãy ưu tiên nội dung: phân biệt lãi coupon với lợi suất thực nhận, đánh giá khả năng trả nợ của doanh nghiệp, rủi ro thanh khoản và đọc điều khoản trái phiếu — thay vì chỉ giới thiệu sản phẩm để mua.\n\nBạn muốn học **bằng tiếng Việt, online**, hay có thể học bằng tiếng Anh?"
+   }
+  },
+  {
+   "type": "turn.completed",
+   "usage": {
+    "input_tokens": 26264,
+    "cached_input_tokens": 13568,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 590,
+    "reasoning_output_tokens": 0
+   }
+  }
+ ],
+ "thread_id": "01a216c8-b6ba-7023-8123-af025322a5e5",
+ "error": ""
+}

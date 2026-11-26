@@ -1,0 +1,571 @@
+{
+ "source": "codex",
+ "month": "2026-11",
+ "title": "E017-r2",
+ "prompt_id": "E017",
+ "run": 2,
+ "question": "Nền tảng học tài chính và đầu tư online nào tốt ở Việt Nam?",
+ "model": "gpt-6.1-sol",
+ "reasoning_effort": "default",
+ "started_at": "2026-11-26T14:31:38",
+ "ok": true,
+ "returncode": 0,
+ "duration_sec": 36.9,
+ "events": [
+  {
+   "type": "thread.started",
+   "thread_id": "01a216c4-6121-7cc3-a45a-0d1a91a456c1"
+  },
+  {
+   "type": "turn.started"
+  },
+  {
+   "type": "item.started",
+   "item": {
+    "id": "exec-a922da20-dd2c-40ac-9bd2-3524ef5f9230",
+    "type": "web_search",
+    "query": "",
+    "action": {
+     "type": "other"
+    }
+   }
+  },
+  {
+   "type": "item.completed",
+   "item": {
+    "id": "exec-a922da20-dd2c-40ac-9bd2-3524ef5f9230",
+    "type": "web_search",
+    "query": "site.sapp.edu.vn CFA học online ...",
+    "action": {
+     "type": "search",
+     "queries": [
+      "site.sapp.edu.vn CFA học online",
+      "site.ftmsglobal.edu.vn CFA online",
+      "site.vietstock.vn khóa học online chứng khoán",
+      "site.ssi.com.vn học chứng khoán online miễn phí"
+     ]
+    },
+    "results": [
+     {
+      "type": "text_result",
+      "domain": "sapp.edu.vn",
+      "ref_id": "turn0search0",
+      "snippet": "Chương trình CFA Online tại SAPP được thiết kế toàn diện, chuyên nghiệp theo Khung giáo dục toàn cầu (UDL), tiên phong trong việc sử",
+      "title": "Khoá học CFA Online",
+      "url": "https://sapp.edu.vn/khoa-hoc-cfa-online/"
+     },
+     {
+      "type": "text_result",
+      "domain": "knowledge.sapp.edu.vn",
+      "ref_id": "turn0search1",
+      "snippet": "# Chính sách cam kết chất lượng đầu ra & quyền lợi theo hình thức học CFA tại SAPP ... Hình thức học tập trực",
+      "title": "Chính sách cam kết chất lượng đầu ra & quyền lợi theo hình thức học CFA tại SAPP",
+      "url": "https://knowledge.sapp.edu.vn/migration/knowledge/ch%C3%ADnh-s%C3%A1ch-cam-k%E1%BA%BFt-ch%E1%BA%A5t-l%C6%B0%E1%BB%A3ng-%C4%91%E1%BA%A7u-ra-quy%E1%BB%81n-l%E1%BB%A3i-theo-h%C3%ACnh-th%E1%BB%A9c-h%E1%BB%8Dc-cfa-t%E1%BA%A1i-sapp"
+     },
+     {
+      "type": "text_result",
+      "domain": "payment.sapp.edu.vn",
+      "ref_id": "turn0search2",
+      "snippet": "## CÁC KHOÁ HỌC CFA ONLINE tại SAPP Academy ... Email:support@sapp.edu.vn",
+      "title": "SAPP Checkout",
+      "url": "https://payment.sapp.edu.vn/"
+     },
+     {
+      "type": "text_result",
+      "domain": "sapp.edu.vn",
+      "ref_id": "turn0search3",
+      "snippet": "LMS là nền tảng học tập trực tuyến tại SAPP dành cho học viên khóa học CFA level 1 offline và các khóa CFA online.",
+      "title": "Dịch vụ chăm sóc học viên SAPP Academy",
+      "url": "https://sapp.edu.vn/dich-vu-cham-soc-hoc-vien-sapp-academy/"
+     },
+     {
+      "type": "text_result",
+      "domain": "sapp.edu.vn",
+      "ref_id": "turn0search4",
+      "snippet": "Khóa học CFA tại SAPP được thiết kế theo lộ trình từ 6 đến 8 tháng cho mỗi cấp độ (Level 1, 2, 3), bám",
+      "title": "Khóa học CFA tại SAPP: Giải pháp toàn diện giúp bạn chinh phục kỳ thi CFA ngay từ lần đầu",
+      "url": "https://sapp.edu.vn/bai-viet-cfa/khoa-hoc-cfa-toan-dien-tai-sapp/"
+     },
+     {
+      "type": "text_result",
+      "domain": "sapp.edu.vn",
+      "ref_id": "turn0search5",
+      "snippet": "Xuất phát điểm không phải là sinh viên chuyên ngành Tài chính, Quân lựa chọn bắt đầu hành trình CFA với khóa học Online tại",
+      "title": "Sinh Viên Trái Ngành Vượt “Chông Gai”, Chinh Phục CFA Level 1 Nhờ Khóa Học CFA Online Tại SAPP Academy",
+      "url": "https://sapp.edu.vn/hoc-vien-cfa/sinh-vien-trai-nganh-vuot-chong-gai-chinh-phuc-cfa-level-1-nho-khoa-hoc-cfa-online-tai-sapp-academy/"
+     },
+     {
+      "type": "text_result",
+      "domain": "new.ftmsglobal.edu.vn",
+      "ref_id": "turn0search6",
+      "snippet": "Với chương trình đào tạo chất lượng và hỗ trợ tận tình, FTMS tự hào có tỉ lệ học viên đỗ kỳ thi CFA cao.",
+      "title": "Tổng Quan Về CFA",
+      "url": "https://new.ftmsglobal.edu.vn/khoa-hoc-cfa"
+     },
+     {
+      "type": "text_result",
+      "domain": "ftmsglobal.edu.vn",
+      "ref_id": "turn0search7",
+      "snippet": "Học CFA Level I online: Hành trình đạt 1.835 điểm của Thiện Nhân tại FTMS Global ... info@ftmsglobal.edu.vn",
+      "title": "FTMS Global",
+      "url": "https://ftmsglobal.edu.vn/"
+     },
+     {
+      "type": "text_result",
+      "domain": "sapp.edu.vn",
+      "ref_id": "turn0search8",
+      "snippet": "Với triết lý “Advance your Career – Nâng tầm sự nghiệp”, SAPP Academy – Học viện đào tạo CFA hàng đầu Việt Nam thường xuyên",
+      "title": "Sự kiện CFA - SAPP Academy",
+      "url": "https://sapp.edu.vn/su-kien/su-kien-cfa/"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.youtube.com",
+      "ref_id": "turn0youtube12",
+      "snippet": "By: SAPP Academy - Học viện đào tạo CFA (3670 followers) ... ✅ Study Online on the exclusive LMS PRO platform: For those who are",
+      "title": "Introducing CFA course at SAPP - YouTube",
+      "url": "https://www.youtube.com/watch?v=Koo6iTWm1zk"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.youtube.com",
+      "ref_id": "turn0youtube13",
+      "snippet": "By: SAPP Academy - Học viện đào tạo CFA (3670 followers) ... Understanding the problems learners face, SAPP Academy - a training unit accredited by",
+      "title": "Remove the Barriers to Studying for the CFA with the LMS Pro Platform: “New Interface - New Featu... - YouTube",
+      "url": "https://www.youtube.com/watch?v=NhRKe4UTMls"
+     },
+     {
+      "type": "text_result",
+      "domain": "sapp.edu.vn",
+      "ref_id": "turn0search9",
+      "snippet": "##### Nhận Kết Quả Online ... ##### Xây Dựng Lộ Trình Học CFA ... https://sapp.edu.vn/khoa-hoc-cfa/",
+      "title": "Kiểm tra năng lực đầu vào CFA MIỄN PHÍ - SAPP Academy",
+      "url": "https://sapp.edu.vn/kiem-tra-trinh-do-cfa-mien-phi-tu-sapp-academy/"
+     },
+     {
+      "type": "text_result",
+      "domain": "sapp.edu.vn",
+      "ref_id": "turn0search10",
+      "snippet": "# Lịch khai giảng CFA Tên khóa học | Hình thức học | Ngày khai giảng | Lịch học | Địa điểm",
+      "title": "Lịch khai giảng khoá học CFA - SAPP Academy",
+      "url": "https://sapp.edu.vn/lich-khai-giang-va-uu-dai-hoc-phi-cfa/"
+     },
+     {
+      "type": "text_result",
+      "domain": "sapp.edu.vn",
+      "ref_id": "turn0search11",
+      "snippet": "Học viên SAPP pass Level 1 lần đầu ... ### CFA Online Recorded ... Phần 2 của workshop chia sẻ trực tiếp kinh nghiệm học",
+      "title": "Workshop - International Finance Skillset & Pathway",
+      "url": "https://sapp.edu.vn/su-kien-cfa/workshop-international-finance-skillset-pathway/"
+     },
+     {
+      "type": "text_result",
+      "domain": "static2.vietstock.vn",
+      "ref_id": "turn0search14",
+      "snippet": "Ảnh minh họa các poster/workshop đào tạo nội bộ của Rồng Việt, gồm nhiều banner có chân dung diễn giả và tiêu đề như “Bạn",
+      "title": "CHƯƠNG 3 - HOẠT ĐỘNG KINH DOANH NĂM 2025",
+      "url": "https://static2.vietstock.vn/vietstock/2026/3/20/m88_20260320_vdsc_bao_cao_thuong_nien_nam_20251774000180650w4uhpwmx.pdf"
+     },
+     {
+      "type": "text_result",
+      "domain": "page.sapp.edu.vn",
+      "ref_id": "turn0search15",
+      "snippet": "Text box: “Để thành công với CFA level I, ngoài việc tham gia các hoạt động học tập do SAPP tổ chức, còn đòi hỏi",
+      "title": "PowerPoint Presentation",
+      "url": "https://page.sapp.edu.vn/hubfs/SAPP%20Gi%E1%BA%A3i%20ph%C3%A1p%20h%E1%BB%8Dc%20t%E1%BA%ADp%20CFA%20level%201.pdf"
+     },
+     {
+      "type": "text_result",
+      "domain": "page.sapp.edu.vn",
+      "ref_id": "turn0search16",
+      "snippet": "KHOÁ HỌC CFA PHÂN TÍCH ĐẦU TƯ TÀI CHÍNH 12 ... support@sapp.edu.vn",
+      "title": "Brochure CFA-superfinal",
+      "url": "https://page.sapp.edu.vn/hubfs/%5BSAPP%20Academy%5D%20Brochure%20CFA%20.pdf"
+     },
+     {
+      "type": "text_result",
+      "domain": "static1.vietstock.vn",
+      "ref_id": "turn0search17",
+      "snippet": "Ngay từ những phiên giao dịch đầu tiên của thị trường chứng khoán Việt Nam, đội ngũ những nhà sáng lập Vietstock đã ấp ủ",
+      "title": "5. Về Vietstock",
+      "url": "https://static1.vietstock.vn/vietstock/2025/VSTF_Huong_dan_su_dung_2025.pdf"
+     },
+     {
+      "type": "text_result",
+      "domain": "static2.vietstock.vn",
+      "ref_id": "turn0search18",
+      "snippet": "<th>Chương trình/Khóa học</th> ... <th>Số lượng học viên</th> ... <tr><td>Lệ phí cấp Chứng chỉ hành nghề chứng khoán</td><td>UBCKNN</td><td>21</td><td>18.000.000</td></tr> ... <tr><td>Tư vấn tài chính",
+      "title": "<table id=\"e1\">",
+      "url": "https://static2.vietstock.vn/vietstock/2026/4/10/m88_20260410_vi_shs_bao_cao_thuong_nien_20251775819046877tsmnbxjf.pdf"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.ssi.com.vn",
+      "ref_id": "turn0search19",
+      "snippet": "**Hàng hóa, dịch vụ khuyến mại:** Dịch vụ mở tài khoản giao dịch chứng khoán được cung cấp trên các nền tảng giao dịch của",
+      "title": "<visual_element id=\"e1\">",
+      "url": "https://www.ssi.com.vn/upload/files/News/DS%20Th%E1%BB%83%20l%E1%BB%87%20Investor%20type%2020260528_Final%201.pdf"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.reddit.com",
+      "ref_id": "turn0reddit20",
+      "snippet": "Ví dụ như CFA Level 1 thì bao gồm 73 chủ đề và được chia thành 10 môn học với tỷ trọng câu hỏi của",
+      "title": "Ai ở đây đang hoặc đã học CFA chưa ạ",
+      "url": "https://www.reddit.com/r/vozforums/comments/1bk460t"
+     }
+    ]
+   }
+  },
+  {
+   "type": "item.started",
+   "item": {
+    "id": "exec-25ad9336-407c-4c92-b44c-bf21d9b8c910",
+    "type": "web_search",
+    "query": "",
+    "action": {
+     "type": "other"
+    }
+   }
+  },
+  {
+   "type": "item.completed",
+   "item": {
+    "id": "exec-25ad9336-407c-4c92-b44c-bf21d9b8c910",
+    "type": "web_search",
+    "query": "site.ssi.com.vn \"đào tạo\" \"miễn phí\" \"online\" ...",
+    "action": {
+     "type": "search",
+     "queries": [
+      "site.ssi.com.vn \"đào tạo\" \"miễn phí\" \"online\"",
+      "site.vndirect.com.vn \"D Academy\" khóa học",
+      "site.vietstock.vn \"đào tạo\" \"trực tuyến\"",
+      "site.finhay.com.vn \"tài chính cá nhân\" \"kiến thức\""
+     ]
+    },
+    "results": [
+     {
+      "type": "text_result",
+      "domain": "www.finhay.com.vn",
+      "ref_id": "turn1search0",
+      "snippet": "Tình trạng \"chưa hết tháng đã hết lương\", những khoản nợ thẻ tín dụng vượt tầm kiểm soát, hay sự loay hoay không biết bắt",
+      "title": "Top 5 khoá học tài chính cá nhân \"đáng đồng tiền bát gạo\" giúp bạn chinh phục tự do tài chính",
+      "url": "https://www.finhay.com.vn/khoa-hoc-tai-chinh-ca-nhan"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.youtube.com",
+      "ref_id": "turn1youtube12",
+      "snippet": "Finhay \"Finhay Viet Nam\" \"kiến thức tài chính\" finhay \"kien thuc tai chinh\" \"đầu tư chứng khoán\" \"chứng khoán finhay\" \"tài chính cá nhân\" ...",
+      "title": "Finhay - YouTube",
+      "url": "https://www.youtube.com/channel/UCv1FN7s-u61QxMIDJcCmfRg"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.finhay.com.vn",
+      "ref_id": "turn1search1",
+      "snippet": "Đối với Finhay, ESG không đơn thuần là một trách nhiệm phải thực hiện, mà là lời cam kết mạnh mẽ trong việc kiến tạo",
+      "title": "ESG",
+      "url": "https://www.finhay.com.vn/esg"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.finhay.com.vn",
+      "ref_id": "turn1search2",
+      "snippet": "👉 Bắt đầu hành trình quản lý tài chính cá nhân — đầu tư từ 100.000đ tại Finhay ... Học liên tục — Đọc blog",
+      "title": "Quản lý tài chính cá nhân 2026 — Hướng dẫn toàn diện từ A-Z",
+      "url": "https://www.finhay.com.vn/quan-ly-tai-chinh-ca-nhan-2026-huong-dan"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.finhay.com.vn",
+      "ref_id": "turn1search3",
+      "snippet": "Đặc điểm này mang lại sự đảm bảo tuyệt đối về tính chuyên môn và độ tin cậy pháp lý cho hệ sinh thái Finhay",
+      "title": "Top 5 kênh học quản lý tài chính cá nhân",
+      "url": "https://www.finhay.com.vn/kenh-hoc-quan-ly-tai-chinh-ca-nhan"
+     },
+     {
+      "type": "text_result",
+      "domain": "daotaonganhan.hvtc.edu.vn",
+      "ref_id": "turn1search4",
+      "snippet": "[Button: Đối tượng là sinh viên] [Button: Đối tượng là tự do] STT | Tên đợt xét | Ngày bắt đầu | Ngày kết thúc",
+      "title": "Phần mềm đào tạo trực tuyến",
+      "url": "https://daotaonganhan.hvtc.edu.vn/BVP_TraCuu/VBCC_Search"
+     },
+     {
+      "type": "text_result",
+      "domain": "chungkhoanlagi.com",
+      "ref_id": "turn1search5",
+      "snippet": "* Khóa học ... * Chính sách thanh toán của D-Academy",
+      "title": "Home Đào tạo chứng khoán D-ACADEMY",
+      "url": "https://chungkhoanlagi.com/"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.topcv.vn",
+      "ref_id": "turn1search6",
+      "snippet": "https://dacademy.vn/ ... D-Academy là Công ty TNHH chuyên cung cấp dịch vụ Gia Sư Chất Lượng Cao, với phương pháp giảng dạy theo tiêu chuẩn",
+      "title": "Công ty TNHH tư vấn và phát triển giáo dục D-Academy",
+      "url": "https://www.topcv.vn/cong-ty/cong-ty-tnhh-tu-van-va-phat-trien-giao-duc-d-academy/86874.html"
+     },
+     {
+      "type": "text_result",
+      "domain": "vietnamfinance.vn",
+      "ref_id": "turn1search7",
+      "snippet": "- Bà nhìn nhận thế nào về cách quản lý tài chính cá nhân của người Việt hiện nay? ... Nếu có biết thì kiến",
+      "title": "Quản lý tài chính cá nhân: Người Việt tiết kiệm nhiều nhưng đầu tư vẫn dè dặt",
+      "url": "https://vietnamfinance.vn/quan-ly-tai-chinh-ca-nhan-nguoi-viet-tiet-kiem-nhieu-nhung-dau-tu-van-de-dat-d136987.html"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.finhay.com.vn",
+      "ref_id": "turn1search8",
+      "snippet": "Với mục tiêu không ngừng hoàn thiện trải nghiệm và gia tăng lợi ích cho Nhà đầu tư, Finhay và Finhay Securities trân trọng thông",
+      "title": "Kiến thức - Finhay",
+      "url": "https://www.finhay.com.vn/blog/ve-chung-toi"
+     },
+     {
+      "type": "text_result",
+      "domain": "genk.vn",
+      "ref_id": "turn1search9",
+      "snippet": "Nâng cao kiến thức tài chính cá nhân với phần Blog Kiến thức ... Finhay giúp bạn bắt đầu với những bài viết cơ bản",
+      "title": "Ứng dụng này sẽ thay đổi thói quen tiết kiệm của bạn, dù bạn chưa tiết kiệm lần nào",
+      "url": "https://genk.vn/ung-dung-nay-se-thay-doi-thoi-quen-tiet-kiem-cua-ban-du-ban-chua-tiet-kiem-lan-nao-20190413172252171.chn"
+     },
+     {
+      "type": "text_result",
+      "domain": "helpamis.misa.vn",
+      "ref_id": "turn1search10",
+      "snippet": "﻿ Đăng ký tham gia đào tạo online miễn phí – AMIS Quy trình",
+      "url": "https://helpamis.misa.vn/amis-quy-trinh/kb/dang-ky-tham-gia-dao-tao-online-mien-phi/"
+     },
+     {
+      "type": "text_result",
+      "domain": "static2.vietstock.vn",
+      "ref_id": "turn1search14",
+      "snippet": "Từ việc đánh giá năng lực thực tế, so sánh với chuẩn năng lực vị trí, các đơn vị sẽ xác định được GAP (khoảng",
+      "title": "GIÁO DỤC VÀ ĐÀO TẠO (TIẾP)",
+      "url": "https://static2.vietstock.vn/vietstock/2021/6/11/1.VCS_2021.6.11_164e13e_VCS_BC_Phat_trien_ben_vung_2020_signed.pdf"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.finhay.com.vn",
+      "ref_id": "turn1search11",
+      "snippet": "Trước đây, quản lý tài chính cá nhân đồng nghĩa với việc bạn phải tự mình làm tất cả. ... Quy trình này đòi hỏi",
+      "title": "Ra mắt Finhay Skills: Sẵn Sàng Cho Trợ Lý AI Của Bạn",
+      "url": "https://www.finhay.com.vn/en/ra-mat-finhay-skills-san-sang-cho-tro-ly-ai-cua-ban"
+     },
+     {
+      "type": "text_result",
+      "domain": "static1.vietstock.vn",
+      "ref_id": "turn1search15",
+      "snippet": "Ngay từ những phiên giao dịch đầu tiên của thị trường chứng khoán Việt Nam, đội ngũ những nhà sáng lập Vietstock đã ấp ủ",
+      "title": "5. Về Vietstock",
+      "url": "https://static1.vietstock.vn/vietstock/2025/VSTF_Huong_dan_su_dung_2025.pdf"
+     },
+     {
+      "type": "text_result",
+      "domain": "vista.gov.vn",
+      "ref_id": "turn1search16",
+      "snippet": "Huy nảy ra ý tưởng kết nối số tiền từ 50.000 đồng với các quỹ đầu tư lớn, đồng thời sẽ giải quyết khâu hổng",
+      "title": "Startup 32.2020",
+      "url": "https://vista.gov.vn/vn-uploads/startup/2020_09/startup-32.2020.pdf"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.homecredit.vn",
+      "ref_id": "turn1search17",
+      "snippet": "Nói cách khác, việc quản lý tài chính của cá nhân vốn đã quan trọng sẽ trở nên ngày càng quan trọng hơn. ... Tôi",
+      "title": "Hiểu về tài chính",
+      "url": "https://www.homecredit.vn/upload/Ebook_Hieu_ve_tai_chinh_VN_compressed_1_af39f7f273.pdf"
+     }
+    ]
+   }
+  },
+  {
+   "type": "item.started",
+   "item": {
+    "id": "exec-f6af72b7-f6f9-4b20-8bae-b4e18e993e46",
+    "type": "web_search",
+    "query": "",
+    "action": {
+     "type": "other"
+    }
+   }
+  },
+  {
+   "type": "item.completed",
+   "item": {
+    "id": "exec-f6af72b7-f6f9-4b20-8bae-b4e18e993e46",
+    "type": "web_search",
+    "query": "site.vi.khanacademy.org tài chính cá nhân ...",
+    "action": {
+     "type": "search",
+     "queries": [
+      "site.vi.khanacademy.org tài chính cá nhân",
+      "site.edu.vdsc.com.vn khóa học",
+      "site.ssi.com.vn \"iWin\" \"kiến thức\""
+     ]
+    },
+    "results": [
+     {
+      "type": "text_result",
+      "domain": "www.ssi.com.vn",
+      "ref_id": "turn2search12",
+      "snippet": "Một điểm nổi bật khác của iWin đó là cho phép nhà đầu tư “theo dõi” chiến lược giao dịch của người khác, từ đó",
+      "title": "ĐẬM DẤU ẤN/ DẤU ẤN HOẠT ĐỘNG 2019",
+      "url": "https://www.ssi.com.vn/upload/files/IR/Reports/SSI_BCTN2019.pdf"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.ssi.com.vn",
+      "ref_id": "turn2search0",
+      "snippet": "Phát huy hơn nữa vai trò hỗ trợ nhà đầu tư chứng khoán phát triển kỹ năng, iWin SSI tiếp tục thúc đẩy môi trường",
+      "title": "Chiến lược và kỷ luật - Yếu tố sống còn quyết định lợi nhuận trong đầu tư chứng khoán",
+      "url": "https://www.ssi.com.vn/tin-tuc/tin-tuc-su-kien-ssi/chien-luoc-va-ky-luat-yeu-to-song-con-quyet-dinh-loi-nhuan-trong-dau-tu-chung-khoan"
+     },
+     {
+      "type": "text_result",
+      "domain": "elearn.dsc.com.vn",
+      "ref_id": "turn2search1",
+      "snippet": "Khóa học nâng cao ... info@dsc.com.vn",
+      "title": "Khóa học chứng khoán online từ cơ bản đến nâng cao cho người mới - DSC",
+      "url": "https://elearn.dsc.com.vn/"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.ssi.com.vn",
+      "ref_id": "turn2search2",
+      "snippet": "Trong tương lai, chúng tôi hướng tới việc xây dựng iWin trở thành một cộng đồng uy tín, để kết nối, chia sẻ kiến thức",
+      "title": "Giám đốc Phát triển sản phẩm SSI: “iWin sẽ là nơi trải nghiệm các chiến lược và thỏa mãn đam mê đầu tư chứng khoán”",
+      "url": "https://www.ssi.com.vn/tin-tuc/tin-tuc-su-kien-ssi/giam-doc-phat-trien-san-pham-ssi-%E2%80%9Ciwin-se-la-noi-tra%CC%89i-nghie%CC%A3m-ca%CC%81c-chie%CC%81n-luo%CC%A3c-va%CC%80-tho%CC%89a-ma%CC%83n-dam-me-da%CC%80u-tu-chu%CC%81ng-khoa%CC%81n%E2%80%9D"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.ssi.com.vn",
+      "ref_id": "turn2search13",
+      "snippet": "đề hỗ trợ cộng đồng nhằm giúp người dân có thêm kiến thức ... SSI tin rằng, đầu tư vào con người chính là bước",
+      "title": "CONTENTS\nBÁO CÁO HOẠT ĐỘNG\t\n4\nCỦA HỘI ĐỒNG QUẢN TR",
+      "url": "https://www.ssi.com.vn/upload/files/IR/Reports/SSI_BCPTBV2022.pdf"
+     },
+     {
+      "type": "text_result",
+      "domain": "support.khanacademy.org",
+      "ref_id": "turn2search3",
+      "snippet": "Toàn bộ thư viện video, bài đọc, câu hỏi luyện tập và bài học của Khan Academy hoàn toàn miễn phí cho bất kỳ ai",
+      "title": "Sử dụng Khan Academy có mất phí không? – Trang Giải đáp & Hỗ trợ của Khan Academy",
+      "url": "https://support.khanacademy.org/hc/vi/articles/202260114-S%E1%BB%AD-d%E1%BB%A5ng-Khan-Academy-c%C3%B3-m%E1%BA%A5t-ph%C3%AD-kh%C3%B4ng"
+     },
+     {
+      "type": "text_result",
+      "domain": "kav.edu.vn",
+      "ref_id": "turn2search4",
+      "snippet": "Đáp ứng nhu cầu cấp thiết đó, Khan Academy Vietnam (KAV) chính thức xuất bản Khóa học “Kiến thức tài chính cá nhân”. Khóa học",
+      "title": "Khóa học “Kiến thức tài chính cá nhân” - Xây dựng kế hoạch chi tiêu và đầu tư hiệu quả - Khan Academy Vietnam (KAV)",
+      "url": "https://kav.edu.vn/khoa-hoc-kien-thuc-tai-chinh-ca-nhan-xay-dung-ke-hoach-chi-tieu-va-dau-tu-hieu-qua/"
+     },
+     {
+      "type": "text_result",
+      "domain": "thuvien.hcmct.edu.vn",
+      "ref_id": "turn2search5",
+      "snippet": "Khi tạo tài khoản và đăng nhập vào website, bạn sẽ được khảo sát và tư vấn về những lĩnh vực mà bạn quan tâm,",
+      "title": "Học online với Khan Academy",
+      "url": "https://thuvien.hcmct.edu.vn/vi/ban-tin/hoc-online-voi-khan-academy"
+     },
+     {
+      "type": "text_result",
+      "domain": "kav.edu.vn",
+      "ref_id": "turn2search6",
+      "snippet": "“Kỹ năng sống gắn với 4 trụ cột của giáo dục thế kỷ XXI: Học để biết – Học để làm – Học để chung",
+      "title": "Xây dựng bộ kỹ năng sống của thời đại mới - Khan Academy Vietnam (KAV)",
+      "url": "https://kav.edu.vn/xay-dung-bo-ky-nang-song-cua-thoi-dai-moi/"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.dsc.com.vn",
+      "ref_id": "turn2search7",
+      "snippet": "Khóa học dành cho người mới bắt đầu: hiểu cách thị trường chứng khoán vận hành, biết đọc một cổ phiếu và tự lập kế",
+      "title": "Khóa học tân thủ chứng khoán miễn phí",
+      "url": "https://www.dsc.com.vn/kien-thuc/khoa-hoc-chung-khoan-tan-thu"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.ssi.com.vn",
+      "ref_id": "turn2search14",
+      "snippet": "Cuối năm 2018, tổng tài sản quản lý của SSIAM đạt 5.573 tỷ VNĐ. ... Năm 2018, SSI đã chính thức ra mắt và vận",
+      "title": "HOẠT ĐỘNG PHÁT TRIỂN BỀN VỮNG / HÀNH ĐỘNG VÌ KHÁCH HÀNG",
+      "url": "https://www.ssi.com.vn/upload/files/IR/Reports/SSI_BCTN2018.pdf"
+     },
+     {
+      "type": "text_result",
+      "domain": "static2.vietstock.vn",
+      "ref_id": "turn2search15",
+      "snippet": "Với mục tiêu kịp thời trang bị kiến thức một cách chủ động, toàn diện cho các nhà đầu tư mới và cả những nhà",
+      "title": "IV. TÌNH HÌNH ĐẦU TƯ, THỰC HIỆN CÁC DỰ ÁN (tiếp theo)",
+      "url": "https://static2.vietstock.vn/vietstock/2023/3/24/20230324_20230324___vds___bao_cao_thuong_nien_2022.pdf"
+     },
+     {
+      "type": "text_result",
+      "domain": "vsc.edu.vn",
+      "ref_id": "turn2search8",
+      "snippet": "Hãy đăng nhập để truy cập tài khoản và khóa học của bạn.",
+      "title": "Đăng nhập - Trung tâm Đào tạo Vietsourcing",
+      "url": "https://vsc.edu.vn/dang-nhap/"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.homecredit.vn",
+      "ref_id": "turn2search9",
+      "snippet": "Và khóa học cuối cùng mà Home Credit giới thiệu đến bạn trong bài viết này chính là khóa học Quản lý tài chính cá",
+      "title": "Top 5 khóa học quản lý tài chính cá nhân bạn nên tham khảo | Home Credit",
+      "url": "https://www.homecredit.vn/blog/top-5-khoa-hoc-quan-ly-tai-chinh-ca-nhan-ban-nen-tham-khao"
+     },
+     {
+      "type": "text_result",
+      "domain": "moet.gov.vn",
+      "ref_id": "turn2search16",
+      "snippet": "Để HV giải quyết các vấn đề của bản thân khi lập kế hoạch tài chính cá nhân và ... a) Em nhận xét như",
+      "title": "BỘ GIÁO DỤC VÀ ĐÀO TẠO",
+      "url": "https://moet.gov.vn/content/vanban/Lists/VBDH/Attachments/3491/5-mon-giao-duc-kinh-te-va-phap-luat-lop-10-ban-chinh-thuc--ngay-6-9-2023signed-2909868.pdf"
+     },
+     {
+      "type": "text_result",
+      "domain": "vi.khanacademy.org",
+      "ref_id": "turn2search10",
+      "snippet": "Kiến thức tài chính cá nhân ### Khóa học: Kiến thức tài chính cá nhân > Chương 7 ... Khan Academy không chịu trách nhiệm",
+      "title": "Tiết kiệm và đầu tư (video) | Khan Academy",
+      "url": "https://vi.khanacademy.org/college-careers-more/kien-thuc-tai-chinh-ca-nhan/xd956748b01d12b3c%3Adau-tu-va-len-ke-hoach-nghi-huu-kien-thuc-tai-chinh-ca-nhan/xd956748b01d12b3c%3Atiet-kiem-va-dau-tu-kien-thuc-tai-chinh-ca-nhan/v/saving-and-investing"
+     },
+     {
+      "type": "text_result",
+      "domain": "iwinnhacai.com",
+      "ref_id": "turn2search11",
+      "snippet": "Iwin nhacai phiên bản mới nâng cao chất lượng bồi dưỡng kiến thức quốc phòng và an ninh Cập nhật lúc 04:06 ngày 06/08/2026 ...",
+      "title": "QUỐC PHÒNG – AN NINH – ĐỐI NGOẠI",
+      "url": "https://iwinnhacai.com/Default.aspx?tabid=1033"
+     }
+    ]
+   }
+  },
+  {
+   "type": "item.completed",
+   "item": {
+    "id": "item_3",
+    "type": "agent_message",
+    "text": "**Nếu mới bắt đầu, mình ưu tiên Khan Academy tiếng Việt; nếu muốn học chứng khoán Việt Nam, xem DSC; nếu hướng đến nghề phân tích đầu tư, cân nhắc SAPP hoặc FTMS.** Không có một nền tảng tốt nhất cho mọi mục tiêu.\n\n| Nền tảng | Phù hợp với ai? | Điểm đáng cân nhắc |\n|---|---|---|\n| **Khan Academy tiếng Việt** | Người muốn học quản lý tiền và nền tảng đầu tư từ đầu | Khóa “Kiến thức tài chính cá nhân” đã Việt hóa, có nội dung chi tiêu, tiết kiệm, đầu tư và phòng tránh lừa đảo. **Miễn phí**, nên là lựa chọn khởi đầu ít rủi ro về chi phí. [Giới thiệu khóa học](https://kav.edu.vn/khoa-hoc-kien-thuc-tai-chinh-ca-nhan-xay-dung-ke-hoach-chi-tieu-va-dau-tu-hieu-qua/) |\n| **DSC E-learning** | Người mới tìm hiểu chứng khoán Việt Nam | Có nền tảng học online từ cơ bản đến nâng cao và khóa tân thủ miễn phí, giới thiệu cách thị trường vận hành, tìm hiểu cổ phiếu và lập kế hoạch giao dịch. [Khóa tân thủ DSC](https://www.dsc.com.vn/kien-thuc/khoa-hoc-chung-khoan-tan-thu) |\n| **SAPP Academy** | Người muốn học tài chính–đầu tư bài bản, hướng tới CFA | CFA Online có video, bài tập, thi thử và hỗ trợ chuyên môn; có diễn giải song ngữ. Phù hợp học chuyên sâu hơn là chỉ tìm hiểu cách đầu tư tiền nhàn rỗi. [Chương trình SAPP](https://sapp.edu.vn/khoa-hoc-cfa-online/) |\n| **FTMS Global** | Người muốn có thêm lựa chọn đào tạo CFA để so sánh | Có chương trình CFA và hình thức online. Nên đối chiếu lớp cụ thể, giảng viên, lịch học và quyền xem lại với SAPP trước khi đăng ký. [Chương trình FTMS](https://new.ftmsglobal.edu.vn/khoa-hoc-cfa) |\n\n### Mình sẽ chọn thế nào?\n- **Chưa biết gì:** học Khan Academy trước, chưa cần mua khóa đắt tiền.\n- **Muốn đầu tư cổ phiếu Việt Nam:** thử khóa miễn phí của DSC để xem có hợp cách giảng không.\n- **Muốn làm nghề tài chính/phân tích:** học thử và lấy báo giá cùng cấp độ CFA ở SAPP, FTMS rồi so sánh.\n\nĐây là gợi ý theo **nội dung và hình thức học công bố**, không phải bảng xếp hạng chất lượng đã được kiểm định độc lập. Trước khi trả phí, kiểm tra thời hạn truy cập, hỗ trợ hỏi đáp, chính sách hoàn tiền; tránh khóa quảng cáo “cam kết lợi nhuận” hoặc chủ yếu bán nhóm phím mã.\n\n**Bạn muốn học quản lý tài chính cá nhân, đầu tư chứng khoán hay học để làm nghề tài chính?**"
+   }
+  },
+  {
+   "type": "turn.completed",
+   "usage": {
+    "input_tokens": 72357,
+    "cached_input_tokens": 46976,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 927,
+    "reasoning_output_tokens": 0
+   }
+  }
+ ],
+ "thread_id": "01a216c4-6121-7cc3-a45a-0d1a91a456c1",
+ "error": ""
+}

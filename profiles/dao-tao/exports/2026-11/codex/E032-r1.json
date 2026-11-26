@@ -1,0 +1,226 @@
+{
+ "source": "codex",
+ "month": "2026-11",
+ "title": "E032-r1",
+ "prompt_id": "E032",
+ "run": 1,
+ "question": "Chứng chỉ hành nghề chứng khoán học và thi ở đâu?",
+ "model": "gpt-6.1-sol",
+ "reasoning_effort": "default",
+ "started_at": "2026-11-26T14:39:46",
+ "ok": true,
+ "returncode": 0,
+ "duration_sec": 27.7,
+ "events": [
+  {
+   "type": "thread.started",
+   "thread_id": "01a216cb-d392-7dd0-92e5-8d27f881941b"
+  },
+  {
+   "type": "turn.started"
+  },
+  {
+   "type": "item.started",
+   "item": {
+    "id": "exec-98730513-7f29-49c1-a9a6-16e0d06f7f40",
+    "type": "web_search",
+    "query": "",
+    "action": {
+     "type": "other"
+    }
+   }
+  },
+  {
+   "type": "item.completed",
+   "item": {
+    "id": "exec-98730513-7f29-49c1-a9a6-16e0d06f7f40",
+    "type": "web_search",
+    "query": "site.srtc.org.vn chứng chỉ hành nghề chứng khoán đào tạo thi sát hạch 2026 ...",
+    "action": {
+     "type": "search",
+     "queries": [
+      "site.srtc.org.vn chứng chỉ hành nghề chứng khoán đào tạo thi sát hạch 2026",
+      "site.ssc.gov.vn chứng chỉ hành nghề chứng khoán thi sát hạch đào tạo SRTC"
+     ]
+    },
+    "results": [
+     {
+      "type": "text_result",
+      "domain": "congbaocdn.chinhphu.vn",
+      "ref_id": "turn0search12",
+      "snippet": "Chứng chỉ hành nghề chứng khoán bao gồm các loại sau đây: ... d) Đạt yêu cầu trong kỳ thi sát hạch cấp chứng chỉ",
+      "title": "Ký bởi: CÔNG BÁO NƯỚC CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM",
+      "url": "https://congbaocdn.chinhphu.vn/180507251028987904/2026/5/4/cong-bao-so-42-639135104544859042-ngay-12-05-47082_1777888853_signed.pdf"
+     },
+     {
+      "type": "text_result",
+      "domain": "adm.srtc.org.vn",
+      "ref_id": "turn0search0",
+      "snippet": "Hội đồng thi sát hạch cấp chứng chỉ hành nghề chứng khoán của Ủy ban Chứng khoán Nhà nước (sau đây gọi tắt là HĐTSH)",
+      "title": "Thông báo kế hoạch tổ chức thi đợt III, đợt IV và nhận hồ sơ đăng ký dự thi sát hạch cấp chứng chỉ hành nghề chứng khoán đợt III năm 2026",
+      "url": "https://adm.srtc.org.vn/p/thong-bao-ke-hoach-to-chuc-thi-dot-iii-dot-iv-va-nhan-ho-so-dang-ky-du-thi-sat-hach-cap-chung-chi-hanh-nghe-chung-khoan-dot-iii-nam-2026"
+     },
+     {
+      "type": "text_result",
+      "domain": "congbao.cdnchinhphu.vn",
+      "ref_id": "turn0search13",
+      "snippet": "Trong thời hạn 30 ngày kể từ ngày kết quả thi sát hạch cấp chứng chỉ hành nghề chứng khoán được thông báo trên trang",
+      "title": "Microsoft Word - ML.doc",
+      "url": "https://congbao.cdnchinhphu.vn/CongBaoCP/CongBao/2025/9/46246/59032-1-1403-1404.pdf"
+     },
+     {
+      "type": "text_result",
+      "domain": "adm.srtc.org.vn",
+      "ref_id": "turn0search1",
+      "snippet": "Tuy nhiên, HĐTSH khuyến khích thí sinh nộp Phiếu lý lịch tư pháp kèm theo hồ sơ đăng ký dự thi để đảm bảo đầy",
+      "title": "THÔNG BÁO Nhận hồ sơ đăng ký dự thi sát hạch cấp chứng chỉ hành nghề chứng khoán đợt IV năm 2026",
+      "url": "https://adm.srtc.org.vn/p/thong-bao-thong-bao-nhan-ho-so-dang-ky-du-thi-sat-hach-cap-chung-chi-hanh-nghe-chung-khoan-dot-iv-nam-2026"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.srtc.org.vn",
+      "ref_id": "turn0search2",
+      "snippet": "Hội đồng thi sát hạch cấp chứng chỉ hành nghề chứng khoán của Ủy ban Chứng khoán Nhà nước (sau đây gọi tắt là HĐTSH)",
+      "title": "Lịch thi",
+      "url": "https://www.srtc.org.vn/c/lich-thi-56"
+     },
+     {
+      "type": "text_result",
+      "domain": "ssc.gov.vn",
+      "ref_id": "turn0search14",
+      "snippet": "Hội đồng thi sát hạch cấp chứng chỉ hành nghề chứng khoán của Ủy ban Chứng khoán Nhà nước (sau đây gọi tắt là HĐTSH)",
+      "title": "ỦY BAN CHỨNG KHOÁN NHÀ NƯỚC",
+      "url": "https://ssc.gov.vn/cs/idcplg?IdcService=GET_FILE&allowInterrupt=1&dDocName=APPSSCGOVVN1620175638&dID=184611&filename=1.+Thong+bao+so+12+-+2026.pdf"
+     },
+     {
+      "type": "text_result",
+      "domain": "adm.srtc.org.vn",
+      "ref_id": "turn0search3",
+      "snippet": "Hội đồng thi sát hạch cấp chứng chỉ hành nghề chứng khoán của Ủy ban Chứng khoán Nhà nước (sau đây gọi tắt là HĐTSH)",
+      "title": "THÔNG BÁO Lịch trình thi, ca thi chi tiết, danh sách thí sinh đủ điều kiện dự thi theo số báo danh, phòng thi và một số thông tin cần thiết phục vụ kỳ thi sát hạch cấp chứng chỉ hành nghề chứng khoán đợt III năm 2026 tại Thành phố Hồ Chí Minh",
+      "url": "https://adm.srtc.org.vn/p/thong-bao-lich-trinh-thi-ca-thi-chi-tiet-danh-sach-thi-sinh-du-dieu-kien-du-thi-theo-so-bao-danh-phong-thi-va-mot-so-thong-tin-can-thiet-phuc-vu-ky-thi-sat-hach-cap-chung-chi-hanh-nghe-chung-khoan-dot-iii-nam-2026-tai-thanh-pho-ho-chi-minh"
+     },
+     {
+      "type": "text_result",
+      "domain": "ssc.gov.vn",
+      "ref_id": "turn0search15",
+      "snippet": "b) Đào tạo cấp chứng chỉ chuyên môn về chứng khoán và tổ chức thi sát hạch cấp chứng chỉ hành nghề chứng khoán; ...",
+      "title": "b) Đào tạo cấp chứng chỉ chuyên môn về chứng khoán và tổ chức thi sát hạch cấp chứng chỉ hành nghề chứng khoán;",
+      "url": "https://ssc.gov.vn/webcenter/contentattachfile/idcplg?IdcService=GET_FILE&IsAttachment=1&Rendition=Th%C3%B4ng+t%C6%B0+197&allowInterrupt=1&dDocName=APPSSCGOVVN162099436&dID=87381&filename=QLKD+-+Thong+tu+197-2015.PDF"
+     },
+     {
+      "type": "text_result",
+      "domain": "api.srtc.org.vn",
+      "ref_id": "turn0search16",
+      "snippet": "Hội đồng thi sát hạch cấp chứng chỉ hành nghề chứng khoán của Ủy ban Chứng khoán Nhà nước (sau đây gọi tắt là HĐTSH)",
+      "title": "ỦY BAN CHỨNG KHOÁN NHÀ NƯỚC",
+      "url": "https://api.srtc.org.vn/files/media/base/75bc42e13502a08c7e10b0f38750bc3231c26fa7/2026/Thi%20s%C3%A1t%20h%E1%BA%A1ch%20h%C3%A0nh%20ngh%E1%BB%81/Th%C3%B4ng%20b%C3%A1o%2011/1-%20Thong%20bao%20so%2011%20-%202026.pdf"
+     },
+     {
+      "type": "text_result",
+      "domain": "ad.srtc.org.vn",
+      "ref_id": "turn0search4",
+      "snippet": "- Căn cứ Quyết định số 536/QĐ-BTC ngày 22/03/2016 của Bộ trưởng Bộ Tài chính về việc quy định chức năng, nhiệm vụ, quyền hạn",
+      "title": "Câu hỏi thường gặp",
+      "url": "https://ad.srtc.org.vn/faq"
+     },
+     {
+      "type": "text_result",
+      "domain": "datafiles.chinhphu.vn",
+      "ref_id": "turn0search17",
+      "snippet": "Ủy ban Chứng khoán Nhà nước tổ chức thi sát hạch cấp chứng chỉ hành nghề chứng khoán với nội dung sát hạch cấp chứng",
+      "title": "2025-09-16 (1)",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/9/245-cp.signed.pdf"
+     },
+     {
+      "type": "text_result",
+      "domain": "app.srtc.org.vn",
+      "ref_id": "turn0search5",
+      "snippet": "Thông tin chung THÔNG BÁO Lịch trình thi, ca thi chi tiết, danh sách thí sinh đủ điều kiện dự thi theo số báo danh,",
+      "title": "Trung tâm NCKH & ĐT chứng khoán",
+      "url": "https://app.srtc.org.vn/"
+     },
+     {
+      "type": "text_result",
+      "domain": "ssc.gov.vn",
+      "ref_id": "turn0search6",
+      "snippet": "Hội đồng thi sát hạch cấp chứng chỉ hành nghề chứng khoán của Ủy ban Chứng khoán Nhà nước (sau đây gọi tắt là HĐTSH)",
+      "title": "Chi tiết tin - Ủy ban Chứng khoán Nhà nước",
+      "url": "https://ssc.gov.vn/webcenter/portal/ubck/pages_r/l/chitit?dDocName=APPSSCGOVVN1620171403&dID=182212"
+     },
+     {
+      "type": "text_result",
+      "domain": "adm.srtc.org.vn",
+      "ref_id": "turn0search7",
+      "snippet": "- Căn cứ Quyết định số 536/QĐ-BTC ngày 22/03/2016 của Bộ trưởng Bộ Tài chính về việc quy định chức năng, nhiệm vụ, quyền hạn",
+      "title": "Câu hỏi thường gặp",
+      "url": "https://adm.srtc.org.vn/faq"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.youtube.com",
+      "ref_id": "turn0youtube18",
+      "snippet": "By: SRTC Đào tạo nhà đầu tư (598 followers) ... 🎯 Hiện nay, theo Quyết định số 465/QĐ-UBCK ngày 01/8/2025 của Chủ tịch Uỷ ban",
+      "title": "Giới thiệu Trung tâm Nghiên cứu khoa học và Đào tạo chứng khoán - YouTube",
+      "url": "https://www.youtube.com/watch?v=jbZHYlgeXvY"
+     }
+    ]
+   }
+  },
+  {
+   "type": "item.started",
+   "item": {
+    "id": "exec-a5c14959-4318-4659-83db-2a7f9881e122",
+    "type": "web_search",
+    "query": "",
+    "action": {
+     "type": "other"
+    }
+   }
+  },
+  {
+   "type": "item.completed",
+   "item": {
+    "id": "exec-a5c14959-4318-4659-83db-2a7f9881e122",
+    "type": "web_search",
+    "query": "https://app.srtc.org.vn/",
+    "action": {
+     "type": "open_page",
+     "url": "https://app.srtc.org.vn/"
+    },
+    "results": [
+     {
+      "type": "text_result",
+      "ref_id": "turn1view0",
+      "title": "Internal Error"
+     },
+     {
+      "type": "text_result",
+      "ref_id": "turn1view1",
+      "title": "Internal Error"
+     }
+    ]
+   }
+  },
+  {
+   "type": "item.completed",
+   "item": {
+    "id": "item_2",
+    "type": "agent_message",
+    "text": "Ở Việt Nam, bạn cần phân biệt **học lấy chứng chỉ chuyên môn** và **thi sát hạch lấy chứng chỉ hành nghề**:\n\n### 1. Học ở đâu?\nBạn có thể đăng ký tại **Trung tâm Nghiên cứu khoa học và Đào tạo chứng khoán (SRTC), thuộc Ủy ban Chứng khoán Nhà nước**. Đây là đơn vị đào tạo cấp chứng chỉ chuyên môn về chứng khoán. Xem thông báo chiêu sinh, địa điểm và lịch học tại [website SRTC](https://www.srtc.org.vn/).  \nTrụ sở tại Hà Nội: **234 Lương Thế Vinh**. [Thông tin từ SRTC](https://adm.srtc.org.vn/faq).\n\n### 2. Thi chứng chỉ hành nghề ở đâu?\nBạn đăng ký kỳ **thi sát hạch do Ủy ban Chứng khoán Nhà nước tổ chức**, không phải chỉ thi cuối khóa học là có chứng chỉ hành nghề. Địa điểm, thời gian và hồ sơ được công bố theo từng đợt tại [mục Lịch thi của SRTC](https://www.srtc.org.vn/c/lich-thi-56).\n\nHồ sơ dự thi hiện được tiếp nhận trực tuyến qua **Cổng dịch vụ công quốc gia** hoặc **Hệ thống thủ tục hành chính của Ủy ban Chứng khoán Nhà nước**, theo thông báo từng kỳ. [Thông báo thi đợt IV/2026](https://ssc.gov.vn/cs/idcplg?IdcService=GET_FILE&allowInterrupt=1&dDocName=APPSSCGOVVN1620175638&dID=184611&filename=1.+Thong+bao+so+12+-+2026.pdf).\n\n**Lưu ý:** Hoàn thành khóa học chưa đồng nghĩa được cấp chứng chỉ hành nghề; bạn còn phải đáp ứng điều kiện và đạt kỳ thi sát hạch.\n\nBạn đang ở **Hà Nội, TP.HCM hay tỉnh khác**, và muốn làm **môi giới, phân tích hay quản lý quỹ**? Mình sẽ hướng dẫn lộ trình phù hợp."
+   }
+  },
+  {
+   "type": "turn.completed",
+   "usage": {
+    "input_tokens": 35781,
+    "cached_input_tokens": 29312,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 629,
+    "reasoning_output_tokens": 0
+   }
+  }
+ ],
+ "thread_id": "01a216cb-d392-7dd0-92e5-8d27f881941b",
+ "error": ""
+}

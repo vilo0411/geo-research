@@ -1,0 +1,240 @@
+{
+ "source": "codex",
+ "month": "2026-11",
+ "title": "E015-r5",
+ "prompt_id": "E015",
+ "run": 5,
+ "question": "Học chứng khoán ở Hà Nội nên chọn trung tâm nào?",
+ "model": "gpt-6.1-sol",
+ "reasoning_effort": "default",
+ "started_at": "2026-11-26T14:30:33",
+ "ok": true,
+ "returncode": 0,
+ "duration_sec": 22.3,
+ "events": [
+  {
+   "type": "thread.started",
+   "thread_id": "01a216c3-6436-7271-b093-e0811a409cea"
+  },
+  {
+   "type": "turn.started"
+  },
+  {
+   "type": "item.started",
+   "item": {
+    "id": "exec-7f08b34e-ea82-440d-9cae-e9c883d679cf",
+    "type": "web_search",
+    "query": "",
+    "action": {
+     "type": "other"
+    }
+   }
+  },
+  {
+   "type": "item.completed",
+   "item": {
+    "id": "exec-7f08b34e-ea82-440d-9cae-e9c883d679cf",
+    "type": "web_search",
+    "query": "site.srtc.org.vn đào tạo chứng khoán Hà Nội khóa học nhà đầu tư ...",
+    "action": {
+     "type": "search",
+     "queries": [
+      "site.srtc.org.vn đào tạo chứng khoán Hà Nội khóa học nhà đầu tư",
+      "site.ftms.edu.vn chứng khoán Hà Nội",
+      "site.sapp.edu.vn chứng khoán CFA Hà Nội"
+     ]
+    },
+    "results": [
+     {
+      "type": "text_result",
+      "domain": "dev.srtc.org.vn",
+      "ref_id": "turn0search0",
+      "snippet": "- Địa điểm học: Trung tâm Nghiên cứu khoa học và Đào tạo chứng khoán (SRTC), Số 234 Lương Thế Vinh, Phường Thanh Xuân, Thành",
+      "title": "Thông báo Chiêu sinh các khóa đào tạo cấp chứng chỉ chuyên môn chứng khoán Quý IV/2026 tại Hà Nội",
+      "url": "https://dev.srtc.org.vn/p/thong-bao-chieu-sinh-cac-khoa-dao-tao-cap-chung-chi-chuyen-mon-chung-khoan-quy-iv2026-tai-ha-noi"
+     },
+     {
+      "type": "text_result",
+      "domain": "api.srtc.org.vn",
+      "ref_id": "turn0search12",
+      "snippet": "# KẾ HOẠCH ĐÀO TẠO CHỨNG CHỈ CHUYÊN MÔN NĂM 2026 TẠI HÀ NỘI SRIC ... | TÊN KHÓA HỌC | HỌC PHÍ | THÁNG",
+      "title": "KẾ HOẠCH ĐÀO TẠO CHỨNG CHỈ CHUYÊN MÔN NĂM 2026 TẠI HÀ NỘI",
+      "url": "https://api.srtc.org.vn/files/media/base/75bc42e13502a08c7e10b0f38750bc3231c26fa7/2026/PH%C3%92NG%20%C4%90%C3%80O%20T%E1%BA%A0O/K%E1%BA%BE%20HO%E1%BA%A0CH%20%C4%90%C3%80O%20T%E1%BA%A0O/K%E1%BA%BE%20HO%E1%BA%A0CH%20%C4%90%C3%80O%20T%E1%BA%A0O%20CH%E1%BB%A8NG%20CH%E1%BB%88%20CHUY%C3%8AN%20M%C3%94N%20N%C4%82M%202026%20T%E1%BA%A0I%20H%C3%80%20N%E1%BB%98I%20%282%29.pdf"
+     },
+     {
+      "type": "text_result",
+      "domain": "portainer.srtc.org.vn",
+      "ref_id": "turn0search1",
+      "snippet": "Căn cứ quy định hiện hành, các khóa học chuyên môn về chứng khoán và thị trường chứng khoán được tổ chức tại Trung tâm",
+      "title": "Câu hỏi thường gặp",
+      "url": "https://portainer.srtc.org.vn/faq"
+     },
+     {
+      "type": "text_result",
+      "domain": "sapp.edu.vn",
+      "ref_id": "turn0search2",
+      "snippet": "Thu thập những hiểu biết sâu sắc từ các chuyên gia dày dặn kinh nghiệm trong ngành. 100% giảng viên sở hữu các chứng chỉ",
+      "title": "SAPP Academy - Học viện đào tạo ACCA, CFA, CMA, CGMA",
+      "url": "https://sapp.edu.vn/"
+     },
+     {
+      "type": "text_result",
+      "domain": "sapp.edu.vn",
+      "ref_id": "turn0search3",
+      "snippet": "SAPP Academy hiểu rẳng năng lực học tập, nền tảng học vấn và kỹ năng thi cử của mỗi học viên là khác nhau, do",
+      "title": "Khoá học CFA Blended",
+      "url": "https://sapp.edu.vn/khoa-hoc-cfa/"
+     },
+     {
+      "type": "text_result",
+      "domain": "page.sapp.edu.vn",
+      "ref_id": "turn0search13",
+      "snippet": "SAPP Academy - Đối tác đào tạo chính thức cấp độ Vàng của ACCA, là Học viện dẫn đầu trong lĩnh vực đào tạo kế",
+      "title": "Brochure CFA-superfinal",
+      "url": "https://page.sapp.edu.vn/hubfs/%5BSAPP%20Academy%5D%20Brochure%20CFA%20.pdf"
+     },
+     {
+      "type": "text_result",
+      "domain": "api.srtc.org.vn",
+      "ref_id": "turn0search14",
+      "snippet": "Căn cứ kế hoạch đào tạo/kế hoạch tổ chức kì thi của Trung tâm Nghiên cứu khoa học và Đào tạo chứng khoán (SRTC) được",
+      "title": "Hướng dẫn đki học và nộp học phí",
+      "url": "https://api.srtc.org.vn/files/media/base/75bc42e13502a08c7e10b0f38750bc3231c26fa7/151124H%C6%B0%E1%BB%9Bng%20d%E1%BA%ABn%20%C4%91ki%20h%E1%BB%8Dc%20v%C3%A0%20n%E1%BB%99p%20h%E1%BB%8Dc%20ph%C3%AD.pdf"
+     },
+     {
+      "type": "text_result",
+      "domain": "sapp.edu.vn",
+      "ref_id": "turn0search4",
+      "snippet": "## Sở hữu CFA – “Bảo chứng vàng” cho sự nghiệp Phân tích – Đầu tư – Tài chính ... Phạm Cao Kỳ, CFA, ACCA,",
+      "title": "Khoá học CFA Online",
+      "url": "https://sapp.edu.vn/khoa-hoc-cfa-online/"
+     },
+     {
+      "type": "text_result",
+      "domain": "sapp.edu.vn",
+      "ref_id": "turn0search5",
+      "snippet": "Với việc trở thành đơn vị đào tạo được cấp phép bởi Viện CFA Hoa Kỳ tại Việt Nam, SAPP Academy được công nhận về",
+      "title": "SAPP Academy chính thức trở thành CFA Institute Prep Provider",
+      "url": "https://sapp.edu.vn/tin-tuc/sapp-academy-chinh-thuc-tro-thanh-cfa-institute-prep-provider/"
+     },
+     {
+      "type": "text_result",
+      "domain": "payment.sapp.edu.vn",
+      "ref_id": "turn0search6",
+      "snippet": "## CÁC KHOÁ HỌC CFA ONLINE tại SAPP Academy ... Địa chỉ:Số 20B, Ngõ 37, Phố Đại Đồng, Phường Vĩnh Hưng, Thành phố Hà Nội",
+      "title": "SAPP Checkout",
+      "url": "https://payment.sapp.edu.vn/"
+     },
+     {
+      "type": "text_result",
+      "domain": "api.srtc.org.vn",
+      "ref_id": "turn0search15",
+      "snippet": "TRUNG TÂM NGHIÊN CỨU KHOA HỌC VÀ ĐÀO TẠO CHỨNG KHOÁN Số: 234 Lương Thế Vinh, phường Thanh Xuân, Tp Hà Nội ... Website: https://srtc.org.vn",
+      "title": "CamScanner 09-07-2025 14.53",
+      "url": "https://api.srtc.org.vn/files/media/base/75bc42e13502a08c7e10b0f38750bc3231c26fa7/2025/Dao%20tao%20tai%20Ha%20Noi/Ke%20hoach%20Dao%20tao/B%E1%BB%99%20th%C6%B0%20m%E1%BB%9Di%20tham%20gia%20kh%C3%B3a%20QTRRcho%20CTCK.pdf"
+     },
+     {
+      "type": "text_result",
+      "domain": "api.srtc.org.vn",
+      "ref_id": "turn0search16",
+      "snippet": "Trung tâm không thực hiện giải quyết các sai sót do người học không tìm hiểu thông tin về quyền lợi và trách nhiệm của",
+      "title": "### 3.2. Hoàn trả và ưu đãi học phí",
+      "url": "https://api.srtc.org.vn/files/media/base/75bc42e13502a08c7e10b0f38750bc3231c26fa7/2025/Thong%20tin%20chung/scan0001.pdf"
+     },
+     {
+      "type": "text_result",
+      "domain": "sapp.edu.vn",
+      "ref_id": "turn0search7",
+      "snippet": "## Nhận bài kiểm tra trình độ đầu vào CFA miễn phí từ SAPP Academy ... Hà Nội ... https://sapp.edu.vn/khoa-hoc-cfa/",
+      "title": "Kiểm tra năng lực đầu vào CFA MIỄN PHÍ - SAPP Academy",
+      "url": "https://sapp.edu.vn/kiem-tra-trinh-do-cfa-mien-phi-tu-sapp-academy/"
+     },
+     {
+      "type": "text_result",
+      "domain": "api.srtc.org.vn",
+      "ref_id": "turn0search17",
+      "snippet": "Người học có nhu cầu tìm hiểu, tư vấn về kế hoạch đào tạo, mức học phí, điều kiện học/thi chứng chỉ hoặc các thông",
+      "title": "<table id=\"e1\">",
+      "url": "https://api.srtc.org.vn/files/media/base/75bc42e13502a08c7e10b0f38750bc3231c26fa7/2024/Thong%20tin%20-%20su%20kien/Thong%20tin%20chung/Quy%20trinh%20QL%20Thu%20Chi%20hoc%20phi/20240404_QD%20Quy%20trinh%20quan%20ly%20thu%20chi%20hoc%20phi.pdf"
+     },
+     {
+      "type": "text_result",
+      "domain": "sapp.edu.vn",
+      "ref_id": "turn0search8",
+      "snippet": "Với triết lý “Advance your Career – Nâng tầm sự nghiệp”, SAPP Academy – Học viện đào tạo CFA hàng đầu Việt Nam thường xuyên",
+      "title": "Sự kiện CFA - SAPP Academy",
+      "url": "https://sapp.edu.vn/su-kien/su-kien-cfa/"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.youtube.com",
+      "ref_id": "turn0youtube18",
+      "snippet": "💥 Đặc biệt, với phương pháp học tập chủ động - Active Learning Method, khóa học CFA tại SAPP không chỉ giúp học viên thành",
+      "title": "Giới thiệu khóa học CFA tại SAPP Academy - YouTube",
+      "url": "https://www.youtube.com/watch?v=sf8AsMFDWKQ"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.youtube.com",
+      "ref_id": "turn0youtube19",
+      "snippet": "# Introducing CFA course at SAPP",
+      "title": "Introducing CFA course at SAPP - YouTube",
+      "url": "https://www.youtube.com/watch?v=Koo6iTWm1zk"
+     },
+     {
+      "type": "text_result",
+      "domain": "sapp.edu.vn",
+      "ref_id": "turn0search9",
+      "snippet": "Global CFA Scholarship 2026 là chương trình học bổng quốc tế danh giá, được tài trợ bởi CFA Institute, dành riêng cho các ứng viên",
+      "title": "Quỹ học bổng FUTUREWARDS",
+      "url": "https://sapp.edu.vn/quy-hoc-bong-global-cfa-scholarship-sapp-x-cfa-institute/"
+     },
+     {
+      "type": "text_result",
+      "domain": "sapp.edu.vn",
+      "ref_id": "turn0search10",
+      "snippet": "Hệ thống học tập trực tuyến LMS của SAPP là gì? ... Xem chi tiết tại: https://knowledge.sapp.edu.vn/knowledge/tai-lieu-chuong-trinh-cfa-level-1",
+      "title": "Dịch vụ chăm sóc học viên SAPP Academy",
+      "url": "https://sapp.edu.vn/dich-vu-cham-soc-hoc-vien-sapp-academy/"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.schoolandcollegelistings.com",
+      "ref_id": "turn0search11",
+      "snippet": "Đến nay, SAPP đã đồng hành cùng hàng nghìn học viên trong hành trình chinh phục chứng chỉ CFA và là cầu nối dẫn lối",
+      "title": "CFA - SAPP Academy Học viện đào tạo hàng đầu Việt Nam, 54 Lê Thanh Nghị, Hanoi (2026)",
+      "url": "https://www.schoolandcollegelistings.com/VN/Hanoi/110594185188150/CFA---SAPP-Academy-H%E1%BB%8Dc-vi%E1%BB%87n-%C4%91%C3%A0o-t%E1%BA%A1o-h%C3%A0ng-%C4%91%E1%BA%A7u-Vi%E1%BB%87t-Nam"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.reddit.com",
+      "ref_id": "turn0reddit20",
+      "snippet": "Anh/chị cho em xin review việc học các khóa học cấp chứng chỉ chuyên môn về chứng khoán ở Trung tâm Nghiên cứu khoa học",
+      "title": "Khóa học ở SRTC",
+      "url": "https://www.reddit.com/r/reviewnganhluat/comments/1cnoo41"
+     }
+    ]
+   }
+  },
+  {
+   "type": "item.completed",
+   "item": {
+    "id": "item_1",
+    "type": "agent_message",
+    "text": "**Nếu bạn mới bắt đầu và muốn học bài bản ở Hà Nội, mình ưu tiên SRTC.** Nếu học để theo nghề phân tích tài chính, bạn có thể cân nhắc chương trình CFA của SAPP — hai hướng này khác nhau.\n\n### 1. SRTC — phù hợp học nền tảng chứng khoán\nTrung tâm Nghiên cứu khoa học và Đào tạo chứng khoán có lớp tại **234 Lương Thế Vinh, Hà Nội**. Theo thông báo quý IV/2026:\n- **Kiến thức cơ bản về chứng khoán:** 12 buổi, học phí 3,2 triệu đồng.\n- **Phân tích và đầu tư chứng khoán:** 15 buổi, 4 triệu đồng; dự kiến khai giảng **15/12/2026**, học tối thứ 3, 5, 7.\n\nBạn nên xác nhận lại lịch và chỗ còn trước khi đóng tiền. [Thông tin khóa học SRTC](https://dev.srtc.org.vn/p/thong-bao-chieu-sinh-cac-khoa-dao-tao-cap-chung-chi-chuyen-mon-chung-khoan-quy-iv2026-tai-ha-noi)\n\n**Mình sẽ chọn nơi này nếu:** muốn hiểu thị trường có hệ thống, thay vì học theo nhóm “phím mã”.\n\n### 2. SAPP Academy — cân nhắc nếu muốn theo nghề tài chính\nSAPP có chương trình **CFA Blended**, kết hợp các hình thức học để chuẩn bị cho kỳ thi CFA. Đây là hướng đáng tìm hiểu nếu mục tiêu là phân tích, đầu tư chuyên nghiệp; **không phải lựa chọn đầu tiên mình gợi ý nếu bạn chỉ muốn học mua bán cổ phiếu cá nhân**. Hãy hỏi rõ lớp trực tiếp tại Hà Nội, tổng học phí và yêu cầu tiếng Anh. [Chương trình CFA của SAPP](https://sapp.edu.vn/khoa-hoc-cfa/)\n\n### Trước khi đăng ký\nƯu tiên nơi có đề cương rõ, bài tập đọc báo cáo tài chính, định giá và quản trị rủi ro. Tránh khóa **cam kết lợi nhuận**, khoe lãi để bán khóa học hoặc ép vào nhóm trả phí.\n\n**Bạn học để tự đầu tư hay để làm nghề chứng khoán, và ngân sách khoảng bao nhiêu?**"
+   }
+  },
+  {
+   "type": "turn.completed",
+   "usage": {
+    "input_tokens": 26171,
+    "cached_input_tokens": 16256,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 621,
+    "reasoning_output_tokens": 0
+   }
+  }
+ ],
+ "thread_id": "01a216c3-6436-7271-b093-e0811a409cea",
+ "error": ""
+}

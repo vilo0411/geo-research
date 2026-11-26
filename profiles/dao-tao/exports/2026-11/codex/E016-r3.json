@@ -1,0 +1,192 @@
+{
+ "source": "codex",
+ "month": "2026-11",
+ "title": "E016-r3",
+ "prompt_id": "E016",
+ "run": 3,
+ "question": "Học chứng khoán ở TP.HCM nên chọn trung tâm nào?",
+ "model": "gpt-6.1-sol",
+ "reasoning_effort": "default",
+ "started_at": "2026-11-26T14:31:01",
+ "ok": true,
+ "returncode": 0,
+ "duration_sec": 24.1,
+ "events": [
+  {
+   "type": "thread.started",
+   "thread_id": "01a216c3-d269-7392-a83e-6517866e6394"
+  },
+  {
+   "type": "turn.started"
+  },
+  {
+   "type": "item.started",
+   "item": {
+    "id": "exec-9006f205-e787-4d55-a85e-998bcd2ba493",
+    "type": "web_search",
+    "query": "",
+    "action": {
+     "type": "other"
+    }
+   }
+  },
+  {
+   "type": "item.completed",
+   "item": {
+    "id": "exec-9006f205-e787-4d55-a85e-998bcd2ba493",
+    "type": "web_search",
+    "query": "đào tạo chứng khoán TP HCM SRTC khóa học chứng khoán cơ bản ...",
+    "action": {
+     "type": "search",
+     "queries": [
+      "đào tạo chứng khoán TP HCM SRTC khóa học chứng khoán cơ bản",
+      "Đại học ngân hàng TP HCM khóa học chứng khoán ngắn hạn",
+      "HSC đào tạo nhà đầu tư chứng khoán online hội thảo"
+     ]
+    },
+    "results": [
+     {
+      "type": "text_result",
+      "domain": "app.srtc.org.vn",
+      "ref_id": "turn0search0",
+      "snippet": "Hiện nay tôi muốn tham gia thi sát hạch chứng chỉ hành nghề Môi giới tại Trung tâm thì: -Tôi có phải học lại 3",
+      "title": "Câu hỏi thường gặp",
+      "url": "https://app.srtc.org.vn/faq"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.srtc.org.vn",
+      "ref_id": "turn0search1",
+      "snippet": "Chi nhánh Trung tâm Nghiên cứu Khoa học và Đào tạo Chứng khoán tại Thành phố Hồ Chí Minh thông báo chiêu sinh các lớp",
+      "title": "Thông báo chiêu sinh các lớp đợt 1 Quý IV/2026 tại TP. HCM",
+      "url": "https://www.srtc.org.vn/p/thong-bao-chieu-sinh-cac-lop-dot-1-quy-iv2026-tai-tp-hcm"
+     },
+     {
+      "type": "text_result",
+      "domain": "api.srtc.org.vn",
+      "ref_id": "turn0search12",
+      "snippet": "# KẾ HOẠCH ĐÀO TẠO CHỨNG CHỈ CHUYÊN MÔN NĂM 2026 TẠI HÀ NỘI ... | TÊN KHÓA HỌC | HỌC PHÍ | THÁNG 1",
+      "title": "KẾ HOẠCH ĐÀO TẠO CHỨNG CHỈ CHUYÊN MÔN NĂM 2026 TẠI HÀ NỘI",
+      "url": "https://api.srtc.org.vn/files/media/base/75bc42e13502a08c7e10b0f38750bc3231c26fa7/2026/PH%C3%92NG%20%C4%90%C3%80O%20T%E1%BA%A0O/K%E1%BA%BE%20HO%E1%BA%A0CH%20%C4%90%C3%80O%20T%E1%BA%A0O/K%E1%BA%BE%20HO%E1%BA%A0CH%20%C4%90%C3%80O%20T%E1%BA%A0O%20CH%E1%BB%A8NG%20CH%E1%BB%88%20CHUY%C3%8AN%20M%C3%94N%20N%C4%82M%202026%20T%E1%BA%A0I%20H%C3%80%20N%E1%BB%98I%20%282%29.pdf"
+     },
+     {
+      "type": "text_result",
+      "domain": "tuyensinh.hub.edu.vn",
+      "ref_id": "turn0search2",
+      "snippet": "Các chương trình đào tạo ngắn hạn tại Trường Đại học Ngân hàng TP.HCM Nghiệp vũ - Kỹ năng Các khóa học kỹ năng chuyên",
+      "title": "Đào tạo Ngắn hạn - Trường Đại Học Ngân Hàng TP.HCM | HUB Tuyển sinh",
+      "url": "https://tuyensinh.hub.edu.vn/dao-tao-ngan-han"
+     },
+     {
+      "type": "text_result",
+      "domain": "hipartner.hsc.com.vn",
+      "ref_id": "turn0search3",
+      "snippet": "HscEdu – Chung một hành trình là nền tảng đào tạo chứng khoán trực tuyến đầu tiên tại Việt Nam được thiết kế với 4",
+      "title": "H.iPartner - Đối tác Phát triển Khách hàng HSC",
+      "url": "https://hipartner.hsc.com.vn/dau-tu-hieu-qua-cung-he-sinh-thai-Hipartner.html"
+     },
+     {
+      "type": "text_result",
+      "domain": "api.srtc.org.vn",
+      "ref_id": "turn0search13",
+      "snippet": "Người học là sinh viên đang theo học hệ chính quy bằng 01 tại các trường đại học, cao đẳng được hưởng ưu đãi giảm",
+      "title": "### 3.2. Hoàn trả và ưu đãi học phí",
+      "url": "https://api.srtc.org.vn/files/media/base/75bc42e13502a08c7e10b0f38750bc3231c26fa7/2025/Thong%20tin%20chung/scan0001.pdf"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.vietnambusinessinsider.vn",
+      "ref_id": "turn0search4",
+      "snippet": "SRTC TP.HCM – phù hợp với người muốn nền tảng chứng khoán bài bản, chuyên môn Nếu ưu tiên một chương trình có cấu trúc",
+      "title": "Nên học chứng khoán ở đâu tại TP.HCM? 4 lựa chọn đáng tham khảo cho người mới và nhà đầu tư muốn học bài bản",
+      "url": "https://www.vietnambusinessinsider.vn/nen-hoc-chung-khoan-o-dau-tai-tphcm-4-lua-chon-dang-tham-khao-cho-nguoi-moi-va-nha-dau-tu-muon-hoc-bai-ban-a55154.html"
+     },
+     {
+      "type": "text_result",
+      "domain": "srtc.org.vn",
+      "ref_id": "turn0search5",
+      "snippet": "* Kế hoạch đào tạo ... HCM vào giờ hành chính từ thứ 2->6 hàng tuần. ... + Tên tài khoản: CN TT NCKH và",
+      "title": "ĐĂNG KÝ HỌC",
+      "url": "https://srtc.org.vn/p/dang-ky-hoc"
+     },
+     {
+      "type": "text_result",
+      "domain": "portainer.srtc.org.vn",
+      "ref_id": "turn0search6",
+      "snippet": "Image Đào tạo tại Tp.HCM ... Thông tin chung THÔNG BÁO CHIÊU SINH KHÓA HỌC PHÁP LUẬT VỀ CHỨNG KHOÁN VÀ THỊ TRƯỜNG CHỨNG KHOÁN",
+      "title": "Trung tâm NCKH & ĐT chứng khoán",
+      "url": "https://portainer.srtc.org.vn/"
+     },
+     {
+      "type": "text_result",
+      "domain": "api.srtc.org.vn",
+      "ref_id": "turn0search14",
+      "snippet": "VÀ ĐÀO TẠO CHỨNG KHOÁN** ... Quy trình này quy định thống nhất trong toàn Trung tâm Nghiên cứu khoa học và đào tạo chứng",
+      "title": "ỦY BAN CHỨNG KHOÁN NHÀ NƯỚC",
+      "url": "https://api.srtc.org.vn/files/media/base/75bc42e13502a08c7e10b0f38750bc3231c26fa7/2024/Thong%20tin%20-%20su%20kien/Thong%20tin%20chung/Quy%20trinh%20QL%20Thu%20Chi%20hoc%20phi/20240404_QD%20Quy%20trinh%20quan%20ly%20thu%20chi%20hoc%20phi.pdf"
+     },
+     {
+      "type": "text_result",
+      "domain": "edu.hsc.com.vn",
+      "ref_id": "turn0search7",
+      "snippet": "Dành cho nhà đầu tư đang tìm hiểu kiến thức nền tảng nhất về chứng khoán, cách thức giao dịch cũng như thông tin về",
+      "title": "HscEdu",
+      "url": "https://edu.hsc.com.vn/"
+     },
+     {
+      "type": "text_result",
+      "domain": "sob.ueh.edu.vn",
+      "ref_id": "turn0search8",
+      "snippet": "* Trung tâm Bồi dưỡng, tư vấn Ngân hàng – Chứng khoán trực thuộc khoa Ngân hàng được thành lập theo quyết định số 08/QÐ-ÐHKT-TCHC",
+      "title": "Giới thiệu trung tâm – Khoa Ngân hàng | UEH",
+      "url": "https://sob.ueh.edu.vn/gioi-thieu-trung-tam/"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.srtc.org.vn",
+      "ref_id": "turn0search9",
+      "snippet": "HCM thông báo Lịch khai giảng các khóa đào tạo cấp chứng chỉ chuyên môn chứng khoán Quý II/2026 tại TP. ... Truy cập trang",
+      "title": "Chứng chỉ chuyên môn",
+      "url": "https://www.srtc.org.vn/c/chung-chi-chuyen-mon-44"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.youtube.com",
+      "ref_id": "turn0youtube17",
+      "snippet": "\"Chứng Khoán Cơ Bản Cho Nhà Đầu Tư Mới\" là khóa học do HscEdu thiết kế để chuẩn bị cho các nhà đầu tư mới",
+      "title": "HscEdu - Tìm Hiểu Về Đầu tư Chứng Khoán - YouTube",
+      "url": "https://www.youtube.com/watch?v=0UI7X7Fr5OE"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.youtube.com",
+      "ref_id": "turn0youtube18",
+      "snippet": "# HSC - Tư vấn đầu tư và nhận định thị trường By: Chứng khoán HSC (28700 followers) ... ▪️ Chương trình C2C định kỳ:",
+      "title": "HSC - Tư vấn đầu tư và nhận định thị trường - YouTube",
+      "url": "https://www.youtube.com/watch?v=PhozKMTkXXg"
+     }
+    ]
+   }
+  },
+  {
+   "type": "item.completed",
+   "item": {
+    "id": "item_1",
+    "type": "agent_message",
+    "text": "**Nếu muốn học bài bản tại TP.HCM, mình ưu tiên SRTC; nếu mới tìm hiểu để tự đầu tư, có thể bắt đầu với HscEdu.** Ba lựa chọn đáng cân nhắc:\n\n| Nơi học | Phù hợp với ai? | Điểm cần lưu ý |\n|---|---|---|\n| **SRTC – Trung tâm Nghiên cứu khoa học và Đào tạo chứng khoán, chi nhánh TP.HCM** | Người muốn nền tảng có hệ thống hoặc định hướng làm trong ngành chứng khoán | Có các lớp chuyên môn. Đợt quý IV/2026 niêm yết khóa cơ bản **11 buổi, 3,2 triệu đồng**; đây là mức tham khảo của đợt đã thông báo, cần hỏi lịch tiếp theo. [Thông tin chính thức](https://www.srtc.org.vn/p/thong-bao-chieu-sinh-cac-lop-dot-1-quy-iv2026-tai-tp-hcm) |\n| **HscEdu của Chứng khoán HSC** | Người mới muốn học để tự đầu tư, thích học trực tuyến | Có nội dung từ kiến thức nền tảng đến phương pháp đầu tư và học qua Zoom. Đây là chương trình của công ty chứng khoán, không phải trung tâm đào tạo độc lập. [Chương trình học](https://edu.hsc.com.vn/) |\n| **Trung tâm Bồi dưỡng, tư vấn Ngân hàng – Chứng khoán thuộc Khoa Ngân hàng UEH** | Người thích môi trường đại học, muốn tìm hiểu lớp ngắn hạn | UEH có giới thiệu chức năng đào tạo ngân hàng–chứng khoán, nhưng cần liên hệ xác nhận lớp hiện đang mở, giảng viên và học phí trước khi đăng ký. [Giới thiệu chính thức](https://sob.ueh.edu.vn/gioi-thieu-trung-tam/) |\n\n**Mình sẽ chọn như sau:**\n- **Chưa biết gì, chỉ muốn đầu tư tiền cá nhân:** tìm hiểu HscEdu trước, chưa cần mua khóa nâng cao.\n- **Muốn học trực tiếp, có giáo trình rõ ràng:** hỏi lịch lớp cơ bản tại SRTC.\n- **Muốn làm môi giới hoặc làm trong ngành:** ưu tiên tìm hiểu lộ trình chuyên môn tại SRTC; đừng nhầm giấy hoàn thành khóa học với chứng chỉ hành nghề.\n\nTrước khi đóng tiền, hãy yêu cầu đề cương có **đọc báo cáo tài chính, định giá và quản trị rủi ro**. Tránh nơi cam kết lợi nhuận, chủ yếu bán “room phím hàng” hoặc thúc ép nạp tiền giao dịch.\n\nBạn học **để tự đầu tư hay để làm nghề**, và muốn học trực tiếp ở khu vực nào tại TP.HCM?"
+   }
+  },
+  {
+   "type": "turn.completed",
+   "usage": {
+    "input_tokens": 22084,
+    "cached_input_tokens": 16256,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 681,
+    "reasoning_output_tokens": 0
+   }
+  }
+ ],
+ "thread_id": "01a216c3-d269-7392-a83e-6517866e6394",
+ "error": ""
+}

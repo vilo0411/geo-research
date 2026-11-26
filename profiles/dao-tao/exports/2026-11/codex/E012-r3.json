@@ -1,0 +1,419 @@
+{
+ "source": "codex",
+ "month": "2026-11",
+ "title": "E012-r3",
+ "prompt_id": "E012",
+ "run": 3,
+ "question": "Khóa học đầu tư chứng khoán online nào đáng học?",
+ "model": "gpt-6.1-sol",
+ "reasoning_effort": "default",
+ "started_at": "2026-11-26T14:28:22",
+ "ok": true,
+ "returncode": 0,
+ "duration_sec": 29.2,
+ "events": [
+  {
+   "type": "thread.started",
+   "thread_id": "01a216c1-64c3-74d1-9925-8225798b8e1a"
+  },
+  {
+   "type": "turn.started"
+  },
+  {
+   "type": "item.started",
+   "item": {
+    "id": "exec-f8db12b0-d63b-4768-96b4-d25af8d09fd1",
+    "type": "web_search",
+    "query": "",
+    "action": {
+     "type": "other"
+    }
+   }
+  },
+  {
+   "type": "item.completed",
+   "item": {
+    "id": "exec-f8db12b0-d63b-4768-96b4-d25af8d09fd1",
+    "type": "web_search",
+    "query": "site.hsc.com.vn HSC edu khóa học chứng khoán online ...",
+    "action": {
+     "type": "search",
+     "queries": [
+      "site.hsc.com.vn HSC edu khóa học chứng khoán online",
+      "site.ssi.com.vn đào tạo nhà đầu tư khóa học online chứng khoán",
+      "site.sapp.edu.vn khóa học đầu tư chứng khoán online"
+     ]
+    },
+    "results": [
+     {
+      "type": "text_result",
+      "domain": "edu.hsc.com.vn",
+      "ref_id": "turn0search0",
+      "snippet": "Củng cố kiến thức chứng khoán hiện tại của bạn, nâng tầm tri thức với những khóa học có số lượng học viên đăng ký",
+      "title": "HscEdu",
+      "url": "https://edu.hsc.com.vn/"
+     },
+     {
+      "type": "text_result",
+      "domain": "register.hsc.com.vn",
+      "ref_id": "turn0search1",
+      "snippet": "Khóa học chứng khoán tại HscEdu Nền tảng học tập trực tuyến, truy cập mọi lúc mọi nơi với các khoá đào tạo từ căn",
+      "title": "Mở tài khoản chứng khoán HSC - Đầu tư dễ dàng, giao dịch an toàn.",
+      "url": "https://register.hsc.com.vn/"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.ssi.com.vn",
+      "ref_id": "turn0search2",
+      "snippet": "(Nguồn: Dantri.com.vn) - Với vị thế là công ty chứng khoán đầu ngành, SSI đặt việc đào tạo kiến thức cho nhà đầu tư là",
+      "title": "SSI đồng hành cùng nhà đầu tư chứng khoán Việt",
+      "url": "https://www.ssi.com.vn/tin-tuc/tin-tuc-su-kien-ssi/ssi-dong-hanh-cung-nha-dau-tu-chung-khoan-viet"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.ssi.com.vn",
+      "ref_id": "turn0search3",
+      "snippet": "Giao dịch OTC với những cổ phiếu chuẩn bị niêm yết rất sôi động và giao dịch ngay tại sảnh của các công ty chứng",
+      "title": "MỖI SÁNG THỨC DẬY LÀ MỘT CÂU CHUYỆN “CỔ TÍCH” VỚI THỊ TRƯỜNG CHỨNG KHOÁN",
+      "url": "https://www.ssi.com.vn/tin-tuc/tin-tuc-chung/moi-sang-thuc-day-la-mot-cau-chuyen-%E2%80%9Cco-tich%E2%80%9D-voi-thi-truong-chung-khoan"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.ssi.com.vn",
+      "ref_id": "turn0search4",
+      "snippet": "Công ty Cổ phần Chứng khoán SSI chính thức ra mắt chương trình khuyến mại đặc biệt “SSI BACK TO MARKET – TRỞ LẠI “CHỨNG”",
+      "title": "“BACK TO MARKET” - TRỞ LẠI “CHỨNG” TRƯỜNG CÙNG SSI",
+      "url": "https://www.ssi.com.vn/tin-tuc/tin-tuc-su-kien-ssi/%E2%80%9Cback-to-market%E2%80%9D-tro-lai-%E2%80%9Cchung%E2%80%9D-truong-cung-ssi"
+     },
+     {
+      "type": "text_result",
+      "domain": "storage.googleapis.com",
+      "ref_id": "turn0search12",
+      "snippet": "Đồng thời, HSC đã hoàn thiện tất cả các khóa học trên nền tảng HSCEdu - Nền tảng đào tạo trực tuyến dành cho Nhà",
+      "title": "Báo cáo thường niên HSC 2022",
+      "url": "https://storage.googleapis.com/hsc-cweb/annual-report/2022/hsc-ar-2022-vn-20230409.pdf"
+     },
+     {
+      "type": "text_result",
+      "domain": "edu.hsc.com.vn",
+      "ref_id": "turn0search5",
+      "snippet": "(*) Khi Quý khách Mở tài khoản giao dịch tại HSC hoặc nhập thông tin vào bên dưới để được hỗ trợ. ... Phản hồi",
+      "title": "HscEdu",
+      "url": "https://edu.hsc.com.vn/lam-chu-phuong-phap-tu-tin-giao-dich/"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.hsc.com.vn",
+      "ref_id": "turn0search6",
+      "snippet": "Quý khách có thể mở tài khoản chứng khoán trực tuyến tại HSC qua ứng dụng HSC ONE hoặc website HSC. ... Sau khi hoàn",
+      "title": "Hướng dẫn khách hàng | HSC",
+      "url": "https://www.hsc.com.vn/vi/khach-hang/vi/huong-dan-khach-hang"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.ssi.com.vn",
+      "ref_id": "turn0search13",
+      "snippet": "Điều này không chỉ thể hiện sự cam kết của SSI trong việc xây dựng đội ngũ tư vấn chứng khoán chuyên nghiệp, đáp ứng",
+      "title": "PHẦN 2 - BÁO CÁO HOẠT ĐỘNG 2024",
+      "url": "https://www.ssi.com.vn/upload/files/IR/Reports/SSI_BCTN2024_VN.pdf"
+     },
+     {
+      "type": "text_result",
+      "domain": "storage.googleapis.com",
+      "ref_id": "turn0search14",
+      "snippet": "| Clients | Offering our clients the best client services and experiences by improving trading platform and features<br>Creating values to our clients by developing and",
+      "title": "Annual Report HSC 2022",
+      "url": "https://storage.googleapis.com/hsc-cweb/annual-report/2022/hsc-ar-2022-en-20230409.pdf"
+     },
+     {
+      "type": "text_result",
+      "domain": "financialfilings.com",
+      "ref_id": "turn0search7",
+      "snippet": "Đồng thời, HSC đã hoàn thiện tất cả các khóa học trên nền tảng HSCEdu - Nền tảng đào tạo trực tuyến dành cho Nhà",
+      "title": "Công ty Cổ phần Chứng khoán Thành phố Hồ Chí Minh - Annual Report 2022 | FinancialFilings",
+      "url": "https://financialfilings.com/filings/cong-ty-co-phan-chung-khoan-thanh-pho-ho-chi-minh/annual-report/2023/46955225/"
+     },
+     {
+      "type": "text_result",
+      "domain": "payment.sapp.edu.vn",
+      "ref_id": "turn0search8",
+      "snippet": "### Khóa học ACCA Online ... Học viện cung cấp các chương trình đào tạo chất lượng cao trong lĩnh vực Kế toán - Kiểm",
+      "title": "SAPP Checkout",
+      "url": "https://payment.sapp.edu.vn/"
+     },
+     {
+      "type": "text_result",
+      "domain": "sapp.edu.vn",
+      "ref_id": "turn0search9",
+      "snippet": "## Sở hữu CFA – “Bảo chứng vàng” cho sự nghiệp Phân tích – Đầu tư – Tài chính ... Hệ thống LMS của khóa",
+      "title": "Khoá học CFA Online",
+      "url": "https://sapp.edu.vn/khoa-hoc-cfa-online/"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.ssi.com.vn",
+      "ref_id": "turn0search10",
+      "snippet": "Dành riêng cho những nhà đầu tư mới bắt đầu tiếp cận hoặc chưa có nhiều kinh nghiệm sử dụng đòn bẩy tài chính, khóa",
+      "title": "KHÓA HỌC “TRƯỚC KHI MARGIN”: TRỌN BỘ BÍ KÍP MARGIN AN TOÀN",
+      "url": "https://www.ssi.com.vn/tin-tuc/tin-tuc-chung/khoa-hoc-%E2%80%9Ctruoc-khi-margin%E2%80%9D-tron-bo-bi-kip-margin-an-toan"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.youtube.com",
+      "ref_id": "turn0youtube15",
+      "snippet": "By: Chứng khoán HSC (28600 followers) ... \"Chứng Khoán Cơ Bản Cho Nhà Đầu Tư Mới\" là khóa học do HscEdu thiết kế để chuẩn",
+      "title": "HscEdu - Tìm Hiểu Về Đầu tư Chứng Khoán - YouTube",
+      "url": "https://www.youtube.com/watch?v=0UI7X7Fr5OE"
+     },
+     {
+      "type": "text_result",
+      "domain": "career.hsc.com.vn",
+      "ref_id": "turn0search11",
+      "snippet": "Công ty Cổ phần Chứng khoán Thành phố Hồ Chí Minh (HSC) là nhà môi giới chứng khoán và ngân hàng đầu tư uy tín",
+      "title": "Trang chủ",
+      "url": "https://career.hsc.com.vn/home"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.youtube.com",
+      "ref_id": "turn0youtube18",
+      "snippet": "By: Chứng khoán HSC (28700 followers) ... Chính vì thế số lượng tài khoản ở 2 quý này sẽ tăng đột biến, thấu hiểu được",
+      "title": "HSC - MỞ NHANH DỄ DÀNG - ƯU ĐÃI NGẬP TRÀN - YouTube",
+      "url": "https://www.youtube.com/watch?v=sz4ly_AD45k"
+     }
+    ]
+   }
+  },
+  {
+   "type": "item.started",
+   "item": {
+    "id": "exec-d7174872-67ab-45bf-873f-317284597a87",
+    "type": "web_search",
+    "query": "",
+    "action": {
+     "type": "other"
+    }
+   }
+  },
+  {
+   "type": "item.completed",
+   "item": {
+    "id": "exec-d7174872-67ab-45bf-873f-317284597a87",
+    "type": "web_search",
+    "query": "site.coursera.org learn financial markets Yale online ...",
+    "action": {
+     "type": "search",
+     "queries": [
+      "site.coursera.org learn financial markets Yale online",
+      "site.education.vietcap.com.vn khóa học",
+      "site.edu.hsc.com.vn \"Chứng khoán cơ bản\""
+     ]
+    },
+    "results": [
+     {
+      "type": "text_result",
+      "domain": "online.yale.edu",
+      "ref_id": "turn1search0",
+      "snippet": "Coursera + Open Yale Courses + YouTube ... Shiller is Sterling Professor of Economics, Department of Economics and Cowles Foundation for Research in Economics, Yale",
+      "title": "Financial Markets | Yale Online",
+      "url": "https://online.yale.edu/courses/financial-markets"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.coursera.org",
+      "ref_id": "turn1search1",
+      "snippet": "* Securities (Finance) ... * Financial Market ... Learn more about Coursera for Business ... With this specialization you will be able to understand: the",
+      "title": "Financial Markets | Coursera",
+      "url": "https://www.coursera.org/specializations/financial-markets"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.coursera.org",
+      "ref_id": "turn1search2",
+      "snippet": "Yale University ... Skills you'll gain: Financial Market, Investments, Financial Systems, Investment Management, Securities Trading, General Finance, Equities, Financial Trading, Finance, Portfolio Ma",
+      "title": "Best Financial Markets Courses & Certificates [2026] | Coursera",
+      "url": "https://www.coursera.org/courses?query=financial+markets"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.altftool.com",
+      "ref_id": "turn1search3",
+      "snippet": "Free Online Courses ... Nobel laureate Robert Shiller's Yale course on how financial markets, insurance, banking and regulation work. ... * Discuss behavioural finance and",
+      "title": "Financial Markets – Free Coursera Course | AltFTool",
+      "url": "https://www.altftool.com/lookouts/free-online-course/courses/yale-financial-markets"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.coursera.org",
+      "ref_id": "turn1search4",
+      "snippet": "Stock Market ... Coursera’s Finance catalog spans banking, accounting, finance management, bookkeeping, corporate finance, and financial analysis. ... For an approachable start, try Yale’s Financial",
+      "title": "Finance Online Courses | Coursera",
+      "url": "https://www.coursera.org/browse/business/finance/"
+     },
+     {
+      "type": "text_result",
+      "domain": "t.co",
+      "ref_id": "turn1search5",
+      "snippet": "Get $70+ in savings and build skills with Coursera Plus. ... Yale University Learn more ... It help to make more decision in finance market.",
+      "title": "Financial Markets | Coursera",
+      "url": "https://t.co/4ovlb7uWSs"
+     },
+     {
+      "type": "text_result",
+      "domain": "courses.onl",
+      "ref_id": "turn1search6",
+      "snippet": "Yale Online ... It begins with what finance is for and how societies manage risk, then takes the main institutions in turn: insurance and portfolio",
+      "title": "Financial Markets (2011) — Free Yale Course",
+      "url": "https://courses.onl/course/financial-markets-econ-252"
+     },
+     {
+      "type": "text_result",
+      "domain": "lbrce.ac.in",
+      "ref_id": "turn1search12",
+      "snippet": "<td>NISM (National Institute of Securities Market)</td> ... <td>Financial Markets</td> <td>COURSERA (Yale University)</td> ... <td>Finance for Managers</td>",
+      "title": "# Other Online Certifications",
+      "url": "https://lbrce.ac.in/mba/mba_certifications/student_certifications/Coursera/MBA_COURSERA_CERTIFICATIONS.pdf"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.careers360.com",
+      "ref_id": "turn1search7",
+      "snippet": "Step 1: Use the following link to get to the Financial Markets online course page, https://www.coursera.org/learn/financial-markets-global ... * Introduction to Behavioral Finance ... This online",
+      "title": "Financial Markets Course at Yale University, New Haven: Fees, Admission, Seats, Reviews",
+      "url": "https://www.careers360.com/university/yale-university-new-haven/financial-markets-certification-course"
+     },
+     {
+      "type": "text_result",
+      "domain": "edu.hsc.com.vn",
+      "ref_id": "turn1search8",
+      "snippet": "Củng cố kiến thức chứng khoán hiện tại của bạn, nâng tầm tri thức với những khóa học có số lượng học viên đăng ký",
+      "title": "HscEdu",
+      "url": "https://edu.hsc.com.vn/"
+     },
+     {
+      "type": "text_result",
+      "domain": "trustmycourse.com",
+      "ref_id": "turn1search9",
+      "snippet": "Robert Shiller’s Yale course on financial markets, running seven modules across risk management, behavioural finance, stocks and bonds, the mortgage crisis, options, and investment banking.",
+      "title": "Financial Markets - Listed | TrustMyCourse",
+      "url": "https://trustmycourse.com/course/coursera-financial-markets-global"
+     },
+     {
+      "type": "text_result",
+      "domain": "learnfinancestudio.com",
+      "ref_id": "turn1search10",
+      "snippet": "Yale University · Coursera # Financial Markets · Yale / Robert Shiller An academic introduction to financial institutions, risk and behavioral finance. ... Learn, apply,",
+      "title": "FinanceStudio — Learn finance deeply",
+      "url": "https://learnfinancestudio.com/careers/training/yale-financial-markets"
+     },
+     {
+      "type": "text_result",
+      "domain": "cbc.gov.in",
+      "ref_id": "turn1search13",
+      "snippet": "Discover how to use fundamental finance tools to understand common financial situations faced in everyday life, covering Bonds, Equity, Diversification, CAPM and betas</td> ... A",
+      "title": "Annual Capacity Building Plan",
+      "url": "https://cbc.gov.in/sites/default/files/completed-acbps/Department_of_Economic_Affairs.pdf"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.yellowcourse.com",
+      "ref_id": "turn1search11",
+      "snippet": "Explore Yale’s Financial Markets course with Robert Shiller on risk, behavioral finance, insurance, securities and the social role of finance. ... It suits learners who",
+      "title": "Yale Financial Markets with Robert Shiller: Guide",
+      "url": "https://www.yellowcourse.com/courses/coursera-financial-markets-global"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.youtube.com",
+      "ref_id": "turn1youtube14",
+      "snippet": "This video is part of an online course, Financial Markets, created by Yale University. Learn finance principles to understand the real-world functioning of securities, insurance,",
+      "title": "Introduction to Financial Markets by Yale University #1 - YouTube",
+      "url": "https://www.youtube.com/watch?v=H8N4srb4Ops"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.assignmentmaster.my",
+      "ref_id": "turn1search15",
+      "snippet": "Assessment 1: Coursera Quizzes Course Name : Financial Markets ... : Robert Shiller, Sterling Professor of Economics at Yale University ... behavioral finance principles to",
+      "title": "UNIT GUIDE",
+      "url": "https://www.assignmentmaster.my/storage/141/ACF7014-Managerial-Finance-Oct-24-Unit-Guide.pdf"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.chenhaozhou.me",
+      "ref_id": "turn1search16",
+      "snippet": "Yale University via Coursera https://www.coursera.org/learn/financial-markets-global ... https://www.coursera.org/learn/wharton-finance",
+      "title": "Guide 1: Online Learning Resources for Business Students — Rutgers Business School",
+      "url": "https://www.chenhaozhou.me/guides/Guide_1_Online_Learning_Resources.pdf"
+     },
+     {
+      "type": "text_result",
+      "domain": "haseco.vn",
+      "ref_id": "turn1search17",
+      "snippet": "- Để xem các mã chứng khoán có chứng quyền, người dùng chỉ cần rê chuột vào menu của Bảng giá trực tuyến và nhấp",
+      "title": "2.3.2. Mô tả",
+      "url": "https://haseco.vn/wp-content/uploads/2024/11/3-Huong-dan-su-dung-Web-Trading.pdf"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.abedainamdarcollege.org.in",
+      "ref_id": "turn1search18",
+      "snippet": "Coursera: Financial Markets - A course on financial markets and risk management by Yale University. https://www.coursera.org/learn/financial-markets-global",
+      "title": "9. Coursera: Financial Markets - A course on financial markets and risk management by Yale University.",
+      "url": "https://www.abedainamdarcollege.org.in/assets/pdf/nep/arts/TY/Economics_SYBA%20_Sem_V_VI_NEP_Syllabus_from_2024-25.pdf"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.youtube.com",
+      "ref_id": "turn1youtube19",
+      "snippet": "Vì vậy để tránh được những rủi ro tiềm ẩn thì nhà đầu tư cần trang bị cho mình những kiến thức căn bản và",
+      "title": "HscEdu - Tìm Hiểu Về Đầu tư Chứng Khoán - YouTube",
+      "url": "https://www.youtube.com/watch?v=0UI7X7Fr5OE"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.reddit.com",
+      "ref_id": "turn1reddit20",
+      "snippet": "* https://www.coursera.org/learn/money-banking * https://www.coursera.org/learn/financial-markets-global ... My personal finance knowledge is not that deep.",
+      "title": "Any thoughts on the Financial Markets course by Yale on Coursera?",
+      "url": "https://www.reddit.com/r/personalfinance/comments/1eqocco"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.techradar.com",
+      "ref_id": "turn1news27",
+      "snippet": "Coursera is an online educator that also focuses on college level education, and has partnered with leading universities including Arizona State University and Duke University,",
+      "thumbnail_url": "https://images.openai.com/static-rsc-1/Qn1-cjZii0j1sGC_ljlpPpMrlITfuoLVo1ey5cX_rJmegkZIOIksYmbxwrJ-a8Y0ADTwMFHMzsFr0jgnhrNyN8EMZWub9m6_SfZb3epz185_OqPu_ljB-PnQo42Xlm9u",
+      "title": "Best online courses and online class sites of 2025",
+      "url": "https://www.techradar.com/best/online-class-sites-do-these-online-courses-from-the-comfort-of-home"
+     },
+     {
+      "type": "text_result",
+      "ref_id": "turn1view0",
+      "title": "Internal Error"
+     }
+    ]
+   }
+  },
+  {
+   "type": "item.completed",
+   "item": {
+    "id": "item_2",
+    "type": "agent_message",
+    "text": "**Nếu bạn mới bắt đầu đầu tư chứng khoán Việt Nam, mình ưu tiên HscEdu trước, chưa cần mua khóa đắt tiền.** Ba lựa chọn đáng cân nhắc:\n\n| Khóa học | Phù hợp với ai? | Điểm cần lưu ý |\n|---|---|---|\n| **HscEdu – Chứng khoán cơ bản cho nhà đầu tư mới** | Người mới, muốn học bằng tiếng Việt và tìm hiểu giao dịch tại Việt Nam | Có nội dung nền tảng, phân tích doanh nghiệp và quản trị vốn. HSC giới thiệu nền tảng miễn phí; bạn nên kiểm tra điều kiện tài khoản để truy cập. [HscEdu](https://edu.hsc.com.vn/) · [Thông tin miễn phí](https://register.hsc.com.vn/) |\n| **Financial Markets – Yale, Robert Shiller** | Người học được tiếng Anh, muốn hiểu bản chất thị trường thay vì chỉ tìm điểm mua bán | Mình đánh giá phù hợp để xây nền tư duy tài chính; không phải khóa hướng dẫn chọn cổ phiếu Việt Nam. Yale cung cấp đường dẫn học qua Coursera, Open Yale Courses và YouTube. [Yale Online](https://online.yale.edu/courses/financial-markets) |\n| **HscEdu – Quản trị vốn: Mấu chốt thành công trong dài hạn** | Người đã giao dịch nhưng chưa có nguyên tắc phân bổ vốn, kiểm soát rủi ro | Đáng cân nhắc trước khi học thêm nhiều phương pháp giao dịch. Kiểm tra nội dung và điều kiện tham gia trên nền tảng. [Danh mục HscEdu](https://edu.hsc.com.vn/) |\n\n### Khóa trả phí chỉ đáng mua khi có:\n- **Đề cương cụ thể:** đọc báo cáo tài chính, định giá, quản trị rủi ro và xây dựng danh mục.\n- Bài tập phân tích doanh nghiệp thật, **có người sửa và phản hồi**.\n- Bài học thử, thông tin giảng viên và điều kiện học/hoàn tiền rõ ràng.\n\n**Nên bỏ qua** khóa cam kết lợi nhuận, quảng cáo “đánh đâu thắng đó”, hoặc chủ yếu bán quyền vào nhóm phím mã. Nội dung từ công ty chứng khoán cũng nên được xem với nhận thức rằng đơn vị đào tạo đồng thời có lợi ích kinh doanh môi giới.\n\n**Chốt lại:** mới hoàn toàn → học HscEdu cơ bản; muốn hiểu sâu và học được tiếng Anh → thêm Yale; đã giao dịch → ưu tiên quản trị vốn trước.\n\nBạn đang **mới bắt đầu hay đã đầu tư**, và muốn học **dài hạn hay giao dịch ngắn hạn**?"
+   }
+  },
+  {
+   "type": "turn.completed",
+   "usage": {
+    "input_tokens": 39371,
+    "cached_input_tokens": 29312,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 736,
+    "reasoning_output_tokens": 0
+   }
+  }
+ ],
+ "thread_id": "01a216c1-64c3-74d1-9925-8225798b8e1a",
+ "error": ""
+}

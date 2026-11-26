@@ -1,0 +1,381 @@
+{
+ "source": "codex",
+ "month": "2026-11",
+ "title": "E026-r2",
+ "prompt_id": "E026",
+ "run": 2,
+ "question": "Có khóa học nào dạy đầu tư trái phiếu cho cá nhân không?",
+ "model": "gpt-6.1-sol",
+ "reasoning_effort": "default",
+ "started_at": "2026-11-26T14:36:24",
+ "ok": true,
+ "returncode": 0,
+ "duration_sec": 26.9,
+ "events": [
+  {
+   "type": "thread.started",
+   "thread_id": "01a216c8-c02e-7601-a4fa-de493716b51b"
+  },
+  {
+   "type": "turn.started"
+  },
+  {
+   "type": "item.started",
+   "item": {
+    "id": "exec-73aae551-f032-4750-a756-f144a70f417f",
+    "type": "web_search",
+    "query": "",
+    "action": {
+     "type": "other"
+    }
+   }
+  },
+  {
+   "type": "item.completed",
+   "item": {
+    "id": "exec-73aae551-f032-4750-a756-f144a70f417f",
+    "type": "web_search",
+    "query": "khóa học đầu tư trái phiếu cá nhân trái phiếu khóa học ...",
+    "action": {
+     "type": "search",
+     "queries": [
+      "khóa học đầu tư trái phiếu cá nhân trái phiếu khóa học",
+      "site.hsc.com.vn trái phiếu khóa học đầu tư",
+      "site.sapp.edu.vn trái phiếu khóa học đầu tư cá nhân"
+     ]
+    },
+    "results": [
+     {
+      "type": "text_result",
+      "domain": "www.binance.bh",
+      "ref_id": "turn0search0",
+      "snippet": "Khóa học này dành cho những ai muốn hiểu trái phiếu là gì, thị trường trái phiếu vận hành như thế nào và tại sao",
+      "title": "Tìm hiểu về trái phiếu",
+      "url": "https://www.binance.bh/vi/academy/track/understanding-bonds"
+     },
+     {
+      "type": "text_result",
+      "domain": "studyvn.academy",
+      "ref_id": "turn0search1",
+      "snippet": "# Đầu Tư Trái Phiếu: Khóa Học Toàn Diện Về Đầu Tư Trái Phiếu! ... Hiểu rõ tất cả các loại trái phiếu có thể",
+      "title": "Đầu Tư Trái Phiếu: Khóa Học Toàn Diện Về Đầu Tư Trái Phiếu! | Steve Ballinger, MBA | Khóa học online giá tốt - studyvn.academy",
+      "url": "https://studyvn.academy/investing-in-bonds-the-complete-bond-investing-course/"
+     },
+     {
+      "type": "text_result",
+      "domain": "online.hsc.com.vn",
+      "ref_id": "turn0search2",
+      "snippet": "Bước 1: Khách hàng đăng nhập vào hệ thống giao dịch trái phiếu bond.hsc.com.vn và lựa chọn trái phiếu muốn mua. ... Bước 3: Sau",
+      "title": "Hướng dẫn đặt lệnh mua trái phiếu",
+      "url": "https://online.hsc.com.vn/amp/tin-tuc/trai-phieu/huong-dan-dat-lenh-mua-trai-phieu.html"
+     },
+     {
+      "type": "text_result",
+      "domain": "vbma.org.vn",
+      "ref_id": "turn0search12",
+      "snippet": "Mục tiêu của khóa đào tạo là giúp các học viên hiểu sâu hơn về hoạt động giao dịch trái phiếu tại Việt Nam, với",
+      "title": "Bản tin hoạt động VBMA - 6/2025",
+      "url": "https://vbma.org.vn/storage/reports/July2025/VIE%20-%20VBMA%20Ban%20tin%20hoat%20dong%20thang%206.2025.pdf"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.hsc.com.vn",
+      "ref_id": "turn0search3",
+      "snippet": "HSC cung cấp trọn bộ sản phẩm đầu tư bao gồm cổ phiếu, trái phiếu, phái sinh và chứng quyền có bảo đảm, giúp khách",
+      "title": "Khách hàng Cá nhân | HSC",
+      "url": "https://www.hsc.com.vn/vi/khach-hang-ca-nhan"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.bvsc.com.vn",
+      "ref_id": "turn0search13",
+      "snippet": "đầu tư mới dành cho khách hàng cá nhân đa dạng hóa danh mục đầu tư của mình một cách hiệu quả do ... |",
+      "title": "Giới thiệu sản phẩm Giao dịch trái phiếu iBond",
+      "url": "https://www.bvsc.com.vn/media/ct4f2ici/gioi-thieu-sp-ibond-v11.pdf"
+     },
+     {
+      "type": "text_result",
+      "domain": "vbma.org.vn",
+      "ref_id": "turn0search14",
+      "snippet": "Khóa đào tạo: Nền tảng cơ bản và kỹ thuật giao dịch trái phiếu ... Hiểu về định giá trái phiếu là điều thiết yếu",
+      "title": "Bản tin hoạt động VBMA - 4/2025",
+      "url": "https://vbma.org.vn/storage/reports/May2025/VIE%20-%20VBMA%20Ban%20tin%20hoat%20dong%20thang%204.2025.pdf"
+     },
+     {
+      "type": "text_result",
+      "domain": "pinetree.vn",
+      "ref_id": "turn0search15",
+      "snippet": "Nhân viên Pinetree hỗ trợ khách hàng có nhu cầu đầu tư trái phiếu hiểu rõ các điều khoản thông tin liên quan đến trái",
+      "title": "Tím Khối Đường chéo Đề xuất Bán hàng Bản thuyết trình Bán hàng",
+      "url": "https://pinetree.vn/wp-content/uploads/2023/07/TPDN-MASAN-MSN121013.pdf"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.tinnhanhchungkhoan.vn",
+      "ref_id": "turn0search4",
+      "snippet": "HSC không có nhu cầu đầu tư trái phiếu. ... Chia sẻ kế hoạch về thị phần mảng ETF, kế hoạch kinh doanh của HSC",
+      "title": "ĐHCĐ Chứng khoán HSC (HCM): Lần đầu tiên lên kế hoạch lãi trên ngàn tỷ đồng | Tin nhanh chứng khoán",
+      "url": "https://www.tinnhanhchungkhoan.vn/dhcd-chung-khoan-hsc-hcm-lan-dau-tien-len-ke-hoach-lai-tren-ngan-ty-dong-post267435.html"
+     },
+     {
+      "type": "text_result",
+      "domain": "app.thinkingschool.vn",
+      "ref_id": "turn0search5",
+      "snippet": "Nội dung khóa học bao gồm sáu trụ cột kiến thức nền tảng: lập báo cáo tài chính cá nhân và tính toán giá trị",
+      "title": "Tài chính Cá nhân Chuyên sâu: Từ Lý thuyết đến Thực tiễn Quản lý — Thinking School | Thinking School",
+      "url": "https://app.thinkingschool.vn/courses/24468"
+     },
+     {
+      "type": "text_result",
+      "domain": "congbaocdn.chinhphu.vn",
+      "ref_id": "turn0search16",
+      "snippet": "MẪU BẢN XÁC NHẬN CỦA NHÀ ĐẦU TƯ TRƯỚC KHI MUA TRÁI PHIẾU ... Trên cơ sở nội dung thỏa thuận về việc mua/bán trái",
+      "title": "Người ký: Cổng Thông tin điện tử Chính phủ",
+      "url": "https://congbaocdn.chinhphu.vn/CongBaoCP/VanBan/2022/9/37910/41857-1-2022735-73665-2022-nd-cp.pdf"
+     },
+     {
+      "type": "text_result",
+      "domain": "storage.googleapis.com",
+      "ref_id": "turn0search17",
+      "snippet": "Nhà đầu tư của HSC có thể linh động trong việc sử dụng số tiền đầu tư chứng khoán nhàn rỗi để mua trái phiếu",
+      "title": "BÁO CÁO THƯỜNG NIÊN HSC 2019",
+      "url": "https://storage.googleapis.com/hsc-cweb/annual-report/2019/file-2020-04-17-2ddd61fc-a44c-4fcb-90e0-437e48e64a59.pdf"
+     },
+     {
+      "type": "text_result",
+      "domain": "one.hsc.com.vn",
+      "ref_id": "turn0search6",
+      "snippet": "Trong mỗi Chương trình đào tạo sẽ có nhiều khóa học và trong mỗi khóa học đầu tư chứng khoán sẽ chứa nhiều bài học",
+      "title": "Khóa học đầu tư chứng khoán cơ bản cho người mới bắt đầu",
+      "url": "https://one.hsc.com.vn/sp/blogs/khoa-hoc-dau-tu-chung-khoan"
+     },
+     {
+      "type": "text_result",
+      "domain": "wam.com.vn",
+      "ref_id": "turn0search7",
+      "snippet": "Thấu hiểu rằng không phải kiến thức tài chính nào cũng dễ hiểu, WAM Institute đã thiết kế khoá học Làm chủ Tài chính Cá",
+      "title": "Làm chủ Tài chính Cá nhân & Chứng chỉ Quỹ Mở – WAM Institute",
+      "url": "https://wam.com.vn/dao-tao-ca-nhan/tai-chinh-ca-nhan-va-chung-chi-quy-mo/"
+     },
+     {
+      "type": "text_result",
+      "domain": "hub.thinkingschool.vn",
+      "ref_id": "turn0search8",
+      "snippet": "Khóa học Tài chính Cá nhân Chuyên sâu: Từ Lý thuyết đến Thực tiễn Quản lý tập trung nghiên cứu phương pháp luận và quy",
+      "title": "Tài chính Cá nhân Chuyên sâu: Từ Lý thuyết đến Thực tiễn Quản lý – Thinking School Micro",
+      "url": "https://hub.thinkingschool.vn/courses/tai-chinh-ca-nhan-chuyen-sau-tu-ly-thuyet-den-thuc-tien-quan-ly/"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.youtube.com",
+      "ref_id": "turn0youtube18",
+      "snippet": "Một trong những nội dung được chuyên đề Thu nhập Cố định (Fixed Income) của chương trình học chứng chỉ Phân Tích Đầu Tư Tài",
+      "title": "Học CFA Level 1: Trái phiếu là gì? Nắm bắt các vấn đề cơ bản của trái phiếu | Smart Train - YouTube",
+      "url": "https://www.youtube.com/watch?v=ytZbhwDQOmo"
+     }
+    ]
+   }
+  },
+  {
+   "type": "item.started",
+   "item": {
+    "id": "exec-994e14c1-ce54-4b00-b55c-b5016d3912a1",
+    "type": "web_search",
+    "query": "",
+    "action": {
+     "type": "other"
+    }
+   }
+  },
+  {
+   "type": "item.completed",
+   "item": {
+    "id": "exec-994e14c1-ce54-4b00-b55c-b5016d3912a1",
+    "type": "web_search",
+    "query": "site.udemy.com \"Investing In Bonds\" \"Steve Ballinger\" ...",
+    "action": {
+     "type": "search",
+     "queries": [
+      "site.udemy.com \"Investing In Bonds\" \"Steve Ballinger\"",
+      "site.vbma.org.vn \"2026\" \"đào tạo\" \"trái phiếu\""
+     ]
+    },
+    "results": [
+     {
+      "type": "text_result",
+      "domain": "www.udemy.com",
+      "ref_id": "turn1search0",
+      "snippet": "Investing In Bonds: The Complete Bond Investing Course! ... Created by Steve Ballinger, MBA ... Learn how bond ratings reflect creditworthiness and default risk, with",
+      "title": "Investing In Bonds: The Complete Bond Investing Course!",
+      "url": "https://www.udemy.com/course/investing-in-bonds-the-complete-bond-investing-course/"
+     },
+     {
+      "type": "text_result",
+      "domain": "csi.udemy.com",
+      "ref_id": "turn1search1",
+      "snippet": "Investing In Bonds: The Complete Bond Investing Course! ... Created by Steve Ballinger, MBA",
+      "title": "Investing In Bonds: The Complete Bond Investing Course!",
+      "url": "https://csi.udemy.com/course/investing-in-bonds-the-complete-bond-investing-course/"
+     },
+     {
+      "type": "text_result",
+      "domain": "tko.udemy.com",
+      "ref_id": "turn1search2",
+      "snippet": "Investing In Bonds: The Complete Bond Investing Course! ... Created by Steve Ballinger, MBA",
+      "title": "Investing In Bonds: The Complete Bond Investing Course!",
+      "url": "https://tko.udemy.com/course/investing-in-bonds-the-complete-bond-investing-course/"
+     },
+     {
+      "type": "text_result",
+      "domain": "publix.udemy.com",
+      "ref_id": "turn1search3",
+      "snippet": "Investing In Bonds: The Complete Bond Investing Course! ... Created by Steve Ballinger, MBA ... Access 28,000+ top-rated courses with Udemy Personal Plan.",
+      "title": "Investing In Bonds: The Complete Bond Investing Course!",
+      "url": "https://publix.udemy.com/course/investing-in-bonds-the-complete-bond-investing-course/"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.classcentral.com",
+      "ref_id": "turn1search4",
+      "snippet": "# Investing In Bonds: The Complete Bond Investing Course! via Udemy [Button: Help ] ... Bonds are a great way to provide you with regular",
+      "title": "Online Course: Investing In Bonds: The Complete Bond Investing Course! from Udemy | Class Central",
+      "url": "https://www.classcentral.com/course/udemy-investing-in-bonds-the-complete-bond-investing-course-402892"
+     },
+     {
+      "type": "text_result",
+      "domain": "nasdaq.udemy.com",
+      "ref_id": "turn1search5",
+      "snippet": "Steve Ballinger, MBA ... A VIP Udemy Instructor Partner who has helped more than 1 million learners in 220+ countries build practical skills for work.",
+      "title": "Investing In Bonds: The Complete Bond Investing Course!",
+      "url": "https://nasdaq.udemy.com/course/investing-in-bonds-the-complete-bond-investing-course/"
+     },
+     {
+      "type": "text_result",
+      "domain": "site.udemy.com",
+      "ref_id": "turn1search6",
+      "snippet": "Learn insights to investing in stocks, bonds, mutual funds, real estate, ETF for retirement from a millionaire investor. Created by Steve Ballinger, MBA ... *",
+      "title": "Investing Success: Learn Keys From A Millionaire Investor!",
+      "url": "https://site.udemy.com/course/investing-success/"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.udemy.com",
+      "ref_id": "turn1search7",
+      "snippet": "### Investing In Bonds: The Complete Bond Investing Course! ... Instructor:Steve Ballinger, MBA",
+      "title": "Top Fixed Income Securities Courses Online - Updated [November 2026]",
+      "url": "https://www.udemy.com/topic/fixed-income-securities/?p=16"
+     },
+     {
+      "type": "text_result",
+      "domain": "embered.udemy.com",
+      "ref_id": "turn1search8",
+      "snippet": "Learn insights to investing in stocks, bonds, mutual funds, real estate, ETF for retirement from a millionaire investor. Created by Steve Ballinger, MBA ... *",
+      "title": "Investing Success: Learn Keys From A Millionaire Investor!",
+      "url": "https://embered.udemy.com/course/investing-success/"
+     },
+     {
+      "type": "text_result",
+      "domain": "vbma.org.vn",
+      "ref_id": "turn1search12",
+      "snippet": "Dự án do SECO, SBV và Học viện Tài chính Thụy Sỹ (SFI) tổ chức từ năm 2022 và Dự án với tài ... VBMA",
+      "title": "Bản tin hoạt động VBMA - 11/2025",
+      "url": "https://vbma.org.vn/storage/reports/December2025/VIE%20-%20VBMA%20Ban%20tin%20hoat%20dong%20thang%2011.2025.pdf"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.udemy.com",
+      "ref_id": "turn1search9",
+      "snippet": "### Investing In Bonds: The Complete Bond Investing Course! ... Instructor:Steve Ballinger, MBA",
+      "title": "Top Fixed Income Securities Courses Online - Updated [October 2026]",
+      "url": "https://www.udemy.com/topic/fixed-income-securities/?p=36"
+     },
+     {
+      "type": "text_result",
+      "domain": "musicreports.udemy.com",
+      "ref_id": "turn1search10",
+      "snippet": "Learn insights to investing in stocks, bonds, mutual funds, real estate, ETF for retirement from a millionaire investor. Created by Steve Ballinger, MBA ... *",
+      "title": "Investing Success: Learn Keys From A Millionaire Investor!",
+      "url": "https://musicreports.udemy.com/course/investing-success/"
+     },
+     {
+      "type": "text_result",
+      "domain": "vbma.org.vn",
+      "ref_id": "turn1search11",
+      "snippet": "Thực hiện Nghị quyết giao nhiệm vụ các Ban chuyên môn VBMA năm 2026 do Ban Thường vụ Hiệp hội Thị trường Trái phiếu Việt",
+      "title": "VBMA - Hiệp hội Thị trường Trái phiếu Việt Nam",
+      "url": "https://vbma.org.vn/vi/activities/trien-khai-nhiem-vu-ban-thong-tin-and-truyen-thong-vbma-nam-2026"
+     },
+     {
+      "type": "text_result",
+      "domain": "dallascityhall.com",
+      "ref_id": "turn1search13",
+      "snippet": "Vào ngày 3 tháng 11 năm 2026, cử tri sẽ bỏ phiếu quyết định về **Đề Xuất A (Proposition A)**, trong đó xem xét việc",
+      "title": "# Gói Trái Phiếu Năm 2026",
+      "url": "https://dallascityhall.com/departments/bond-construction-management/DCH%20Documents/2026-Bond-Package.pdf"
+     },
+     {
+      "type": "text_result",
+      "domain": "vbma.org.vn",
+      "ref_id": "turn1search14",
+      "snippet": "Dữ liệu này được VBMA tổng hợp và tính toán dựa trên Thỏa thuận tạo lập thị trường (MMA) cho giao dịch mua bán có",
+      "title": "Bản tin hoạt động VBMA - 9/2025",
+      "url": "https://vbma.org.vn/storage/reports/October2025/VIE%20-%20VBMA%20Ban%20tin%20hoat%20dong%20thang%209.2025.pdf"
+     },
+     {
+      "type": "text_result",
+      "domain": "mobiv2.fireant.vn",
+      "ref_id": "turn1search15",
+      "snippet": "Với tư cách là thành viên trong Hiệp hội Thị trường Trái phiếu Việt Nam (VBMA), Bảo Việt cam kết tham gia đầy đủ các",
+      "title": "Bảo Việt mong muốn tham gia cùng Ủy ban Chứng khoán và các bên liên quan xây dựng và triển khai được một khuôn khổ định hướng về tài chính xanh và các sản phẩm tài chính xanh cho các doanh nghiệp hoạt động trên thị trường chứng khoán Việt Nam, để doanh nghiệp vừa duy trì được hoạt động kinh doanh hiệu quả, vừa đảm bảo lợi ích môi trường và xã hội. Trên cơ sở đó giúp thị trường vốn xanh phát triển bền vững.",
+      "url": "https://mobiv2.fireant.vn/News/NewsAttachedFile/1875183"
+     },
+     {
+      "type": "text_result",
+      "domain": "i.baothanhhoa.vn",
+      "ref_id": "turn1search16",
+      "snippet": "| 35 | Rà soát, sửa đổi Thông tư số 26/2024/TT-NHNN của Ngân hàng Nhà nước quy định về hoạt động cho thuê tài chính.",
+      "title": "Uû ban Nh©n d©n",
+      "url": "https://i.baothanhhoa.vn/news/2528/205d6103620t05885l1-2453a61bd31d7758.pdf"
+     },
+     {
+      "type": "text_result",
+      "domain": "vts.com.vn",
+      "ref_id": "turn1search17",
+      "snippet": "Đáng chú ý, những người này còn sử dụng con dấu giả, chữ ký giả của lãnh đạo UBCKNN để tạo lập các văn bản,",
+      "title": "# TIN TRONG NƯỚC",
+      "url": "https://vts.com.vn/upload/files/%C4%90i%E1%BB%83m%20tin/2026/%C4%90i%E1%BB%83m%20tin%2029_09_26.pdf"
+     },
+     {
+      "type": "text_result",
+      "domain": "app.thinkingschool.vn",
+      "ref_id": "turn1view0",
+      "snippet": "Total lines: 24",
+      "thumbnail_url": "https://images.openai.com/static-rsc-1/KPMbDRo2qdrMSyTFtId3nHM0lN8Hb-Z4c5q0K87hfj6OD4IeENBvr80spe_4vjC-eDKK0iAxP7JigSNHDoKmTtJuCWexO2-hhg9EE9nUD-Y",
+      "title": "app.thinkingschool.vn",
+      "url": "https://app.thinkingschool.vn/courses/24468"
+     }
+    ]
+   }
+  },
+  {
+   "type": "item.completed",
+   "item": {
+    "id": "item_2",
+    "type": "agent_message",
+    "text": "**Có nhé.** Bạn có thể tham khảo các lựa chọn sau, tùy muốn học riêng về trái phiếu hay học nền tảng đầu tư:\n\n| Khóa học | Nội dung và mức độ phù hợp |\n|---|---|\n| **Investing in Bonds: The Complete Bond Investing Course! – Udemy, Steve Ballinger** | Học riêng về trái phiếu: trái phiếu chính phủ/doanh nghiệp, lãi suất coupon, lợi suất, rủi ro, quỹ trái phiếu và chiến lược phân bổ. Phù hợp nếu bạn học được bằng tiếng Anh. [Xem khóa học](https://www.udemy.com/course/investing-in-bonds-the-complete-bond-investing-course/) |\n| **Tài chính cá nhân chuyên sâu – Thinking School** | Bằng tiếng Việt, học quản lý tài chính và đầu tư nhiều loại tài sản, trong đó có trái phiếu. **Không phải khóa chuyên sâu riêng về trái phiếu.** [Xem chương trình](https://hub.thinkingschool.vn/courses/tai-chinh-ca-nhan-chuyen-sau-tu-ly-thuyet-den-thuc-tien-quan-ly/) |\n| **Chương trình đào tạo đầu tư – HSC** | Có bài kiến thức cơ bản “Trái phiếu là gì”, phù hợp để làm quen trước. Theo trang giới thiệu, người học cần có tài khoản chứng khoán HSC. [Xem chương trình](https://one.hsc.com.vn/sp/blogs/khoa-hoc-dau-tu-chung-khoan) |\n\n**Nếu mục tiêu là tự mua trái phiếu tại Việt Nam**, bạn nên chọn khóa có đủ: cách tính lợi suất thực nhận, đánh giá khả năng trả nợ của doanh nghiệp, đọc điều khoản trái phiếu, rủi ro thanh khoản và quy định hiện hành. Khóa quốc tế giúp học nguyên lý nhưng không thay thế kiến thức về thị trường Việt Nam.\n\nBạn muốn học **bằng tiếng Việt hay tiếng Anh**, và đã từng mua trái phiếu chưa?"
+   }
+  },
+  {
+   "type": "turn.completed",
+   "usage": {
+    "input_tokens": 39289,
+    "cached_input_tokens": 29184,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 619,
+    "reasoning_output_tokens": 12
+   }
+  }
+ ],
+ "thread_id": "01a216c8-c02e-7601-a4fa-de493716b51b",
+ "error": ""
+}

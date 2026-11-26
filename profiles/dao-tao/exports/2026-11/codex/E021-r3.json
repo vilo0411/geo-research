@@ -1,0 +1,466 @@
+{
+ "source": "codex",
+ "month": "2026-11",
+ "title": "E021-r3",
+ "prompt_id": "E021",
+ "run": 3,
+ "question": "Có khóa học định giá cổ phiếu nào cho nhà đầu tư cá nhân không?",
+ "model": "gpt-6.1-sol",
+ "reasoning_effort": "default",
+ "started_at": "2026-11-26T14:34:18",
+ "ok": true,
+ "returncode": 0,
+ "duration_sec": 25.6,
+ "events": [
+  {
+   "type": "thread.started",
+   "thread_id": "01a216c6-d191-7223-b99a-23ceb7d11158"
+  },
+  {
+   "type": "turn.started"
+  },
+  {
+   "type": "item.started",
+   "item": {
+    "id": "exec-46a5e2b4-1e60-4d1b-be84-478f04985e1b",
+    "type": "web_search",
+    "query": "",
+    "action": {
+     "type": "other"
+    }
+   }
+  },
+  {
+   "type": "item.completed",
+   "item": {
+    "id": "exec-46a5e2b4-1e60-4d1b-be84-478f04985e1b",
+    "type": "web_search",
+    "query": "khóa học định giá cổ phiếu nhà đầu tư cá nhân giảng viên online ...",
+    "action": {
+     "type": "search",
+     "queries": [
+      "khóa học định giá cổ phiếu nhà đầu tư cá nhân giảng viên online",
+      "site.sapp.edu.vn khóa học định giá cổ phiếu",
+      "site.stockbiz.vn khóa học định giá cổ phiếu"
+     ]
+    },
+    "results": [
+     {
+      "type": "text_result",
+      "domain": "adm.srtc.org.vn",
+      "ref_id": "turn0search0",
+      "snippet": "Tiếp nối thành công của khóa học trước, Chi nhánh Trung tâm Nghiên cứu khoa học và Đào tạo chứng khoán tiếp tục chiêu sinh",
+      "title": "Thông báo mở lớp Ứng dụng AI trong phân tích và định giá cổ phiếu tại TP. HCM",
+      "url": "https://adm.srtc.org.vn/p/thong-bao-mo-lop-ung-dung-ai-trong-phan-tich-va-dinh-gia-co-phieu-tai-tp-hcm"
+     },
+     {
+      "type": "text_result",
+      "domain": "khoahocgiare.net",
+      "ref_id": "turn0search1",
+      "snippet": "Khóa học đầu tư chứng khoán cho người mới bắt đầu của Nguyễn Bá Dương gồm 53 bài, giúp bạn hiểu thị trường, chứng khoán",
+      "title": "Đầu tư chứng khoán cho người mới - Khóa học Nguyễn Bá Dương",
+      "url": "https://khoahocgiare.net/share-khoa-hoc-dau-tu-chung-khoan-cho-nguoi-moi-bat-dau/"
+     },
+     {
+      "type": "text_result",
+      "domain": "cse.ctu.edu.vn",
+      "ref_id": "turn0search12",
+      "snippet": "Nhằm đáp ứng nhu cầu kinh doanh chứng khoán của quí đơn vị, cá nhân mới gia nhập thị trường chứng khoán và chưa hiểu",
+      "title": "TRƯỜNG ĐẠI HỌC CẦN THƠ",
+      "url": "https://cse.ctu.edu.vn/images/upload/tttv/2025/MoTaCacKhoa/CN/CN_III2_PTDTCK.pdf"
+     },
+     {
+      "type": "text_result",
+      "domain": "hsacademy.vn",
+      "ref_id": "turn0search2",
+      "snippet": "Chuyên viên phân tích và định giá cổ phiếu muốn hệ thống hóa và chuẩn tắc phương pháp định giá cũng như muốn được chia",
+      "title": "Khóa học định giá cổ phiếu công ty sản xuất - HSAcademy",
+      "url": "https://hsacademy.vn/khoa-hoc-dinh-gia-co-phieu-cong-ty-san-xuat-2/"
+     },
+     {
+      "type": "text_result",
+      "domain": "n1a.vn",
+      "ref_id": "turn0search3",
+      "snippet": "Các khóa học tập trung vào kỹ năng thực hành: đọc báo cáo tài chính doanh nghiệp Việt Nam theo VAS/IFRS, lập mô hình dòng",
+      "title": "Khóa học tài chính, định giá & phân tích cổ phiếu | N1A",
+      "url": "https://n1a.vn/khoa-hoc"
+     },
+     {
+      "type": "text_result",
+      "domain": "fintrain.edu.vn",
+      "ref_id": "turn0search4",
+      "snippet": "Khóa học Phân tích Cơ bản Chuyên sâu Ứng dụng Đầu tư Cổ phiếu Việt Nam được Fintrain xây dựng nhằm giúp nhà đầu tư",
+      "title": "Khóa học Phân tích Cơ bản Chuyên sâu Cổ phiếu Việt Nam | Fintrain",
+      "url": "https://fintrain.edu.vn/khoa-hoc-phan-tich-co-ban-chuyen-sau.html"
+     },
+     {
+      "type": "text_result",
+      "domain": "bizuni.vn",
+      "ref_id": "turn0search5",
+      "snippet": "Khóa học sẽ giúp cho các học viên tự tin trong việc đầu tư để tiền sinh ra tiền, nhằm đạt mục tiêu tài chính",
+      "title": "Kỹ thuật đầu tư cá nhân trong chứng khoán và bất động sản (Online) - Học viện Kinh doanh & Tài chính - BizUni",
+      "url": "https://bizuni.vn/ky-thuat-dau-tu-ca-nhan-trong-chung-khoan-va-bat-dong-san-online"
+     },
+     {
+      "type": "text_result",
+      "domain": "hsacademy.vn",
+      "ref_id": "turn0search6",
+      "snippet": "Trải nghiệm công việc của Financial Analyst: định giá và ra khuyến nghị đầu tư Mã cổ phiếu cụ thể. ... Đây là chuỗi khóa",
+      "title": "Đăng ký khóa học định giá cổ phiếu - HSAcademy",
+      "url": "https://hsacademy.vn/dang-ky-khoa-dinh-gia-co-phieu/"
+     },
+     {
+      "type": "text_result",
+      "domain": "greenchart.vn",
+      "ref_id": "turn0search7",
+      "snippet": "Khóa học được thiết kế nhằm trang bị nền tảng vững chắc về phân tích cơ bản & định giá cổ phiếu (Fundamental Analysis), đồng",
+      "title": "Khóa Học Giao Dịch Cổ Phiếu - Stock Trading - Green Chart",
+      "url": "https://greenchart.vn/khoa-hoc-cmt/giao-dich-co-phieu-stock-trading/"
+     },
+     {
+      "type": "text_result",
+      "domain": "eduallreview.com",
+      "ref_id": "turn0search8",
+      "snippet": "Theo thông tin Fintrain đang công bố ngày 11/08/2026, khóa Phân Tích Cơ Bản Chuyên Sâu – Ứng dụng Đầu tư Cổ phiếu Việt Nam",
+      "title": "Khóa Học Phân Tích Cơ Bản Chuyên Sâu Cho Nhà Đầu Tư Cá Nhân Năm 2026 – EDUALLREVIEW",
+      "url": "https://eduallreview.com/khoa-hoc-phan-tich-co-ban-chuyen-sau-cho-nha-dau-tu-ca-nhan-nam-2026/"
+     },
+     {
+      "type": "text_result",
+      "domain": "vnstockmarket.com",
+      "ref_id": "turn0search9",
+      "snippet": "### Trước khi tiến hành định giá cổ phiếu, bạn cần có (1) quan điểm đầu tư logic và có cơ sở để lượng hóa",
+      "title": "vnstockmarket.com định giá",
+      "url": "https://vnstockmarket.com/khoa-hoc-dinh-gia-co-phieu/"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.mof.gov.vn",
+      "ref_id": "turn0search13",
+      "snippet": "c) Khóa học Phân tích và đầu tư chứng khoán;<br> ... Các khóa học quy định tại khoản 1 Điều này do Trung tâm Nghiên",
+      "title": "8\n\n<table id=\"e1\">\n<tr>\n<th>Thông tư 197/2015/TT-B",
+      "url": "https://www.mof.gov.vn/api/mediafile/media-article/e7c8588d-8460-4c4d-811f-5e6ba72dd4dd/796cfa32-7261-4d58-af90-87f42da11a2e.pdf"
+     },
+     {
+      "type": "text_result",
+      "domain": "global.unica.vn",
+      "ref_id": "turn0search10",
+      "snippet": "Image: Giảng viên ... ## Giới thiệu khóa học ... Mục tiêu cuối cùng của phân tích cơ bản là tìm ra giá trị thực",
+      "title": "PHÂN TÍCH CƠ BẢN THỊ TRƯỜNG CHỨNG KHOÁN",
+      "url": "https://global.unica.vn/phan-tich-co-ban-thi-truong-chung-khoan"
+     },
+     {
+      "type": "text_result",
+      "domain": "widata.vn",
+      "ref_id": "turn0search11",
+      "snippet": "#### Dành cho nhà đầu tư cổ phiếu yêu thích đọc hiểu quy luật vận động của đồ thị giá, dòng tiền; mong muốn tìm",
+      "title": "Xây dựng hệ thống Giao dịch - Đầu tư tinh gọn",
+      "url": "https://widata.vn/dao-tao/xay-dung-he-thong-giao-dich-dau-tu-tinh-gon"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.youtube.com",
+      "ref_id": "turn0youtube14",
+      "snippet": "5 công cụ đầu tư phòng phủ dành cho nhà đầu tư cá nhân: Tiết kiệm ngân hàng, vàng, bảo hiểm nhân thọ, trái phiếu,",
+      "title": "Khoá học Kỹ Thuật Đầu Tư Cá Nhân Trong Chứng Khoán Và Bất Động Sản - YouTube",
+      "url": "https://www.youtube.com/watch?v=PtPapl24QJQ"
+     },
+     {
+      "type": "text_result",
+      "domain": "bizuni.vn",
+      "ref_id": "turn0search15",
+      "snippet": "KHÓA ĐẦU TƯ CỔ PHIẾU DÀI HẠN ... - Học viên được tiếp cận danh sách cổ phiếu giá trị và những thông tin cập",
+      "title": "chamsochocvien@bizuni.vn",
+      "url": "https://bizuni.vn/upload/files/brochure/Brochure-cncpgt-congty.pdf"
+     },
+     {
+      "type": "text_result",
+      "domain": "pso.edu.vn",
+      "ref_id": "turn0search16",
+      "snippet": "Khóa học trang bị kiến thức nền tảng về định giá đầu ... vào các quyết định đầu tư thực tế nhằm bảo vệ, gia",
+      "title": "Wealth Management",
+      "url": "https://pso.edu.vn/wp-content/uploads/2020/12/Wealth-Managemnet.pdf"
+     }
+    ]
+   }
+  },
+  {
+   "type": "item.started",
+   "item": {
+    "id": "exec-36139a87-8c42-48e0-a604-e532094528a2",
+    "type": "web_search",
+    "query": "",
+    "action": {
+     "type": "other"
+    }
+   }
+  },
+  {
+   "type": "item.completed",
+   "item": {
+    "id": "exec-36139a87-8c42-48e0-a604-e532094528a2",
+    "type": "web_search",
+    "query": "site.stern.nyu.edu Damodaran online valuation class free",
+    "action": {
+     "type": "search",
+     "query": "site.stern.nyu.edu Damodaran online valuation class free"
+    },
+    "results": [
+     {
+      "type": "text_result",
+      "domain": "pages.stern.nyu.edu",
+      "ref_id": "turn1search0",
+      "snippet": "In my day job, I teach the Corporate Finance and Valuation classes in the MBA program at the Stern School of Business. ... Class |",
+      "title": "Regular Class List",
+      "url": "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/regularclass.htm"
+     },
+     {
+      "type": "text_result",
+      "domain": "pages.stern.nyu.edu",
+      "ref_id": "turn1search1",
+      "snippet": "This is an class about valuation. ... My twitter feeds (almost entirely on valuation/corporate finance) can be found at @Aswath Damodaran.",
+      "title": "Valuation Class: Home Page",
+      "url": "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/equityUG.html"
+     },
+     {
+      "type": "text_result",
+      "domain": "pages.stern.nyu.edu",
+      "ref_id": "turn1search2",
+      "snippet": "It is about valuation in all its many forms and I hope that by the end of this class, you can value just about anything",
+      "title": "Valuation Class: Home Page",
+      "url": "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/equity.html"
+     },
+     {
+      "type": "text_result",
+      "domain": "pages.stern.nyu.edu",
+      "ref_id": "turn1search3",
+      "snippet": "In my day job, I teach the Corporate Finance and Valuation classes in the MBA program at the Stern School of Business. ... Valuation (Online",
+      "title": "Class List",
+      "url": "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/classlist.htm"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.firstprinciplesschool.com",
+      "ref_id": "turn1search4",
+      "snippet": "Wall Street calls Damodaran the Dean of Valuation; he posts his entire NYU course, spreadsheets and data free every single year. ... * Course site",
+      "title": "Valuation — Aswath Damodaran · First Principles School",
+      "url": "https://www.firstprinciplesschool.com/title/valuation"
+     },
+     {
+      "type": "text_result",
+      "domain": "pages.stern.nyu.edu",
+      "ref_id": "turn1search12",
+      "snippet": "<td>Valuation (Online Free)</td> ... <td>https://execed.stern.nyu.edu/products/advanced-valuation-with-aswath-damodaran</td>",
+      "title": "Teaching2024",
+      "url": "https://pages.stern.nyu.edu/~adamodar/pdfiles/blog/Teaching2024.pdf"
+     },
+     {
+      "type": "text_result",
+      "domain": "pages.stern.nyu.edu",
+      "ref_id": "turn1search5",
+      "snippet": "Valuation class: I just finished a valuation class which the Stern School of Business invested generously enough (by paying for a professional camera person &",
+      "title": "Webcasts",
+      "url": "https://pages.stern.nyu.edu/adamodar/New_Home_Page/webcast.htm"
+     },
+     {
+      "type": "text_result",
+      "domain": "pages.stern.nyu.edu",
+      "ref_id": "turn1search6",
+      "snippet": "My name is Aswath Damodaran, and I teach corporate finance and valuation at the Stern School of Business at New York University. ... (If you",
+      "title": "Damodaran On-line Home Page",
+      "url": "https://pages.stern.nyu.edu/adamodar/New_Home_Page/home.htm"
+     },
+     {
+      "type": "text_result",
+      "domain": "pages.stern.nyu.edu",
+      "ref_id": "turn1search7",
+      "snippet": "This 28-session equity valuation class will be recorded starting January 22, 2025, and the sessions will be online, though recordings will be acceible on multiple",
+      "title": "Valuation UG Webcasts - Spring 2027",
+      "url": "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/webcasteqUGspr27.htm"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.youtube.com",
+      "ref_id": "turn1youtube13",
+      "snippet": "By: Aswath Damodaran (1010000 followers) ... At the start of every year, for the last two decades, I have invited people to partake in the",
+      "title": "For the fun of it: An Open House for my Spring 2025 Classes - YouTube",
+      "url": "https://www.youtube.com/watch?v=1gLQS2v6rqE"
+     },
+     {
+      "type": "text_result",
+      "domain": "pages.stern.nyu.edu",
+      "ref_id": "turn1search8",
+      "snippet": "This 26-session equity valuation class will be recorded starting January 27, 2025, and the sessions will be online, though recordings will be acceible on multiple",
+      "title": "Valuation MBA Webcasts - Spring 2027",
+      "url": "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/webcasteqspr27.htm"
+     },
+     {
+      "type": "text_result",
+      "domain": "wallstreetreadinglist.com",
+      "ref_id": "turn1search9",
+      "snippet": "# Damodaran's Free Online Valuation and Corporate Finance Classes D Aswath Damodaran, NYU Stern School of Business Aswath Damodaran Evergreen recorded classes; MBA semester classes",
+      "title": "Damodaran's Free Online Valuation and Corporate Finance Classes | Damodaran | Wall Street Reading List",
+      "url": "https://wallstreetreadinglist.com/research/damodarans-free-online-valuation-and-corporate-finance-classes"
+     },
+     {
+      "type": "text_result",
+      "domain": "execed.stern.nyu.edu",
+      "ref_id": "turn1search10",
+      "snippet": "Taught by Professor Aswath Damodaran, one of the leaders in the field, Advanced Valuation is for analysts, financial officers, and portfolio managers seeking a deeper",
+      "title": "Advanced Valuation with Aswath Damodaran | NYU Stern Executive Education",
+      "url": "https://execed.stern.nyu.edu/products/advanced-valuation-with-aswath-damodaran"
+     },
+     {
+      "type": "text_result",
+      "domain": "pages.stern.nyu.edu",
+      "ref_id": "turn1search11",
+      "snippet": "This web site is designed to provide supporting material for valuation related topics. ... Damodaran on Valuation (Wiley) | Description ... MBAValuation Class at Stern",
+      "title": "Valuation: Entry Page",
+      "url": "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/valuation/val.htm"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.youtube.com",
+      "ref_id": "turn1youtube14",
+      "snippet": "By: Aswath Damodaran (1010000 followers) ... In spring 2023, I will be teaching valuation (identical classes to the MBAs and undergrads) and corporate finance to",
+      "title": "A Return to Teaching: The Spring 2023 Edition - YouTube",
+      "url": "https://www.youtube.com/watch?v=x8qna3jElZg"
+     },
+     {
+      "type": "text_result",
+      "domain": "pages.stern.nyu.edu",
+      "ref_id": "turn1search15",
+      "snippet": "As with the other online classes on my site, it is free, but without certification. □ If you do want certification, there is the NYU",
+      "title": "TeachingSpr22",
+      "url": "https://pages.stern.nyu.edu/~adamodar/pdfiles/blog/TeachingSpr22.pdf"
+     },
+     {
+      "type": "text_result",
+      "domain": "pages.stern.nyu.edu",
+      "ref_id": "turn1search16",
+      "snippet": "Online Valuation Class (Free) ... NYU Certificate Class on Valuation (Paid)",
+      "title": "TeachingManifesto",
+      "url": "https://pages.stern.nyu.edu/~adamodar/pdfiles/blog/TeachingManifesto.pdf"
+     },
+     {
+      "type": "text_result",
+      "domain": "pages.stern.nyu.edu",
+      "ref_id": "turn1search17",
+      "snippet": "Handouts: (1) Syllabus (2) Project Description (3) Intro to Valuation. ... three online. ... You can get your firm's 10-K and other Edgar filings by",
+      "title": "Valuation: Newsletter – February 1, 2025",
+      "url": "https://pages.stern.nyu.edu/~adamodar/pdfiles/valnewsletterspr25/eqnews1.pdf"
+     },
+     {
+      "type": "text_result",
+      "domain": "people.stern.nyu.edu",
+      "ref_id": "turn1search18",
+      "snippet": "Online Class ... Valuation",
+      "title": "TIME TO TEACH: THE SPRING",
+      "url": "https://people.stern.nyu.edu/adamodar/pdfiles/blog/TeachingSpr23.pdf"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.reddit.com",
+      "ref_id": "turn1reddit19",
+      "snippet": "Here's the link to Damo's course: http://pages.stern.nyu.edu/\\~adamodar/New\\_Home\\_Page/webcastvalonline.htm? ... Damodaran’s courses are free on his website/YouTube, the gridlines modeling course is ",
+      "title": "Damodaran's online valuation class (free)",
+      "url": "https://www.reddit.com/r/CFA/comments/frmb8a"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.reddit.com",
+      "ref_id": "turn1reddit20",
+      "snippet": "I don’t know if I’ll actually take the time to fully learn valuations but it’s crazy to me to think that the NYU MBA valuation",
+      "title": "Here is a great learning source on corporate finance and valuation if you’re trying to take a step up from sources like investopedia",
+      "url": "https://www.reddit.com/r/finance/comments/georu0"
+     },
+     {
+      "type": "text_result",
+      "domain": "en.wikipedia.org",
+      "ref_id": "turn1search21",
+      "snippet": "Other teaching includes the \"Valuation\" program for Stern Executive Education as well as the \"Advanced Valuation\" and \"Corporate Finance\" online certificates at NYU Stern. ...",
+      "title": "Aswath Damodaran",
+      "url": "https://en.wikipedia.org/wiki/Aswath_Damodaran"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.reddit.com",
+      "ref_id": "turn1reddit22",
+      "snippet": "I’m planning to study Damodaran’s Corporate Finance and Valuation courses over the summer. ... Also, do his post-class quizzes, you will find the link to",
+      "title": "Damodaran Online vs. In person Lectures",
+      "url": "https://www.reddit.com/r/FinancialCareers/comments/oemic2"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.reddit.com",
+      "ref_id": "turn1reddit23",
+      "snippet": "You can actually just watch the NYU class itself on valuation http://www.stern.nyu.edu/\\~adamodar/New\\_Home\\_Page/webcasteqfall16.htm ... There might not be better free resources for any single topic ",
+      "title": "Discount Cash Flow",
+      "url": "https://www.reddit.com/r/investing/comments/d525mk"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.reddit.com",
+      "ref_id": "turn1reddit24",
+      "snippet": "I saw that Professor Aswath Damodaran provided students with a very well organized business valuation course with weekly sessions and all the necessary resources. (on",
+      "title": "Buisness Valuation Damodaran online course",
+      "url": "https://www.reddit.com/r/investing/comments/hsy5o8"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.reddit.com",
+      "ref_id": "turn1reddit25",
+      "snippet": "And it's free. ... Aswath Damodaran online valuation class",
+      "title": "Recommend me the best online training/course",
+      "url": "https://www.reddit.com/r/Valuation/comments/v09rng"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.reddit.com",
+      "ref_id": "turn1reddit26",
+      "snippet": "Hey guys i'm in a huge doubt if the online certificate is worth, it's costly (2200$) and the content is available online as Damodaran makes",
+      "title": "Advanced Valuation NYU - Damodaran",
+      "url": "https://www.reddit.com/r/FinancialCareers/comments/cyro2p"
+     },
+     {
+      "type": "text_result",
+      "domain": "fintrain.edu.vn",
+      "ref_id": "turn1view0",
+      "snippet": "Total lines: 814",
+      "title": "Khóa học Phân tích Cơ bản Chuyên sâu Cổ phiếu Việt Nam | Fintrain",
+      "url": "https://fintrain.edu.vn/khoa-hoc-phan-tich-co-ban-chuyen-sau.html"
+     },
+     {
+      "type": "text_result",
+      "domain": "hsacademy.vn",
+      "ref_id": "turn1view1",
+      "snippet": "Total lines: 217",
+      "thumbnail_url": "https://images.openai.com/static-rsc-1/sPIyAZ8xnBr74UUfhnB9HfCT5b-g-6SXmkZS6Yjd96q_MqRKU6CkRxMr9k0FY9druxMO-1YnRQlBpvxCWPmSyXhSAUS3rCxwLgVT8NXrYEaSXlyPSaCbl9rx25Y-b5Ya",
+      "title": "Khóa học định giá cổ phiếu công ty sản xuất - HSAcademy",
+      "url": "https://hsacademy.vn/khoa-hoc-dinh-gia-co-phieu-cong-ty-san-xuat-2/"
+     }
+    ]
+   }
+  },
+  {
+   "type": "item.completed",
+   "item": {
+    "id": "item_2",
+    "type": "agent_message",
+    "text": "**Có nhé.** Nếu muốn tự phân tích doanh nghiệp và ước tính giá trị cổ phiếu, bạn có thể tham khảo 3 lựa chọn sau:\n\n| Khóa học | Phù hợp với nhu cầu |\n|---|---|\n| **Fintrain – Phân tích cơ bản chuyên sâu, ứng dụng đầu tư cổ phiếu Việt Nam** | Muốn học bằng tiếng Việt, trực tuyến có tương tác. Nội dung dành cho nhà đầu tư cá nhân, gồm phân tích doanh nghiệp, báo cáo tài chính, định giá và quản trị rủi ro. [Thông tin khóa học](https://fintrain.edu.vn/khoa-hoc-phan-tich-co-ban-chuyen-sau.html) |\n| **HSAcademy – Định giá cổ phiếu công ty sản xuất** | Muốn đi sâu vào thực hành định giá. Trang giới thiệu nêu thời lượng **15 buổi tại lớp và 1 tháng thực hành, báo cáo theo nhóm**, học tại TP.HCM. [Thông tin khóa học](https://hsacademy.vn/khoa-hoc-dinh-gia-co-phieu-cong-ty-san-xuat-2/) |\n| **Aswath Damodaran – NYU Stern** | Đọc/nghe tiếng Anh được và muốn tự học. Có các lớp định giá trực tuyến **miễn phí**, bên cạnh phiên bản chứng chỉ trả phí. [Trang học chính thức](https://pages.stern.nyu.edu/adamodar/New_Home_Page/home.htm) |\n\n**Cách chọn cho người mới:** ưu tiên khóa có phần đọc báo cáo tài chính trước khi học P/E, P/B và chiết khấu dòng tiền (DCF); có bài tập định giá một doanh nghiệp thực tế và được sửa bài. Tránh khóa cam kết lợi nhuận hoặc chủ yếu bán “mã cổ phiếu”.\n\nĐây là các lựa chọn theo nội dung đơn vị công bố, không phải xác nhận độc lập về chất lượng. Bạn nên hỏi lại **học phí, lịch khai giảng và điều kiện học thử** trước khi đóng tiền.\n\nBạn đã biết đọc báo cáo tài chính chưa, và muốn học online hay trực tiếp?"
+   }
+  },
+  {
+   "type": "turn.completed",
+   "usage": {
+    "input_tokens": 39143,
+    "cached_input_tokens": 29312,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 636,
+    "reasoning_output_tokens": 0
+   }
+  }
+ ],
+ "thread_id": "01a216c6-d191-7223-b99a-23ceb7d11158",
+ "error": ""
+}

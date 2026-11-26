@@ -49,6 +49,27 @@ DATA = WORK / "data"
 EXPORTS = WORK / "exports"
 REPORTS = WORK / "reports"
 REVIEW = WORK / "review"
+PROFILES = ROOT / "profiles"
+PROFILE = ""
+
+
+def set_profile(name: str) -> None:
+    """Use profiles/<name>/ for config overrides and for all outputs (empty name = default layout)."""
+    global PROFILE, DATA, EXPORTS, REPORTS, REVIEW
+    PROFILE = name or ""
+    base = WORK / "profiles" / PROFILE if PROFILE else WORK
+    DATA, EXPORTS, REPORTS, REVIEW = (base / d for d in ("data", "exports", "reports", "review"))
+
+
+def config_path(name: str) -> Path:
+    """Config file: the active profile's own copy if it has one, else the shared file in config/."""
+    if PROFILE:
+        own = PROFILES / PROFILE / "config" / name
+        if own.exists():
+            return own
+    return CONFIG / name
+
+
 SOURCES = ("codex", "chatgpt")
 SOURCE_LABEL = {"codex": "Codex CLI (tự động)", "chatgpt": "ChatGPT web (hỏi tay)"}
 
@@ -56,7 +77,7 @@ SOURCE_LABEL = {"codex": "Codex CLI (tự động)", "chatgpt": "ChatGPT web (h�
 def data_dir(month: str, source: str) -> Path:
     return DATA / month / source
 
-TITLE_RE = re.compile(r"^\s*(Q\d{3})\s*-\s*r(\d+)\b", re.IGNORECASE)
+TITLE_RE = re.compile(r"^\s*([A-Z]\d{3})\s*-\s*r(\d+)\b", re.IGNORECASE)
 CITE_MARKER_RE = re.compile(r".*?", re.DOTALL)  # inline citation tokens
 PUA_RE = re.compile(r"[-]")
 MD_LINK_RE = re.compile(r"\[([^\]]*)\]\((https?://[^)\s]+)\)")
@@ -83,7 +104,7 @@ def write_csv(path: Path, rows: list[dict], fields: list[str]) -> None:
 
 
 def load_brand() -> dict:
-    return json.loads((CONFIG / "brand.json").read_text(encoding="utf-8"))
+    return json.loads((config_path("brand.json")).read_text(encoding="utf-8"))
 
 
 def render(text: str, brand: dict) -> str:
@@ -95,7 +116,7 @@ def render(text: str, brand: dict) -> str:
 
 def load_prompts(brand: dict) -> dict[str, dict]:
     out = {}
-    for r in read_csv(CONFIG / "prompts.csv"):
+    for r in read_csv(config_path("prompts.csv")):
         r["question"] = render(r["question"], brand)
         r["runs_target"] = int(r.get("runs_target") or 3)
         out[r["prompt_id"].upper()] = r
@@ -104,7 +125,7 @@ def load_prompts(brand: dict) -> dict[str, dict]:
 
 def load_entities(brand: dict) -> list[dict]:
     ents = []
-    for r in read_csv(CONFIG / "entities.csv"):
+    for r in read_csv(config_path("entities.csv")):
         name = render(r["entity"], brand)
         aliases = [render(a, brand).strip() for a in r["aliases"].split("|") if a.strip()]
         if r["is_brand"] == "1":
@@ -123,12 +144,12 @@ def load_entities(brand: dict) -> list[dict]:
 
 
 def load_source_types() -> list[tuple[str, str]]:
-    return [(r["domain"].lower(), r["source_type"]) for r in read_csv(CONFIG / "source_types.csv")]
+    return [(r["domain"].lower(), r["source_type"]) for r in read_csv(config_path("source_types.csv"))]
 
 
 def load_page_types() -> list[tuple[str, list[str]]]:
     return [(r["page_type"], [k for k in r["url_keywords"].split("|") if k])
-            for r in read_csv(CONFIG / "page_types.csv")]
+            for r in read_csv(config_path("page_types.csv"))]
 
 
 # ---------------------------------------------------------------- url helpers
@@ -364,7 +385,7 @@ def find_mentions(text: str, entities: list[dict]) -> list[dict]:
 
 def branded_prompts() -> set[str]:
     """Prompt ids whose question already names the brand ({BRAND} placeholder)."""
-    return {r["prompt_id"].upper() for r in read_csv(CONFIG / "prompts.csv") if "{BRAND}" in r["question"]}
+    return {r["prompt_id"].upper() for r in read_csv(config_path("prompts.csv")) if "{BRAND" in r["question"]}
 
 
 def month_of(conv: dict) -> str:
@@ -460,7 +481,7 @@ def write_candidates(month: str, source: str, rows: list[dict], domains: Counter
 
 def load_codex_cfg() -> dict:
     cfg = {"model": "", "reasoning_effort": "", "workers": 3, "timeout_sec": 300, "codex_home": ""}
-    path = CONFIG / "codex.json"
+    path = config_path("codex.json")
     if path.exists():
         cfg.update({k: v for k, v in json.loads(path.read_text(encoding="utf-8")).items()
                     if not k.startswith("_")})
@@ -594,7 +615,7 @@ def cmd_codex_run(args):
     if bad:
         print(f"Còn placeholder chưa thay trong config/brand.json: {sorted(set(bad))[:5]}")
         return 1
-    instr_text = (CONFIG / "codex_instructions.md").read_text(encoding="utf-8")
+    instr_text = (config_path("codex_instructions.md")).read_text(encoding="utf-8")
     instr_text = instr_text.replace("{DATE}", dt.date.today().isoformat())
     (outdir / "_instructions_used.md").write_text(instr_text, encoding="utf-8")
     cmd = codex_command()
@@ -757,7 +778,7 @@ def cmd_inspect(args):
 def iter_source(path: Path, source: str):
     """Yield (title, month, conv_id, lazy extractor) for every chat/run in an export."""
     if source == "codex":
-        files = sorted(path.glob("Q*-r*.json")) if path.is_dir() else [path]
+        files = sorted(path.glob("[A-Z][0-9][0-9][0-9]-r*.json")) if path.is_dir() else [path]
         for f in files:
             rec = json.loads(f.read_text(encoding="utf-8"))
             if rec.get("ok"):
@@ -906,7 +927,7 @@ JUDGE_FILES = {
 
 
 def load_attributes() -> list[dict]:
-    return read_csv(CONFIG / "attributes.csv")
+    return read_csv(config_path("attributes.csv"))
 
 
 def judge_schema(names: list[str], attrs: list[str]) -> dict:
@@ -1037,7 +1058,7 @@ def judge_runs(inputs: dict, keys: list, outdir: Path, cfg: dict, force: bool = 
     brand_name = load_brand()["BRAND"]
     attrs = load_attributes()
     attr_codes = [a["attribute"] for a in attrs]
-    instr = (CONFIG / "judge_instructions.md").read_text(encoding="utf-8")
+    instr = (config_path("judge_instructions.md")).read_text(encoding="utf-8")
     outdir.mkdir(parents=True, exist_ok=True)
 
     def cached_ok(k):
@@ -2291,6 +2312,8 @@ def cmd_calibrate(args):
 
 def main(argv=None):
     ap = argparse.ArgumentParser(description="GEO tracker: ChatGPT mentions/citations for a securities brand")
+    ap.add_argument("--profile", default=os.environ.get("GEO_PROFILE", ""),
+                    help="use profiles/<name>/ (own config overrides + separate data/exports/reports)")
     sub = ap.add_subparsers(dest="cmd", required=True)
     s = sub.add_parser("codex-run", help="ask every planned run through isolated `codex exec`, then parse")
     s.add_argument("--month", required=True, help="YYYY-MM")
@@ -2348,6 +2371,12 @@ def main(argv=None):
     s.add_argument("--top", type=int, default=5)
     args = ap.parse_args(argv)
     sys.stdout.reconfigure(encoding="utf-8")
+    if args.profile:
+        if not (PROFILES / args.profile / "config").is_dir():
+            print(f"Không có profile '{args.profile}' (cần thư mục profiles/{args.profile}/config/).")
+            return 1
+        set_profile(args.profile)
+        print(f"Profile: {args.profile} -> {DATA.parent}")
     return {"codex-run": cmd_codex_run, "checklist": cmd_checklist, "inspect": cmd_inspect, "parse": cmd_parse,
             "report": cmd_report, "calibrate": cmd_calibrate, "insights": cmd_insights,
             "judge": cmd_judge, "judge-check": cmd_judge_check, "messages": cmd_messages,

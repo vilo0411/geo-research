@@ -1,0 +1,432 @@
+{
+ "source": "codex",
+ "month": "2026-11",
+ "title": "E015-r3",
+ "prompt_id": "E015",
+ "run": 3,
+ "question": "Học chứng khoán ở Hà Nội nên chọn trung tâm nào?",
+ "model": "gpt-6.1-sol",
+ "reasoning_effort": "default",
+ "started_at": "2026-11-26T14:30:23",
+ "ok": true,
+ "returncode": 0,
+ "duration_sec": 30.2,
+ "events": [
+  {
+   "type": "thread.started",
+   "thread_id": "01a216c3-3d0f-7ff0-9346-3e3fd1a88aa1"
+  },
+  {
+   "type": "turn.started"
+  },
+  {
+   "type": "item.started",
+   "item": {
+    "id": "exec-57790541-a8d0-4017-9e42-506eafac2efc",
+    "type": "web_search",
+    "query": "",
+    "action": {
+     "type": "other"
+    }
+   }
+  },
+  {
+   "type": "item.completed",
+   "item": {
+    "id": "exec-57790541-a8d0-4017-9e42-506eafac2efc",
+    "type": "web_search",
+    "query": "Hà Nội đào tạo chứng khoán SRTC khóa học nhà đầu tư địa chỉ ...",
+    "action": {
+     "type": "search",
+     "queries": [
+      "Hà Nội đào tạo chứng khoán SRTC khóa học nhà đầu tư địa chỉ",
+      "Hà Nội đào tạo chứng khoán SSI VNDIRECT học đầu tư khóa học"
+     ]
+    },
+    "results": [
+     {
+      "type": "text_result",
+      "domain": "app.srtc.org.vn",
+      "ref_id": "turn0search0",
+      "snippet": "- Địa điểm học: Trung tâm Nghiên cứu khoa học và Đào tạo chứng khoán (SRTC), Số 234 Lương Thế Vinh, Phường Thanh Xuân, Thành",
+      "title": "Thông báo Chiêu sinh các khóa đào tạo cấp chứng chỉ chuyên môn chứng khoán Quý IV/2026 tại Hà Nội",
+      "url": "https://app.srtc.org.vn/p/thong-bao-chieu-sinh-cac-khoa-dao-tao-cap-chung-chi-chuyen-mon-chung-khoan-quy-iv2026-tai-ha-noi"
+     },
+     {
+      "type": "text_result",
+      "domain": "ndt.srtc.org.vn",
+      "ref_id": "turn0search1",
+      "snippet": "Phòng Đào tạo - Trung tâm Nghiên cứu khoa học và Đào tạo chứng khoán thông báo Lịch khai giảng các khóa đào tạo cấp",
+      "title": "Thông báo Chiêu sinh các khóa đào tạo cấp chứng chỉ chuyên môn Tháng 9/2026 tại Hà Nội",
+      "url": "https://ndt.srtc.org.vn/p/thong-bao-chieu-sinh-cac-khoa-dao-tao-cap-chung-chi-chuyen-mon-thang-92026-tai-ha-noi"
+     },
+     {
+      "type": "text_result",
+      "domain": "srtc.org.vn",
+      "ref_id": "turn0search2",
+      "snippet": "Phòng Đào tạo - Trung tâm Nghiên cứu khoa học và Đào tạo chứng khoán thông báo Lịch khai giảng các khóa đào tạo cấp",
+      "title": "Thông báo lịch Khai giảng các khóa đào tạo cấp chứng chỉ chuyên môn Tháng 12/2026 tại Hà Nội",
+      "url": "https://srtc.org.vn/p/thong-bao-lich-khai-giang-cac-khoa-dao-tao-cap-chung-chi-chuyen-mon-thang-122026-tai-ha-noi"
+     },
+     {
+      "type": "text_result",
+      "domain": "portainer.srtc.org.vn",
+      "ref_id": "turn0search3",
+      "snippet": "- Địa điểm học: Trung tâm Nghiên cứu khoa học và Đào tạo chứng khoán (SRTC), Số 234 Lương Thế Vinh, Phường Thanh Xuân, Thành",
+      "title": "Thông báo lịch Khai giảng các khóa đào tạo cấp chứng chỉ chuyên môn Tháng 12/2026 tại Hà Nội",
+      "url": "https://portainer.srtc.org.vn/p/thong-bao-lich-khai-giang-cac-khoa-dao-tao-cap-chung-chi-chuyen-mon-thang-122026-tai-ha-noi"
+     },
+     {
+      "type": "text_result",
+      "domain": "adm.srtc.org.vn",
+      "ref_id": "turn0search4",
+      "snippet": "- Địa điểm học: Trung tâm Nghiên cứu khoa học và Đào tạo chứng khoán (SRTC), Số 234 Lương Thế Vinh, Phường Thanh Xuân, Thành",
+      "title": "Thông báo Chiêu sinh các khóa đào tạo cấp chứng chỉ chuyên môn chứng khoán Quý II/2026 tại Hà Nội",
+      "url": "https://adm.srtc.org.vn/p/thong-bao-chieu-sinh-cac-khoa-dao-tao-cap-chung-chi-chuyen-mon-chung-khoan-quy-ii2026-tai-ha-noi"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.srtc.org.vn",
+      "ref_id": "turn0search5",
+      "snippet": "Phòng Đào tạo - Trung tâm Nghiên cứu khoa học và Đào tạo chứng khoán thông báo Lịch khai giảng các khóa đào tạo cấp",
+      "title": "Đào tạo cấp chứng chỉ chuyên môn",
+      "url": "https://www.srtc.org.vn/c/dao-tao-cap-chung-chi-chuyen-mon-25"
+     },
+     {
+      "type": "text_result",
+      "domain": "srtc.org.vn",
+      "ref_id": "turn0search6",
+      "snippet": "Phòng Đào tạo - Trung tâm Nghiên cứu khoa học và Đào tạo chứng khoán thông báo Lịch khai giảng các khóa đào tạo cấp",
+      "title": "Thông báo lịch Khai giảng các khóa đào tạo cấp chứng chỉ chuyên môn Tháng 11/2026 tại Hà Nội",
+      "url": "https://srtc.org.vn/p/thong-bao-lich-khai-giang-cac-khoa-dao-tao-cap-chung-chi-chuyen-mon-thang-112026-tai-ha-noi"
+     },
+     {
+      "type": "text_result",
+      "domain": "portainer.srtc.org.vn",
+      "ref_id": "turn0search7",
+      "snippet": "Phòng Đào tạo - Trung tâm Nghiên cứu khoa học và Đào tạo chứng khoán thông báo Lịch khai giảng các khóa đào tạo cấp",
+      "title": "THÔNG BÁO: Lịch khai giảng các khóa đào tạo cấp chứng chỉ chuyên môn Tháng 6/2026 tại Hà Nội",
+      "url": "https://portainer.srtc.org.vn/p/thong-bao-chieu-sinh-cac-khoa-dao-tao-cap-chung-chi-chuyen-mon-thang-62026-tai-ha-noi"
+     },
+     {
+      "type": "text_result",
+      "domain": "ndt.srtc.org.vn",
+      "ref_id": "turn0search8",
+      "snippet": "- Địa điểm học: Trung tâm Nghiên cứu khoa học và Đào tạo chứng khoán (SRTC), Số 234 Lương Thế Vinh, Phường Thanh Xuân, Thành",
+      "title": "Thông báo Chiêu sinh các khóa đào tạo cấp chứng chỉ chuyên môn chứng khoán Quý III/2026 tại Hà Nội",
+      "url": "https://ndt.srtc.org.vn/p/thong-bao-chieu-sinh-cac-khoa-dao-tao-cap-chung-chi-chuyen-mon-chung-khoan-quy-iii2026-tai-ha-noi"
+     },
+     {
+      "type": "text_result",
+      "domain": "ndt.srtc.org.vn",
+      "ref_id": "turn0search9",
+      "snippet": "Phòng Đào tạo - Trung tâm Nghiên cứu khoa học và Đào tạo chứng khoán thông báo Lịch khai giảng các khóa đào tạo cấp",
+      "title": "Thông báo lịch Khai giảng các khóa đào tạo cấp chứng chỉ chuyên môn Tháng 9/2026 tại Hà Nội",
+      "url": "https://ndt.srtc.org.vn/p/thong-bao-lich-khai-giang-cac-khoa-dao-tao-cap-chung-chi-chuyen-mon-thang-92026-tai-ha-noi"
+     },
+     {
+      "type": "text_result",
+      "domain": "ndt.srtc.org.vn",
+      "ref_id": "turn0search10",
+      "snippet": "- Địa điểm học: Trung tâm Nghiên cứu khoa học và Đào tạo chứng khoán (SRTC), Số 234 Lương Thế Vinh, Phường Thanh Xuân, Thành",
+      "title": "THÔNG BÁO: Lịch khai giảng các khóa đào tạo cấp chứng chỉ chuyên môn Tháng 6/2026 tại Hà Nội",
+      "url": "https://ndt.srtc.org.vn/p/thong-bao-chieu-sinh-cac-khoa-dao-tao-cap-chung-chi-chuyen-mon-thang-62026-tai-ha-noi"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.srtc.org.vn",
+      "ref_id": "turn0search11",
+      "snippet": "Phòng Đào tạo - Trung tâm Nghiên cứu khoa học và Đào tạo chứng khoán thông báo Lịch khai giảng các khóa đào tạo cấp",
+      "title": "Kế hoạch đào tạo",
+      "url": "https://www.srtc.org.vn/c/ke-hoach-dao-tao-35"
+     },
+     {
+      "type": "text_result",
+      "domain": "api.srtc.org.vn",
+      "ref_id": "turn0search12",
+      "snippet": "# KẾ HOẠCH ĐÀO TẠO CHỨNG CHỈ CHUYÊN MÔN NĂM 2026 TẠI HÀ NỘI SRIC ... | TÊN KHÓA HỌC | HỌC PHÍ | THÁNG",
+      "title": "KẾ HOẠCH ĐÀO TẠO CHỨNG CHỈ CHUYÊN MÔN NĂM 2026 TẠI HÀ NỘI",
+      "url": "https://api.srtc.org.vn/files/media/base/75bc42e13502a08c7e10b0f38750bc3231c26fa7/2026/PH%C3%92NG%20%C4%90%C3%80O%20T%E1%BA%A0O/K%E1%BA%BE%20HO%E1%BA%A0CH%20%C4%90%C3%80O%20T%E1%BA%A0O/K%E1%BA%BE%20HO%E1%BA%A0CH%20%C4%90%C3%80O%20T%E1%BA%A0O%20CH%E1%BB%A8NG%20CH%E1%BB%88%20CHUY%C3%8AN%20M%C3%94N%20N%C4%82M%202026%20T%E1%BA%A0I%20H%C3%80%20N%E1%BB%98I%20%282%29.pdf"
+     },
+     {
+      "type": "text_result",
+      "domain": "api.srtc.org.vn",
+      "ref_id": "turn0search13",
+      "snippet": "Căn cứ kế hoạch đào tạo/kế hoạch tổ chức kì thi của Trung tâm Nghiên cứu khoa học và Đào tạo chứng khoán (SRTC) được",
+      "title": "Hướng dẫn đki học và nộp học phí",
+      "url": "https://api.srtc.org.vn/files/media/base/75bc42e13502a08c7e10b0f38750bc3231c26fa7/151124H%C6%B0%E1%BB%9Bng%20d%E1%BA%ABn%20%C4%91ki%20h%E1%BB%8Dc%20v%C3%A0%20n%E1%BB%99p%20h%E1%BB%8Dc%20ph%C3%AD.pdf"
+     },
+     {
+      "type": "text_result",
+      "domain": "api.srtc.org.vn",
+      "ref_id": "turn0search14",
+      "snippet": "Người học có nhu cầu tìm hiểu, tư vấn về kế hoạch đào tạo, mức học phí, điều kiện học/thi chứng chỉ hoặc các thông",
+      "title": "<table id=\"e1\">",
+      "url": "https://api.srtc.org.vn/files/media/base/75bc42e13502a08c7e10b0f38750bc3231c26fa7/2024/Thong%20tin%20-%20su%20kien/Thong%20tin%20chung/Quy%20trinh%20QL%20Thu%20Chi%20hoc%20phi/20240404_QD%20Quy%20trinh%20quan%20ly%20thu%20chi%20hoc%20phi.pdf"
+     },
+     {
+      "type": "text_result",
+      "domain": "ssc.gov.vn",
+      "ref_id": "turn0search15",
+      "snippet": "Nhằm nâng cao kiến thức, kỹ năng nghiệp vụ Thư ký công ty tại các công ty đại chúng trong bối cảnh nâng hạng thị",
+      "title": "QUY CHẾ",
+      "url": "https://ssc.gov.vn/cs/idcplg?IdcService=GET_FILE&allowInterrupt=1&dDocName=APPSSCGOVVN1620157416&dID=163528&filename=TB+NV+Th%C6%B0+k%C3%BD.pdf"
+     },
+     {
+      "type": "text_result",
+      "domain": "api.srtc.org.vn",
+      "ref_id": "turn0search16",
+      "snippet": "TRUNG TÂM NGHIÊN CỨU KHOA HỌC VÀ ĐÀO TẠO CHỨNG KHOÁN ... Website: https://srtc.org.vn ... **Địa điểm:** Trụ sở UBCKNN - 164 Trần Quang Khải,",
+      "title": "CamScanner 09-07-2025 14.53",
+      "url": "https://api.srtc.org.vn/files/media/base/75bc42e13502a08c7e10b0f38750bc3231c26fa7/2025/Dao%20tao%20tai%20Ha%20Noi/Ke%20hoach%20Dao%20tao/B%E1%BB%99%20th%C6%B0%20m%E1%BB%9Di%20tham%20gia%20kh%C3%B3a%20QTRRcho%20CTCK.pdf"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.youtube.com",
+      "ref_id": "turn0youtube17",
+      "snippet": "By: SRTC Đào tạo nhà đầu tư (598 followers) ... 🚀 Trải qua hơn 27 năm xây dựng và phát triển, đến nay, Trung tâm",
+      "title": "Giới thiệu Trung tâm Nghiên cứu khoa học và Đào tạo chứng khoán - YouTube",
+      "url": "https://www.youtube.com/watch?v=jbZHYlgeXvY"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.youtube.com",
+      "ref_id": "turn0youtube18",
+      "snippet": "# SRTC Đào tạo nhà đầu tư ... 📝 Kênh Youtube chính thức của Trung tâm Nghiên cứu khoa học và Đào tạo chứng khoán,",
+      "title": "SRTC Đào tạo nhà đầu tư - YouTube",
+      "url": "https://www.youtube.com/channel/UCR4f-qdTyDJeQo67se6VZ2Q"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.reddit.com",
+      "ref_id": "turn0reddit19",
+      "snippet": "Vào vndirect.com.vn mở tài khoản, y như đăng ký account google thôi. ... Nạp xong thì vào tìm mã, bắt đầu kiến tiền thôi, phiên",
+      "title": "Chứng khoán",
+      "url": "https://www.reddit.com/r/vozforums/comments/1m8ty9e"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.reddit.com",
+      "ref_id": "turn0reddit20",
+      "snippet": "Anh/chị cho em xin review việc học các khóa học cấp chứng chỉ chuyên môn về chứng khoán ở Trung tâm Nghiên cứu khoa học",
+      "title": "Khóa học ở SRTC",
+      "url": "https://www.reddit.com/r/reviewnganhluat/comments/1cnoo41"
+     }
+    ]
+   }
+  },
+  {
+   "type": "item.started",
+   "item": {
+    "id": "exec-c4286c48-cf8a-4887-b8ba-5d89019eddfd",
+    "type": "web_search",
+    "query": "",
+    "action": {
+     "type": "other"
+    }
+   }
+  },
+  {
+   "type": "item.completed",
+   "item": {
+    "id": "exec-c4286c48-cf8a-4887-b8ba-5d89019eddfd",
+    "type": "web_search",
+    "query": "site.ssi.com.vn đào tạo nhà đầu tư SSI Academy khóa học ...",
+    "action": {
+     "type": "search",
+     "queries": [
+      "site.ssi.com.vn đào tạo nhà đầu tư SSI Academy khóa học",
+      "site.vndirect.com.vn khóa học đầu tư DAcademy Hà Nội"
+     ]
+    },
+    "results": [
+     {
+      "type": "text_result",
+      "domain": "www.ssi.com.vn",
+      "ref_id": "turn1search0",
+      "snippet": "Dành riêng cho những nhà đầu tư mới bắt đầu tiếp cận hoặc chưa có nhiều kinh nghiệm sử dụng đòn bẩy tài chính, khóa",
+      "title": "KHÓA HỌC “TRƯỚC KHI MARGIN”: TRỌN BỘ BÍ KÍP MARGIN AN TOÀN",
+      "url": "https://www.ssi.com.vn/tin-tuc/tin-tuc-chung/khoa-hoc-%E2%80%9Ctruoc-khi-margin%E2%80%9D-tron-bo-bi-kip-margin-an-toan"
+     },
+     {
+      "type": "text_result",
+      "domain": "dautu.vndirect.com.vn",
+      "ref_id": "turn1search1",
+      "snippet": "# Khóa học đầu tư ... * VNDIRECT Securities Corporation ... * DGO ACADEMY",
+      "title": "Khóa học đầu tư - Đầu tư tài chính cùng VNDIRECT",
+      "url": "https://dautu.vndirect.com.vn/khoa-hoc-dau-tu/"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.ssi.com.vn",
+      "ref_id": "turn1search2",
+      "snippet": "(Nguồn: Dantri.com.vn) - Với vị thế là công ty chứng khoán đầu ngành, SSI đặt việc đào tạo kiến thức cho nhà đầu tư là",
+      "title": "SSI đồng hành cùng nhà đầu tư chứng khoán Việt",
+      "url": "https://www.ssi.com.vn/tin-tuc/tin-tuc-su-kien-ssi/ssi-dong-hanh-cung-nha-dau-tu-chung-khoan-viet"
+     },
+     {
+      "type": "text_result",
+      "domain": "support.vndirect.com.vn",
+      "ref_id": "turn1search3",
+      "snippet": "# Danh sách Trụ sở/Chi nhánh/PGD của VNDIRECT ... Địa chỉ: Số 1 Nguyễn Thượng Hiền, Phường Hai Bà Trưng, Thành phố Hà Nội ...",
+      "title": "Danh sách Trụ sở/Chi nhánh/PGD của VNDIRECT – TRUNG TÂM HỖ TRỢ VNDIRECT",
+      "url": "https://support.vndirect.com.vn/hc/vi/articles/360001931554-Danh-s%C3%A1ch-Tr%E1%BB%A5-s%E1%BB%9F-Chi-nh%C3%A1nh-PGD-c%E1%BB%A7a-VNDIRECT?page=2"
+     },
+     {
+      "type": "text_result",
+      "domain": "hoidap.edu.vn",
+      "ref_id": "turn1search4",
+      "snippet": "Nhận thức được ý nghĩa của con đường hướng đến Tích sản tài chính & An tâm đầu tư đối với tất cả mọi người,",
+      "title": "Giới thiệu Học viện - Dacademy - VNDIRECT",
+      "url": "https://hoidap.edu.vn/detail/gioi-thieu-hoc-vien-dacademy-vndirect"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.ssi.com.vn",
+      "ref_id": "turn1search5",
+      "snippet": "Không chỉ cung cấp công cụ, SSI còn tập trung phát triển kiến thức tài chính cộng đồng thông qua các chương trình tư vấn",
+      "title": "MỖI SÁNG THỨC DẬY LÀ MỘT CÂU CHUYỆN “CỔ TÍCH” VỚI THỊ TRƯỜNG CHỨNG KHOÁN",
+      "url": "https://www.ssi.com.vn/tin-tuc/tin-tuc-chung/moi-sang-thuc-day-la-mot-cau-chuyen-%E2%80%9Cco-tich%E2%80%9D-voi-thi-truong-chung-khoan"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.ssi.com.vn",
+      "ref_id": "turn1search6",
+      "snippet": "* Vì an toàn của nhà đầu tư, chúng tôi khuyến cáo khách hàng chỉ nên liên hệ tới các số điện thoại chính thức",
+      "title": "TỔNG HỢP CÁC HÌNH THỨC LỪA ĐẢO, MẠO DANH SSI",
+      "url": "https://www.ssi.com.vn/tin-tuc/tin-tuc-chung/tong-hop-cac-hinh-thuc-lua-dao-mao-danh-ssi"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.ssi.com.vn",
+      "ref_id": "turn1search12",
+      "snippet": "SSI cung cấp những khóa đào tạo cho nhân viên kể từ khi mới gia nhập, bởi SSI hiểu rằng thời điểm khởi đầu hành",
+      "title": "SSI cung cấp những khóa đào tạo cho nhân viên kể từ khi mới gia nhập, bởi SSI hiểu rằng thời điểm khởi đầu hành trình tại SSI chính là thời điểm nhân viên cần sự đào tạo, hướng dẫn sát sao nhất cả về chuyên môn lẫn những hiểu biết về Công ty. Công ty cũng tổ chức những khóa đào tạo cho nhiều phân khúc đối tượng riêng rẽ, không chỉ nhằm trang bị những kiến thức, kinh nghiệm cần thiết mà còn truyền cảm hứng để nhân viên tiếp thêm động lực nâng cao hiệu quả công việc. Các chứng chỉ hành nghề bắt buộc theo quy định của UBCKNN, hoặc các chứng chỉ chuyên môn như CFA, ACCA cũng được công ty tạo điều kiện để nhân viên đạt được.",
+      "url": "https://www.ssi.com.vn/upload/file/52ab3e4d-d18f-49bf-81c9-634fd0e5aece.pdf"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.ssi.com.vn",
+      "ref_id": "turn1search7",
+      "snippet": "Luôn coi trọng việc xây dựng kiến thức cho nhà đầu tư, bất kể giai đoạn thăng hoa hay điều chỉnh, SSI luôn tập trung",
+      "title": "Sự biến động của thị trường chứng khoán và bài học từ câu chuyện đào tạo nhà đầu tư",
+      "url": "https://www.ssi.com.vn/tin-tuc/tin-tuc-su-kien-ssi/su-bien-dong-cua-thi-truong-chung-khoan-va-bai-hoc-tu-cau-chuyen-dao-tao-nha-dau-tu"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.ssi.com.vn",
+      "ref_id": "turn1search13",
+      "snippet": "Triết lý đào tạo mà SSI luôn theo đuổi: **Linh hoạt** để giúp cho nhân sự nhanh chóng thích ứng với các thay đổi trong",
+      "title": "PHẦN 4 - ĐÁNH GIÁ TÁC ĐỘNG CỦA SSI LIÊN QUAN TỚI PHÁT TRIỂN BỀN VỮNG",
+      "url": "https://www.ssi.com.vn/upload/files/IR/Reports/SSI_BCPTBV2024_VN.pdf"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.ssi.com.vn",
+      "ref_id": "turn1search8",
+      "snippet": "Công ty Cổ phần Chứng khoán SSI chính thức ra mắt chương trình khuyến mại đặc biệt “SSI BACK TO MARKET – TRỞ LẠI “CHỨNG”",
+      "title": "“BACK TO MARKET” - TRỞ LẠI “CHỨNG” TRƯỜNG CÙNG SSI",
+      "url": "https://www.ssi.com.vn/tin-tuc/tin-tuc-su-kien-ssi/%E2%80%9Cback-to-market%E2%80%9D-tro-lai-%E2%80%9Cchung%E2%80%9D-truong-cung-ssi"
+     },
+     {
+      "type": "text_result",
+      "domain": "davinciacademydn.com",
+      "ref_id": "turn1search9",
+      "snippet": "Trước khi tìm điểm mua bán, nhà đầu tư cần trả lời được câu hỏi quan trọng hơn: Thị trường đang đi theo hướng nào?",
+      "title": "Khóa học đầu tư tại DaVinci Academy - Xu Hướng, Sóng, Chu Kỳ, Bất Động Sản",
+      "url": "https://davinciacademydn.com/khoa-hoc/"
+     },
+     {
+      "type": "text_result",
+      "domain": "hocchungkhoan.com.vn",
+      "ref_id": "turn1search10",
+      "snippet": "Chào các Quý nhà đầu tư trong Room Khách hàng SSI, Năm mới đã đến, mang theo ... ... Với tư cách là người đồng",
+      "title": "[Lớp học] Khai giảng lớp \"Đào sâu đầu tư - Đầu tư từ đây\" | Lúa Hóa",
+      "url": "https://hocchungkhoan.com.vn/blog/posts/khai-giang-lop-ao-sau-au-tu-au-tu"
+     },
+     {
+      "type": "text_result",
+      "domain": "note8.vn",
+      "ref_id": "turn1search11",
+      "snippet": "* Mail customercare@vfs.com.vn ... SSI là một trong những công ty chứng khoán dẫn đầu về đào tạo nhà đầu tư F0 tại Việt Nam,",
+      "title": "TOP 10 công ty chứng khoán có dịch vụ đào tạo cho nhà đầu tư F0",
+      "url": "https://note8.vn/top-10-cong-ty-chung-khoan-co-dich-vu-dao-tao-cho-nha-dau-tu-f0-6724"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.ssi.com.vn",
+      "ref_id": "turn1search14",
+      "snippet": "Điều này không chỉ thể hiện sự cam kết của SSI trong việc xây dựng đội ngũ tư vấn chứng khoán chuyên nghiệp, đáp ứng",
+      "title": "PHẦN 2 - BÁO CÁO HOẠT ĐỘNG 2024",
+      "url": "https://www.ssi.com.vn/upload/files/IR/Reports/SSI_BCTN2024_VN.pdf"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.ssi.com.vn",
+      "ref_id": "turn1search15",
+      "snippet": "Với mục tiêu giữ vững vị thế là định chế tài chính hàng đầu ... đào tạo bắt buộc theo yêu cầu của UBCKNN, các",
+      "title": "CONTENTS\nBÁO CÁO HOẠT ĐỘNG\t\n4\nCỦA HỘI ĐỒNG QUẢN TR",
+      "url": "https://www.ssi.com.vn/upload/files/IR/Reports/SSI_BCPTBV2022.pdf"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.ssi.com.vn",
+      "ref_id": "turn1search16",
+      "snippet": "Trong năm 2024, SSI tiếp tục đẩy mạnh hợp tác với các tổ chức để triển khai sản phẩm quỹ hưu trí tự nguyện, song",
+      "title": "ỦY BAN CHỨNG KHOÁN NHÀ NƯỚC CẤP GIẤY CHỨNG NHẬN ĐĂNG KÝ CHÀO BÁN CHỨNG KHOÁN",
+      "url": "https://www.ssi.com.vn/upload/files/IR/20240905_SSI_Ban_cao_bach_chao_ban_CP_ra_cong_chung_Ban_cong_bo.pdf"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.vndirect.com.vn",
+      "ref_id": "turn1search17",
+      "snippet": "Với nền tảng đầy đủ tiện ích của cho các nhà đầu tư, VNDIRECT xây dựng các phương tiện nhận diện, kiểm soát được rủi",
+      "title": "CÔNG TY CỔ PHẦN CHỨNG KHOÁN VNDIRECT",
+      "url": "https://www.vndirect.com.vn/5.-Ban-Cao-Bach-VND.pdf"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.youtube.com",
+      "ref_id": "turn1youtube18",
+      "snippet": "Khóa học DTRADE - Chương trình huấn luyện giao dịch nhà nghề của VNDIRECT dành cho đối tượng nhà đầu tư đi theo chiến lược",
+      "title": "VNDIRECT: Khóa học DTRADE - Chia sẻ & đánh giá của Học viên sau khóa học - YouTube",
+      "url": "https://www.youtube.com/watch?v=gaRFxteTHLY"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.youtube.com",
+      "ref_id": "turn1youtube19",
+      "snippet": "Với số thứ 2 lần này, Insight talk không chỉ đem đến cho quý nhà đầu tư những thông tin, xu hướng của thị trường",
+      "title": "📣#2 INSIGHT TALK: HÀNH TRÌNH TỪ TĂNG TRƯỞNG NÓNG ĐẾN PHÁT TRIỂN BỀN VỮNG - YouTube",
+      "url": "https://www.youtube.com/watch?v=qpOqgVTsPB8"
+     },
+     {
+      "type": "text_result",
+      "ref_id": "turn1view0",
+      "title": "Internal Error"
+     }
+    ]
+   }
+  },
+  {
+   "type": "item.completed",
+   "item": {
+    "id": "item_2",
+    "type": "agent_message",
+    "text": "**Nếu muốn học trực tiếp, bài bản ở Hà Nội, mình nghiêng về SRTC để bạn tìm hiểu đầu tiên.** Tuy nhiên, nên chọn theo mục tiêu, thay vì chỉ theo tên trung tâm:\n\n| Lựa chọn | Phù hợp với ai? | Điểm cần lưu ý |\n|---|---|---|\n| **SRTC – Trung tâm Nghiên cứu khoa học và Đào tạo chứng khoán** | Muốn học nền tảng có hệ thống hoặc kiến thức chuyên môn để làm trong ngành | Có các lớp chuyên môn tại **234 Lương Thế Vinh, Hà Nội**, học ngoài giờ hành chính. Nên hỏi khóa cơ bản trước nếu chưa biết gì. [Lịch đào tạo chính thức](https://www.srtc.org.vn/c/dao-tao-cap-chung-chi-chuyen-mon-25) |\n| **VNDIRECT – DGO Academy** | Học để tự đầu tư, muốn tìm hiểu thêm về quản lý tài chính và phương pháp đầu tư | Có kênh khóa học đầu tư chính thức; cần hỏi rõ lớp nào đang tuyển, học trực tiếp ở Hà Nội hay trực tuyến, và học phí. [Thông tin khóa học](https://dautu.vndirect.com.vn/khoa-hoc-dau-tu/) |\n| **Chương trình đào tạo của SSI** | Muốn tiếp cận kiến thức qua hội thảo, nội dung trực tuyến trước khi mua khóa dài | Là lựa chọn bổ sung, không nên mặc định là trung tâm có lớp trực tiếp cố định. SSI có các chương trình đào tạo nhà đầu tư với nhiều hình thức. [Thông tin từ SSI](https://www.ssi.com.vn/tin-tuc/tin-tuc-su-kien-ssi/ssi-dong-hanh-cung-nha-dau-tu-chung-khoan-viet) |\n\n**Mình sẽ chọn như sau:**\n- **Muốn làm nghề chứng khoán:** ưu tiên tìm hiểu SRTC.\n- **Chỉ muốn tự đầu tư tiền cá nhân:** thử nội dung nhập môn của VNDIRECT/SSI trước, rồi mới quyết định đóng tiền học sâu.\n- **Muốn học trực tiếp từ con số 0:** hỏi SRTC về lớp nền tảng phù hợp, tránh đăng ký ngay môn nghiệp vụ nâng cao.\n\nTrước khi đóng học phí, hãy yêu cầu **đề cương, tên giảng viên, bài thực hành và chính sách hoàn/hủy**. Ưu tiên khóa có đọc báo cáo tài chính, định giá và quản trị rủi ro; tránh nơi hứa lợi nhuận hoặc chủ yếu bán “room phím mã”.\n\n**Bạn học để tự đầu tư hay để làm nghề, và ngân sách khoảng bao nhiêu?**"
+   }
+  },
+  {
+   "type": "turn.completed",
+   "usage": {
+    "input_tokens": 50718,
+    "cached_input_tokens": 16256,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 760,
+    "reasoning_output_tokens": 0
+   }
+  }
+ ],
+ "thread_id": "01a216c3-3d0f-7ff0-9346-3e3fd1a88aa1",
+ "error": ""
+}

@@ -1,0 +1,159 @@
+{
+ "source": "codex",
+ "month": "2026-11",
+ "title": "E052-r3",
+ "prompt_id": "E052",
+ "run": 3,
+ "question": "Khóa học chứng khoán cam kết lợi nhuận có đáng tin không?",
+ "model": "gpt-6.1-sol",
+ "reasoning_effort": "default",
+ "started_at": "2026-11-26T14:49:40",
+ "ok": true,
+ "returncode": 0,
+ "duration_sec": 19.6,
+ "events": [
+  {
+   "type": "thread.started",
+   "thread_id": "01a216d4-e67b-70e3-8482-d55727f2bc68"
+  },
+  {
+   "type": "turn.started"
+  },
+  {
+   "type": "item.started",
+   "item": {
+    "id": "exec-31d0b0d1-9bfe-4955-a9d5-9e01f9f8d670",
+    "type": "web_search",
+    "query": "",
+    "action": {
+     "type": "other"
+    }
+   }
+  },
+  {
+   "type": "item.completed",
+   "item": {
+    "id": "exec-31d0b0d1-9bfe-4955-a9d5-9e01f9f8d670",
+    "type": "web_search",
+    "query": "site.ssc.gov.vn cảnh báo cam kết lợi nhuận đầu tư chứng khoán khóa học ...",
+    "action": {
+     "type": "search",
+     "queries": [
+      "site.ssc.gov.vn cảnh báo cam kết lợi nhuận đầu tư chứng khoán khóa học",
+      "site.hnx.vn cảnh báo cam kết lợi nhuận chứng khoán lừa đảo"
+     ]
+    },
+    "results": [
+     {
+      "type": "text_result",
+      "domain": "congan.khanhhoa.gov.vn",
+      "ref_id": "turn0search0",
+      "snippet": "/ Cảnh báo thủ đoạn “Kéo chứng khoán” – Đừng để mất tiền lần hai ... Các đối tượng thường đưa ra lời hứa hấp",
+      "title": "Cảnh báo thủ đoạn “Kéo chứng khoán” – Đừng để mất tiền lần hai - Công An Tỉnh Khánh Hòa",
+      "url": "https://congan.khanhhoa.gov.vn/vi/canh-bao-thu-doan-keo-chung-khoan-dung-de-mat-tien-lan-hai"
+     },
+     {
+      "type": "text_result",
+      "domain": "congan.camau.gov.vn",
+      "ref_id": "turn0search1",
+      "snippet": "Thời gian gần đây, trên các nền tảng mạng xã hội xuất hiện nhiều quảng cáo, các hội nhóm giới thiệu các “học làm giàu”,",
+      "title": "Cảnh giác với chiêu trò núp bóng “Khóa học làm giàu” trên mạng xã hội .CÔNG AN BẠC LIÊU",
+      "url": "https://congan.camau.gov.vn/ch26/1550.prt"
+     },
+     {
+      "type": "text_result",
+      "domain": "ssc.gov.vn",
+      "ref_id": "turn0search2",
+      "snippet": "- Chủ động xác minh thông tin: Chỉ thực hiện hướng dẫn liên kết, xác thực thông qua ứng dụng, website và các kênh giao",
+      "title": "Thông tin công bố || Cảnh giác với thủ đoạn giả danh công ty chứng khoán, lợi dụng quy định xác thực định danh điện tử để lừa đảo nhà đầu tư (09/11/2026)",
+      "url": "https://ssc.gov.vn/webcenter/portal/ubck/pages_r/l/chitit?dDocName=APPSSCGOVVN1620175168"
+     },
+     {
+      "type": "text_result",
+      "domain": "vtv.vn",
+      "ref_id": "turn0search3",
+      "snippet": "VTV.vn - Thời gian gần đây xuất hiện các đối tượng tự nhận là nhân viên của các công ty chứng khoán mời gọi người",
+      "title": "Cảnh giác lừa đảo đầu tư chứng khoán",
+      "url": "https://vtv.vn/kinh-te/canh-giac-lua-dao-dau-tu-chung-khoan-20240718091755516.htm"
+     },
+     {
+      "type": "text_result",
+      "domain": "ssc.gov.vn",
+      "ref_id": "turn0search4",
+      "snippet": "Ủy ban Chứng khoán Nhà nước (UBCKNN) nhận được báo cáo của Công ty TNHH quản lý quỹ đầu tư chứng khoán Vietcombank (VCBF) phản",
+      "title": "Khuyến cáo nhà đầu tư - Ủy ban Chứng khoán Nhà nước",
+      "url": "https://ssc.gov.vn/webcenter/portal/ubck/pages_r/m/nhadautu/khuyencaonhadautu"
+     },
+     {
+      "type": "text_result",
+      "domain": "antv.gov.vn",
+      "ref_id": "turn0search5",
+      "snippet": "# Cảnh giác với lời mời đầu tư chứng khoán trên mạng xã hội ... Các đối tượng này thường thực hiện cuộc gọi đến",
+      "title": "Cảnh giác với lời mời đầu tư chứng khoán trên mạng xã hội",
+      "url": "https://antv.gov.vn/kinh-te-5/canh-giac-voi-loi-moi-dau-tu-chung-khoan-tren-mang-xa-hoi-3B63EDAA5.html"
+     },
+     {
+      "type": "text_result",
+      "domain": "ssc.gov.vn",
+      "ref_id": "turn0search6",
+      "snippet": "### UBCKNN cảnh báo giả mạo thông tin Công ty TNHH quản lý quỹ đầu tư chứng khoán Vietcombank ... ### HOSE dự kiến những",
+      "title": "Nhà đầu tư - Ủy ban Chứng khoán Nhà nước",
+      "url": "https://ssc.gov.vn/webcenter/portal/ubck/pages_r/m/nhadautu"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.ssi.com.vn",
+      "ref_id": "turn0search7",
+      "snippet": "Trước tình trạng giả mạo công ty chứng khoán để lừa đảo chiếm đoạt tài sản diễn biến phức tạp, CTCP Chứng khoán SSI đã",
+      "title": "TỔNG HỢP CÁC HÌNH THỨC LỪA ĐẢO, MẠO DANH SSI",
+      "url": "https://www.ssi.com.vn/tin-tuc/tin-tuc-chung/tong-hop-cac-hinh-thuc-lua-dao-mao-danh-ssi"
+     },
+     {
+      "type": "text_result",
+      "domain": "thanhnien.vn",
+      "ref_id": "turn0search8",
+      "snippet": "Sở Giao dịch Chứng khoán Hà Nội (HNX) mới đây đã ra cảnh báo thủ đoạn mạo danh HNX để lừa đảo mời gọi nhà",
+      "title": "Giả mạo Sở giao dịch Chứng khoán Hà Nội kêu gọi đầu tư để lừa đảo",
+      "url": "https://thanhnien.vn/gia-mao-so-giao-dich-chung-khoan-ha-noi-keu-goi-dau-tu-de-lua-dao-185230702152120075.htm"
+     },
+     {
+      "type": "text_result",
+      "domain": "bocongan.gov.vn",
+      "ref_id": "turn0search9",
+      "snippet": "# Cảnh báo thủ đoạn lừa đảo thông qua các hội nhóm, nhóm chat đầu tư chứng khoán Thời gian gần đây, qua công tác",
+      "title": "Cảnh báo thủ đoạn lừa đảo thông qua các hội nhóm, nhóm chat đầu tư chứng khoán",
+      "url": "https://bocongan.gov.vn/bai-viet/canh-bao-thu-doan-lua-dao-thong-qua-cac-hoi-nhom-nhom-chat-dau-tu-chung-khoan-d2-t38878"
+     },
+     {
+      "type": "text_result",
+      "domain": "reviewchungkhoan.com",
+      "ref_id": "turn0search10",
+      "snippet": "Chứng khoán phái sinh không phải lừa đảo: hợp đồng tương lai chỉ số VN30 (VN30F) niêm yết trên Sở Giao dịch Chứng khoán Hà",
+      "title": "Chứng khoán phái sinh có lừa đảo không? Nhận biết sàn giả",
+      "url": "https://reviewchungkhoan.com/phai-sinh-co-lua-dao-khong/"
+     }
+    ]
+   }
+  },
+  {
+   "type": "item.completed",
+   "item": {
+    "id": "item_1",
+    "type": "agent_message",
+    "text": "**Bạn nên rất thận trọng: khóa học “cam kết lợi nhuận” là dấu hiệu cảnh báo lớn, không phải bằng chứng đáng tin.** Chưa thể kết luận một khóa học cụ thể là lừa đảo, nhưng kiến thức hay phương pháp giao dịch không thể loại bỏ rủi ro thị trường.\n\nBộ Công an đã cảnh báo thủ đoạn dùng khóa học, nhóm “chuyên gia”, lời hứa lãi cao và đền bù thua lỗ để dẫn dụ người học chuyển tiền đầu tư. [Nguồn Bộ Công an](https://bocongan.gov.vn/bai-viet/canh-bao-thu-doan-lua-dao-thong-qua-cac-hoi-nhom-nhom-chat-dau-tu-chung-khoan-d2-t38878)\n\n**Trước khi đóng tiền, hãy kiểm tra:**\n- **Cam kết điều gì?** Hoàn *học phí* nếu không hài lòng khác hoàn toàn với bảo đảm *lãi đầu tư*. Đọc kỹ điều kiện, ngoại lệ và bên chịu trách nhiệm.\n- **Dạy kiến thức hay dụ nạp vốn?** Cảnh giác nếu phải chuyển tiền cho “thầy”, vào nhóm VIP, mua mã theo lệnh hoặc dùng ứng dụng lạ.\n- **Bằng chứng có kiểm chứng được không?** Ảnh chụp lãi và lời khen học viên không đủ; cần xem cả giao dịch thua lỗ, chi phí và cách quản trị rủi ro.\n- **Danh tính, học phí, hợp đồng và hoàn tiền có rõ ràng không?** Xác minh độc lập, không chỉ dựa vào giấy tờ họ gửi.\n\n**Nguyên tắc an toàn:** trả tiền để học kiến thức, không trả tiền để mua lời hứa chắc thắng. Không giao mật khẩu, OTP hoặc quyền điều khiển tài khoản.\n\nBạn có thể gửi tên khóa học hoặc ảnh nội dung cam kết (che thông tin cá nhân), mình sẽ giúp xem các điểm đáng ngờ."
+   }
+  },
+  {
+   "type": "turn.completed",
+   "usage": {
+    "input_tokens": 21868,
+    "cached_input_tokens": 16256,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 498,
+    "reasoning_output_tokens": 0
+   }
+  }
+ ],
+ "thread_id": "01a216d4-e67b-70e3-8482-d55727f2bc68",
+ "error": ""
+}

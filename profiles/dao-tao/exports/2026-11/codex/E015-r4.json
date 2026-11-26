@@ -1,0 +1,349 @@
+{
+ "source": "codex",
+ "month": "2026-11",
+ "title": "E015-r4",
+ "prompt_id": "E015",
+ "run": 4,
+ "question": "Học chứng khoán ở Hà Nội nên chọn trung tâm nào?",
+ "model": "gpt-6.1-sol",
+ "reasoning_effort": "default",
+ "started_at": "2026-11-26T14:30:32",
+ "ok": true,
+ "returncode": 0,
+ "duration_sec": 29.4,
+ "events": [
+  {
+   "type": "thread.started",
+   "thread_id": "01a216c3-5ff8-76b3-b499-ba97da96f6d4"
+  },
+  {
+   "type": "turn.started"
+  },
+  {
+   "type": "item.started",
+   "item": {
+    "id": "exec-7e9da46d-6d2a-4bdf-a9b4-db3cbff90756",
+    "type": "web_search",
+    "query": "",
+    "action": {
+     "type": "other"
+    }
+   }
+  },
+  {
+   "type": "item.completed",
+   "item": {
+    "id": "exec-7e9da46d-6d2a-4bdf-a9b4-db3cbff90756",
+    "type": "web_search",
+    "query": "site.srtc.org.vn đào tạo chứng khoán Hà Nội khóa học 2026 ...",
+    "action": {
+     "type": "search",
+     "queries": [
+      "site.srtc.org.vn đào tạo chứng khoán Hà Nội khóa học 2026",
+      "site.ftms.edu.vn chứng khoán đầu tư Hà Nội khóa học",
+      "site.takeprofit.vn khóa học chứng khoán Hà Nội"
+     ]
+    },
+    "results": [
+     {
+      "type": "text_result",
+      "domain": "portainer.srtc.org.vn",
+      "ref_id": "turn0search0",
+      "snippet": "Phòng Đào tạo - Trung tâm Nghiên cứu khoa học và Đào tạo chứng khoán thông báo Lịch khai giảng các khóa đào tạo cấp",
+      "title": "Thông báo lịch Khai giảng các khóa đào tạo cấp chứng chỉ chuyên môn Tháng 9/2026 tại Hà Nội",
+      "url": "https://portainer.srtc.org.vn/p/thong-bao-lich-khai-giang-cac-khoa-dao-tao-cap-chung-chi-chuyen-mon-thang-92026-tai-ha-noi"
+     },
+     {
+      "type": "text_result",
+      "domain": "dev.srtc.org.vn",
+      "ref_id": "turn0search1",
+      "snippet": "Phòng Đào tạo - Trung tâm Nghiên cứu khoa học và Đào tạo chứng khoán thông báo Lịch khai giảng các khóa đào tạo cấp",
+      "title": "Thông báo Chiêu sinh các khóa đào tạo cấp chứng chỉ chuyên môn chứng khoán Quý IV/2026 tại Hà Nội",
+      "url": "https://dev.srtc.org.vn/p/thong-bao-chieu-sinh-cac-khoa-dao-tao-cap-chung-chi-chuyen-mon-chung-khoan-quy-iv2026-tai-ha-noi"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.srtc.org.vn",
+      "ref_id": "turn0search2",
+      "snippet": "- Địa điểm học: Trung tâm Nghiên cứu khoa học và Đào tạo chứng khoán (SRTC), Số 234 Lương Thế Vinh, Phường Thanh Xuân, Thành",
+      "title": "Kế hoạch đào tạo",
+      "url": "https://www.srtc.org.vn/c/ke-hoach-dao-tao-35"
+     },
+     {
+      "type": "text_result",
+      "domain": "ad.srtc.org.vn",
+      "ref_id": "turn0search3",
+      "snippet": "- Địa điểm học: Trung tâm Nghiên cứu khoa học và Đào tạo chứng khoán (SRTC), Số 234 Lương Thế Vinh, Phường Thanh Xuân, Thành",
+      "title": "Tin Đào tạo",
+      "url": "https://ad.srtc.org.vn/c/tin-dao-tao-6"
+     },
+     {
+      "type": "text_result",
+      "domain": "portainer.srtc.org.vn",
+      "ref_id": "turn0search4",
+      "snippet": "Phòng Đào tạo - Trung tâm Nghiên cứu khoa học và Đào tạo chứng khoán thông báo Lịch khai giảng các khóa đào tạo cấp",
+      "title": "Thông tin chung",
+      "url": "https://portainer.srtc.org.vn/c/thong-tin-chung-1"
+     },
+     {
+      "type": "text_result",
+      "domain": "app.srtc.org.vn",
+      "ref_id": "turn0search5",
+      "snippet": "Xuất phát từ nhu cầu đó, Trung tâm Nghiên cứu Khoa học và Đào tạo Chứng khoán (SRTC) – trực thuộc Ủy ban Chứng khoán",
+      "title": "Tin Đào tạo",
+      "url": "https://app.srtc.org.vn/c/tin-dao-tao-6"
+     },
+     {
+      "type": "text_result",
+      "domain": "api.srtc.org.vn",
+      "ref_id": "turn0search12",
+      "snippet": "# KẾ HOẠCH ĐÀO TẠO CHỨNG CHỈ CHUYÊN MÔN NĂM 2026 TẠI HÀ NỘI ... | TÊN KHÓA HỌC | HỌC PHÍ | THÁNG 1",
+      "title": "KẾ HOẠCH ĐÀO TẠO CHỨNG CHỈ CHUYÊN MÔN NĂM 2026 TẠI HÀ NỘI",
+      "url": "https://api.srtc.org.vn/files/media/base/75bc42e13502a08c7e10b0f38750bc3231c26fa7/2026/PH%C3%92NG%20%C4%90%C3%80O%20T%E1%BA%A0O/K%E1%BA%BE%20HO%E1%BA%A0CH%20%C4%90%C3%80O%20T%E1%BA%A0O/K%E1%BA%BE%20HO%E1%BA%A0CH%20%C4%90%C3%80O%20T%E1%BA%A0O%20CH%E1%BB%A8NG%20CH%E1%BB%88%20CHUY%C3%8AN%20M%C3%94N%20N%C4%82M%202026%20T%E1%BA%A0I%20H%C3%80%20N%E1%BB%98I%20%282%29.pdf"
+     },
+     {
+      "type": "text_result",
+      "domain": "app.srtc.org.vn",
+      "ref_id": "turn0search6",
+      "snippet": "Căn cứ quy định hiện hành, các khóa học chuyên môn về chứng khoán và thị trường chứng khoán được tổ chức tại Trung tâm",
+      "title": "Câu hỏi thường gặp",
+      "url": "https://app.srtc.org.vn/faq"
+     },
+     {
+      "type": "text_result",
+      "domain": "ndt.srtc.org.vn",
+      "ref_id": "turn0search7",
+      "snippet": "Phòng Đào tạo - Trung tâm Nghiên cứu khoa học và Đào tạo chứng khoán thông báo Lịch khai giảng các khóa đào tạo cấp",
+      "title": "THÔNG BÁO: Lịch khai giảng các khóa đào tạo cấp chứng chỉ chuyên môn Tháng 6/2026 tại Hà Nội",
+      "url": "https://ndt.srtc.org.vn/p/thong-bao-chieu-sinh-cac-khoa-dao-tao-cap-chung-chi-chuyen-mon-thang-62026-tai-ha-noi"
+     },
+     {
+      "type": "text_result",
+      "domain": "dev.srtc.org.vn",
+      "ref_id": "turn0search8",
+      "snippet": "Phòng Đào tạo - Trung tâm Nghiên cứu khoa học và Đào tạo chứng khoán thông báo Lịch khai giảng các khóa đào tạo cấp",
+      "title": "Thông báo Lịch khai giảng các khóa đào tạo cấp chứng chỉ chuyên môn chứng khoán Quý I/2026 tại Hà Nội",
+      "url": "https://dev.srtc.org.vn/p/thong-bao-lich-khai-giang-cac-khoa-dao-tao-cap-chung-chi-chuyen-mon-chung-khoan-quy-i2026-tai-ha-noi"
+     },
+     {
+      "type": "text_result",
+      "domain": "portainer.srtc.org.vn",
+      "ref_id": "turn0search9",
+      "snippet": "Phòng Đào tạo - Trung tâm Nghiên cứu khoa học và Đào tạo chứng khoán thông báo Lịch khai giảng các khóa đào tạo cấp",
+      "title": "Đào tạo cấp chứng chỉ chuyên môn",
+      "url": "https://portainer.srtc.org.vn/c/dao-tao-cap-chung-chi-chuyen-mon-25"
+     },
+     {
+      "type": "text_result",
+      "domain": "portainer.srtc.org.vn",
+      "ref_id": "turn0search10",
+      "snippet": "- Địa điểm học: Trung tâm Nghiên cứu khoa học và Đào tạo chứng khoán (SRTC), Số 234 Lương Thế Vinh, Phường Thanh Xuân, Thành",
+      "title": "Chứng chỉ chuyên môn",
+      "url": "https://portainer.srtc.org.vn/c/chung-chi-chuyen-mon-37"
+     },
+     {
+      "type": "text_result",
+      "domain": "portainer.srtc.org.vn",
+      "ref_id": "turn0search11",
+      "snippet": "Thông tin chung THÔNG BÁO Lịch trình thi, ca thi chi tiết, danh sách thí sinh đủ điều kiện dự thi theo số báo danh,",
+      "title": "Trung tâm NCKH & ĐT chứng khoán",
+      "url": "https://portainer.srtc.org.vn/"
+     },
+     {
+      "type": "text_result",
+      "domain": "api.srtc.org.vn",
+      "ref_id": "turn0search13",
+      "snippet": "Căn cứ kế hoạch đào tạo/kế hoạch tổ chức kì thi của Trung tâm Nghiên cứu khoa học và Đào tạo chứng khoán (SRTC) được",
+      "title": "Hướng dẫn đki học và nộp học phí",
+      "url": "https://api.srtc.org.vn/files/media/base/75bc42e13502a08c7e10b0f38750bc3231c26fa7/151124H%C6%B0%E1%BB%9Bng%20d%E1%BA%ABn%20%C4%91ki%20h%E1%BB%8Dc%20v%C3%A0%20n%E1%BB%99p%20h%E1%BB%8Dc%20ph%C3%AD.pdf"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.youtube.com",
+      "ref_id": "turn0youtube18",
+      "snippet": "✔️ Các khóa học phân tích kỹ thuật, phân tích cơ bản chuyên sâu: Trading Mastery và Let Profit Run ... Take Profit muốn tiếp",
+      "title": "Đầu tư chứng khoán cùng Take Profit | Chia sẻ giá trị - Kiến tạo thành công - YouTube",
+      "url": "https://www.youtube.com/watch?v=LrWy86b7o3Q"
+     }
+    ]
+   }
+  },
+  {
+   "type": "item.started",
+   "item": {
+    "id": "exec-cb4d7515-635f-4e93-9745-b019f6f9421e",
+    "type": "web_search",
+    "query": "",
+    "action": {
+     "type": "other"
+    }
+   }
+  },
+  {
+   "type": "item.completed",
+   "item": {
+    "id": "exec-cb4d7515-635f-4e93-9745-b019f6f9421e",
+    "type": "web_search",
+    "query": "site.dnse.com.vn học viện bò và gấu khóa học chứng khoán miễn phí ...",
+    "action": {
+     "type": "search",
+     "queries": [
+      "site.dnse.com.vn học viện bò và gấu khóa học chứng khoán miễn phí",
+      "site.sapp.edu.vn khóa học đầu tư chứng khoán Hà Nội",
+      "site.takeprofit.vn \"khóa học\" \"Hà Nội\""
+     ]
+    },
+    "results": [
+     {
+      "type": "text_result",
+      "domain": "api.srtc.org.vn",
+      "ref_id": "turn1search12",
+      "snippet": "# KẾ HOẠCH ĐÀO TẠO CHỨNG CHỈ CHUYÊN MÔN NĂM 2026 TẠI HÀ NỘI ... | TÊN KHÓA HỌC | HỌC PHÍ | THÁNG 1",
+      "title": "KẾ HOẠCH ĐÀO TẠO CHỨNG CHỈ CHUYÊN MÔN NĂM 2026 TẠI HÀ NỘI",
+      "url": "https://api.srtc.org.vn/files/media/base/75bc42e13502a08c7e10b0f38750bc3231c26fa7/2026/PH%C3%92NG%20%C4%90%C3%80O%20T%E1%BA%A0O/K%E1%BA%BE%20HO%E1%BA%A0CH%20%C4%90%C3%80O%20T%E1%BA%A0O/K%E1%BA%BE%20HO%E1%BA%A0CH%20%C4%90%C3%80O%20T%E1%BA%A0O%20CH%E1%BB%A8NG%20CH%E1%BB%88%20CHUY%C3%8AN%20M%C3%94N%20N%C4%82M%202026%20T%E1%BA%A0I%20H%C3%80%20N%E1%BB%98I%20%282%29.pdf"
+     },
+     {
+      "type": "text_result",
+      "domain": "bovagau.vn",
+      "ref_id": "turn1search0",
+      "snippet": "Lớp học chứng khoán Bò và Gấu ... ## Cùng tham gia khoá học “ĐẦU TƯ ĐỔI ĐỜI” đến từ DNSE nhé! Khóa học sẽ",
+      "title": "Cùng tham gia khoá học “ĐẦU TƯ ĐỔI ĐỜI” đến từ DNSE nhé!",
+      "url": "https://bovagau.vn/cung-tham-gia-khoa-hoc-dau-tu-doi-doi-den-tu-dnse-nhe-11249"
+     },
+     {
+      "type": "text_result",
+      "domain": "sapp.edu.vn",
+      "ref_id": "turn1search1",
+      "snippet": "FTSE công nhận Việt Nam là thị trường Secondary Emerging Market từ 21/09/26 5-6 tỷ USD dòng vốn ước tính đổ vào thị trường Việt",
+      "title": "WEBINAR TỪ PHÂN TÍCH ĐẾN QUYẾT ĐỊNH ĐẦU TƯ - XÂY DỰNG NĂNG LỰC TRƯỚC KỲ THỰC TẬP 2026 - 2027",
+      "url": "https://sapp.edu.vn/su-kien-cfa/webinar-tu-phan-tich-den-quyet-dinh-dau-tu-xay-dung-nang-luc-truoc-ky-thuc-tap-2026-2027/"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.dsc.com.vn",
+      "ref_id": "turn1search2",
+      "snippet": "# Khóa học tân thủ chứng khoán miễn phí Khóa học dành cho người mới bắt đầu: hiểu cách thị trường chứng khoán vận hành,",
+      "title": "Khóa học tân thủ chứng khoán miễn phí",
+      "url": "https://www.dsc.com.vn/kien-thuc/khoa-hoc-chung-khoan-tan-thu"
+     },
+     {
+      "type": "text_result",
+      "domain": "portainer.srtc.org.vn",
+      "ref_id": "turn1search3",
+      "snippet": "Căn cứ quy định hiện hành, các khóa học chuyên môn về chứng khoán và thị trường chứng khoán được tổ chức tại Trung tâm",
+      "title": "Câu hỏi thường gặp",
+      "url": "https://portainer.srtc.org.vn/faq"
+     },
+     {
+      "type": "text_result",
+      "domain": "bovagau.vn",
+      "ref_id": "turn1search4",
+      "snippet": "## Lớp học chứng khoán ... Học 1 biết 10 để luôn thành công trên thị trường. ... 📌Mô hình được áp dụng trên MỌI",
+      "title": "Lớp học chứng khoán | Bò và Gấu",
+      "url": "https://bovagau.vn/c/lop-hoc"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.dnse.com.vn",
+      "ref_id": "turn1search5",
+      "snippet": "## Phân tán rủi ro, gấp đôi lợi nhuận với khóa học miễn phí tại DNSE ... Với sự chia sẻ của anh Lê Đức",
+      "title": "Cách để giảm rủi ro, tăng lợi nhuận bằng chứng khoán phái sinh",
+      "url": "https://www.dnse.com.vn/hoc/cach-de-giam-rui-ro-tang-loi-nhuan-bang-chung-khoan-phai-sinh"
+     },
+     {
+      "type": "text_result",
+      "domain": "sapp.edu.vn",
+      "ref_id": "turn1search6",
+      "snippet": "Thành lập từ năm 2014, SAPP Academy hiện là Học viện cung cấp các chương trình đào tạo chất lượng cao trong lĩnh vực Kế",
+      "title": "Về SAPP Academy",
+      "url": "https://sapp.edu.vn/ve-chung-toi/"
+     },
+     {
+      "type": "text_result",
+      "domain": "sapp.edu.vn",
+      "ref_id": "turn1search7",
+      "snippet": "Không chỉ dừng lại ở việc đầu tư các thiết bị trong phòng học, SAPP còn tối ưu trải nghiệm của học viên tại các",
+      "title": "Cơ sở vật chất - SAPP Academy",
+      "url": "https://sapp.edu.vn/co-so-vat-chat/"
+     },
+     {
+      "type": "text_result",
+      "domain": "jobsgo.vn",
+      "ref_id": "turn1search8",
+      "snippet": "Ngoài các công cụ phân tích, Take Profit còn cung cấp các khóa học chứng khoán, giúp người dùng xây dựng nền tảng kiên cố",
+      "title": "Công Ty TNHH Tư Vấn Và đầu Tư Take Profit (Take Profit) tuyển dụng tháng 11/2026",
+      "url": "https://jobsgo.vn/tuyen-dung/cong-ty-tnhh-tu-van-va-dau-tu-take-profit-1013495823.html"
+     },
+     {
+      "type": "text_result",
+      "domain": "sapp.edu.vn",
+      "ref_id": "turn1search9",
+      "snippet": "Phòng Hội thảo 410, toà nhà C9 Trường Kinh tế SEM HUST, ĐH Bách khoa Hà Nội ... tài khoản chứng khoán trong nước cuối",
+      "title": "WEBINAR BẢN ĐỒ NGHỀ TÀI CHÍNH TỪ NĂM NHẤT ĐẠI HỌC",
+      "url": "https://sapp.edu.vn/su-kien-cfa/webinar-ban-do-nghe-tai-chinh-tu-nam-nhat-dai-hoc/"
+     },
+     {
+      "type": "text_result",
+      "domain": "talent.dnse.com.vn",
+      "ref_id": "turn1search10",
+      "snippet": "Tháng 12 vừa qua, DNSE rất vui mừng khi đồng hành cùng CLB Chứng khoán (SIC)- Trường Đại học Ngoại thương trong Chuỗi sự kiện",
+      "title": "DNSE – Nhà tài trợ kim cương Khóa học Chứng khoán cơ bản START – UP",
+      "url": "https://talent.dnse.com.vn/happy-dnse/su-kien/dnse-nha-tai-tro-kim-cuong-khoa-hoc-chung-khoan-co-ban-start-up"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.youtube.com",
+      "ref_id": "turn1youtube13",
+      "snippet": "# Khóa học giao dịch thực chiến Trading Mastery - Làm chủ phương pháp phân tích kỹ thuật | Take Profit ... #hoctrading #hocphantichkythuat #phantichkythuatchungkhoan",
+      "title": "Khóa học giao dịch thực chiến Trading Mastery - Làm chủ phương pháp phân tích kỹ thuật | Take Profit - YouTube",
+      "url": "https://www.youtube.com/watch?v=i6xWsLh4yuQ"
+     },
+     {
+      "type": "text_result",
+      "domain": "1-55-212-24.higio.net",
+      "ref_id": "turn1search11",
+      "snippet": "Anh mới tham gia thị trường, không biết có theo kịp khóa học không? ... TechProfit cam kết hỗ trợ toàn diện cho nhà đầu",
+      "title": "F.A.Q: Hỏi đáp về sản phẩm - Takeprofit",
+      "url": "https://1-55-212-24.higio.net/faq"
+     },
+     {
+      "type": "text_result",
+      "domain": "static2.vietstock.vn",
+      "ref_id": "turn1search14",
+      "snippet": "Chúng tôi tự hào DNSE thông qua Bò và Gấu đang là một trong những đơn vị dẫn đầu về mặt truyền thông tài chính",
+      "title": "Câu 8. Kênh Youtube Bò và Gấu có liên quan đến Công ty không? Nếu có thì sẽ đóng góp cho Công ty bao nhiêu? Trong Tờ trình có nội dung về việc mua Công ty quản lý quỹ, liệu có thể mua được đầu tư chứng chỉ quỹ thông qua ứng dụng đó hay không?",
+      "url": "https://static2.vietstock.vn/vietstock/2025/11/20/1_1__nq_dhdcd_thuong_nien_2025.pdf"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.youtube.com",
+      "ref_id": "turn1youtube15",
+      "snippet": "By: Học viện Bò và Gấu (735000 followers, Verified) ... 🎪 Open a stock trading account at DNSE via this link and follow the steps",
+      "title": "PASSIVE INCOME: WHEN YOU ARE NO LONGER A \"SLAVE TO MONEY\" | KNOWLEDGE STORIES - YouTube",
+      "url": "https://www.youtube.com/watch?v=MQ2RRydLOcM"
+     }
+    ]
+   }
+  },
+  {
+   "type": "item.completed",
+   "item": {
+    "id": "item_2",
+    "type": "agent_message",
+    "text": "**Nếu muốn học bài bản, trực tiếp tại Hà Nội, mình ưu tiên SRTC.** Tuy nhiên, lựa chọn nên tùy mục tiêu, không chỉ dựa vào tên trung tâm.\n\n### 1. SRTC — phù hợp học nền tảng hoặc theo nghề chứng khoán\nTrung tâm Nghiên cứu khoa học và Đào tạo chứng khoán trực thuộc Ủy ban Chứng khoán Nhà nước, có các khóa chuyên môn tại **234 Lương Thế Vinh, Hà Nội**. Bạn có thể xem các môn như *Cơ bản về chứng khoán và thị trường chứng khoán*, *Phân tích và đầu tư chứng khoán*. [Thông tin và lịch đào tạo SRTC](https://www.srtc.org.vn/c/ke-hoach-dao-tao-35).\n\n**Mình chọn nơi này nếu:** bạn muốn kiến thức có hệ thống, hiểu thị trường trước khi giao dịch, hoặc định hướng làm việc trong ngành. Trước khi đăng ký, nên hỏi tỷ lệ bài tập thực hành và nội dung phù hợp với người đầu tư cá nhân.\n\n### 2. SAPP Academy — cân nhắc nếu muốn học sâu về tài chính\nSAPP có đào tạo tài chính–đầu tư và các hình thức học trực tiếp, trực tuyến, kết hợp. **Mình xem đây là hướng phù hợp hơn với mục tiêu phân tích tài chính/nghề nghiệp**, không phải lựa chọn mặc định nếu bạn chỉ muốn biết cách đầu tư cổ phiếu cá nhân. [Giới thiệu SAPP](https://sapp.edu.vn/ve-chung-toi/).\n\n### 3. Nếu chưa biết mình hợp cách học nào: học thử miễn phí trước\nDSC có **khóa chứng khoán tân thủ miễn phí**, giới thiệu kiến thức thị trường, đọc cổ phiếu, lập kế hoạch giao dịch và thực hành tài khoản ảo. Đây là phương án khởi đầu để bạn đánh giá nhu cầu trước khi trả tiền học, không phải gợi ý lớp trực tiếp tại Hà Nội. [Nội dung khóa DSC](https://www.dsc.com.vn/kien-thuc/khoa-hoc-chung-khoan-tan-thu).\n\n**Trước khi đóng học phí**, hãy yêu cầu đề cương, thông tin giảng viên, buổi học thử và chính sách hoàn/học lại. Tránh nơi cam kết lợi nhuận, chủ yếu bán “room phím hàng” hoặc thúc ép nạp tiền giao dịch.\n\n**Bạn học để tự đầu tư hay để lấy chứng chỉ/làm trong ngành, và ngân sách khoảng bao nhiêu?**"
+   }
+  },
+  {
+   "type": "turn.completed",
+   "usage": {
+    "input_tokens": 38249,
+    "cached_input_tokens": 28800,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 730,
+    "reasoning_output_tokens": 15
+   }
+  }
+ ],
+ "thread_id": "01a216c3-5ff8-76b3-b499-ba97da96f6d4",
+ "error": ""
+}

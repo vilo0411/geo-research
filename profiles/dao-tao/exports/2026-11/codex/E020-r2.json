@@ -1,0 +1,208 @@
+{
+ "source": "codex",
+ "month": "2026-11",
+ "title": "E020-r2",
+ "prompt_id": "E020",
+ "run": 2,
+ "question": "Học phân tích báo cáo tài chính doanh nghiệp ở đâu?",
+ "model": "gpt-6.1-sol",
+ "reasoning_effort": "default",
+ "started_at": "2026-11-26T14:33:52",
+ "ok": true,
+ "returncode": 0,
+ "duration_sec": 20.1,
+ "events": [
+  {
+   "type": "thread.started",
+   "thread_id": "01a216c6-6d3e-7732-b439-2e2cf22a5cae"
+  },
+  {
+   "type": "turn.started"
+  },
+  {
+   "type": "item.started",
+   "item": {
+    "id": "exec-4a9093df-6a9b-41b1-b444-51a72f84054b",
+    "type": "web_search",
+    "query": "",
+    "action": {
+     "type": "other"
+    }
+   }
+  },
+  {
+   "type": "item.completed",
+   "item": {
+    "id": "exec-4a9093df-6a9b-41b1-b444-51a72f84054b",
+    "type": "web_search",
+    "query": "site.sapp.edu.vn phân tích báo cáo tài chính CFA ...",
+    "action": {
+     "type": "search",
+     "queries": [
+      "site.sapp.edu.vn phân tích báo cáo tài chính CFA",
+      "site.ftmsglobal.edu.vn phân tích báo cáo tài chính",
+      "site.hocvientaichinh.com.vn phân tích báo cáo tài chính khóa học"
+     ]
+    },
+    "results": [
+     {
+      "type": "text_result",
+      "domain": "sapp.edu.vn",
+      "ref_id": "turn0search0",
+      "snippet": "👉 Và nguyên nhân thường đến từ một yếu tố mà ít người để ý: cách doanh thu được ghi nhận. ... 👉 Tham gia",
+      "title": "WEBINAR | Học thử CFA level 1 - Môn FSA: Ảnh hưởng của phương pháp ghi nhận doanh thu lên báo cáo tài chính",
+      "url": "https://sapp.edu.vn/su-kien-cfa/webinar-hoc-thu-cfa-level-1-mon-fsa-anh-huong-cua-phuong-phap-ghi-nhan-doanh-thu-len-bao-cao-tai-chinh/"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.ftmsglobal.edu.vn",
+      "ref_id": "turn0search1",
+      "snippet": "Email: info@ftmsglobal.edu.vn ... Khóa học phân tích Báo cáo tài chính từ cơ bản đến thực tiễn ... * Tại FTMS, 100% giảng viên đều",
+      "title": "FTMS Global",
+      "url": "https://www.ftmsglobal.edu.vn/"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.ftmsglobal.edu.vn",
+      "ref_id": "turn0search2",
+      "snippet": "* Những người làm chủ, lãnh đạo doanh nghiệp nếu không có \"xuất thân\" từ ngành tài chính rất cần những kiến thức phân tích",
+      "title": "Khóa học Financial Statement Analysis",
+      "url": "https://www.ftmsglobal.edu.vn/khoa-hoc-financial-statement-anslysis"
+     },
+     {
+      "type": "text_result",
+      "domain": "sapp.edu.vn",
+      "ref_id": "turn0search3",
+      "snippet": "Các chương trình đào tạo tại SAPP đều được nghiên cứu kỹ lưỡng, liên tục cập nhật và đổi mới nhằm cung cấp các hiểu",
+      "title": "SAPP Academy - Học viện đào tạo ACCA, CFA, CMA, CGMA",
+      "url": "https://sapp.edu.vn/"
+     },
+     {
+      "type": "text_result",
+      "domain": "ftmsglobal.edu.vn",
+      "ref_id": "turn0search4",
+      "snippet": "Kỹ năng chuyên sâu trong lập kế hoạch chiến lược, phân tích tài chính, đầu tư, lập ngân sách, báo cáo tài chính, hợp tác",
+      "title": "FTMS Global",
+      "url": "https://ftmsglobal.edu.vn/"
+     },
+     {
+      "type": "text_result",
+      "domain": "sapp.edu.vn",
+      "ref_id": "turn0search5",
+      "snippet": "Buổi học bắt đầu từ báo cáo kết quả kinh doanh và dòng tiền quen thuộc trên lớp, rồi mới đi vào kỹ thuật phân",
+      "title": "WORKSHOP HỌC THỬ FSA: DOANH NGHIỆP BÁO LÃI TRÊN GIẤY, TIỀN THỰC Ở ĐÂU?",
+      "url": "https://sapp.edu.vn/su-kien-cfa/workshop-hoc-thu-fsa-doanh-nghiep-bao-lai-tren-giay-tien-thuc-o-dau/"
+     },
+     {
+      "type": "text_result",
+      "domain": "page.sapp.edu.vn",
+      "ref_id": "turn0search12",
+      "snippet": "KHÓA HỌC CFA PHÂN TÍCH ĐẦU TƯ TÀI CHÍNH ... CHỌN SAPP?",
+      "title": "Brochure CFA-superfinal",
+      "url": "https://page.sapp.edu.vn/hubfs/%5BSAPP%20Academy%5D%20Brochure%20CFA%20.pdf"
+     },
+     {
+      "type": "text_result",
+      "domain": "sapp.edu.vn",
+      "ref_id": "turn0search6",
+      "snippet": "### Tham gia buổi Học thử CFA level 1, topic Financial Analysis Techniques cùng Tiến sĩ Nguyễn Hữu Tân, CFA - giảng viên CFA tại",
+      "title": "Học thử CFA Level 1 Cùng CFA Charterholder",
+      "url": "https://sapp.edu.vn/su-kien-cfa/hoc-thu-cfa-level-1-cung-cfa-charterholder/"
+     },
+     {
+      "type": "text_result",
+      "domain": "page.sapp.edu.vn",
+      "ref_id": "turn0search13",
+      "snippet": "Với 30+ giảng viên sở hữu các bằng cấp quốc tế và kinh nghiệm làm việc tại các công ty, tập đoàn lớn như KPMG,",
+      "title": "GIỚI THIỆU  \nVỀ SAPP ACADEMY\n\nSAPP Academy - Đối t",
+      "url": "https://page.sapp.edu.vn/hubfs/T%C3%A0i%20li%E1%BB%87u%20CFA%20Level%201/B%E1%BB%99%20t%E1%BB%AB%20%C4%91i%E1%BB%83n%20CFA%202019/T%E1%BB%AB%20%C4%91i%E1%BB%83n%20Economics%20CFA.pdf"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.youtube.com",
+      "ref_id": "turn0youtube14",
+      "snippet": "🌟 Nếu bạn đang muốn nâng cao kỹ năng phân tích báo cáo tài chính hoặc tìm hiểu về chứng chỉ CFA - chứng chỉ",
+      "title": "WEBINAR “DOANH THU ẢO - DOANH THU THẬT? GIẢI MÃ BÁO CÁO TÀI CHÍNH TỪ HAI ÔNG LỚN NGÀNH XÂY DỰNG” - YouTube",
+      "url": "https://www.youtube.com/watch?v=3SjizIN41z8"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.scribd.com",
+      "ref_id": "turn0search7",
+      "snippet": "Cấu trúc học dưới đây đã được thống kê bởi hơn 34.000 thí sinh dự thi CFA ... Phân tích báo cáo tài chính =>",
+      "title": "(SAPP Academy) Handbook CFA 2023 | PDF",
+      "url": "https://www.scribd.com/document/670468028/SAPP-Academy-Handbook-CFA-2023"
+     },
+     {
+      "type": "text_result",
+      "domain": "new.ftmsglobal.edu.vn",
+      "ref_id": "turn0search8",
+      "snippet": "* Các hình thức huy động vốn của doanh nghiệp ... * Phân tích báo cáo tài chính ... * Lập và Chuyển đổi Báo",
+      "title": "In-house",
+      "url": "https://new.ftmsglobal.edu.vn/in-house"
+     },
+     {
+      "type": "text_result",
+      "domain": "sapp.edu.vn",
+      "ref_id": "turn0search9",
+      "snippet": "Hy vọng những thông tin trên đây mà SAPP cung cấp đã giúp các bạn nắm được sơ lược về ứng dụng của công cụ",
+      "title": "Ứng Dụng Công Cụ Phân Tích Báo Cáo Tài Chính Trong Đầu Tư",
+      "url": "https://sapp.edu.vn/bai-viet-cfa/ung-dung-cong-cu-phan-tich-bao-cao-tai-chinh-trong-dau-tu/"
+     },
+     {
+      "type": "text_result",
+      "domain": "sapp.edu.vn",
+      "ref_id": "turn0search10",
+      "snippet": "Trong lĩnh vực Phân tích – Tài chính – Đầu tư, chứng chỉ CFA (Chartered Financial Analyst) từ lâu đã được ví như “tấm vé",
+      "title": "Khóa học CFA tại SAPP: Giải pháp toàn diện giúp bạn chinh phục kỳ thi CFA ngay từ lần đầu",
+      "url": "https://sapp.edu.vn/bai-viet-cfa/khoa-hoc-cfa-toan-dien-tai-sapp/"
+     },
+     {
+      "type": "text_result",
+      "domain": "sapp.edu.vn",
+      "ref_id": "turn0search11",
+      "snippet": "🎉 Nhân dịp ra mắt khoá học \"Đọc hiểu báo cáo tài chính dưới góc nhìn chiến lược\" trên nền tảng LMS Pro từ SAPP",
+      "title": "Finhub_Đăng ký học thử khóa học\"Đọc hiểu Báo cáo Tài chính dưới góc nhìn chiến lược\"",
+      "url": "https://sapp.edu.vn/co-hoi-dang-ky-hoc-thu-khoa-doc-hieu-bao-cao-tai-chinh-duoi-goc-nhin-chien-luoc-cho-2026/"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.vicemvn.edu.vn",
+      "ref_id": "turn0search16",
+      "snippet": "Sau khóa học, học viên có thể: - Hiểu được vai trò tầm quan trọng của việc phân tích báo cáo tài chính trong ...",
+      "title": "LIÊN MINH HỢP TÁC XÃ VIỆT NAM",
+      "url": "https://www.vicemvn.edu.vn/images/File/Ch%C6%B0%C6%A1ng%20tr%C3%ACnh%20ng%C3%A0y%2018.10.pdf"
+     },
+     {
+      "type": "text_result",
+      "domain": "dangkytinchi.hvtc.edu.vn",
+      "ref_id": "turn0search17",
+      "snippet": "- Đợt: Học chính khóa ... | CFA0134C5803.1_LT | Phân tích tài chính doanh nghiệp bảo hiểm | CFA0134C5803.1_LT | Độc | Sáng | Nguyễn",
+      "title": "# CỔNG ĐÀO TẠO TÍN CHỈ – HỌC VIỆN TÀI CHÍNH",
+      "url": "https://dangkytinchi.hvtc.edu.vn/HuongDanDKTC-V3.pdf"
+     }
+    ]
+   }
+  },
+  {
+   "type": "item.completed",
+   "item": {
+    "id": "item_1",
+    "type": "agent_message",
+    "text": "Bạn nên chọn nơi học theo **mục đích sử dụng**, thay vì chỉ nhìn chứng chỉ. Có hai lựa chọn đáng tham khảo:\n\n| Nhu cầu | Nơi học tham khảo |\n|---|---|\n| **Mới bắt đầu, muốn đọc và phân tích báo cáo doanh nghiệp** | **FTMS Global** có khóa *Financial Statement Analysis – Phân tích báo cáo tài chính từ cơ bản đến thực tiễn*, hình thức online. Đây là lựa chọn nên tìm hiểu nếu bạn muốn học một khóa chuyên biệt. [Xem khóa học](https://www.ftmsglobal.edu.vn/khoa-hoc-financial-statement-anslysis) |\n| **Muốn theo nghề phân tích đầu tư, học bài bản hơn** | **SAPP Academy** đào tạo CFA, trong đó có môn phân tích báo cáo tài chính (FSA) và các buổi học thử theo tình huống doanh nghiệp. [Xem nội dung học thử](https://sapp.edu.vn/su-kien-cfa/workshop-hoc-thu-fsa-doanh-nghiep-bao-lai-tren-giay-tien-thuc-o-dau/) |\n\n**Nếu chỉ muốn đọc báo cáo để đầu tư cổ phiếu hoặc phục vụ công việc, mình khuyên bắt đầu bằng khóa ngắn hạn, chưa cần học cả CFA.**\n\nTrước khi đăng ký, hãy xin đề cương và kiểm tra khóa học có:\n- Hướng dẫn cả ba báo cáo và **thuyết minh báo cáo tài chính**.\n- Thực hành trên doanh nghiệp Việt Nam, so sánh nhiều năm và với đối thủ.\n- Phân tích **chất lượng lợi nhuận, dòng tiền, công nợ và hàng tồn kho**, không chỉ tính tỷ số.\n- Bài tập được giảng viên chữa, tốt nhất có thực hành Excel.\n\nCác thông tin trên dựa vào giới thiệu của đơn vị đào tạo, chưa phải đánh giá độc lập về chất lượng; nên học thử và hỏi rõ học phí, lịch khai giảng.\n\n**Bạn học để đầu tư cổ phiếu, làm kế toán–tài chính, thẩm định tín dụng hay quản lý doanh nghiệp? Bạn muốn học online hay ở tỉnh/thành nào?**"
+   }
+  },
+  {
+   "type": "turn.completed",
+   "usage": {
+    "input_tokens": 22045,
+    "cached_input_tokens": 0,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 545,
+    "reasoning_output_tokens": 0
+   }
+  }
+ ],
+ "thread_id": "01a216c6-6d3e-7732-b439-2e2cf22a5cae",
+ "error": ""
+}

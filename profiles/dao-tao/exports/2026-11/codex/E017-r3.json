@@ -1,0 +1,496 @@
+{
+ "source": "codex",
+ "month": "2026-11",
+ "title": "E017-r3",
+ "prompt_id": "E017",
+ "run": 3,
+ "question": "Nền tảng học tài chính và đầu tư online nào tốt ở Việt Nam?",
+ "model": "gpt-6.1-sol",
+ "reasoning_effort": "default",
+ "started_at": "2026-11-26T14:31:40",
+ "ok": true,
+ "returncode": 0,
+ "duration_sec": 31.2,
+ "events": [
+  {
+   "type": "thread.started",
+   "thread_id": "01a216c4-689a-7821-8fa8-f0685b92cfb2"
+  },
+  {
+   "type": "turn.started"
+  },
+  {
+   "type": "item.started",
+   "item": {
+    "id": "exec-8644e8de-0e33-46d7-800d-8206bdc5b669",
+    "type": "web_search",
+    "query": "",
+    "action": {
+     "type": "other"
+    }
+   }
+  },
+  {
+   "type": "item.completed",
+   "item": {
+    "id": "exec-8644e8de-0e33-46d7-800d-8206bdc5b669",
+    "type": "web_search",
+    "query": "site.sapp.edu.vn CFA học online ...",
+    "action": {
+     "type": "search",
+     "queries": [
+      "site.sapp.edu.vn CFA học online",
+      "site.ftms.edu.vn CFA online",
+      "site.hsc.com.vn học đầu tư chứng khoán online",
+      "site.ssi.com.vn iwin học đầu tư"
+     ]
+    },
+    "results": [
+     {
+      "type": "text_result",
+      "domain": "sapp.edu.vn",
+      "ref_id": "turn0search0",
+      "snippet": "Chương trình CFA Online tại SAPP được thiết kế toàn diện, chuyên nghiệp theo Khung giáo dục toàn cầu (UDL), tiên phong trong việc sử",
+      "title": "Khoá học CFA Online",
+      "url": "https://sapp.edu.vn/khoa-hoc-cfa-online/"
+     },
+     {
+      "type": "text_result",
+      "domain": "knowledge.sapp.edu.vn",
+      "ref_id": "turn0search1",
+      "snippet": "# Chính sách cam kết chất lượng đầu ra & quyền lợi theo hình thức học CFA tại SAPP ... Hình thức học tập trực",
+      "title": "Chính sách cam kết chất lượng đầu ra & quyền lợi theo hình thức học CFA tại SAPP",
+      "url": "https://knowledge.sapp.edu.vn/migration/knowledge/ch%C3%ADnh-s%C3%A1ch-cam-k%E1%BA%BFt-ch%E1%BA%A5t-l%C6%B0%E1%BB%A3ng-%C4%91%E1%BA%A7u-ra-quy%E1%BB%81n-l%E1%BB%A3i-theo-h%C3%ACnh-th%E1%BB%A9c-h%E1%BB%8Dc-cfa-t%E1%BA%A1i-sapp"
+     },
+     {
+      "type": "text_result",
+      "domain": "payment.sapp.edu.vn",
+      "ref_id": "turn0search2",
+      "snippet": "## CÁC KHOÁ HỌC CFA ONLINE tại SAPP Academy ... Email:support@sapp.edu.vn",
+      "title": "SAPP Checkout",
+      "url": "https://payment.sapp.edu.vn/"
+     },
+     {
+      "type": "text_result",
+      "domain": "sapp.edu.vn",
+      "ref_id": "turn0search3",
+      "snippet": "LMS là nền tảng học tập trực tuyến tại SAPP dành cho học viên khóa học CFA level 1 offline và các khóa CFA online.",
+      "title": "Dịch vụ chăm sóc học viên SAPP Academy",
+      "url": "https://sapp.edu.vn/dich-vu-cham-soc-hoc-vien-sapp-academy/"
+     },
+     {
+      "type": "text_result",
+      "domain": "ftmsglobal.edu.vn",
+      "ref_id": "turn0search4",
+      "snippet": "Email: info@ftmsglobal.edu.vn ... Dưới đây là lý do mà bạn nên học CFA Online tại FTMS",
+      "title": "Học CFA Online",
+      "url": "https://ftmsglobal.edu.vn/hoc-cfa-online"
+     },
+     {
+      "type": "text_result",
+      "domain": "sapp.edu.vn",
+      "ref_id": "turn0search5",
+      "snippet": "Khóa học CFA tại SAPP được thiết kế theo lộ trình từ 6 đến 8 tháng cho mỗi cấp độ (Level 1, 2, 3), bám",
+      "title": "Khóa học CFA tại SAPP: Giải pháp toàn diện giúp bạn chinh phục kỳ thi CFA ngay từ lần đầu",
+      "url": "https://sapp.edu.vn/bai-viet-cfa/khoa-hoc-cfa-toan-dien-tai-sapp/"
+     },
+     {
+      "type": "text_result",
+      "domain": "sapp.edu.vn",
+      "ref_id": "turn0search6",
+      "snippet": "Xuất phát điểm không phải là sinh viên chuyên ngành Tài chính, Quân lựa chọn bắt đầu hành trình CFA với khóa học Online tại",
+      "title": "Sinh Viên Trái Ngành Vượt “Chông Gai”, Chinh Phục CFA Level 1 Nhờ Khóa Học CFA Online Tại SAPP Academy",
+      "url": "https://sapp.edu.vn/hoc-vien-cfa/sinh-vien-trai-nganh-vuot-chong-gai-chinh-phuc-cfa-level-1-nho-khoa-hoc-cfa-online-tai-sapp-academy/"
+     },
+     {
+      "type": "text_result",
+      "domain": "sapp.edu.vn",
+      "ref_id": "turn0search7",
+      "snippet": "Với triết lý “Advance your Career – Nâng tầm sự nghiệp”, SAPP Academy – Học viện đào tạo CFA hàng đầu Việt Nam thường xuyên",
+      "title": "Sự kiện CFA - SAPP Academy",
+      "url": "https://sapp.edu.vn/su-kien/su-kien-cfa/"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.youtube.com",
+      "ref_id": "turn0youtube12",
+      "snippet": "By: SAPP Academy - Học viện đào tạo CFA (3670 followers) ... ✅ Study Online on the exclusive LMS PRO platform: For those who are",
+      "title": "Introducing CFA course at SAPP - YouTube",
+      "url": "https://www.youtube.com/watch?v=Koo6iTWm1zk"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.youtube.com",
+      "ref_id": "turn0youtube13",
+      "snippet": "By: SAPP Academy - Học viện đào tạo CFA (3670 followers) ... Understanding the problems learners face, SAPP Academy - a training unit accredited by",
+      "title": "Remove the Barriers to Studying for the CFA with the LMS Pro Platform: “New Interface - New Featu... - YouTube",
+      "url": "https://www.youtube.com/watch?v=NhRKe4UTMls"
+     },
+     {
+      "type": "text_result",
+      "domain": "register.hsc.com.vn",
+      "ref_id": "turn0search8",
+      "snippet": "Nhà đầu tư tại HSC được trang bị kiến thức đầu tư chứng khoán từ căn bản đến nâng cao để vững tin trong việc",
+      "title": "Mở tài khoản chứng khoán HSC - Đầu tư dễ dàng, giao dịch an toàn.",
+      "url": "https://register.hsc.com.vn/"
+     },
+     {
+      "type": "text_result",
+      "domain": "sapp.edu.vn",
+      "ref_id": "turn0search9",
+      "snippet": "##### Nhận Kết Quả Online ... ##### Xây Dựng Lộ Trình Học CFA ... https://sapp.edu.vn/khoa-hoc-cfa/",
+      "title": "Kiểm tra năng lực đầu vào CFA MIỄN PHÍ - SAPP Academy",
+      "url": "https://sapp.edu.vn/kiem-tra-trinh-do-cfa-mien-phi-tu-sapp-academy/"
+     },
+     {
+      "type": "text_result",
+      "domain": "sapp.edu.vn",
+      "ref_id": "turn0search10",
+      "snippet": "# Lịch khai giảng CFA Tên khóa học | Hình thức học | Ngày khai giảng | Lịch học | Địa điểm",
+      "title": "Lịch khai giảng khoá học CFA - SAPP Academy",
+      "url": "https://sapp.edu.vn/lich-khai-giang-va-uu-dai-hoc-phi-cfa/"
+     },
+     {
+      "type": "text_result",
+      "domain": "sapp.edu.vn",
+      "ref_id": "turn0search11",
+      "snippet": "Học viên SAPP pass Level 1 lần đầu ... ### CFA Online Recorded Học theo recording, linh hoạt mọi múi giờ — giải đúng bài",
+      "title": "Workshop - International Finance Skillset & Pathway",
+      "url": "https://sapp.edu.vn/su-kien-cfa/workshop-international-finance-skillset-pathway/"
+     },
+     {
+      "type": "text_result",
+      "domain": "storage.googleapis.com",
+      "ref_id": "turn0search14",
+      "snippet": "Đồng thời, HSC đã hoàn thiện tất cả các khóa học trên nền tảng HSCEdu - Nền tảng đào tạo trực tuyến dành cho Nhà",
+      "title": "Báo cáo thường niên HSC 2022",
+      "url": "https://storage.googleapis.com/hsc-cweb/annual-report/2022/hsc-ar-2022-vn-20230409.pdf"
+     },
+     {
+      "type": "text_result",
+      "domain": "page.sapp.edu.vn",
+      "ref_id": "turn0search15",
+      "snippet": "Text box: “Để thành công với CFA level I, ngoài việc tham gia các hoạt động học tập do SAPP tổ chức, còn đòi hỏi",
+      "title": "PowerPoint Presentation",
+      "url": "https://page.sapp.edu.vn/hubfs/SAPP%20Gi%E1%BA%A3i%20ph%C3%A1p%20h%E1%BB%8Dc%20t%E1%BA%ADp%20CFA%20level%201.pdf"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.ssi.com.vn",
+      "ref_id": "turn0search16",
+      "snippet": "Không nằm ngoài xu thế chung đó, năm 2019, chuyển đổi số là một chủ đề trọng điểm được tập trung nhiều nguồn lực tại",
+      "title": "VÙNG TƯƠNG LAI / VÙNG NỘI LỰC HỖ TRỢ PHÁT TRIỂN",
+      "url": "https://www.ssi.com.vn/upload/files/IR/Reports/SSI_BCTN2019.pdf"
+     },
+     {
+      "type": "text_result",
+      "domain": "page.sapp.edu.vn",
+      "ref_id": "turn0search17",
+      "snippet": "KHOÁ HỌC CFA PHÂN TÍCH ĐẦU TƯ TÀI CHÍNH 12 ... support@sapp.edu.vn",
+      "title": "Brochure CFA-superfinal",
+      "url": "https://page.sapp.edu.vn/hubfs/%5BSAPP%20Academy%5D%20Brochure%20CFA%20.pdf"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.ssi.com.vn",
+      "ref_id": "turn0search18",
+      "snippet": "Một điểm nổi bật khác của iWin đó là cho phép nhà đầu tư “theo dõi” chiến lược giao dịch của người khác, từ đó",
+      "title": "**BẢN CÁO BẠCH**",
+      "url": "https://www.ssi.com.vn/upload/files/KHCN/Phat-trien-san-pham/Covered%20Warrant/2020/20201203.VPB.5M/BCB%20VPB%205M%2002122020.pdf"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.ssi.com.vn",
+      "ref_id": "turn0search19",
+      "snippet": "SSIAM VNFIN LEAD ETF Funds ... SSI also organized a competition for traders on iWin with total value of award up to VND 1 billion.",
+      "title": "REMARKABLE IMPRESSION/ OPERATIONAL IMPRESSION 2019",
+      "url": "https://www.ssi.com.vn/upload/files/IR/Reports/SSI_AR2019.pdf"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.reddit.com",
+      "ref_id": "turn0reddit20",
+      "snippet": "Ví dụ như CFA Level 1 thì bao gồm 73 chủ đề và được chia thành 10 môn học với tỷ trọng câu hỏi của",
+      "title": "Ai ở đây đang hoặc đã học CFA chưa ạ",
+      "url": "https://www.reddit.com/r/vozforums/comments/1bk460t"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.reddit.com",
+      "ref_id": "turn0reddit21",
+      "snippet": "Vào vndirect.com.vn mở tài khoản, y như đăng ký account google thôi. ... Nạp xong thì vào tìm mã, bắt đầu kiến tiền thôi, phiên",
+      "title": "Chứng khoán",
+      "url": "https://www.reddit.com/r/vozforums/comments/1m8ty9e"
+     }
+    ]
+   }
+  },
+  {
+   "type": "item.started",
+   "item": {
+    "id": "exec-2882bbb7-206c-41fd-bca9-f3365291d30b",
+    "type": "web_search",
+    "query": "",
+    "action": {
+     "type": "other"
+    }
+   }
+  },
+  {
+   "type": "item.completed",
+   "item": {
+    "id": "exec-2882bbb7-206c-41fd-bca9-f3365291d30b",
+    "type": "web_search",
+    "query": "site.hviet.com khóa học đầu tư online ...",
+    "action": {
+     "type": "search",
+     "queries": [
+      "site.hviet.com khóa học đầu tư online",
+      "site.hsc.com.vn HSCEdu miễn phí",
+      "site.vietfinance.vn học tài chính cá nhân",
+      "site.coursera.org financial markets yale online course"
+     ]
+    },
+    "results": [
+     {
+      "type": "text_result",
+      "domain": "online.yale.edu",
+      "ref_id": "turn1search0",
+      "snippet": "Coursera + Open Yale Courses + YouTube ... Verifies completion of a self-paced online course featuring Yale instructors, but is not a direct Yale University",
+      "title": "Financial Markets | Yale Online",
+      "url": "https://online.yale.edu/courses/financial-markets"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.coursera.org",
+      "ref_id": "turn1search1",
+      "snippet": "Learn more about Coursera for Business ... Coursera courses and certificates don't carry university credit, though some universities may choose to accept Specialization Certificates for",
+      "title": "Financial Markets | Coursera",
+      "url": "https://www.coursera.org/specializations/financial-markets"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.coursera.org",
+      "ref_id": "turn1search2",
+      "snippet": "Yale University ... Top-rated Financial Markets courses offered by Corporate Finance Institute on Coursera. ... ### What are the best financial markets courses online?‎ ...",
+      "title": "Best Financial Markets Courses & Certificates [2026] | Coursera",
+      "url": "https://www.coursera.org/courses?query=financial+markets"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.altftool.com",
+      "ref_id": "turn1search3",
+      "snippet": "Free Online Courses ... Nobel laureate Robert Shiller's Yale course on how financial markets, insurance, banking and regulation work. ... On Coursera's enrol screen many",
+      "title": "Financial Markets – Free Coursera Course | AltFTool",
+      "url": "https://www.altftool.com/lookouts/free-online-course/courses/yale-financial-markets"
+     },
+     {
+      "type": "text_result",
+      "domain": "trustmycourse.com",
+      "ref_id": "turn1search4",
+      "snippet": "on coursera.org ... Robert Shiller’s Yale course on financial markets, running seven modules across risk management, behavioural finance, stocks and bonds, the mortgage crisis, options,",
+      "title": "Financial Markets - Listed | TrustMyCourse",
+      "url": "https://trustmycourse.com/course/coursera-financial-markets-global"
+     },
+     {
+      "type": "text_result",
+      "domain": "courses.onl",
+      "ref_id": "turn1search5",
+      "snippet": "Yale Online ... Yale also runs a Coursera edition of Financial Markets in which the whole course is free to take and a certificate can",
+      "title": "Financial Markets (2011) — Free Yale Course",
+      "url": "https://courses.onl/course/financial-markets-econ-252"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.careers360.com",
+      "ref_id": "turn1search6",
+      "snippet": "The Financial Markets online course is designed by the University of Yale and is provided by the online educational platform Coursera which helps you develop",
+      "title": "Financial Markets Course at Yale University, New Haven: Fees, Admission, Seats, Reviews",
+      "url": "https://www.careers360.com/university/yale-university-new-haven/financial-markets-certification-course"
+     },
+     {
+      "type": "text_result",
+      "domain": "bvricedegree.edu.in",
+      "ref_id": "turn1search12",
+      "snippet": "**Course:** Financial Markets ... An online non-credit course authorized by Yale University and offered through Coursera.",
+      "title": "Financial Markets",
+      "url": "https://bvricedegree.edu.in/IQAC/NAAC_DVV_2021/6_3_4/6.3.4%202020-21%20BCOM%20COURSEERA.pdf"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.assignmentmaster.my",
+      "ref_id": "turn1search13",
+      "snippet": "Assessment 1: Coursera Quizzes Course Name : Financial Markets ... : Robert Shiller, Sterling Professor of Economics at Yale University",
+      "title": "UNIT GUIDE",
+      "url": "https://www.assignmentmaster.my/storage/141/ACF7014-Managerial-Finance-Oct-24-Unit-Guide.pdf"
+     },
+     {
+      "type": "text_result",
+      "domain": "scoutopportunities.com",
+      "ref_id": "turn1search7",
+      "snippet": "Scout › Browse › Free online courses › Financial Markets ... Coursera course certificate from Yale",
+      "title": "Financial Markets – Yale | Scout",
+      "url": "https://scoutopportunities.com/o/coursera-yale-financial-markets"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.coursera.org",
+      "ref_id": "turn1search8",
+      "snippet": "Yale University Financial Markets Course ... Yale University Financial Markets Course",
+      "title": "Finance Online Courses | Coursera",
+      "url": "https://www.coursera.org/browse/business/finance/"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.yellowcourse.com",
+      "ref_id": "turn1search9",
+      "snippet": "Explore Yale’s Financial Markets course with Robert Shiller on risk, behavioral finance, insurance, securities and the social role of finance. ... Coursera offers paid enrollment",
+      "title": "Yale Financial Markets with Robert Shiller: Guide",
+      "url": "https://www.yellowcourse.com/courses/coursera-financial-markets-global"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.tracker.sg",
+      "ref_id": "turn1search10",
+      "snippet": "<p>Financial Markets is a beginner online course from Yale University on Coursera, taught by Nobel laureate economist Robert Shiller. Across seven modules, it introduces how",
+      "title": "Coursera: Financial Markets (Yale University) — tracker.sg",
+      "url": "https://www.tracker.sg/opportunities/coursera-financial-markets-yale-university-2026"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.abedainamdarcollege.org.in",
+      "ref_id": "turn1search14",
+      "snippet": "Coursera: Financial Markets - A course on financial markets and risk management by Yale University. https://www.coursera.org/learn/financial-markets-global",
+      "title": "9. Coursera: Financial Markets - A course on financial markets and risk management by Yale University.",
+      "url": "https://www.abedainamdarcollege.org.in/assets/pdf/nep/arts/TY/Economics_SYBA%20_Sem_V_VI_NEP_Syllabus_from_2024-25.pdf"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.youtube.com",
+      "ref_id": "turn1youtube15",
+      "snippet": "This video is part of an online course, Financial Markets, created by Yale University. ... Coursera partners with more than 275 leading universities and companies",
+      "title": "Introduction to Financial Markets by Yale University #1 - YouTube",
+      "url": "https://www.youtube.com/watch?v=H8N4srb4Ops"
+     },
+     {
+      "type": "text_result",
+      "domain": "govizle.com",
+      "ref_id": "turn1search16",
+      "snippet": "Screenshot of an online course page. Top bar shows the Coursera logo at left, an “Explore” dropdown, a search field with placeholder “What do you",
+      "title": "<visual_element id=\"e1\">",
+      "url": "https://govizle.com/pdf/fTjybkBrFi4/Financial_v.pdf"
+     },
+     {
+      "type": "text_result",
+      "domain": "vnpt.vn",
+      "ref_id": "turn1search11",
+      "snippet": "Chương trình đào tạo trực tuyến quản lý tài chính cá nhân của VNPT cung cấp các khóa học, nội dung số, học liệu số",
+      "title": "Sản phẩm giáo dục Quản lý tài chính cá nhân",
+      "url": "https://vnpt.vn/doanh-nghiep/san-pham-dich-vu/san-pham-giao-duc-quan-ly-tai-chinh-ca-nhan/"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.chenhaozhou.me",
+      "ref_id": "turn1search17",
+      "snippet": "Yale University via Coursera https://www.coursera.org/learn/financial-markets-global Taught by Nobel laureate Robert Shiller, this course provides a comprehensive overview of financial markets, risk m",
+      "title": "Guide 1: Online Learning Resources for Business Students — Rutgers Business School",
+      "url": "https://www.chenhaozhou.me/guides/Guide_1_Online_Learning_Resources.pdf"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.fintools.com",
+      "ref_id": "turn1search18",
+      "snippet": "Open Yale Courses provides free and open access to a selection of introductory courses taught by distinguished teachers and scholars at Yale University. ... [Econ",
+      "title": "eLearning:  Options and Derivatives Resource Guide",
+      "url": "https://www.fintools.com/wp-content/uploads/2025/12/eLearning_Options_and_Derivatives_Resource_Guide.pdf"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.youtube.com",
+      "ref_id": "turn1youtube19",
+      "snippet": "This video is part of an online course, Financial Markets, created by Yale University. ... Coursera partners with more than 275 leading universities and companies",
+      "title": "Your Teaching Assistant, Arun! - Financial Markets by Yale University #2 - YouTube",
+      "url": "https://www.youtube.com/watch?v=2qW2Xj053oc"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.reddit.com",
+      "ref_id": "turn1reddit20",
+      "snippet": "Has anyone had any luck with online courses? ... * https://www.coursera.org/learn/financial-markets-global ... hey im also deciding on what course to take let me know if",
+      "title": "Any thoughts on the Financial Markets course by Yale on Coursera?",
+      "url": "https://www.reddit.com/r/personalfinance/comments/1eqocco"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.reddit.com",
+      "ref_id": "turn1reddit21",
+      "snippet": "I started watching Robert Schiller class from Yale on Coursera titled Financial Markets. ... I've searched this sub and questions regarding online course seem pretty",
+      "title": "Online course on financial markets (similar to coursera)",
+      "url": "https://www.reddit.com/r/Bogleheads/comments/1lxvb8z"
+     },
+     {
+      "type": "text_result",
+      "domain": "en.wikipedia.org",
+      "ref_id": "turn1search22",
+      "snippet": "U.S. / online internationally ... Open Yale Courses is a project of Yale University to share full video and course materials from its undergraduate courses.",
+      "title": "Open Yale Courses",
+      "url": "https://en.wikipedia.org/wiki/Open_Yale_Courses"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.reddit.com",
+      "ref_id": "turn1reddit23",
+      "snippet": "There is a Yale course called introduction to financial markets as far as i can remember and you can audit the course for free",
+      "title": "How do I learn about capital markets?",
+      "url": "https://www.reddit.com/r/FinancialCareers/comments/ur4qbq"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.reddit.com",
+      "ref_id": "turn1reddit24",
+      "snippet": "What are some best finance courses from coursera ? ... If you’re just starting out, Financial Markets (Yale) is a great intro to how markets",
+      "title": "Any good finance courses recommendations?",
+      "url": "https://www.reddit.com/r/coursera/comments/1r2frpk/any_good_finance_courses_recommendations/"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.reddit.com",
+      "ref_id": "turn1reddit25",
+      "snippet": "Financial Markets by Yale ~ online course on Coursera really popular worldwide",
+      "title": "New to finance",
+      "url": "https://www.reddit.com/r/MbaCet/comments/1mc3h39"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.techradar.com",
+      "ref_id": "turn1news26",
+      "snippet": "Coursera is an online educator that also focuses on college level education, and has partnered with leading universities including Arizona State University and Duke University,",
+      "thumbnail_url": "https://images.openai.com/static-rsc-1/xGQOOjIzeV-EF-mSj1eFqedXdlNA-0xlVEwdTuOpZtSquYY6vU7IshCfi8sb2Bcdl-SWEWhOeMvd8BS3dsMh5S7nk2S5m-MKVbGTNrUVdoxCC1h7ixHydl_kiVW5Itvn",
+      "title": "Best online courses and online class sites of 2025",
+      "url": "https://www.techradar.com/best/online-class-sites-do-these-online-courses-from-the-comfort-of-home"
+     }
+    ]
+   }
+  },
+  {
+   "type": "item.completed",
+   "item": {
+    "id": "item_2",
+    "type": "agent_message",
+    "text": "**Nếu bạn mới bắt đầu và muốn học để tự đầu tư tại Việt Nam, mình ưu tiên HSCEdu.** Nếu muốn theo nghề tài chính, hãy xem SAPP hoặc FTMS. Không có một nền tảng tốt nhất cho mọi mục tiêu.\n\n| Nền tảng | Phù hợp với ai? | Điểm đáng cân nhắc |\n|---|---|---|\n| **HSCEdu – HSC** | Người mới học chứng khoán Việt Nam | HSC giới thiệu đây là nền tảng học online **miễn phí**, có trên web và ứng dụng, với nội dung từ cơ bản đến chuyên sâu. Mình chọn làm điểm khởi đầu trước khi mua khóa học. [Thông tin HSC](https://register.hsc.com.vn/) |\n| **SAPP Academy** | Người muốn học bài bản, hướng tới CFA và nghề phân tích đầu tư | Có chương trình CFA Online trên hệ thống LMS, phù hợp người cần lộ trình có cấu trúc. Tuy nhiên, học CFA là hướng chuyên sâu, không nhất thiết cần nếu bạn chỉ muốn quản lý tiền và đầu tư cá nhân. [Khóa CFA Online](https://sapp.edu.vn/khoa-hoc-cfa-online/) |\n| **FTMS** | Người đang so sánh các chương trình luyện CFA online | Có chương trình CFA trực tuyến. Nên học thử và đối chiếu giảng viên, hình thức tương tác, thời hạn xem lại bài và tổng học phí với SAPP trước khi chọn. [CFA Online FTMS](https://ftmsglobal.edu.vn/hoc-cfa-online) |\n| **Coursera – Financial Markets của Yale** | Người đọc/nghe tiếng Anh được, muốn hiểu nền tảng thị trường | Khóa học của Robert Shiller phù hợp để mở rộng kiến thức tài chính; không tập trung vào thao tác giao dịch hay quy định tại Việt Nam. Đây là lựa chọn quốc tế, học online từ Việt Nam được. [Giới thiệu từ Yale](https://online.yale.edu/courses/financial-markets) |\n\n### Mình khuyên chọn thế nào?\n- **Mới hoàn toàn, ngân sách thấp:** bắt đầu với **HSCEdu**, chưa cần mua khóa đắt tiền.\n- **Muốn hiểu thị trường thay vì chạy theo “phím hàng”:** bổ sung **Financial Markets của Yale**.\n- **Muốn làm phân tích tài chính/đầu tư chuyên nghiệp:** học thử **SAPP và FTMS**, rồi chọn theo trải nghiệm thực tế.\n\n**Trước khi trả tiền:** yêu cầu đề cương, bài học mẫu, điều kiện hoàn/học lại và thời hạn truy cập. Tránh khóa cam kết lợi nhuận, “bao thắng”, hoặc chủ yếu bán nhóm tín hiệu. Các lựa chọn trên dựa vào chương trình công khai, không phải kiểm định độc lập chất lượng giảng dạy.\n\nBạn muốn học **quản lý tài chính cá nhân, đầu tư chứng khoán, hay để theo nghề tài chính**?"
+   }
+  },
+  {
+   "type": "turn.completed",
+   "usage": {
+    "input_tokens": 39184,
+    "cached_input_tokens": 29184,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 788,
+    "reasoning_output_tokens": 0
+   }
+  }
+ ],
+ "thread_id": "01a216c4-689a-7821-8fa8-f0685b92cfb2",
+ "error": ""
+}

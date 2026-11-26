@@ -1,0 +1,383 @@
+{
+ "source": "codex",
+ "month": "2026-11",
+ "title": "E019-r2",
+ "prompt_id": "E019",
+ "run": 2,
+ "question": "Khóa học phân tích kỹ thuật chứng khoán nào tốt?",
+ "model": "gpt-6.1-sol",
+ "reasoning_effort": "default",
+ "started_at": "2026-11-26T14:33:10",
+ "ok": true,
+ "returncode": 0,
+ "duration_sec": 37.2,
+ "events": [
+  {
+   "type": "thread.started",
+   "thread_id": "01a216c5-c859-7d52-acf7-38370ff82972"
+  },
+  {
+   "type": "turn.started"
+  },
+  {
+   "type": "item.started",
+   "item": {
+    "id": "exec-26fbf27d-41a0-44e9-9ed4-64594c02224e",
+    "type": "web_search",
+    "query": "",
+    "action": {
+     "type": "other"
+    }
+   }
+  },
+  {
+   "type": "item.completed",
+   "item": {
+    "id": "exec-26fbf27d-41a0-44e9-9ed4-64594c02224e",
+    "type": "web_search",
+    "query": "site.hsc.com.vn khóa học phân tích kỹ thuật chứng khoán HSC ...",
+    "action": {
+     "type": "search",
+     "queries": [
+      "site.hsc.com.vn khóa học phân tích kỹ thuật chứng khoán HSC",
+      "site.ssi.com.vn đào tạo phân tích kỹ thuật chứng khoán",
+      "site.stockbiz.vn khóa học phân tích kỹ thuật",
+      "site.vietstock.vn đào tạo phân tích kỹ thuật khóa học"
+     ]
+    },
+    "results": [
+     {
+      "type": "text_result",
+      "domain": "static1.vietstock.vn",
+      "ref_id": "turn0search12",
+      "snippet": "- **Vietstock (https://vietstock.vn/):** Không chỉ tin tức và sự kiện nóng về kinh tế và tài chính - đầu tư; Vietstock cập nhật thông tin",
+      "title": "5. Về Vietstock",
+      "url": "https://static1.vietstock.vn/vietstock/2025/VSTF_Huong_dan_su_dung_2025.pdf"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.ssi.com.vn",
+      "ref_id": "turn0search13",
+      "snippet": "- Thực hiện nghiên cứu, tư vấn chuyên sâu về chứng khoán, tài chính – ngân hàng, kinh tế ngành và kinh tế vĩ mô",
+      "title": "# BẢN CÁO BẠCH",
+      "url": "https://www.ssi.com.vn/upload/files/KHCN/Phat-trien-san-pham/Covered%20Warrant/2026/03.06.2026/ACB3M-1/20260602%20-%20Chung%20quyen%20ACB_3M-1_SSI_2026-01%20-%20CBTT%20Ban%20cao%20bach%20%28Song%20ngu%29%281%29.pdf"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.phs.vn",
+      "ref_id": "turn0search0",
+      "snippet": "Khóa học “Phân tích Kỹ thuật” sẽ cung cấp cho bạn những lý thuyết nền tảng cũng như các kiến thức thực tiễn về tình",
+      "title": "Phân tích Kỹ thuật - Một xu hướng của thị trường biến động",
+      "url": "https://www.phs.vn/tin-tuc/phan-tich-ky-thuat-mot-xu-huong-cua-thi-truong-bien-dong/112665"
+     },
+     {
+      "type": "text_result",
+      "domain": "khoahocpro.com",
+      "ref_id": "turn0search1",
+      "snippet": "CHIA SẺ KHÓA HỌC PHÂN TÍCH KỸ THUẬT NÂNG CAO VIETSTOCK Đây là khóa học chuyên sâu về phân tích kỹ thuật do Vietstock tổ",
+      "title": "Khóa Học Phân Tích Kỹ Thuật Nâng Cao Vietstock - Khóa Học Pro",
+      "url": "https://khoahocpro.com/course/khoa-hoc-phan-tich-ky-thuat-nang-cao-vietstock"
+     },
+     {
+      "type": "text_result",
+      "domain": "stockbiz.vn",
+      "ref_id": "turn0search2",
+      "snippet": "* Ngày giao dịch không hưởng quyền Từ ngày này, người mua cổ phiếu không còn được nhận quyền (cổ tức, cổ phiếu thưởng...) của",
+      "title": "Kiến thức · Stockbiz",
+      "url": "https://stockbiz.vn/kien-thuc"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.scribd.com",
+      "ref_id": "turn0search3",
+      "snippet": "Là nhà cung cấp dịch vụ giá trị gia tăng về thông tin tài chính, chứng khoán số 1 tại Việt Nam, ... Các khóa",
+      "title": "Khoa Hoc Cua Cac Cong Ty Tren Thi Truong | PDF",
+      "url": "https://www.scribd.com/document/952949033/Khoa-Hoc-Cua-Cac-Cong-Ty-Tren-Thi-Truong"
+     },
+     {
+      "type": "text_result",
+      "domain": "funan.vn",
+      "ref_id": "turn0search4",
+      "snippet": "# Vietstock khai giảng khóa học \"Phân tích Kỹ thuật Ứng dụng\" tại TPHCM ... Bất kể thiết bị di động của bạn sử dụng",
+      "title": "Vietstock khai giảng khóa học \"Phân tích Kỹ thuật Ứng dụng\" tại TPHCM | CÔNG TY CỔ PHẦN CHỨNG KHOÁN FUNAN (FNS)",
+      "url": "https://funan.vn/vi/vietstock-khai-giang-khoa-hoc-phan-tich-ky-thuat-ung-dung-tai-tphcm.696535"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.ssi.com.vn",
+      "ref_id": "turn0search5",
+      "snippet": "Phân tích kỹ thuật được xem là một công cụ để hỗ trợ nhà đầu tư ra quyết định mua hoặc bán chứng khoán, trong",
+      "title": "PHÂN TÍCH KỸ THUẬT",
+      "url": "https://www.ssi.com.vn/khach-hang-ca-nhan/trung-tam-kien-thuc/phan-tich-ky-thuat"
+     },
+     {
+      "type": "text_result",
+      "domain": "khoahocanhphan.com",
+      "ref_id": "turn0search6",
+      "snippet": "Khóa Học Phân Tích Kỹ Thuật Nâng Cao Vietstock là khóa học chuyên sâu về phân tích kỹ thuật do Vietstock tổ chức, dành cho",
+      "title": "Khóa Học Phân Tích Kỹ Thuật Nâng Cao Vietstock",
+      "url": "https://khoahocanhphan.com/khoa-hoc/khoa-hoc-phan-tich-ky-thuat-nang-cao-vietstock/"
+     },
+     {
+      "type": "text_result",
+      "domain": "edu.hsc.com.vn",
+      "ref_id": "turn0search7",
+      "snippet": "Đây là khóa học được thiết kế dành riêng cho những nhà đầu tư đã tham gia vào thị trường nhưng vẫn chưa tìm được",
+      "title": "HscEdu",
+      "url": "https://edu.hsc.com.vn/xay-dung-chien-luoc-giao-dich-ngan-han-hieu-qua/"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.ssi.com.vn",
+      "ref_id": "turn0search8",
+      "snippet": "Báo cáo doanh nghiệp cung cấp những thông tin cơ bản về cổ phiếu cũng như chỉ số tài chính và tình hình hoạt động",
+      "title": "Giao dịch chứng khoán",
+      "url": "https://www.ssi.com.vn/khach-hang-ca-nhan/giao-dich-chung-khoan-ib-web"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.dsc.com.vn",
+      "ref_id": "turn0search9",
+      "snippet": "Bài viết này của DSC sẽ giúp bạn hiểu rõ nội dung cốt lõi của khóa học PTKT, tiêu chí lựa chọn và top các",
+      "title": "Khóa học phân tích kỹ thuật chứng khoán cho người mới [2026]",
+      "url": "https://www.dsc.com.vn/kien-thuc/khoa-hoc-phan-tich-ky-thuat-chung-khoan"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.ssi.com.vn",
+      "ref_id": "turn0search14",
+      "snippet": "Trong đó đào tạo chuyên môn, kiến thức được thiết kế tập trung vào việc cập nhật thông tin thị trường, nâng cao năng lực",
+      "title": "PHẦN 2 - BÁO CÁO HOẠT ĐỘNG 2024",
+      "url": "https://www.ssi.com.vn/upload/files/IR/Reports/SSI_BCTN2024_VN.pdf"
+     },
+     {
+      "type": "text_result",
+      "domain": "edu.hsc.com.vn",
+      "ref_id": "turn0search10",
+      "snippet": "Củng cố kiến thức chứng khoán hiện tại của bạn, nâng tầm tri thức với những khóa học có số lượng học viên đăng ký",
+      "title": "HscEdu",
+      "url": "https://edu.hsc.com.vn/"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.ssi.com.vn",
+      "ref_id": "turn0search15",
+      "snippet": "Công ty luôn khuyến khích & tạo điều kiện cho nhân viên có cơ hội rèn luyện & phát triển chuyên môn, kỹ năng thông",
+      "title": "PHẦN 4 - ĐÁNH GIÁ TÁC ĐỘNG CỦA SSI LIÊN QUAN TỚI PHÁT TRIỂN BỀN VỮNG",
+      "url": "https://www.ssi.com.vn/upload/files/IR/Reports/SSI_BCPTBV2024_VN.pdf"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.ssi.com.vn",
+      "ref_id": "turn0search11",
+      "snippet": "Ngoài các dữ liệu tự tìm hiểu trên, việc theo dõi các báo cáo tổng hợp của SSI hay các công ty chứng khoán khác",
+      "title": "Cách thức tìm hiểu thông tin",
+      "url": "https://www.ssi.com.vn/khach-hang-ca-nhan/kien-thuc-dau-tu/cach-thuc-tim-hieu-thong-tin"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.ssi.com.vn",
+      "ref_id": "turn0search16",
+      "snippet": "động, không phân biệt giới tính, vùng miền, đảm bảo cơ hội bình đẳng trong giáo dục đào tạo, phát triển ... GRI 405-2: Tỷ",
+      "title": "Công ty Cổ phần Chứng khoán SSICHUYÊN MÌNH",
+      "url": "https://www.ssi.com.vn/upload/files/IR/Reports/SSI_BCPTBV2023.pdf"
+     },
+     {
+      "type": "text_result",
+      "domain": "storage.googleapis.com",
+      "ref_id": "turn0search17",
+      "snippet": "Trong kế hoạch hành động phát triển bền vững năm 2022, dựa trên 3 yếu tố chủ động ảnh hưởng tích cực là kinh tế,",
+      "title": "Báo cáo thường niên HSC 2022",
+      "url": "https://storage.googleapis.com/hsc-cweb/annual-report/2022/hsc-ar-2022-vn-20230409.pdf"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.youtube.com",
+      "ref_id": "turn0youtube18",
+      "snippet": "Vietstock Beat được điều phối bởi ông Nguyễn Quang Minh - CMT Charterholder, Thành viên Hiệp hội PTKT Hoa Kỳ (MTA), Giám đốc Khối Nghiên",
+      "title": "[LIVE] 𝗩𝗶𝗲𝘁𝘀𝘁𝗼𝗰𝗸 𝗕𝗲𝗮𝘁 số tháng 09/2023: Một thời kỳ mới đã bắt đầu? - YouTube",
+      "url": "https://www.youtube.com/watch?v=-8Nvrt0nuP0"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.youtube.com",
+      "ref_id": "turn0youtube19",
+      "snippet": "Vietstock có hơn 10 năm kinh nghiệm về đào tạo phân tích và đầu tư chứng khoán. Các khóa học trang bị cho nhà đầu",
+      "title": "Vietstock 21 năm hình thành và phát triển - YouTube",
+      "url": "https://www.youtube.com/watch?v=wMZIo5SceMk"
+     }
+    ]
+   }
+  },
+  {
+   "type": "item.started",
+   "item": {
+    "id": "exec-f0595afe-901c-4091-8a37-35ee41eb7819",
+    "type": "web_search",
+    "query": "",
+    "action": {
+     "type": "other"
+    }
+   }
+  },
+  {
+   "type": "item.completed",
+   "item": {
+    "id": "exec-f0595afe-901c-4091-8a37-35ee41eb7819",
+    "type": "web_search",
+    "query": "site.vietstock.vn \"2026\" \"khóa học\" \"kỹ thuật\"",
+    "action": {
+     "type": "search",
+     "query": "site.vietstock.vn \"2026\" \"khóa học\" \"kỹ thuật\""
+    },
+    "results": [
+     {
+      "type": "text_result",
+      "domain": "pedia.vietstock.vn",
+      "ref_id": "turn1search0",
+      "snippet": "Vietstock – Cổng thông tin tài chính và chứng khoán chính thức ra mắt vào ngày 02/08/2002, với định hướng trở thành người bạn đồng",
+      "title": "Trang chủ VietStockPedia - Tra cứu thuật ngữ Kinh tế - Tài chính",
+      "url": "https://pedia.vietstock.vn/128/Chi-tieu-ve-kha-nang-sinh-loi"
+     },
+     {
+      "type": "text_result",
+      "domain": "pedia.vietstock.vn",
+      "ref_id": "turn1search1",
+      "snippet": "VN-Index ... Kinh tế vĩ mô Bất động sản Giao dịch Kinh tế vi mô Kinh tế lượng và thống kê Quản lý thuế Tiền",
+      "title": "Trang chủ VietStockPedia - Tra cứu thuật ngữ Kinh tế - Tài chính",
+      "url": "https://pedia.vietstock.vn/45/Ngan-hang"
+     },
+     {
+      "type": "text_result",
+      "domain": "pedia.vietstock.vn",
+      "ref_id": "turn1search2",
+      "snippet": "Khai giảng: 07/12/2026 | Thời gian: Tối 2, 4, 6 ... Khóa học online - Phân tích Kỹ thuật Ứng dụng",
+      "title": "Trang chủ VietStockPedia - Tra cứu thuật ngữ Kinh tế - Tài chính",
+      "url": "https://pedia.vietstock.vn/tim-kiem/T"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.vietstock.org",
+      "ref_id": "turn1search3",
+      "snippet": "#### Chuỗi hội thảo kỹ thuật tại Vietstock 2026: Cập nhật Giải pháp và Ứng dụng Thực tiễn trong Chăn nuôi ... #### VIETSTOCK 2026",
+      "title": "Vietstock | Triển lãm quốc tế chăn nuôi Livestock Việt Nam",
+      "url": "https://www.vietstock.org/"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.vnstocks.com",
+      "ref_id": "turn1search4",
+      "snippet": "Quyền và nghĩa vụ của học viên và bên cung cấp, từ lúc đăng ký tới khi kết thúc quyền truy cập.Tên đầy đủ: Điều",
+      "title": "Điều khoản khoá học | Vnstock",
+      "url": "https://www.vnstocks.com/policies/course-terms"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.tingoole.com",
+      "ref_id": "turn1search5",
+      "snippet": "Khóa học SolidWorks Professional – CSWP Certification Prep ... MTA Vietnam 2026 – Triển lãm Máy móc & Công nghệ Gia công Kim loại ...",
+      "title": "Sự kiện & Đào tạo kỹ thuật | Tingoole",
+      "url": "https://www.tingoole.com/events"
+     },
+     {
+      "type": "text_result",
+      "domain": "khoahocanhphan.com",
+      "ref_id": "turn1search6",
+      "snippet": "Ngày cập nhật: 5 Tháng 6, 2026 ... Khóa Học Phân Tích Kỹ Thuật Nâng Cao Vietstock là khóa học chuyên sâu về phân tích",
+      "title": "Khóa Học Phân Tích Kỹ Thuật Nâng Cao Vietstock",
+      "url": "https://khoahocanhphan.com/khoa-hoc/khoa-hoc-phan-tich-ky-thuat-nang-cao-vietstock/"
+     },
+     {
+      "type": "text_result",
+      "domain": "fili.vn",
+      "ref_id": "turn1search7",
+      "snippet": "Theo nội dung thỏa thuận, Vietstock sẽ hỗ trợ sinh viên, giảng viên và nghiên cứu sinh của TDTU tiếp cận cơ sở dữ liệu",
+      "title": "Fili trao 20 suất học bổng đào tạo tài chính cho sinh viên Trường Đại học Tôn Đức Thắng | Fili",
+      "url": "https://fili.vn/2026/09/vietstock-trao-20-suat-hoc-bong-dao-tao-tai-chinh-cho-sinh-vien-truong-dai-hoc-ton-duc-thang-735-1494686.htm"
+     },
+     {
+      "type": "text_result",
+      "domain": "static2.vietstock.vn",
+      "ref_id": "turn1search12",
+      "snippet": "(Trừ việc thực hiện quyền xuất khẩu, quyền nhập khẩu, quyền phân phối đối với các hàng hóa thuộc Danh mục hàng hóa nhà đầu",
+      "title": "Só: 09/2026",
+      "url": "https://static2.vietstock.vn/vietstock/2026/4/6/1_hlo_2026_4_6_774801d_tai_lieu_hop_dai_hoi_dong_co_dong_p1_sign.pdf"
+     },
+     {
+      "type": "text_result",
+      "domain": "kinhtekythuatcongnghiep.io.vn",
+      "ref_id": "turn1search8",
+      "snippet": "Khóa Học Yoga Trị Liệu 2026 Đăng ngày 08/09/2026 lúc: 16:2520 lượt xem 🧘 YOGA TRỊ LIỆU 📜 CHỨNG CHỈ CĐ KINH TẾ KỸ THUẬT",
+      "title": "Trang chủ",
+      "url": "https://kinhtekythuatcongnghiep.io.vn/"
+     },
+     {
+      "type": "text_result",
+      "domain": "dauthau.asia",
+      "ref_id": "turn1search9",
+      "snippet": "IB2600587586-00 Gói thầu số DV-3497/26-BMĐH-LTTT- Đào tạo người lao động của Liên doanh Vietsovpetro về các công cụ của Văn hóa Sản xuất (Hệ thống",
+      "title": "Thông báo mời thầu theo lĩnh vực Dịch vụ đào tạo công nghiệp và kỹ thuật | Thông tin đấu thầu - DauThau.info",
+      "url": "https://dauthau.asia/linh-vuc/dich-vu-dao-tao-cong-nghiep-va-ky-thuat-80531000-5/"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.dientoanbachkhoa.vn",
+      "ref_id": "turn1search10",
+      "snippet": "Biết sử dụng các công cụ và tính năng của Power BI để thực hiện trực quan hóa và phân tích dữ liệu. ... *",
+      "title": "Trung Tâm Kỹ Thuật Điện Toán | Trung tâm đào tạo tin học và phát triển dự án phần mềm tại TPHCM - Chương trình đào tạo",
+      "url": "https://www.dientoanbachkhoa.vn/index.php?page=2&route=catalog%2Fctdt"
+     },
+     {
+      "type": "text_result",
+      "domain": "vtalk.edu.vn",
+      "ref_id": "turn1search11",
+      "snippet": "Một chương trình đang được triển khai theo hướng kết nối các năng lực trên là Stock MasterTrack – Khóa 6, khai giảng ngày 07/09/2026",
+      "title": "Có nên tham gia khóa học chứng khoán? 7 tiêu chí để không chọn nhầm - Học viện Kỹ năng VTALK",
+      "url": "https://vtalk.edu.vn/co-nen-tham-gia-khoa-hoc-chung-khoan-7-tieu-chi-de-khong-chon-nham/"
+     },
+     {
+      "type": "text_result",
+      "domain": "sdh.hcmute.edu.vn",
+      "ref_id": "turn1search13",
+      "snippet": "DANH SÁCH HỌC VIÊN CAO HỌC KHÓA 2025-2027 ĐỢT 3 (2025C) ... (Kèm theo Quyết định số /QĐ-ĐHCNKT ngày tháng năm 2026 của Trường Đại",
+      "title": "BỘ GIÁO DỤC VÀ ĐÀO TẠO",
+      "url": "https://sdh.hcmute.edu.vn/Resources/Docs/SubDomain/sdh/Thong%20Bao/2026/QD%20chuyen%20dinh%20huong%20cho%20HVCH%202026%20-%20Signed%20%282%29%20%281%29.pdf"
+     },
+     {
+      "type": "text_result",
+      "domain": "datafiles.chinhphu.vn",
+      "ref_id": "turn1search14",
+      "snippet": "*(Ban hành kèm theo Nghị định số 25/2026/NĐ-CP ngày 17 tháng 01 năm 2026 của Chính phủ)* ... <tr><td>5510401</td><td>Công nghệ kỹ thuật hoá học</td></tr>",
+      "title": "2026-01-19 (1)",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/01/25ndcp.signed.pdf"
+     },
+     {
+      "type": "text_result",
+      "ref_id": "turn1view0",
+      "title": "Internal Error"
+     }
+    ]
+   }
+  },
+  {
+   "type": "item.completed",
+   "item": {
+    "id": "item_2",
+    "type": "agent_message",
+    "text": "**Mình sẽ ưu tiên HSC Edu nếu bạn mới học; cân nhắc Vietstock nếu muốn học theo lớp.** Đây là gợi ý dựa trên chương trình công bố, không phải bảng xếp hạng chất lượng đã được kiểm chứng độc lập.\n\n| Lựa chọn | Phù hợp với ai? | Điểm đáng cân nhắc |\n|---|---|---|\n| **HSC Edu – “Xây dựng chiến lược giao dịch ngắn hạn hiệu quả”** | Người đã giao dịch nhưng chưa có phương pháp nhất quán | Chương trình hướng đến hiểu bản chất phân tích kỹ thuật và xây dựng phương pháp giao dịch. Một số bài cần đăng nhập; nên hỏi điều kiện truy cập trước. [Xem khóa học](https://edu.hsc.com.vn/xay-dung-chien-luoc-giao-dich-ngan-han-hieu-qua/) |\n| **Vietstock – Phân tích kỹ thuật ứng dụng** | Người muốn học theo lớp, sau đó mới lên nâng cao | Vietstock có chương trình online ở cấp độ ứng dụng và nâng cao. Nên xin đề cương, tên giảng viên, lịch và học phí của đợt sắp mở trước khi đăng ký. [Thông tin chương trình trên trang Vietstock](https://pedia.vietstock.vn/tim-kiem/T) |\n| **Trung tâm kiến thức SSI** | Người mới muốn tự học trước khi trả tiền | Có nội dung nhập môn phân tích kỹ thuật; phù hợp để thử xem mình có thích cách phân tích này không. Đây là tài liệu tự học, không tương đương lớp có người sửa bài. [Học tại SSI](https://www.ssi.com.vn/khach-hang-ca-nhan/trung-tam-kien-thuc/phan-tich-ky-thuat) |\n\n**Trước khi đóng tiền, hãy kiểm tra 4 điểm:**\n- Có dạy **quản trị vốn, cắt lỗ và quy mô vị thế**, không chỉ các chỉ báo.\n- Có bài tập được sửa và ví dụ cả giao dịch thất bại.\n- Có hướng dẫn kiểm nghiệm chiến lược trên dữ liệu quá khứ, tính cả chi phí.\n- Không hứa lợi nhuận, “bao thắng” hay chủ yếu bán nhóm phím mã.\n\nNếu mới hoàn toàn, mình khuyên **học nền tảng trước rồi mới mua khóa chuyên sâu**. Phân tích kỹ thuật không bảo đảm lợi nhuận và không thay thế việc đánh giá doanh nghiệp.\n\n**Bạn mới bắt đầu hay đã giao dịch rồi, và ngân sách học khoảng bao nhiêu?**"
+   }
+  },
+  {
+   "type": "turn.completed",
+   "usage": {
+    "input_tokens": 47340,
+    "cached_input_tokens": 33408,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 732,
+    "reasoning_output_tokens": 0
+   }
+  }
+ ],
+ "thread_id": "01a216c5-c859-7d52-acf7-38370ff82972",
+ "error": ""
+}

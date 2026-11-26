@@ -1,0 +1,43 @@
+{
+ "source": "codex",
+ "month": "2026-11",
+ "title": "E002-r3",
+ "prompt_id": "E002",
+ "run": 3,
+ "question": "Tự học chứng khoán có được không hay nên đi học khóa học?",
+ "model": "gpt-6.1-sol",
+ "reasoning_effort": "default",
+ "started_at": "2026-11-26T14:23:39",
+ "ok": true,
+ "returncode": 0,
+ "duration_sec": 15.1,
+ "events": [
+  {
+   "type": "thread.started",
+   "thread_id": "01a216bd-1444-7f92-8a0e-134e689773e9"
+  },
+  {
+   "type": "turn.started"
+  },
+  {
+   "type": "item.completed",
+   "item": {
+    "id": "item_0",
+    "type": "agent_message",
+    "text": "**Hoàn toàn có thể tự học chứng khoán, không bắt buộc phải mua khóa học.** Nếu mới bắt đầu, bạn nên tự học nền tảng trước; khi biết mình thiếu gì, mới cân nhắc trả tiền học đúng phần đó.\n\n### Khi nào nên tự học?\n- Bạn có thể dành thời gian đều đặn và chủ động tìm hiểu.\n- Chưa xác định muốn đầu tư dài hạn hay giao dịch ngắn hạn.\n- Muốn hiểu kiến thức cơ bản trước khi bỏ tiền.\n\n### Khi nào khóa học có ích?\n- Bạn cần lộ trình rõ ràng, người giải đáp và sửa bài.\n- Tự học nhưng vẫn mắc ở một phần cụ thể, như đọc báo cáo tài chính hoặc định giá.\n- Học phí nằm trong khả năng chi trả, không lấy từ tiền sinh hoạt hay tiền vay.\n\n**Khóa học tốt giúp học có hệ thống, không bảo đảm kiếm được tiền.** Nên tránh nơi hứa lợi nhuận, khoe lãi để chào bán, thúc ép đóng tiền hoặc chủ yếu cung cấp “mã cổ phiếu chắc thắng”.\n\n### Cách bắt đầu hợp lý\n1. Học cổ phiếu là gì, lợi nhuận và rủi ro đến từ đâu.\n2. Tìm hiểu cách giao dịch, các loại chi phí và cách đọc thông tin doanh nghiệp.\n3. Học đọc báo cáo tài chính cơ bản, định giá và phân bổ vốn.\n4. Lập danh mục giả lập, ghi lại lý do mua/bán và xem lại quyết định — đừng chỉ nhìn lãi/lỗ ngắn hạn.\n\n**Gợi ý của mình: tự học trước 4–6 tuần rồi mới quyết định có cần khóa học không.** Chưa hiểu thì chưa cần xuống tiền; lúc mới học cũng không nên vay tiền để đầu tư.\n\nBạn đang bắt đầu từ số 0 hay đã từng mua cổ phiếu rồi?"
+   }
+  },
+  {
+   "type": "turn.completed",
+   "usage": {
+    "input_tokens": 9068,
+    "cached_input_tokens": 0,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 403,
+    "reasoning_output_tokens": 0
+   }
+  }
+ ],
+ "thread_id": "01a216bd-1444-7f92-8a0e-134e689773e9",
+ "error": ""
+}

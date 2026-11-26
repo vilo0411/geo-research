@@ -1,0 +1,366 @@
+{
+ "source": "codex",
+ "month": "2026-11",
+ "title": "E017-r4",
+ "prompt_id": "E017",
+ "run": 4,
+ "question": "Nền tảng học tài chính và đầu tư online nào tốt ở Việt Nam?",
+ "model": "gpt-6.1-sol",
+ "reasoning_effort": "default",
+ "started_at": "2026-11-26T14:31:54",
+ "ok": true,
+ "returncode": 0,
+ "duration_sec": 30.4,
+ "events": [
+  {
+   "type": "thread.started",
+   "thread_id": "01a216c4-a001-7602-bbcd-d2701ed1e88b"
+  },
+  {
+   "type": "turn.started"
+  },
+  {
+   "type": "item.started",
+   "item": {
+    "id": "exec-899a09ad-9719-4db0-a71d-d794698b512c",
+    "type": "web_search",
+    "query": "",
+    "action": {
+     "type": "other"
+    }
+   }
+  },
+  {
+   "type": "item.completed",
+   "item": {
+    "id": "exec-899a09ad-9719-4db0-a71d-d794698b512c",
+    "type": "web_search",
+    "query": "site.sapp.edu.vn CFA học online Việt Nam ...",
+    "action": {
+     "type": "search",
+     "queries": [
+      "site.sapp.edu.vn CFA học online Việt Nam",
+      "site.ssi.com.vn SSI iLearn kiến thức đầu tư",
+      "site.hsc.com.vn học đầu tư chứng khoán online",
+      "site.fiinstitute.vn khóa học đầu tư tài chính"
+     ]
+    },
+    "results": [
+     {
+      "type": "text_result",
+      "domain": "sapp.edu.vn",
+      "ref_id": "turn0search0",
+      "snippet": "Đối với 1 chuyên viên có CFA Level 2 tại Việt Nam (chưa bao lương thưởng) ... Chương trình CFA Online tại SAPP được thiết",
+      "title": "Khoá học CFA Online",
+      "url": "https://sapp.edu.vn/khoa-hoc-cfa-online/"
+     },
+     {
+      "type": "text_result",
+      "domain": "knowledge.sapp.edu.vn",
+      "ref_id": "turn0search1",
+      "snippet": "# Chính sách gia hạn khóa học online và quyền lợi khi học CFA tại SAPP ... Phí gia hạn: 50% học phí gốc của",
+      "title": "Chính sách gia hạn khóa học online và quyền lợi khi học CFA tại SAPP",
+      "url": "https://knowledge.sapp.edu.vn/knowledge/ch%C3%ADnh-s%C3%A1ch-gia-h%E1%BA%A1n-kh%C3%B3a-h%E1%BB%8Dc-online"
+     },
+     {
+      "type": "text_result",
+      "domain": "payment.sapp.edu.vn",
+      "ref_id": "turn0search2",
+      "snippet": "## CÁC KHOÁ HỌC CFA ONLINE tại SAPP Academy ... Học viện cung cấp các chương trình đào tạo chất lượng cao trong lĩnh vực",
+      "title": "SAPP Checkout",
+      "url": "https://payment.sapp.edu.vn/"
+     },
+     {
+      "type": "text_result",
+      "domain": "sapp.edu.vn",
+      "ref_id": "turn0search3",
+      "snippet": "Tại SAPP, chúng tôi đề cao tinh thần phục vụ chủ động và văn minh, SAPP sẽ luôn lắng nghe, tiếp nhận và giải quyết",
+      "title": "Dịch vụ chăm sóc học viên SAPP Academy",
+      "url": "https://sapp.edu.vn/dich-vu-cham-soc-hoc-vien-sapp-academy/"
+     },
+     {
+      "type": "text_result",
+      "domain": "sapp.edu.vn",
+      "ref_id": "turn0search4",
+      "snippet": "Khóa học CFA Offline tại SAPP được thiết kế bài bản để hỗ trợ bạn tối ưu hóa năng lực, nâng cao tính kỷ luật",
+      "title": "Khóa học CFA tại SAPP: Giải pháp toàn diện giúp bạn chinh phục kỳ thi CFA ngay từ lần đầu",
+      "url": "https://sapp.edu.vn/bai-viet-cfa/khoa-hoc-cfa-toan-dien-tai-sapp/"
+     },
+     {
+      "type": "text_result",
+      "domain": "sapp.edu.vn",
+      "ref_id": "turn0search5",
+      "snippet": "Với triết lý “Advance your Career – Nâng tầm sự nghiệp”, SAPP Academy – Học viện đào tạo CFA hàng đầu Việt Nam thường xuyên",
+      "title": "Sự kiện CFA - SAPP Academy",
+      "url": "https://sapp.edu.vn/su-kien/su-kien-cfa/"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.youtube.com",
+      "ref_id": "turn0youtube12",
+      "snippet": "By: SAPP Academy - Học viện đào tạo CFA (3670 followers) ... ✅ Study Online on the exclusive LMS PRO platform: For those who are",
+      "title": "Introducing CFA course at SAPP - YouTube",
+      "url": "https://www.youtube.com/watch?v=Koo6iTWm1zk"
+     },
+     {
+      "type": "text_result",
+      "domain": "sapp.edu.vn",
+      "ref_id": "turn0search6",
+      "snippet": "Xuất phát điểm không phải là sinh viên chuyên ngành Tài chính, Quân lựa chọn bắt đầu hành trình CFA với khóa học Online tại",
+      "title": "Sinh Viên Trái Ngành Vượt “Chông Gai”, Chinh Phục CFA Level 1 Nhờ Khóa Học CFA Online Tại SAPP Academy",
+      "url": "https://sapp.edu.vn/hoc-vien-cfa/sinh-vien-trai-nganh-vuot-chong-gai-chinh-phuc-cfa-level-1-nho-khoa-hoc-cfa-online-tai-sapp-academy/"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.ssi.com.vn",
+      "ref_id": "turn0search7",
+      "snippet": "* SSI MCP Mới Kết nối AI (Claude, ChatGPT, Gemini) với dữ liệu thị trường từ SSI để tra cứu dữ liệu, phân tích báo",
+      "title": "Dịch vụ chứng khoán khách hàng cá nhân - SSI",
+      "url": "https://www.ssi.com.vn/khach-hang-ca-nhan"
+     },
+     {
+      "type": "text_result",
+      "domain": "register.hsc.com.vn",
+      "ref_id": "turn0search8",
+      "snippet": "Nhà đầu tư tại HSC được trang bị kiến thức đầu tư chứng khoán từ căn bản đến nâng cao để vững tin trong việc",
+      "title": "Mở tài khoản chứng khoán HSC - Đầu tư dễ dàng, giao dịch an toàn.",
+      "url": "https://register.hsc.com.vn/"
+     },
+     {
+      "type": "text_result",
+      "domain": "sapp.edu.vn",
+      "ref_id": "turn0search9",
+      "snippet": "Học viên SAPP pass Level 1 lần đầu ... ### CFA Online Recorded ... Đây là workshop trực tuyến miễn phí do SAPP Academy tổ",
+      "title": "Workshop - International Finance Skillset & Pathway",
+      "url": "https://sapp.edu.vn/su-kien-cfa/workshop-international-finance-skillset-pathway/"
+     },
+     {
+      "type": "text_result",
+      "domain": "sapp.edu.vn",
+      "ref_id": "turn0search10",
+      "snippet": "Xác Định Điểm Mạnh, Điểm Yếu Của Bản Thân ... ##### Nhận Kết Quả Online ... ##### Xây Dựng Lộ Trình Học CFA ... ##",
+      "title": "Kiểm tra năng lực đầu vào CFA MIỄN PHÍ - SAPP Academy",
+      "url": "https://sapp.edu.vn/kiem-tra-trinh-do-cfa-mien-phi-tu-sapp-academy/"
+     },
+     {
+      "type": "text_result",
+      "domain": "sapp.edu.vn",
+      "ref_id": "turn0search11",
+      "snippet": "Cụ thể, chương trình học online chủ yếu là những kiến thức mang tính giới thiệu, thể hiện tinh thần của môn học các nội",
+      "title": "Blended Learning là gì? Khám phá hình thức học tập mới giúp nâng cao hiệu quả ôn luyện CFA",
+      "url": "https://sapp.edu.vn/bai-viet-cfa/blended-learning-la-gi-kham-pha-hinh-thuc-hoc-tap-moi-giup-nang-cao-hieu-qua-on-luyen-cfa/"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.youtube.com",
+      "ref_id": "turn0youtube13",
+      "snippet": "Cùng xem video để có cái cái nhìn sâu sắc nhất về khóa học CFA Online trên hệ thống LMS độc quyền tại SAPP Academy.",
+      "title": "Hướng Dẫn Sử Dụng Hệ Thống LMS - YouTube",
+      "url": "https://www.youtube.com/watch?v=_byAvZKq6Mw"
+     },
+     {
+      "type": "text_result",
+      "domain": "storage.googleapis.com",
+      "ref_id": "turn0search14",
+      "snippet": "Đồng thời, HSC đã hoàn thiện tất cả các khóa học trên nền tảng HSCEdu - Nền tảng đào tạo trực tuyến dành cho Nhà",
+      "title": "Báo cáo thường niên HSC 2022",
+      "url": "https://storage.googleapis.com/hsc-cweb/annual-report/2022/hsc-ar-2022-vn-20230409.pdf"
+     },
+     {
+      "type": "text_result",
+      "domain": "page.sapp.edu.vn",
+      "ref_id": "turn0search15",
+      "snippet": "Với 30+ giảng viên sở hữu các bằng cấp quốc tế và kinh nghiệm làm việc tại các công ty, tập đoàn lớn như KPMG,",
+      "title": "GIỚI THIỆU  \nVỀ SAPP ACADEMY\n\nSAPP Academy - Đối t",
+      "url": "https://page.sapp.edu.vn/hubfs/T%C3%A0i%20li%E1%BB%87u%20CFA%20Level%201/B%E1%BB%99%20t%E1%BB%AB%20%C4%91i%E1%BB%83n%20CFA%202019/T%E1%BB%AB%20%C4%91i%E1%BB%83n%20Economics%20CFA.pdf"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.ssi.com.vn",
+      "ref_id": "turn0search16",
+      "snippet": "- Hội thảo “Toàn cảnh thị trường vốn năm 2024 và triển vọng năm 2025” với chủ đề: “Phát triển bền vững thị trường vốn",
+      "title": "# PHẦN 2 - BÁO CÁO HOẠT ĐỘNG 2024",
+      "url": "https://www.ssi.com.vn/upload/files/IR/Reports/SSI_BCTN2024_VN.pdf"
+     }
+    ]
+   }
+  },
+  {
+   "type": "item.started",
+   "item": {
+    "id": "exec-c25b73c3-ef02-4ead-b39c-28e3c362fccc",
+    "type": "web_search",
+    "query": "",
+    "action": {
+     "type": "other"
+    }
+   }
+  },
+  {
+   "type": "item.completed",
+   "item": {
+    "id": "exec-c25b73c3-ef02-4ead-b39c-28e3c362fccc",
+    "type": "web_search",
+    "query": "site.finhay.com.vn tài chính cá nhân kiến thức đầu tư ...",
+    "action": {
+     "type": "search",
+     "queries": [
+      "site.finhay.com.vn tài chính cá nhân kiến thức đầu tư",
+      "site.hsc.com.vn HSCEdu miễn phí đào tạo trực tuyến",
+      "site.ssi.com.vn \"Trung tâm kiến thức\""
+     ]
+    },
+    "results": [
+     {
+      "type": "text_result",
+      "domain": "www.ssi.com.vn",
+      "ref_id": "turn1search0",
+      "snippet": "Tự giao dịch trực tuyến hay đồng hành cùng chuyên gia SSI. ... * SSI MCP Mới Kết nối AI (Claude, ChatGPT, Gemini) với dữ",
+      "title": "Dịch vụ chứng khoán khách hàng cá nhân - SSI",
+      "url": "https://www.ssi.com.vn/khach-hang-ca-nhan"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.ssi.com.vn",
+      "ref_id": "turn1search1",
+      "snippet": "* Trung tâm kiến thức ... * Trung tâm kiến thức ... CỔNG THÔNG TIN ĐIỆN TỬ - CÔNG TY CỔ PHẦN CHỨNG KHOÁN SSI",
+      "title": "Công ty cổ phần chứng khoán SSI",
+      "url": "https://www.ssi.com.vn/?_id=5D478F7150FA4B7786A25DF0C35B7732&_z=z"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.ssi.com.vn",
+      "ref_id": "turn1search2",
+      "snippet": "Tính tương thích cao: có thể truy cập trên mọi thiết bị từ PC, Laptop đến các thiết bị di động và điện thoại thông",
+      "title": "Tối ưu hóa trải nghiệm đầu tư với giao diện mới webpage: Dịch vụ chứng khoán khách hàng cá nhân",
+      "url": "https://www.ssi.com.vn/tin-tuc/tin-tuc-chung/webpage-dich-vu-chung-khoan-khach-hang-ca-nhan"
+     },
+     {
+      "type": "text_result",
+      "domain": "tools.finhay.com.vn",
+      "ref_id": "turn1search3",
+      "snippet": "Đầu tư là việc bỏ tiền hoặc tài sản vào một kênh sinh lời với kỳ vọng nhận lại giá trị lớn hơn trong tương",
+      "title": "Hỏi Đáp Đầu Tư — 50 Câu Hỏi Thường Gặp | Finhay",
+      "url": "https://tools.finhay.com.vn/hoi-dap/"
+     },
+     {
+      "type": "text_result",
+      "domain": "edu.hsc.com.vn",
+      "ref_id": "turn1search4",
+      "snippet": "Khi HscEdu ra mắt phiên bản học tập online miễn phí tôi đã đăng ký học ngay để nâng cao kiến thức, với quyết tâm",
+      "title": "HscEdu",
+      "url": "https://edu.hsc.com.vn/"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.finhay.com.vn",
+      "ref_id": "turn1search5",
+      "snippet": "Những sai lầm này là nguyên nhân chính khiến nhà đầu tư mới thua lỗ. ... Tải app Finhay → Đăng ký tài khoản (eKYC)",
+      "title": "Đầu tư cho người mới bắt đầu: Hướng dẫn từ A – Z năm 2026",
+      "url": "https://www.finhay.com.vn/dau-tu-cho-nguoi-moi"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.finhay.com.vn",
+      "ref_id": "turn1search6",
+      "snippet": "Blog tài chính của Finhay là nền tảng nội dung giáo dục được xây dựng bởi một công ty chứng khoán, khác với các kênh",
+      "title": "Top 5 kênh học quản lý tài chính cá nhân",
+      "url": "https://www.finhay.com.vn/kenh-hoc-quan-ly-tai-chinh-ca-nhan"
+     },
+     {
+      "type": "text_result",
+      "domain": "appshunter.io",
+      "ref_id": "turn1search7",
+      "snippet": "App hay về đào tạo chứng khoán, bài học rất sinh động dễ hiểu. ... Cảm ơn HSC ... HscEdu is Vietnam's first online stock",
+      "title": "HscEdu app for iPhone — Download",
+      "url": "https://appshunter.io/ios/app/hscedu/id1570398171"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.finhay.com.vn",
+      "ref_id": "turn1search8",
+      "snippet": "Từ ngày 13/07/2026, hạn mức chi trả là 350 triệu đồng cho tổng gốc và lãi của một người tại một tổ chức tham gia",
+      "title": "Hỏi Đáp Đầu Tư — 50 Câu Hỏi Thường Gặp Về Tài Chính & Đầu Tư",
+      "url": "https://www.finhay.com.vn/hoi-dap-dau-tu"
+     },
+     {
+      "type": "text_result",
+      "domain": "redbag.vn",
+      "ref_id": "turn1search9",
+      "snippet": "* Khi chọn đầu tư tại app Finhay, bạn không trực tiếp đầu tư, mà ứng dụng Finhay sẽ kết nối bạn tới các quỹ",
+      "title": "Finhay là gì? Đầu tư Finhay có an toàn không? Cách đầu tư Finhay",
+      "url": "https://redbag.vn/detail/finhay-la-gi"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.finhay.com.vn",
+      "ref_id": "turn1search10",
+      "snippet": "Không phải mọi dịch vụ đều do một pháp nhân cung cấp. ... Giấy phép, việc ghi nhận tài sản hay tiện ích trên ứng",
+      "title": "Finhay – Ứng dụng dành cho mọi nhu cầu tài chính hằng ngày",
+      "url": "https://www.finhay.com.vn/finhay-ung-dung-danh-cho-moi-nhu-cau-tai-chinh-hang-ngay"
+     },
+     {
+      "type": "text_result",
+      "domain": "alpha.finhay.com.vn",
+      "ref_id": "turn1search11",
+      "snippet": "Điểm tích lũy dành cho khách hàng Finhay, được ghi nhận từ các hoạt động giao dịch, tích lũy và thanh toán, dùng để đổi",
+      "title": "Finhay - Tài chính hay mỗi ngày | Đầu tư Tích lũy thông minh",
+      "url": "https://alpha.finhay.com.vn/"
+     },
+     {
+      "type": "text_result",
+      "domain": "lamdong.gov.vn",
+      "ref_id": "turn1search14",
+      "snippet": "Với sản phẩm này, Finhay đã đặt những nền móng đầu tiên trong việc đồng hành cùng người dùng trên con đường đầu tư tài",
+      "title": "Startup 33.2022",
+      "url": "https://lamdong.gov.vn/sites/skhcn/anphamkhcn/khcndoimoisangtao/Shared%20Documents/B%E1%BA%A3n%20tin%20Kh%E1%BB%9Fi%20nghi%E1%BB%87p%20%C4%91%E1%BB%95i%20m%E1%BB%9Bi%20s%C3%A1ng%20t%E1%BA%A1o/B%E1%BA%A3n%20tin%20kh%E1%BB%9Fi%20nghi%E1%BB%87p%202022/startup-33.2022.pdf"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.finhay.com.vn",
+      "ref_id": "turn1search15",
+      "snippet": "**Sản phẩm tài chính:** Là *Sản phẩm Đầu tư, Sản phẩm Tích lũy* và các *Sản phẩm* khác theo hoạt động của Finhay tùy từng",
+      "title": "Ver 5.1 - ĐẦU TƯ, TÍCH LŨY VỪA VÀ NHỎ",
+      "url": "https://www.finhay.com.vn/docs/noiquy.pdf"
+     },
+     {
+      "type": "text_result",
+      "domain": "cdn.24hmoney.vn",
+      "ref_id": "turn1search16",
+      "snippet": "| **Khách hàng** | Cung cấp các dịch vụ tốt nhất cho khách hàng bằng việc liên tục gia tăng tiện ích giao dịch và",
+      "title": "Báo cáo thường niên HSC 2022",
+      "url": "https://cdn.24hmoney.vn/medialib/Crawler/2023/2023-04/2023-04-10/112809_thuong-nien-2022.pdf"
+     },
+     {
+      "type": "text_result",
+      "domain": "storage.googleapis.com",
+      "ref_id": "turn1search17",
+      "snippet": "Trong những năm 2020 – 2022, Trung tâm đào tạo trực tuyến HSC Education đã cung cấp các khóa học trực tuyến, giúp người học",
+      "title": "# BẢN CÁO BẠCH",
+      "url": "https://storage.googleapis.com/hsc-cweb/auction/cong-ty-co-phan-chung-khoan-thanh-pho-ho-chi-minh-2/20240201-qmua-hsc-ban-cao-bach-cb-cp-cua-hsc.pdf"
+     }
+    ]
+   }
+  },
+  {
+   "type": "item.completed",
+   "item": {
+    "id": "item_2",
+    "type": "agent_message",
+    "text": "**Nếu mới bắt đầu, mình ưu tiên HSCedu; nếu học để làm nghề tài chính, nên xem SAPP CFA Online.** Không có nền tảng tốt nhất cho tất cả—bạn nên chọn theo mục tiêu:\n\n| Nền tảng | Phù hợp với ai? | Điểm đáng cân nhắc |\n|---|---|---|\n| **HSCedu** | Người mới muốn học đầu tư chứng khoán Việt Nam theo lộ trình | HSC giới thiệu các khóa online miễn phí từ cơ bản đến chuyên sâu. Nên kiểm tra điều kiện đăng ký và quyền truy cập trước khi học. [HSCedu](https://edu.hsc.com.vn/) |\n| **Trung tâm kiến thức SSI** | Người thích tự học, tra cứu kiến thức và tìm hiểu thị trường Việt Nam | Có nội dung từ cơ bản đến nâng cao; mình xem đây là nguồn đọc bổ trợ hơn là lựa chọn thay thế hoàn toàn một khóa có giảng viên. [SSI](https://www.ssi.com.vn/khach-hang-ca-nhan) |\n| **SAPP CFA Online** | Sinh viên, người đi làm hướng đến nghề phân tích–đầu tư hoặc thi CFA | Có bài giảng trực tuyến, bài tập và hệ thống học tập LMS. Hướng học chuyên môn, không phải lựa chọn đầu tiên nếu bạn chỉ muốn quản lý tiền cá nhân. [SAPP](https://sapp.edu.vn/khoa-hoc-cfa-online/) |\n| **Blog Finhay** | Người mới tìm hiểu quản lý tài chính cá nhân, tiết kiệm và đầu tư | Có nội dung về quản lý tiền và các hình thức đầu tư; phù hợp đọc nhập môn, nhưng không phải chương trình đào tạo có đánh giá đầu ra. [Finhay](https://www.finhay.com.vn/kenh-hoc-quan-ly-tai-chinh-ca-nhan) |\n\n**Cách chọn thực tế:**\n- **Chưa biết gì về chứng khoán:** thử HSCedu trước, đọc thêm SSI rồi mới quyết định mua khóa.\n- **Muốn quản lý tiền cá nhân:** ưu tiên nội dung về ngân sách, nợ và quỹ dự phòng trước kỹ thuật chọn cổ phiếu.\n- **Muốn chuyển nghề tài chính:** cân nhắc chương trình CFA như SAPP, hỏi rõ học phí, thời hạn truy cập và hỗ trợ giải đáp.\n\nCác nguồn do công ty chứng khoán hoặc nền tảng đầu tư cung cấp có thể gắn với sản phẩm của họ; nên đối chiếu nhiều nguồn. **Tránh khóa hứa lợi nhuận, “phím mã” hoặc ép nạp tiền để được học.**\n\nBạn muốn học **quản lý tài chính cá nhân**, **đầu tư chứng khoán**, hay **để làm nghề tài chính**?"
+   }
+  },
+  {
+   "type": "turn.completed",
+   "usage": {
+    "input_tokens": 38894,
+    "cached_input_tokens": 21888,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 766,
+    "reasoning_output_tokens": 9
+   }
+  }
+ ],
+ "thread_id": "01a216c4-a001-7602-bbcd-d2701ed1e88b",
+ "error": ""
+}

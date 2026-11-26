@@ -1,0 +1,192 @@
+{
+ "source": "codex",
+ "month": "2026-11",
+ "title": "E009-r4",
+ "prompt_id": "E009",
+ "run": 4,
+ "question": "Nên học chứng khoán ở đâu uy tín?",
+ "model": "gpt-6.1-sol",
+ "reasoning_effort": "default",
+ "started_at": "2026-11-26T14:21:08",
+ "ok": true,
+ "returncode": 0,
+ "duration_sec": 21.4,
+ "events": [
+  {
+   "type": "thread.started",
+   "thread_id": "01a216ba-c3f3-7fb0-a452-99d8363b7022"
+  },
+  {
+   "type": "turn.started"
+  },
+  {
+   "type": "item.started",
+   "item": {
+    "id": "exec-536b411b-b818-4ca2-94a8-3343f3103b39",
+    "type": "web_search",
+    "query": "",
+    "action": {
+     "type": "other"
+    }
+   }
+  },
+  {
+   "type": "item.completed",
+   "item": {
+    "id": "exec-536b411b-b818-4ca2-94a8-3343f3103b39",
+    "type": "web_search",
+    "query": "site.hnx.vn đào tạo nhà đầu tư chứng khoán ...",
+    "action": {
+     "type": "search",
+     "queries": [
+      "site.hnx.vn đào tạo nhà đầu tư chứng khoán",
+      "site.srtc.org.vn đào tạo chứng khoán nhà đầu tư khóa học",
+      "site.hsx.vn kiến thức nhà đầu tư chứng khoán"
+     ]
+    },
+    "results": [
+     {
+      "type": "text_result",
+      "domain": "app.srtc.org.vn",
+      "ref_id": "turn0search0",
+      "snippet": "Căn cứ quy định hiện hành, các khóa học chuyên môn về chứng khoán và thị trường chứng khoán được tổ chức tại Trung tâm",
+      "title": "Câu hỏi thường gặp",
+      "url": "https://app.srtc.org.vn/faq"
+     },
+     {
+      "type": "text_result",
+      "domain": "ad.srtc.org.vn",
+      "ref_id": "turn0search1",
+      "snippet": "Khóa học: Phân tích và đầu tư chứng khoán: 4.000.000 đồng/khóa/học viên ... - Căn cứ Quyết định số 536/QĐ-BTC ngày 22/03/2016 của Bộ trưởng",
+      "title": "Câu hỏi thường gặp",
+      "url": "https://ad.srtc.org.vn/faq"
+     },
+     {
+      "type": "text_result",
+      "domain": "app.srtc.org.vn",
+      "ref_id": "turn0search2",
+      "snippet": "- Địa điểm học: Trung tâm Nghiên cứu khoa học và Đào tạo chứng khoán (SRTC), Số 234 Lương Thế Vinh, Phường Thanh Xuân, Thành",
+      "title": "Thông báo Chiêu sinh các khóa đào tạo cấp chứng chỉ chuyên môn chứng khoán Quý IV/2026 tại Hà Nội",
+      "url": "https://app.srtc.org.vn/p/thong-bao-chieu-sinh-cac-khoa-dao-tao-cap-chung-chi-chuyen-mon-chung-khoan-quy-iv2026-tai-ha-noi"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.hsx.ssc.hsc.com.hnx.vn",
+      "ref_id": "turn0search3",
+      "snippet": "Góc Nhà đầu tư được Sở Giao dịch Chứng khoán Hà Nội khai trương hoạt động vào ngày 24/06/2014 với chức năng chính là hỗ",
+      "title": "Thông tin nhà đầu tư",
+      "url": "https://www.hsx.ssc.hsc.com.hnx.vn/vi-vn/thong-tin-nha-dau-tu-gt.html"
+     },
+     {
+      "type": "text_result",
+      "domain": "cims.mobile.hnx.vn",
+      "ref_id": "turn0search4",
+      "snippet": "* HNX ... Triển khai Đề án Tuyên truyền, phổ biến kiến thức và đào tạo nhà đầu tư trên TTCK Việt Nam giai đoạn",
+      "title": "Khảo sát nhu cầu tuyên truyền, phổ biến kiến thức và đào tạo nhà đầu tư",
+      "url": "https://cims.mobile.hnx.vn/vi-vn/chi-tiet-tin-60023893-0.html"
+     },
+     {
+      "type": "text_result",
+      "domain": "nhadautu.srtc.org.vn",
+      "ref_id": "turn0search5",
+      "snippet": "Căn cứ quy định hiện hành, các khóa học chuyên môn về chứng khoán và thị trường chứng khoán được tổ chức tại Trung tâm",
+      "title": "Câu hỏi thường gặp",
+      "url": "https://nhadautu.srtc.org.vn/faq"
+     },
+     {
+      "type": "text_result",
+      "domain": "cbinfo.hnx.vn",
+      "ref_id": "turn0search6",
+      "snippet": "Trong khuổn khổ hoạt động của Góc nhà đầu tư , các buổi đào tạo, tọa đàm, hội thảo về các chủ đề tài chính,",
+      "title": "Thông tin nhà đầu tư",
+      "url": "https://cbinfo.hnx.vn/vi-vn/thong-tin-nha-dau-tu-gt.html"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.srtc.org.vn",
+      "ref_id": "turn0search7",
+      "snippet": "- Địa điểm học: Trung tâm Nghiên cứu khoa học và Đào tạo chứng khoán (SRTC), Số 234 Lương Thế Vinh, Phường Thanh Xuân, Thành",
+      "title": "Thông báo lịch Khai giảng các khóa đào tạo cấp chứng chỉ chuyên môn Tháng 9/2026 tại Hà Nội",
+      "url": "https://www.srtc.org.vn/p/thong-bao-lich-khai-giang-cac-khoa-dao-tao-cap-chung-chi-chuyen-mon-thang-92026-tai-ha-noi"
+     },
+     {
+      "type": "text_result",
+      "domain": "ndt.srtc.org.vn",
+      "ref_id": "turn0search8",
+      "snippet": "- Địa điểm học: Trung tâm Nghiên cứu khoa học và Đào tạo chứng khoán (SRTC), Số 234 Lương Thế Vinh, Phường Thanh Xuân, Thành",
+      "title": "Thông báo Chiêu sinh các khóa đào tạo cấp chứng chỉ chuyên môn Tháng 9/2026 tại Hà Nội",
+      "url": "https://ndt.srtc.org.vn/p/thong-bao-chieu-sinh-cac-khoa-dao-tao-cap-chung-chi-chuyen-mon-thang-92026-tai-ha-noi"
+     },
+     {
+      "type": "text_result",
+      "domain": "adm.srtc.org.vn",
+      "ref_id": "turn0search9",
+      "snippet": "- Địa điểm học: Trung tâm Nghiên cứu khoa học và Đào tạo chứng khoán (SRTC), Số 234 Lương Thế Vinh, Phường Thanh Xuân, Thành",
+      "title": "Thông báo lịch Khai giảng các khóa đào tạo cấp chứng chỉ chuyên môn Tháng 12/2026 tại Hà Nội",
+      "url": "https://adm.srtc.org.vn/p/thong-bao-lich-khai-giang-cac-khoa-dao-tao-cap-chung-chi-chuyen-mon-thang-122026-tai-ha-noi"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.hsx.ssc.hsc.com.hnx.vn",
+      "ref_id": "turn0search10",
+      "snippet": "Tin tức từ HNX ... Triển khai Đề án Tuyên truyền, phổ biến kiến thức và đào tạo nhà đầu tư trên TTCK Việt Nam",
+      "title": "Khảo sát nhu cầu tuyên truyền, phổ biến kiến thức và đào tạo nhà đầu tư",
+      "url": "https://www.hsx.ssc.hsc.com.hnx.vn/vi-vn/m-tin-tuc-hnx/Khao%20sat%20nhu%20cau%20tuyen%20truyen%20pho%20bien%20kien%20thuc%20va%20dao%20tao%20nha%20dau%20tu-60023893-0.html"
+     },
+     {
+      "type": "text_result",
+      "domain": "srtc.org.vn",
+      "ref_id": "turn0search11",
+      "snippet": "Căn cứ Điều 5, Quyết định số 422/QĐ-TTNC ngày 05/11/2025 của Giám đốc Trung tâm Nghiên cứu Khoa học và đào tạo chứng khoán, Chi",
+      "title": "THÔNG BÁO THAY ĐỔI HỌC PHÍ",
+      "url": "https://srtc.org.vn/p/thong-bao-thay-doi-hoc-phi"
+     },
+     {
+      "type": "text_result",
+      "domain": "api.srtc.org.vn",
+      "ref_id": "turn0search12",
+      "snippet": "# KẾ HOẠCH ĐÀO TẠO CHỨNG CHỈ CHUYÊN MÔN NĂM 2026 TẠI HÀ NỘI SRIC ... | TÊN KHÓA HỌC | HỌC PHÍ | THÁNG",
+      "title": "KẾ HOẠCH ĐÀO TẠO CHỨNG CHỈ CHUYÊN MÔN NĂM 2026 TẠI HÀ NỘI",
+      "url": "https://api.srtc.org.vn/files/media/base/75bc42e13502a08c7e10b0f38750bc3231c26fa7/2026/PH%C3%92NG%20%C4%90%C3%80O%20T%E1%BA%A0O/K%E1%BA%BE%20HO%E1%BA%A0CH%20%C4%90%C3%80O%20T%E1%BA%A0O/K%E1%BA%BE%20HO%E1%BA%A0CH%20%C4%90%C3%80O%20T%E1%BA%A0O%20CH%E1%BB%A8NG%20CH%E1%BB%88%20CHUY%C3%8AN%20M%C3%94N%20N%C4%82M%202026%20T%E1%BA%A0I%20H%C3%80%20N%E1%BB%98I%20%282%29.pdf"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.youtube.com",
+      "ref_id": "turn0youtube17",
+      "snippet": "# SRTC Đào tạo nhà đầu tư ... 📝 Kênh Youtube chính thức của Trung tâm Nghiên cứu khoa học và Đào tạo chứng khoán,",
+      "title": "SRTC Đào tạo nhà đầu tư - YouTube",
+      "url": "https://www.youtube.com/channel/UCR4f-qdTyDJeQo67se6VZ2Q"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.youtube.com",
+      "ref_id": "turn0youtube18",
+      "snippet": "By: SRTC Đào tạo nhà đầu tư (598 followers) ... 🎯 Hiện nay, theo Quyết định số 465/QĐ-UBCK ngày 01/8/2025 của Chủ tịch Uỷ ban",
+      "title": "Giới thiệu Trung tâm Nghiên cứu khoa học và Đào tạo chứng khoán - YouTube",
+      "url": "https://www.youtube.com/watch?v=jbZHYlgeXvY"
+     }
+    ]
+   }
+  },
+  {
+   "type": "item.completed",
+   "item": {
+    "id": "item_1",
+    "type": "agent_message",
+    "text": "Nếu bạn muốn học chứng khoán Việt Nam **bài bản, thay vì học “phím mã”**, mình ưu tiên hai nguồn sau:\n\n### 1. SRTC — phù hợp để học có hệ thống\n**Trung tâm Nghiên cứu khoa học và Đào tạo chứng khoán**, thuộc Ủy ban Chứng khoán Nhà nước, có các khóa dành cho cả người quan tâm đến thị trường, không chỉ người làm nghề. Đây là lựa chọn mình ưu tiên nếu bạn muốn học nền tảng nghiêm túc. [Thông tin SRTC](https://app.srtc.org.vn/faq)\n\n- Người mới: nên bắt đầu bằng kiến thức cơ bản về chứng khoán và thị trường.\n- Đã có nền tảng: có thể xem khóa **Phân tích và đầu tư chứng khoán**.\n- Lưu ý: chương trình chứng chỉ chuyên môn có thể thiên về kiến thức phục vụ nghề nghiệp; nên xem đề cương trước khi đóng tiền.\n\n### 2. Góc nhà đầu tư của HNX — phù hợp để tìm hiểu trước\nSở Giao dịch Chứng khoán Hà Nội có hoạt động phổ biến kiến thức, tọa đàm và hội thảo cho nhà đầu tư. Bạn có thể theo dõi để bổ sung kiến thức về thị trường và sản phẩm chứng khoán. [Thông tin nhà đầu tư HNX](https://cbinfo.hnx.vn/vi-vn/thong-tin-nha-dau-tu-gt.html)\n\n### Chọn khóa học bằng tiêu chí nào?\nMình sẽ chọn nơi có:\n- Đề cương rõ: đọc báo cáo tài chính, định giá, quản trị rủi ro và thực hành.\n- Giảng viên có kinh nghiệm kiểm chứng được, không chỉ khoe ảnh lợi nhuận.\n- Học phí, điều kiện hoàn tiền minh bạch; được xem bài học mẫu.\n\n**Tránh nơi cam kết lợi nhuận, hứa “bao thắng”, ép vào nhóm VIP hoặc nạp tiền để nhận mã.** Uy tín của đơn vị cũng không đồng nghĩa học xong sẽ đầu tư có lãi.\n\nBạn ở **Hà Nội, TP.HCM hay muốn học online**, và đang mới hoàn toàn hay đã từng đầu tư? Mình sẽ lọc lựa chọn sát hơn."
+   }
+  },
+  {
+   "type": "turn.completed",
+   "usage": {
+    "input_tokens": 22192,
+    "cached_input_tokens": 7296,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 559,
+    "reasoning_output_tokens": 0
+   }
+  }
+ ],
+ "thread_id": "01a216ba-c3f3-7fb0-a452-99d8363b7022",
+ "error": ""
+}

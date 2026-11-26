@@ -1,0 +1,43 @@
+{
+ "source": "codex",
+ "month": "2026-11",
+ "title": "E003-r3",
+ "prompt_id": "E003",
+ "run": 3,
+ "question": "Học chứng khoán mất bao lâu thì có thể tự đầu tư?",
+ "model": "gpt-6.1-sol",
+ "reasoning_effort": "default",
+ "started_at": "2026-11-26T14:23:56",
+ "ok": true,
+ "returncode": 0,
+ "duration_sec": 14.6,
+ "events": [
+  {
+   "type": "thread.started",
+   "thread_id": "01a216bd-57bc-7710-abb6-85360fcb7322"
+  },
+  {
+   "type": "turn.started"
+  },
+  {
+   "type": "item.completed",
+   "item": {
+    "id": "item_0",
+    "type": "agent_message",
+    "text": "Nếu bắt đầu từ số 0, bạn có thể dành **khoảng 2–3 tháng học đều đặn để bắt đầu tự đầu tư với số tiền nhỏ**. Để phân tích và ra quyết định vững hơn, nên tính bằng **6–12 tháng hoặc lâu hơn**. Đây là mốc tham khảo, không phải cứ học đủ thời gian là có lãi.\n\nBạn có thể chia thành 3 giai đoạn:\n\n- **2–4 tuần đầu:** Hiểu cổ phiếu, cách giao dịch, các loại phí và rủi ro; phân biệt đầu tư với lướt sóng.\n- **1–2 tháng tiếp theo:** Tập đọc báo cáo tài chính, đánh giá doanh nghiệp, hiểu định giá và cách phân bổ vốn.\n- **Những tháng sau:** Thực hành với danh mục giả lập hoặc khoản tiền nhỏ, ghi lại lý do mua–bán và xem lại sai sót.\n\n**Quan trọng hơn thời gian học là bạn đã làm được những việc này chưa:**\n1. Giải thích được mình mua gì, vì sao mua và điều gì khiến mình bán.\n2. Biết mình có thể mất bao nhiêu và khoản lỗ đó có ảnh hưởng đến sinh hoạt không.\n3. Không dùng tiền vay, tiền dự phòng hay tiền sắp cần đến.\n4. Tự ra quyết định, thay vì chỉ mua theo lời “phím hàng”.\n\nNếu muốn **tự chọn từng cổ phiếu**, bạn cần học sâu hơn so với đầu tư qua quỹ. Không cần chờ biết hết mới bắt đầu, nhưng nên bắt đầu nhỏ và không xem lợi nhuận vài tháng đầu là bằng chứng mình đã giỏi.\n\nBạn định đầu tư dài hạn hay mua bán ngắn hạn, và mỗi tuần có thể dành bao nhiêu giờ để học?"
+   }
+  },
+  {
+   "type": "turn.completed",
+   "usage": {
+    "input_tokens": 9073,
+    "cached_input_tokens": 7296,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 380,
+    "reasoning_output_tokens": 0
+   }
+  }
+ ],
+ "thread_id": "01a216bd-57bc-7710-abb6-85360fcb7322",
+ "error": ""
+}

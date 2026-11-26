@@ -1,0 +1,499 @@
+{
+ "source": "codex",
+ "month": "2026-11",
+ "title": "E019-r1",
+ "prompt_id": "E019",
+ "run": 1,
+ "question": "Khóa học phân tích kỹ thuật chứng khoán nào tốt?",
+ "model": "gpt-6.1-sol",
+ "reasoning_effort": "default",
+ "started_at": "2026-11-26T14:33:03",
+ "ok": true,
+ "returncode": 0,
+ "duration_sec": 52.4,
+ "events": [
+  {
+   "type": "thread.started",
+   "thread_id": "01a216c5-ae70-7530-b14a-d36ee5d56d1e"
+  },
+  {
+   "type": "turn.started"
+  },
+  {
+   "type": "item.started",
+   "item": {
+    "id": "exec-ba78f017-d7ca-4157-a558-7450cb2899fc",
+    "type": "web_search",
+    "query": "",
+    "action": {
+     "type": "other"
+    }
+   }
+  },
+  {
+   "type": "item.completed",
+   "item": {
+    "id": "exec-ba78f017-d7ca-4157-a558-7450cb2899fc",
+    "type": "web_search",
+    "query": "khóa học phân tích kỹ thuật chứng khoán HSC VNDIRECT SSI đào tạo ...",
+    "action": {
+     "type": "search",
+     "queries": [
+      "khóa học phân tích kỹ thuật chứng khoán HSC VNDIRECT SSI đào tạo",
+      "khóa học phân tích kỹ thuật chứng khoán SRTC Vietstock"
+     ]
+    },
+    "results": [
+     {
+      "type": "text_result",
+      "domain": "www.srtc.org.vn",
+      "ref_id": "turn0search0",
+      "snippet": "Căn cứ quy định hiện hành, các khóa học chuyên môn về chứng khoán và thị trường chứng khoán được tổ chức tại Trung tâm",
+      "title": "Câu hỏi thường gặp",
+      "url": "https://www.srtc.org.vn/faq"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.srtc.org.vn",
+      "ref_id": "turn0search1",
+      "snippet": "Trung tâm Nghiên cứu khoa học và Đào tạo chứng khoán (SRTC) thông báo về việc hướng dẫn học viên đăng ký học, nộp học",
+      "title": "Hướng dẫn học viên đăng ký học, nộp học phí các khóa học cấp chứng chỉ chuyên môn chứng khoán tại SRTC tại Hà Nội",
+      "url": "https://www.srtc.org.vn/p/huong-dan-hoc-vien-dang-ky-hoc-nop-hoc-phi-cac-khoa-hoc-cap-chung-chi-chuyen-mon-chung-khoan-tai-srtc"
+     },
+     {
+      "type": "text_result",
+      "domain": "adm.srtc.org.vn",
+      "ref_id": "turn0search2",
+      "snippet": "- Khóa học: \"Phân tích và đầu tư chứng khoán\": 4.000.000đ/khóa học/học viên ... Quy trình này quy định thống nhất trong toàn Trung tâm",
+      "title": "Quy chế - Hướng dẫn học viên",
+      "url": "https://adm.srtc.org.vn/c/quy-che-huong-dan-hoc-vien-36"
+     },
+     {
+      "type": "text_result",
+      "domain": "ad.srtc.org.vn",
+      "ref_id": "turn0search3",
+      "snippet": "Trung tâm Nghiên cứu khoa học và Đào tạo chứng khoán (SRTC) giới thiệu khung chương trình học của 08 khóa học cấp chứng chỉ",
+      "title": "Giới thiệu 08 chương trình đào tạo cấp chứng chỉ chuyên môn về Chứng khoán và Thị trường chứng khoán",
+      "url": "https://ad.srtc.org.vn/p/gioi-thieu-8-chuong-trinh-dao-tao-cap-chung-chi-chuyen-mon"
+     },
+     {
+      "type": "text_result",
+      "domain": "srtc.org.vn",
+      "ref_id": "turn0search4",
+      "snippet": "- Địa điểm học: Trung tâm Nghiên cứu khoa học và Đào tạo chứng khoán (SRTC), Số 234 Lương Thế Vinh, Phường Thanh Xuân, Thành",
+      "title": "Thông báo Chiêu sinh các khóa đào tạo cấp chứng chỉ chuyên môn chứng khoán Quý IV/2026 tại Hà Nội",
+      "url": "https://srtc.org.vn/p/thong-bao-chieu-sinh-cac-khoa-dao-tao-cap-chung-chi-chuyen-mon-chung-khoan-quy-iv2026-tai-ha-noi"
+     },
+     {
+      "type": "text_result",
+      "domain": "app.srtc.org.vn",
+      "ref_id": "turn0search5",
+      "snippet": "* Chứng chỉ chuyên môn “Phân tích và đầu tư chứng khoán” là 1 trong các chứng chỉ chuyên môn bắt buộc thuộc điều kiện",
+      "title": "Giới thiệu 08 chương trình đào tạo cấp chứng chỉ chuyên môn về Chứng khoán và Thị trường chứng khoán",
+      "url": "https://app.srtc.org.vn/p/gioi-thieu-8-chuong-trinh-dao-tao-cap-chung-chi-chuyen-mon"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.srtc.org.vn",
+      "ref_id": "turn0search6",
+      "snippet": "Trung tâm Nghiên cứu khoa học và Đào tạo chứng khoán thông báo tổ chức khai giảng khóa học \"Phân tích và đầu tư chứng",
+      "title": "Khai giảng khóa học \"Phân tích và đầu tư chứng khoán\" tại Hà Nội",
+      "url": "https://www.srtc.org.vn/p/khai-giang-khoa-hoc-phan-tich-va-dau-tu-chung-khoan-tai-ha-noi"
+     },
+     {
+      "type": "text_result",
+      "domain": "nhadautu.srtc.org.vn",
+      "ref_id": "turn0search7",
+      "snippet": "Căn cứ quy định hiện hành, các khóa học chuyên môn về chứng khoán và thị trường chứng khoán được tổ chức tại Trung tâm",
+      "title": "Câu hỏi thường gặp",
+      "url": "https://nhadautu.srtc.org.vn/faq"
+     },
+     {
+      "type": "text_result",
+      "domain": "api.srtc.org.vn",
+      "ref_id": "turn0search12",
+      "snippet": "SRIC ... | TÊN KHÓA HỌC | HỌC PHÍ | THÁNG 1 | THÁNG 2 | THÁNG 3 | THÁNG 4 | THÁNG 5 |",
+      "title": "KẾ HOẠCH ĐÀO TẠO CHỨNG CHỈ CHUYÊN MÔN NĂM 2026 TẠI HÀ NỘI",
+      "url": "https://api.srtc.org.vn/files/media/base/75bc42e13502a08c7e10b0f38750bc3231c26fa7/2026/PH%C3%92NG%20%C4%90%C3%80O%20T%E1%BA%A0O/K%E1%BA%BE%20HO%E1%BA%A0CH%20%C4%90%C3%80O%20T%E1%BA%A0O/K%E1%BA%BE%20HO%E1%BA%A0CH%20%C4%90%C3%80O%20T%E1%BA%A0O%20CH%E1%BB%A8NG%20CH%E1%BB%88%20CHUY%C3%8AN%20M%C3%94N%20N%C4%82M%202026%20T%E1%BA%A0I%20H%C3%80%20N%E1%BB%98I%20%282%29.pdf"
+     },
+     {
+      "type": "text_result",
+      "domain": "portainer.srtc.org.vn",
+      "ref_id": "turn0search8",
+      "snippet": "- Địa điểm học: Trung tâm Nghiên cứu khoa học và Đào tạo chứng khoán (SRTC), Số 234 Lương Thế Vinh, Phường Thanh Xuân, Thành",
+      "title": "Thông báo Lịch khai giảng các khóa đào tạo cấp chứng chỉ chuyên môn Tháng 8/2026 tại Hà Nội",
+      "url": "https://portainer.srtc.org.vn/p/thong-bao-chieu-sinh-cac-khoa-dao-tao-cap-chung-chi-chuyen-mon-thang-82026-tai-ha-noi"
+     },
+     {
+      "type": "text_result",
+      "domain": "srtc.org.vn",
+      "ref_id": "turn0search9",
+      "snippet": "Trung tâm Nghiên cứu khoa học và Đào tạo chứng khoán (SRTC) thông báo khai giảng khoá học \"Phân tích và đầu tư chứng khoán\",",
+      "title": "Thông báo: Khai giảng khoá học \"Phân tích và đầu tư chứng khoán\" tại Hà Nội",
+      "url": "https://srtc.org.vn/p/thong-bao-khai-giang-khoa-hoc-phan-tich-va-dau-tu-chung-khoan-tai-ha-noi"
+     },
+     {
+      "type": "text_result",
+      "domain": "api.srtc.org.vn",
+      "ref_id": "turn0search13",
+      "snippet": "Trung tâm không thực hiện giải quyết các sai sót do người học không tìm hiểu thông tin về quyền lợi và trách nhiệm của",
+      "title": "### 3.2. Hoàn trả và ưu đãi học phí",
+      "url": "https://api.srtc.org.vn/files/media/base/75bc42e13502a08c7e10b0f38750bc3231c26fa7/2025/Thong%20tin%20chung/scan0001.pdf"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.vndirect.com.vn",
+      "ref_id": "turn0search10",
+      "snippet": "Khóa học Ứng dụng phân tích cơ bản trong đầu tư chứng khoán và Ứng dụng phân tích kỹ thuật trong đầu tư chứng khoán",
+      "title": "VNDIRECT: Thông báo mở lớp đào tạo – Trải nghiệm và làm chủ công cụ phân tích kỹ thuật - VNDIRECTVNDIRECT",
+      "url": "https://www.vndirect.com.vn/vndirect-thong-bao-mo-lop-dao-tao-trai-nghiem-va-lam-chu-cong-cu-phan-tich-ky-thuat/"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.vndirect.com.vn",
+      "ref_id": "turn0search11",
+      "snippet": "# VNDIRECT: Tổ chức lớp đào tạo “Trải nghiệm và làm chủ công cụ phân tích kỹ thuật” tại HCM ... Là lớp đào tạo",
+      "title": "VNDIRECT: Tổ chức lớp đào tạo “Trải nghiệm và làm chủ công cụ phân tích kỹ thuật” tại HCM - VNDIRECTVNDIRECT",
+      "url": "https://www.vndirect.com.vn/vndirect-to-chuc-lop-dao-tao-trai-nghiem-va-lam-chu-cong-cu-phan-tich-ky-thuat-tai-hcm/"
+     },
+     {
+      "type": "text_result",
+      "domain": "static2.vietstock.vn",
+      "ref_id": "turn0search14",
+      "snippet": "<th>Chương trình/Khóa học</th> ... <tr><td>Lệ phí thi Chứng chỉ chuyên môn (thi do miễn học phần)</td><td>SRTC</td><td>3</td><td>3.000.000</td></tr> ... <tr><td>Phân tích và đầu tư chứng khoán</td><td",
+      "title": "<table id=\"e1\">",
+      "url": "https://static2.vietstock.vn/vietstock/2026/4/15/1_shs_2026_4_15_29fd7ee_vi_shs_bao_cao_thuong_nien_2025.pdf"
+     },
+     {
+      "type": "text_result",
+      "domain": "static1.vietstock.vn",
+      "ref_id": "turn0search15",
+      "snippet": "Menu thả xuống hiển thị các mục: “Bản đồ thị trường”, “Bảng giá trực tuyến”, “Sức mạnh giá RRG”, “Phân tích kỹ thuật”, “Bộ lọc",
+      "title": "2.7.4. Phân tích kỹ thuật Stockchart",
+      "url": "https://static1.vietstock.vn/vietstock/2025/VSTF_Huong_dan_su_dung_2025.pdf"
+     },
+     {
+      "type": "text_result",
+      "domain": "api.srtc.org.vn",
+      "ref_id": "turn0search16",
+      "snippet": "Căn cứ kế hoạch đào tạo/kế hoạch tổ chức kì thi của Trung tâm Nghiên cứu khoa học và Đào tạo chứng khoán (SRTC) được",
+      "title": "Hướng dẫn đki học và nộp học phí",
+      "url": "https://api.srtc.org.vn/files/media/base/75bc42e13502a08c7e10b0f38750bc3231c26fa7/151124H%C6%B0%E1%BB%9Bng%20d%E1%BA%ABn%20%C4%91ki%20h%E1%BB%8Dc%20v%C3%A0%20n%E1%BB%99p%20h%E1%BB%8Dc%20ph%C3%AD.pdf"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.youtube.com",
+      "ref_id": "turn0youtube17",
+      "snippet": "# Các chỉ số cơ bản trong phân tích kỹ thuật | Chương trình phổ biến kiến thức chứng khoán năm 2015 ... Chương trình",
+      "title": "Các chỉ số cơ bản trong phân tích kỹ thuật | Chương trình phổ biến kiến thức chứng khoán năm 2015 - YouTube",
+      "url": "https://www.youtube.com/watch?v=x2mmXb951xM"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.youtube.com",
+      "ref_id": "turn0youtube18",
+      "snippet": "# HFT Vietstock và MSC phối hợp thực hiện khóa học PTKT bậc 1 ... Lớp học PHÂN TÍCH KỸ THUẬT ỨNG DỤNG ... Chi",
+      "title": "HFT  Vietstock và MSC phối hợp thực hiện khóa học PTKT bậc 1 - YouTube",
+      "url": "https://www.youtube.com/watch?v=zE4joXbhtrY"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.reddit.com",
+      "ref_id": "turn0reddit19",
+      "snippet": "Anh/chị cho em xin review việc học các khóa học cấp chứng chỉ chuyên môn về chứng khoán ở Trung tâm Nghiên cứu khoa học",
+      "title": "Khóa học ở SRTC",
+      "url": "https://www.reddit.com/r/reviewnganhluat/comments/1cnoo41"
+     }
+    ]
+   }
+  },
+  {
+   "type": "item.started",
+   "item": {
+    "id": "exec-bf1ce2a3-4535-48c6-8786-adb42c81df01",
+    "type": "web_search",
+    "query": "",
+    "action": {
+     "type": "other"
+    }
+   }
+  },
+  {
+   "type": "item.completed",
+   "item": {
+    "id": "exec-bf1ce2a3-4535-48c6-8786-adb42c81df01",
+    "type": "web_search",
+    "query": "site.vietstock.vn \"khóa học\" \"phân tích kỹ thuật\" \"2026\" ...",
+    "action": {
+     "type": "search",
+     "queries": [
+      "site.vietstock.vn \"khóa học\" \"phân tích kỹ thuật\" \"2026\"",
+      "site.online.hsc.com.vn \"phân tích kỹ thuật\" \"khóa\"",
+      "site.daotao.vietstock.vn \"phân tích kỹ thuật\""
+     ]
+    },
+    "results": [
+     {
+      "type": "text_result",
+      "domain": "pedia.vietstock.vn",
+      "ref_id": "turn1search0",
+      "snippet": "Ngay từ những ngày đầu, Vietstock đã không ngừng nỗ lực mang đến hệ thống thông tin và dữ liệu tài chính chính xác –",
+      "title": "Trang chủ VietStockPedia - Tra cứu thuật ngữ Kinh tế - Tài chính",
+      "url": "https://pedia.vietstock.vn/128/Chi-tieu-ve-kha-nang-sinh-loi"
+     },
+     {
+      "type": "text_result",
+      "domain": "24hmoney.vn",
+      "ref_id": "turn1search1",
+      "snippet": "# Danh sách tín hiệu theo PTKT của các mã Tào tháo đang theo dõi ### Danh sách tín hiệu theo phân tích kỹ thuật",
+      "title": "Danh tín hiệu phân tích kỹ thuật các mã theo dõi của Tào tháo - 24HMoney",
+      "url": "https://24hmoney.vn/users/5d92e3cc7e2c7b364664eab981ae4705/technical_signal"
+     },
+     {
+      "type": "text_result",
+      "domain": "rssamp.com",
+      "ref_id": "turn1search2",
+      "snippet": "# Phân tích kỹ thuật - Vietstock RSS ... VN-Index đảo chiều tăng kèm theo khối lượng giao dịch được cải thiện cho thấy tâm",
+      "title": "Phân tích kỹ thuật - Vietstock RSS · RSSAmp",
+      "url": "https://rssamp.com/vietstock-vn-27"
+     },
+     {
+      "type": "text_result",
+      "domain": "static1.vietstock.vn",
+      "ref_id": "turn1search12",
+      "snippet": "- Average Directional Index - Chỉ số Định hướng Trung bình ... - Balance of Power - Cân cân của lực thị trường. ... -",
+      "title": "VSTF_Huong-dan-su-dung",
+      "url": "https://static1.vietstock.vn/vietstock/2023/VSTF_Huong-dan-su-dung_ver2023.pdf"
+     },
+     {
+      "type": "text_result",
+      "domain": "khoahocanhphan.com",
+      "ref_id": "turn1search3",
+      "snippet": "Ngày cập nhật: 5 Tháng 6, 2026 ... Với sự đồng hành của các chuyên gia phân tích hàng đầu, bạn sẽ có được góc",
+      "title": "Khóa Học Phân Tích Kỹ Thuật Nâng Cao Vietstock",
+      "url": "https://khoahocanhphan.com/khoa-hoc/khoa-hoc-phan-tich-ky-thuat-nang-cao-vietstock/"
+     },
+     {
+      "type": "text_result",
+      "domain": "static1.vietstock.vn",
+      "ref_id": "turn1search13",
+      "snippet": "PHÂN TÍCH KỸ THUẬT & CHIẾN LƯỢC ĐẦU TƯ ... Vui lòng đọc phần Khuyến cáo ở trang cuối của báo cáo này. | www.vietstock.vn",
+      "title": "PHÂN TÍCH KỸ THUẬT & CHIẾN LƯỢC ĐẦU TƯ",
+      "url": "https://static1.vietstock.vn/edocs/18467/Technical_View_Tuan_05_09.pdf"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.vietcap.com.vn",
+      "ref_id": "turn1search4",
+      "snippet": "Phân tích kỹ thuật - VN-Index đảo chiều tăng điểm PT Kỹ Thuật 23/11/2026 Phân tích kỹ thuật - VN-Index thu hẹp mức giảm vào",
+      "title": "Công ty Cổ phần Chứng khoán Vietcap",
+      "url": "https://www.vietcap.com.vn/trung-tam-phan-tich?link=phan-tich-ky-thuat"
+     },
+     {
+      "type": "text_result",
+      "domain": "storage.googleapis.com",
+      "ref_id": "turn1search14",
+      "snippet": "**myhsc — Trang 15** ... **Giao diện Biểu đồ Phân tích kỹ thuật trên nền tảng myhsc** Ảnh chụp màn hình giao diện biểu đồ",
+      "title": "# III. Giao dịch cổ phiếu",
+      "url": "https://storage.googleapis.com/storage-cweb/myhsc-user-guide/update-1005/user-guide-web.pdf"
+     },
+     {
+      "type": "text_result",
+      "domain": "funan.com.vn",
+      "ref_id": "turn1search5",
+      "snippet": "Không chỉ áp dụng cho chứng khoán, trường phái này cũng hiệu quả ở thị trường ngoại hối, hàng hóa, tiền kỹ thuật số,… Việc",
+      "title": "Phân tích kỹ thuật - Trả lời câu hỏi mua bán khi nào | CÔNG TY CỔ PHẦN CHỨNG KHOÁN FUNAN (FNS)",
+      "url": "https://funan.com.vn/vi/phan-tich-ky-thuat-tra-loi-cau-hoi-mua-ban-khi-nao.1101103"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.youtube.com",
+      "ref_id": "turn1youtube15",
+      "snippet": "# Hướng dẫn sử dụng công cụ phân tích kỹ thuật StockChart trên website Vietstock ... Công nghệ tiên tiến hàng đầu thế giới với",
+      "title": "Hướng dẫn sử dụng công cụ phân tích kỹ thuật StockChart trên website Vietstock - YouTube",
+      "url": "https://www.youtube.com/watch?v=x5HRzJdvmFc"
+     },
+     {
+      "type": "text_result",
+      "domain": "stockchart.vietstock.vn",
+      "ref_id": "turn1search6",
+      "snippet": "Sau khi vẽ các công cụ, chỉ báo lên đồ thị của một cổ phiếu, chỉ số… người dùng có thể lưu lại Bố cục",
+      "title": "Công cụ và Dữ liệu Phân tích kỹ thuật hàng đầu Việt Nam | VietstockFinance",
+      "url": "https://stockchart.vietstock.vn/"
+     },
+     {
+      "type": "text_result",
+      "domain": "easystock.vn",
+      "ref_id": "turn1search7",
+      "snippet": "Xem biểu đồ kỹ thuật & chỉ tiêu tài chính · hoặc đọc phân tích mới nhất → ... Điểm SBS (0–100) tổng hợp từ",
+      "title": "EasyStock — Chứng khoán đơn giản lắm",
+      "url": "https://easystock.vn/"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.phs.vn",
+      "ref_id": "turn1search8",
+      "snippet": "Với công cụ tìm kiếm không giới hạn của VietstockFinance, người dùng có thể dễ dàng thao tác tìm kiếm thông tin tài chính chỉ",
+      "title": "Công cụ tìm kiếm VietstockFinance",
+      "url": "https://www.phs.vn/tin-tuc/cong-cu-tim-kiem-vietstockfinance/6175101"
+     },
+     {
+      "type": "text_result",
+      "domain": "taichinhso.hvsvn.com",
+      "ref_id": "turn1search9",
+      "snippet": "25/08/2026 ... Tham gia một khóa học phân tích kỹ thuật bài bản là cách nhanh nhất giúp bạn tự chủ trong giao dịch, thay",
+      "title": "Khóa học phân tích kỹ thuật chứng khoán: Cẩm nang lựa chọn chương trình thực chiến cho người mới",
+      "url": "https://taichinhso.hvsvn.com/dau-tu/danh-cho-nguoi-moi-bat-dau/khoa-hoc-phan-tich-ky-thuat-chung-khoan"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.dsc.com.vn",
+      "ref_id": "turn1search10",
+      "snippet": "### Khóa học phân tích kỹ thuật VietStock Academy ... Từ 3-6 tháng để nắm vững kiến thức cơ bản và áp dụng vào giao",
+      "title": "Khóa học phân tích kỹ thuật chứng khoán cho người mới [2026]",
+      "url": "https://www.dsc.com.vn/kien-thuc/khoa-hoc-phan-tich-ky-thuat-chung-khoan"
+     },
+     {
+      "type": "text_result",
+      "domain": "nududo.vn",
+      "ref_id": "turn1search11",
+      "snippet": "Đánh giá tổng quan: Các khóa học Vietstock đáng tham khảo, đặc biệt với Nhà đầu tư muốn học theo chương trình có cấu trúc",
+      "title": "Khóa học chứng khoán Vietstock có tốt không?",
+      "url": "https://nududo.vn/khoa-hoc-chung-khoan-vietstock-co-tot-khong/"
+     },
+     {
+      "type": "text_result",
+      "domain": "storage.googleapis.com",
+      "ref_id": "turn1search16",
+      "snippet": "Báo cáo thường niên định dạng HTML cho phép nhà đầu tư có thể đọc online một cách thuận tiện, giúp mở rộng các giới",
+      "title": "# 3.2 Ảnh hưởng tích cực trên thị trường",
+      "url": "https://storage.googleapis.com/hsc-cweb/annual-report/2014/file-2015-04-10-4cf08f8c-3aad-485f-9b33-9c1dc8ea1e2b.pdf"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.tvsi.com.vn",
+      "ref_id": "turn1search17",
+      "snippet": "Sau khi nhập mã chứng khoán, khách hàng có thể vẽ các chỉ báo kỹ thuật, lưu lại biểu đồ, thiết lập các cài đặt",
+      "title": "Sau khi nhập mã chứng khoán, khách hàng có thể vẽ các chỉ báo kỹ thuật, lưu lại biểu đồ, thiết lập các cài đặt định dạng, chỉ báo của biểu đồ, xem biểu đồ toàn bộ màn hình khi click vào các chức năng tương ứng bên phải màn hình.",
+      "url": "https://www.tvsi.com.vn/TVSIDocument/TVSI-HDSD-iTrade-Home_PS.pdf"
+     },
+     {
+      "type": "text_result",
+      "domain": "cafef1.mediacdn.vn",
+      "ref_id": "turn1search18",
+      "snippet": "Thị trường phái sinh (TTPS) Việt Nam đã chính thức đi vào vận hành từ tháng 08 năm 2017 với sản phẩm đầu tiên là",
+      "title": "BÁO CÁO PHÁT TRIỂN BỀN VỮNG (tiếp theo)",
+      "url": "https://cafef1.mediacdn.vn/Images/Uploaded/DuLieuDownload/2018/HCM_18CN_BCTN.pdf"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.youtube.com",
+      "ref_id": "turn1youtube19",
+      "snippet": "🟣 Chứng khoán hôm nay | Nhận định thị trường chứng khoán tuần 27 đến 31-07-2026 🟣 ... ✅ Giới thiệu Khóa học phân tích",
+      "title": "Nhận định thị trường chứng khoán tuần 27 đến 31-07: Vnindex rơi hơn 100 điểm. Điểm bắt đáy tiềm năng - YouTube",
+      "url": "https://www.youtube.com/watch?v=G3r1WMIUq0c"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.reddit.com",
+      "ref_id": "turn1reddit20",
+      "snippet": "[Saturday April 11 2026] [+9 votes] ... Tôi vừa mới chia sẻ tài liệu phân tích kỹ thuật chứng khoán dài hạn, đã đánh bại",
+      "title": "Tài liệu phân tích kỹ thuật dài hạn đánh bại thị trường VN-Index",
+      "url": "https://www.reddit.com/r/phantichchungkhoanaz/comments/1sijm5q/t%C3%A0i_li%E1%BB%87u_ph%C3%A2n_t%C3%ADch_k%E1%BB%B9_thu%E1%BA%ADt_d%C3%A0i_h%E1%BA%A1n_%C4%91%C3%A1nh_b%E1%BA%A1i_th%E1%BB%8B/"
+     }
+    ]
+   }
+  },
+  {
+   "type": "item.started",
+   "item": {
+    "id": "exec-a6c57657-c584-424b-9f12-9d441c854c1b",
+    "type": "web_search",
+    "query": "",
+    "action": {
+     "type": "other"
+    }
+   }
+  },
+  {
+   "type": "item.completed",
+   "item": {
+    "id": "exec-a6c57657-c584-424b-9f12-9d441c854c1b",
+    "type": "web_search",
+    "query": "https://vietstock.vn/dao-tao.htm",
+    "action": {
+     "type": "open_page",
+     "url": "https://vietstock.vn/dao-tao.htm"
+    },
+    "results": [
+     {
+      "type": "text_result",
+      "ref_id": "turn2view0",
+      "title": "Internal Error"
+     },
+     {
+      "type": "text_result",
+      "domain": "pedia.vietstock.vn",
+      "ref_id": "turn2view1",
+      "snippet": "Total lines: 294",
+      "thumbnail_url": "https://images.openai.com/static-rsc-1/fTMKkcJQVa0KfT0jgmv8aoZVCENoGoT10QFbOh5A1AYTEzedlVEsswjNzde3Cql55gtckczzGdJjRYHqZzevOA",
+      "title": "Trang chủ VietStockPedia - Tra cứu thuật ngữ Kinh tế - Tài chính",
+      "url": "https://pedia.vietstock.vn/128/Chi-tieu-ve-kha-nang-sinh-loi"
+     }
+    ]
+   }
+  },
+  {
+   "type": "item.started",
+   "item": {
+    "id": "exec-0178b51f-d179-457d-93a1-1f62689e3f15",
+    "type": "web_search",
+    "query": "",
+    "action": {
+     "type": "other"
+    }
+   }
+  },
+  {
+   "type": "item.completed",
+   "item": {
+    "id": "exec-0178b51f-d179-457d-93a1-1f62689e3f15",
+    "type": "web_search",
+    "query": "",
+    "action": {
+     "type": "other"
+    },
+    "results": [
+     {
+      "type": "text_result",
+      "domain": "dichvu.vietstock.vn",
+      "ref_id": "turn3view0",
+      "snippet": "Total lines: 601",
+      "title": "dichvu.vietstock.vn",
+      "url": "https://dichvu.vietstock.vn/dao-tao/khoa-hoc-online---phan-tich-ky-thuat-ung-dung?index=51"
+     }
+    ]
+   }
+  },
+  {
+   "type": "item.completed",
+   "item": {
+    "id": "item_4",
+    "type": "agent_message",
+    "text": "**Nếu mục tiêu là học đọc biểu đồ để tự giao dịch cổ phiếu Việt Nam, mình nghiêng về khóa “Phân tích Kỹ thuật Ứng dụng” của Vietstock.** Nếu muốn nền tảng đầu tư rộng hơn, hãy cân nhắc SRTC.\n\n### 1. Vietstock — phù hợp học phân tích kỹ thuật chuyên biệt\n- **7 buổi online**, học trực tiếp với giảng viên.\n- Nội dung gồm xu hướng, hỗ trợ–kháng cự, khối lượng, MA, RSI, MACD, mẫu hình nến, Fibonacci…\n- Trang khóa học công bố **5 triệu đồng**, giảm còn **4,25 triệu** khi đóng trước ít nhất 10 ngày; video xem lại trong 3 tháng.\n- **Điểm cần cân nhắc:** nhiều nội dung trong 7 buổi, nên hỏi rõ có bài tập, chữa bài và hướng dẫn quản trị rủi ro không. Lịch trên các trang đang chưa đồng nhất, cần xác nhận đợt mới và học phí trước khi đóng tiền. [Thông tin khóa học Vietstock](https://dichvu.vietstock.vn/dao-tao/khoa-hoc-online---phan-tich-ky-thuat-ung-dung?index=51)\n\n### 2. SRTC — phù hợp học đầu tư bài bản, không chỉ biểu đồ\nKhóa **“Phân tích và đầu tư chứng khoán”** có **15 buổi, học phí 4 triệu đồng**, bao gồm rủi ro, kinh tế, định giá cổ phiếu–trái phiếu. Tuy nhiên, **phân tích kỹ thuật chỉ chiếm 2 buổi**, nên mình không ưu tiên nếu bạn chỉ muốn chuyên sâu kỹ thuật. [Chương trình SRTC](https://ad.srtc.org.vn/p/gioi-thieu-8-chuong-trinh-dao-tao-cap-chung-chi-chuyen-mon)\n\n### Trước khi chọn, nên kiểm tra\nMột khóa đáng tiền nên có:\n- Bài thực hành và người chữa bài.\n- Cách xác định điểm cắt lỗ, quy mô vị thế và kiểm nghiệm chiến lược trên dữ liệu quá khứ.\n- Phân tích cả giao dịch thất bại, không chỉ khoe lệnh thắng.\n- Không cam kết lợi nhuận hay biến lớp học thành nhóm “phím hàng”.\n\n**Đây là gợi ý dựa trên chương trình công khai, không phải đánh giá từ việc trực tiếp học thử.** Không khóa nào bảo đảm giao dịch có lãi.\n\nBạn mới bắt đầu hay đã biết đọc biểu đồ, và ngân sách học khoảng bao nhiêu?"
+   }
+  },
+  {
+   "type": "turn.completed",
+   "usage": {
+    "input_tokens": 117339,
+    "cached_input_tokens": 85760,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 867,
+    "reasoning_output_tokens": 0
+   }
+  }
+ ],
+ "thread_id": "01a216c5-ae70-7530-b14a-d36ee5d56d1e",
+ "error": ""
+}

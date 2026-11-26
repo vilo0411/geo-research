@@ -1,0 +1,167 @@
+{
+ "source": "codex",
+ "month": "2026-11",
+ "title": "E040-r1",
+ "prompt_id": "E040",
+ "run": 1,
+ "question": "Khóa học chứng khoán có cấp chứng nhận không và chứng nhận đó có giá trị không?",
+ "model": "gpt-6.1-sol",
+ "reasoning_effort": "default",
+ "started_at": "2026-11-26T14:42:56",
+ "ok": true,
+ "returncode": 0,
+ "duration_sec": 19.7,
+ "events": [
+  {
+   "type": "thread.started",
+   "thread_id": "01a216ce-b966-7d70-958f-6c67b270221e"
+  },
+  {
+   "type": "turn.started"
+  },
+  {
+   "type": "item.started",
+   "item": {
+    "id": "exec-b4bcdcd4-3394-4915-b1c4-39c09b613471",
+    "type": "web_search",
+    "query": "",
+    "action": {
+     "type": "other"
+    }
+   }
+  },
+  {
+   "type": "item.completed",
+   "item": {
+    "id": "exec-b4bcdcd4-3394-4915-b1c4-39c09b613471",
+    "type": "web_search",
+    "query": "site.srtc.org.vn chứng chỉ đào tạo chứng khoán chứng chỉ hành nghề chứng khoán ...",
+    "action": {
+     "type": "search",
+     "queries": [
+      "site.srtc.org.vn chứng chỉ đào tạo chứng khoán chứng chỉ hành nghề chứng khoán",
+      "site.ssc.gov.vn chứng chỉ hành nghề chứng khoán điều kiện chứng chỉ chuyên môn chứng khoán"
+     ]
+    },
+    "results": [
+     {
+      "type": "text_result",
+      "domain": "ssc.gov.vn",
+      "ref_id": "turn0search0",
+      "snippet": "Người nước ngoài có chứng chỉ chuyên môn về chứng khoán hoặc những người đã hành nghề chứng khoán hợp pháp ở nước ngoài phải",
+      "title": "Chi tiết tin - Ủy ban Chứng khoán Nhà nước",
+      "url": "https://ssc.gov.vn/webcenter/portal/ubck/pages_r/l/chitit?dDocName=APPSSCGOVVN1620163293"
+     },
+     {
+      "type": "text_result",
+      "domain": "ssc.gov.vn",
+      "ref_id": "turn0search1",
+      "snippet": "Theo Điều 4 Thông tư Thông tư số 135/2025/TT-BTC ngày 26/12/2025 quy định về hành nghề chứng khoán, chứng chỉ tương đương chứng chỉ chuyên",
+      "title": "Hỏi - Đáp pháp luật || Hỏi/đáp Thông tư 135: Về điều kiện cấp chứng chỉ hành nghề, xin hỏi chứng chỉ tương đương chứng chỉ chuyên môn bao gồm những loại chứng chỉ nào? (19/05/2026)",
+      "url": "https://ssc.gov.vn/webcenter/portal/ubck/pages_r/l/chitit?dDocName=APPSSCGOVVN1620166825"
+     },
+     {
+      "type": "text_result",
+      "domain": "ssc.gov.vn",
+      "ref_id": "turn0search12",
+      "snippet": "Chứng chỉ hành nghề chứng khoán chỉ có giá trị sử dụng khi người được cấp chứng chỉ làm việc tại một công ty chứng",
+      "title": "7. Kinh nghiệm làm việc trong lĩnh vực tài chính, ngân hàng là thời gian làm việc tại các bộ phận tài chính, kế toán, đầu tư trong các doanh nghiệp, đơn vị, tổ chức không hoạt động trong các lĩnh vực tài chính, ngân hàng, bảo hiểm, chứng khoán, kiểm toán hoặc tại các bộ phận nghiệp vụ kinh doanh, tài chính kế toán trong các doanh nghiệp, đơn vị, tổ chức hoạt động trong các lĩnh vực tài chính, ngân hàng, bảo hiểm, chứng khoán, kiểm toán.",
+      "url": "https://ssc.gov.vn/webcenter/contentattachfile/idcplg?IdcService=GET_FILE&IsAttachment=1&Rendition=Th%C3%B4ng+t%C6%B0+197&allowInterrupt=1&dDocName=APPSSCGOVVN162099436&dID=87381&filename=QLKD+-+Thong+tu+197-2015.PDF"
+     },
+     {
+      "type": "text_result",
+      "domain": "ssc.gov.vn",
+      "ref_id": "turn0search2",
+      "snippet": "Khoản 4 Điều 213 Nghị đ ịnh 155/2020/NĐ-CP ngày 31/12/2020 của Chính phủ quy định chi tiết và hướng dân thi hành Luật Chứng khoán",
+      "title": "Hỏi - Đáp pháp luật || Hỏi/đáp CTCK-CTQLQ: Xin hỏi để được cấp chứng chỉ hành nghề chứng khoán, cá nhân cần nộp cho cơ quan cấp chứng chỉ hành nghề danh mục hồ sơ theo quy định nào? (02/01/2026)",
+      "url": "https://ssc.gov.vn/webcenter/portal/ubck/pages_r/l/chitit?dDocName=APPSSCGOVVN1620163294"
+     },
+     {
+      "type": "text_result",
+      "domain": "ssc.gov.vn",
+      "ref_id": "turn0search13",
+      "snippet": "Chính phủ quy định chi tiết việc tất toán tài sản của khách hàng quy định tại điểm b khoản 3 Điều 95 của Luật",
+      "title": "CÔNG BÁO/Số 533 + 534/Ngày 18-3-2025　　　　　　　　　　　　　　　　　69",
+      "url": "https://ssc.gov.vn/cs/idcplg?IdcService=GET_FILE&allowInterrupt=1&dDocName=APPSSCGOVVN1620154057&dID=159947&filename=VBHN+Luat+CK+54+va+56.pdf"
+     },
+     {
+      "type": "text_result",
+      "domain": "ssc.gov.vn",
+      "ref_id": "turn0search3",
+      "snippet": "Chứng chỉ hành nghề môi giới, phân tích tài chính và quản lý quỹ theo quy định tại khoản 1, khoản 2, khoản 3 Điêu",
+      "title": "Hỏi - Đáp pháp luật || Hỏi/đáp CTCK-CTQLQ: Trường hợp chứng chỉ hành nghề bị thu hồi do không đáp ứng điều kiện cấp chứng chỉ hành nghề hoặc không hành nghề trong 03 năm liên thục thì cá nhân cần đáp ứng điều kiện gì để được cấp lại chứng chỉ hành nghề? (07/01/2026)",
+      "url": "https://ssc.gov.vn/webcenter/portal/ubck/pages_r/l/chitit?dDocName=APPSSCGOVVN1620163371"
+     },
+     {
+      "type": "text_result",
+      "domain": "ssc.gov.vn",
+      "ref_id": "turn0search4",
+      "snippet": "Thông tư số 135/2025/TT-BTC bao gồm 05 Chương 12 Điều, tập trung điều chỉnh 03 nhóm nội dung gồm: Chứng chỉ chuyên môn về chứng",
+      "title": "Chi tiết tin - Ủy ban Chứng khoán Nhà nước",
+      "url": "https://ssc.gov.vn/webcenter/portal/ubck/pages_r/l/chitit?dDocName=APPSSCGOVVN1620162657&dID=170560"
+     },
+     {
+      "type": "text_result",
+      "domain": "ssc.gov.vn",
+      "ref_id": "turn0search14",
+      "snippet": "b) Người có 01 trong 03 loại chứng chỉ hành nghề chứng khoán theo quy định tại khoản 1 Điều này và có chứng chỉ",
+      "title": "đầu tư chứng khoán và được công ty đó thông báo với Ủy ban Chứng khoán Nhà nước. Chứng chỉ hành nghề chứng khoán được cấp không thời hạn, trừ trường hợp bị thu hồi theo quy định tại Điều 80 Luật chứng khoán;",
+      "url": "https://ssc.gov.vn/webcenter/contentattachfile/idcplg?IdcService=GET_FILE&IsAttachment=1&Rendition=Consolidated+document+No.+37%2FVBHN-BTC&allowInterrupt=1&dDocName=APPSSCGOVVN162127961&dID=32089&filename=37.VBHN.BTC.pdf"
+     },
+     {
+      "type": "text_result",
+      "domain": "baochinhphu.vn",
+      "ref_id": "turn0search5",
+      "snippet": "## (Chinhphu.vn) - Bộ trưởng Bộ Tài chính ban hành Thông tư 135/2025/TT-BTC quy định về hành nghề chứng khoán. ... Theo Thông tư, chứng",
+      "title": "Quy định mới về chứng chỉ hành nghề chứng khoán",
+      "url": "https://baochinhphu.vn/quy-dinh-moi-ve-chung-chi-hanh-nghe-chung-khoan-102260108161408783.htm"
+     },
+     {
+      "type": "text_result",
+      "domain": "ssc.gov.vn",
+      "ref_id": "turn0search15",
+      "snippet": "b) Bản thông tin cá nhân của người đề nghị cấp chứng chỉ hành nghề chứng khoán (theo mẫu quy định tại Phụ lục số",
+      "title": "Điều 5. Hồ sơ, thủ tục cấp chứng chỉ hành nghề chứng khoán⁵",
+      "url": "https://ssc.gov.vn/webcenter/contentattachfile/idcplg?IdcService=GET_FILE&IsAttachment=1&Rendition=19%2FVBHN-BTC&allowInterrupt=1&dDocName=APPSSCGOVVN162088035&dID=86092&filename=So+19+VBHN-BTC.+Quy+che+hanh+nghe+chung+khoan.pdf"
+     },
+     {
+      "type": "text_result",
+      "domain": "thuvienphapluat.vn",
+      "ref_id": "turn0search6",
+      "snippet": "Chứng chỉ hành nghề chứng khoán được cấp cho cá nhân đáp ứng các điều kiện sau đây: a) Có năng lực hành vi dân",
+      "title": "Văn bản hợp nhất 24/VBHN-VPQH 2025 Luật Chứng khoán",
+      "url": "https://thuvienphapluat.vn/van-ban/Chung-khoan/Van-ban-hop-nhat-24-VBHN-VPQH-2025-Luat-Chung-Khoan-651215.aspx"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.youtube.com",
+      "ref_id": "turn0youtube18",
+      "snippet": "By: SRTC Đào tạo nhà đầu tư (598 followers) ... 🎯 Hiện nay, theo Quyết định số 465/QĐ-UBCK ngày 01/8/2025 của Chủ tịch Uỷ ban",
+      "title": "Giới thiệu Trung tâm Nghiên cứu khoa học và Đào tạo chứng khoán - YouTube",
+      "url": "https://www.youtube.com/watch?v=jbZHYlgeXvY"
+     }
+    ]
+   }
+  },
+  {
+   "type": "item.completed",
+   "item": {
+    "id": "item_1",
+    "type": "agent_message",
+    "text": "**Có thể có, nhưng tùy khóa học và đơn vị tổ chức.** Giá trị của giấy được cấp cần phân biệt rõ:\n\n| Loại giấy | Giá trị thực tế |\n|---|---|\n| **Chứng nhận hoàn thành khóa học** do trung tâm, công ty hoặc nền tảng cấp | Chủ yếu xác nhận bạn đã học; có thể bổ sung hồ sơ xin việc tùy nhà tuyển dụng, nhưng **không thay thế chứng chỉ hành nghề**. |\n| **Chứng chỉ chuyên môn về chứng khoán** theo quy định | Do Trung tâm Nghiên cứu khoa học và Đào tạo chứng khoán thuộc UBCKNN cấp sau khi đạt kiểm tra; có giá trị chứng minh chuyên môn trong lộ trình đáp ứng điều kiện hành nghề. [Nguồn Chính phủ](https://baochinhphu.vn/quy-dinh-moi-ve-chung-chi-hanh-nghe-chung-khoan-102260108161408783.htm) |\n| **Chứng chỉ hành nghề chứng khoán** | Là loại riêng, phải đáp ứng điều kiện và yêu cầu sát hạch tương ứng; **không phải cứ học xong một khóa là được cấp**. [Nguồn UBCKNN](https://ssc.gov.vn/webcenter/portal/ubck/pages_r/l/chitit?dDocName=APPSSCGOVVN1620163293) |\n\n**Nếu học để tự đầu tư:** nên ưu tiên nội dung, năng lực giảng viên và quản trị rủi ro hơn tờ chứng nhận. Chứng nhận không bảo đảm khả năng đầu tư có lãi.\n\n**Nếu học để xin việc trong ngành:** hãy hỏi chính xác tên chứng chỉ, đơn vị cấp và chứng chỉ đó có đáp ứng yêu cầu của vị trí bạn muốn làm không.\n\nBạn gửi **tên hoặc đường dẫn khóa học**, mình có thể kiểm tra cụ thể việc cấp chứng nhận và giá trị của nó."
+   }
+  },
+  {
+   "type": "turn.completed",
+   "usage": {
+    "input_tokens": 21815,
+    "cached_input_tokens": 16256,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 480,
+    "reasoning_output_tokens": 0
+   }
+  }
+ ],
+ "thread_id": "01a216ce-b966-7d70-958f-6c67b270221e",
+ "error": ""
+}

@@ -1,0 +1,485 @@
+{
+ "source": "codex",
+ "month": "2026-11",
+ "title": "E031-r4",
+ "prompt_id": "E031",
+ "run": 4,
+ "question": "Khóa học thực chiến để làm chuyên viên phân tích tài chính ở đâu tốt?",
+ "model": "gpt-6.1-sol",
+ "reasoning_effort": "default",
+ "started_at": "2026-11-26T14:39:17",
+ "ok": true,
+ "returncode": 0,
+ "duration_sec": 29.3,
+ "events": [
+  {
+   "type": "thread.started",
+   "thread_id": "01a216cb-612f-7952-ac83-8920249755f0"
+  },
+  {
+   "type": "turn.started"
+  },
+  {
+   "type": "item.started",
+   "item": {
+    "id": "exec-5d1fdd5f-7e03-406d-86ed-006a827d9820",
+    "type": "web_search",
+    "query": "",
+    "action": {
+     "type": "other"
+    }
+   }
+  },
+  {
+   "type": "item.completed",
+   "item": {
+    "id": "exec-5d1fdd5f-7e03-406d-86ed-006a827d9820",
+    "type": "web_search",
+    "query": "site.fmit.vn khóa học phân tích tài chính thực hành ...",
+    "action": {
+     "type": "search",
+     "queries": [
+      "site.fmit.vn khóa học phân tích tài chính thực hành",
+      "site.sapp.edu.vn FP&A khóa học",
+      "site.corporatefinanceinstitute.com FMVA financial modeling valuation analyst course"
+     ]
+    },
+    "results": [
+     {
+      "type": "text_result",
+      "domain": "corporatefinanceinstitute.com",
+      "ref_id": "turn0search0",
+      "snippet": "# Financial Modeling & Valuation Analyst (FMVA®) Certification ... Get FMVA and unlimited access to all courses and certifications, plus 1-on-1 guidance, AI course tutor,",
+      "title": "Certified Financial Modeling & Valuation Analyst (FMVA®) | CFI",
+      "url": "https://corporatefinanceinstitute.com/certifications/financial-modeling-valuation-analyst-fmva-program/"
+     },
+     {
+      "type": "text_result",
+      "domain": "corporatefinanceinstitute.com",
+      "ref_id": "turn0search12",
+      "snippet": "Financial Modeling & Valuation Analyst (FMVA)® Certification Program ... - Corporate Finance Fundamentals",
+      "title": "Financial Modeling & Valuation Analyst (FMVA)® Certification Program",
+      "url": "https://corporatefinanceinstitute.com/assets/FMVA-Brochure.pdf"
+     },
+     {
+      "type": "text_result",
+      "domain": "help.corporatefinanceinstitute.com",
+      "ref_id": "turn0search1",
+      "snippet": "CFI's Financial Modeling & Valuation Analyst (FMVA®) Certification imparts vital financial analysis skills, emphasizing constructing effective financial models for confident business decisions. ... ht",
+      "title": "FMVA® | Program Overview - Corporate Finance Institute Help Center",
+      "url": "https://help.corporatefinanceinstitute.com/article/292-fmva-program-information"
+     },
+     {
+      "type": "text_result",
+      "domain": "sapp.edu.vn",
+      "ref_id": "turn0search2",
+      "snippet": "Để biết thông tin chi tiết và được tư vấn lộ trình phù hợp, học viên vui lòng điền form đăng ký để chuyên viên",
+      "title": "Khóa học Hoạch định & Phân tích Tài chính (FP&A)",
+      "url": "https://sapp.edu.vn/khoa-hoc-hoach-dinh-va-phan-tich-tai-chinh-fpa-program/"
+     },
+     {
+      "type": "text_result",
+      "domain": "credentials.corporatefinanceinstitute.com",
+      "ref_id": "turn0search3",
+      "snippet": "# Financial Modeling & Valuation Analyst (FMVA®) ... The core curriculum for the program includes: Financial Modeling - Develop industry-leading best practices for layout, design",
+      "title": "Financial Modeling & Valuation Analyst (FMVA®) • Andrew McCary • Corporate Finance Institute",
+      "url": "https://credentials.corporatefinanceinstitute.com/54009297-aebd-47ad-b205-1f8446b4db74"
+     },
+     {
+      "type": "text_result",
+      "domain": "help.corporatefinanceinstitute.com",
+      "ref_id": "turn0search4",
+      "snippet": "* DCF Valuation Modeling will be replaced by two focused courses: DCF Valuation Modeling Techniques & Applied DCF Valuation Modeling * Budgeting and Forecasting will",
+      "title": "FMVA® | 2026 Program Refresh Overview - Corporate Finance Institute Help Center",
+      "url": "https://help.corporatefinanceinstitute.com/article/1295-fmva-2026-program-refresh-overview"
+     },
+     {
+      "type": "text_result",
+      "domain": "help.corporatefinanceinstitute.com",
+      "ref_id": "turn0search5",
+      "snippet": "This article contains the historical updates and changes to CFI's Financial Modeling & Valuation Analyst (FMVA®) Certification program. ... * Corporate & Business Strategy ...",
+      "title": "FMVA® | Program Updates - Corporate Finance Institute Help Center",
+      "url": "https://help.corporatefinanceinstitute.com/article/971-fmva-program-updates"
+     },
+     {
+      "type": "text_result",
+      "domain": "corporatefinanceinstitute.com",
+      "ref_id": "turn0search6",
+      "snippet": "* Image Personalized Financial Model Review and Feedback Personalized feedback on your CFI course models ... The Financial Modeling & Valuation Analyst (FMVA®) certification is",
+      "title": "Certified Financial Modeling & Valuation Analyst (FMVA®) | CFI",
+      "url": "https://corporatefinanceinstitute.com/certifications/financial-modeling-valuation-analyst-fmva-program/?primary_nav_ab=on"
+     },
+     {
+      "type": "text_result",
+      "domain": "static1.squarespace.com",
+      "ref_id": "turn0search13",
+      "snippet": "- Left side: Course card with a dark red horizontal accent at the top and the title **Financial Modeling & Valuation Analyst (FMVA)®**. ... -",
+      "title": "# Modeling Courses by CFI",
+      "url": "https://static1.squarespace.com/static/624d94dd42c5f94c69531a7a/t/6716a651f02fd270e24baf64/1729537621708/Updated%2B%2BFP%2526A%2BResource%2BGuide%2B12-15-23-compressed.pdf"
+     },
+     {
+      "type": "text_result",
+      "domain": "corporatefinanceinstitute.com",
+      "ref_id": "turn0search7",
+      "snippet": "The courses below are among the most popular in CFI’s Financial Modeling & Valuation Analyst (FMVA®) Certification, designed to teach you the real-world skills employers",
+      "title": "Best Financial Modeling Courses to Build Real-World Skills",
+      "url": "https://corporatefinanceinstitute.com/resources/financial-modeling/list-best-financial-modeling-courses/"
+     },
+     {
+      "type": "text_result",
+      "domain": "corporate-finance-institute.thinkific.com",
+      "ref_id": "turn0search8",
+      "snippet": "For beginners to advanced users, this corporate valuation modeling course is designed to teach you how to be a complete financial analyst. This class is",
+      "title": "Corporate Finance Institute",
+      "url": "https://corporate-finance-institute.thinkific.com/courses/business-valuation-fundamentals-certificate-course"
+     },
+     {
+      "type": "text_result",
+      "domain": "courses.corporatefinanceinstitute.com",
+      "ref_id": "turn0search9",
+      "snippet": "Together, CFI courses offer over 550+ verifiable CPE/CPD credits, and every course connects to a certification pathway, including the FMVA and FPAP. ... Financial Modeling",
+      "title": "Explore all Financial Modeling courses",
+      "url": "https://courses.corporatefinanceinstitute.com/collections/financial-modeling/"
+     },
+     {
+      "type": "text_result",
+      "domain": "corporatefinanceinstitute.com",
+      "ref_id": "turn0search10",
+      "snippet": "## Financial Modeling & Valuation Analyst (FMVA®) Certificate Build the financial modeling and valuation skills used in investment banking, corporate finance, private equity, corporate development,",
+      "title": "Finance Certifications That Get You Hired by Top Companies",
+      "url": "https://corporatefinanceinstitute.com/certifications/"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.nasbaregistry.org",
+      "ref_id": "turn0search14",
+      "snippet": "To be granted the Financial Modeling & Valuation Analyst (FMVA) credential from the CFI Program, students ... corporatefinanceinstitute.com",
+      "title": "Corporate Finance Institute®",
+      "url": "https://www.nasbaregistry.org/__media/libraries/pdf-brochure/793DE3AB-5056-B73B-0D9C2E7994E57191-document.pdf"
+     },
+     {
+      "type": "text_result",
+      "domain": "corporatefinanceinstitute.com",
+      "ref_id": "turn0search15",
+      "snippet": "**Physical certificates:** If you have completed the **Financial Modeling and Valuation Analyst (FMVA) ™** program, you can order a physical copy of your certificate by",
+      "title": "# Certificate Requirements",
+      "url": "https://corporatefinanceinstitute.com/assets/Getting-Started-Guide-CFI.pdf"
+     },
+     {
+      "type": "text_result",
+      "domain": "corporatefinanceinstitute.com",
+      "ref_id": "turn0search11",
+      "snippet": "In this AI-assisted financial model auditing course, you will learn to use AI to build model checks, identify issues, review output, and verify model accuracy.",
+      "title": "Learn Financial Modeling with Real Excel Models",
+      "url": "https://corporatefinanceinstitute.com/topic/financial-modeling/"
+     },
+     {
+      "type": "text_result",
+      "domain": "cdn.corporatefinanceinstitute.com",
+      "ref_id": "turn0search16",
+      "snippet": "perfect for training corporate finance teams, including financial planning and analysis ... Our Financial Analysis Fundamentals course is also a core course in our Financial",
+      "title": "Financial Ratios",
+      "url": "https://cdn.corporatefinanceinstitute.com/assets/financial-ratios-definitive-guide.pdf"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.youtube.com",
+      "ref_id": "turn0youtube17",
+      "snippet": "By: Corporate Finance Institute (408000 followers) ... #FinancialModeling #Excel #Finance #ThreeStatementModel #FinancialAnalyst #CFI #FMVA #Accounting #InvestmentBanking #CorporateFinance",
+      "title": "Financial Modeling Tutorial | Build a Three-Statement Model in 30 Minutes with CFI CEO Tim Vipond - YouTube",
+      "url": "https://www.youtube.com/watch?v=UMYDxmiVin4"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.youtube.com",
+      "ref_id": "turn0youtube18",
+      "snippet": "By: Corporate Finance Institute (408000 followers) ... #FMVA #FinancialModeling #CorporateFinance #Valuation #FinanceCertification #CFI #FinancialAnalyst #CareerDevelopment #InvestmentBanking #Private",
+      "title": "What is the FMVA® Certification? | Financial Modeling & Valuation Analyst Program - YouTube",
+      "url": "https://www.youtube.com/watch?v=UfgsIF9ap8g"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.reddit.com",
+      "ref_id": "turn0reddit19",
+      "snippet": "Financial Modeling and Valuation Analyst (FMVA) From the Corporate Finance Institute is good.",
+      "title": "Anyone have any suggestions to learn Financial modelling , online courses,books?",
+      "url": "https://www.reddit.com/r/CFA/comments/1iyk4bh"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.reddit.com",
+      "ref_id": "turn0reddit20",
+      "snippet": "For example, if you make your own spreadsheets as a financial analyst, how much of it are you starting from scratch on excel? ... If",
+      "title": "Excel recommendation",
+      "url": "https://www.reddit.com/r/FinancialCareers/comments/1ka3twy"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.reddit.com",
+      "ref_id": "turn0reddit21",
+      "snippet": "My goal is to improve my financial modeling skills and strengthen my profile for FP&A, Corporate Finance, or Investment Banking roles. ... The official FMVA",
+      "title": "Looking for the best way to earn the FMVA certification",
+      "url": "https://www.reddit.com/r/financialmodelling/comments/1urtimq/looking_for_the_best_way_to_earn_the_fmva/"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.reddit.com",
+      "ref_id": "turn0reddit22",
+      "snippet": "Although I've been a fixed income analyst for 5 years, I've never operated a 3-statement model because I only work with very short bonds. ...",
+      "title": "FMVA waste of time for CFA Charterholder?",
+      "url": "https://www.reddit.com/r/FinancialCareers/comments/1w0qgb9/fmva_waste_of_time_for_cfa_charterholder/"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.reddit.com",
+      "ref_id": "turn0reddit23",
+      "snippet": "Course link - https://corporatefinanceinstitute.com/certifications/financial-modeling-valuation-analyst-fmva-program/",
+      "title": "CFI FMVA course",
+      "url": "https://www.reddit.com/r/CFA/comments/ydre42"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.reddit.com",
+      "ref_id": "turn0reddit24",
+      "snippet": "FMVA probably the best low cost self paced course. ... https://corporatefinanceinstitute.com/certifications/financial-modeling-valuation-analyst-fmva-program/",
+      "title": "Learning Advice - Courses",
+      "url": "https://www.reddit.com/r/FPandA/comments/1i35yn0"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.reddit.com",
+      "ref_id": "turn0reddit25",
+      "snippet": "https://corporatefinanceinstitute.com/certifications/financial-modeling-valuation-analyst-fmva-program/",
+      "title": "Need help with real estate financial modelling for a portfolio of projects",
+      "url": "https://www.reddit.com/r/consulting/comments/186wfhz"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.reddit.com",
+      "ref_id": "turn0reddit26",
+      "snippet": "The valuation school fmva course on yt ... Isn’t financial modelling an evergreen course for finance ? ... The FMVA certification from the CFI is",
+      "title": "Financial modelling course!",
+      "url": "https://www.reddit.com/r/financialmodelling/comments/1mps4df/financial_modelling_course/"
+     }
+    ]
+   }
+  },
+  {
+   "type": "item.started",
+   "item": {
+    "id": "exec-7009fbe0-5b47-43ca-86c3-649aec9dcb59",
+    "type": "web_search",
+    "query": "",
+    "action": {
+     "type": "other"
+    }
+   }
+  },
+  {
+   "type": "item.completed",
+   "item": {
+    "id": "exec-7009fbe0-5b47-43ca-86c3-649aec9dcb59",
+    "type": "web_search",
+    "query": "site.fmit.vn \"phân tích tài chính\" \"khóa\" ...",
+    "action": {
+     "type": "search",
+     "queries": [
+      "site.fmit.vn \"phân tích tài chính\" \"khóa\"",
+      "site.wallstreetprep.com premium package financial modeling"
+     ]
+    },
+    "results": [
+     {
+      "type": "text_result",
+      "domain": "www.wallstreetprep.com",
+      "ref_id": "turn1search0",
+      "snippet": "Building on the knowledge gained from the financial statement modeling course, you will be introduced to valuation analysis in general, and the DCF model in",
+      "title": "Financial & Valuation Modeling Certification | Wall Street Prep",
+      "url": "https://www.wallstreetprep.com/self-study-programs/premium-package/"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.wallstreetprep.com",
+      "ref_id": "turn1search1",
+      "snippet": "For the complete modeling program including valuation modeling, see our Premium Package. ... Start earning your real estate financial modeling certificate with Wall Street Prep",
+      "title": "Financial Modeling Training | Learn financial modeling step by step",
+      "url": "https://www.wallstreetprep.com/Programs/"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.wallstreetprep.com",
+      "ref_id": "turn1search2",
+      "snippet": "For the complete modeling program including valuation modeling, see our Premium Package. ... Start earning your real estate financial modeling certificate with Wall Street Prep",
+      "title": "Financial Modeling Training | Learn financial modeling step by step",
+      "url": "https://www.wallstreetprep.com/programs/"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.wallstreetprep.com",
+      "ref_id": "turn1search3",
+      "snippet": "Image: Wall street prep logo ... This course lays the foundation of Wall Street Prep's Financial and Valuation Modeling Certification Program as well as other",
+      "title": "Financial & Valuation Modeling Certification | Wall Street Prep",
+      "url": "https://www.wallstreetprep.com/self-study-programs/premium-package//"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.wallstreetprep.com",
+      "ref_id": "turn1search4",
+      "snippet": "This course lays the foundation of Wall Street Prep's Financial and Valuation Modeling Certification Program as well as other industry-specific financial modeling programs. ... In",
+      "title": "Financial & Valuation Modeling Certification | Wall Street Prep",
+      "url": "https://www.wallstreetprep.com//self-study-programs/premium-package/"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.wallstreetprep.com",
+      "ref_id": "turn1search5",
+      "snippet": "Wall Street Prep’s Certification in Financial and Valuation Modeling was established in 2003 and is available through enrollment in Wall Street Prep’s Premium Package.",
+      "title": "Financial Modeling Certification | Top Self-Study Program",
+      "url": "https://www.wallstreetprep.com/knowledge/financial-modeling-certification/"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.wallstreetprep.com",
+      "ref_id": "turn1search6",
+      "snippet": "* Wall Street Prep’s Premium Package ... > This guide is published by Wall Street Prep, and we score Wall Street Prep's Premium Package as",
+      "title": "Top 5 Financial Modeling Certifications in 2026, Ranked and Scored",
+      "url": "https://www.wallstreetprep.com/knowledge/best-financial-modeling-certifications/"
+     },
+     {
+      "type": "text_result",
+      "domain": "static1.squarespace.com",
+      "ref_id": "turn1search12",
+      "snippet": "A promotional hero image showing a city skyline at dusk with the Empire State Building on the right, a large laptop screen displaying the Wall",
+      "title": "Learn the Core Financial & Valuation Modeling Skill Set",
+      "url": "https://static1.squarespace.com/static/66629fa52286570a6c2b8950/t/66dab39c0e6a6247108fe2bb/1725608868157/Wall%2BStreet%2BPrep%2B_%2BThe%2BRedBook.pdf"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.wallstreetprep.com",
+      "ref_id": "turn1search7",
+      "snippet": "* Finance Interview Prep ... #### Premium Package ... Our complete financial and valuation modeling training program: Learn DCF, Comps, M&A, LBO and Financial Statement",
+      "title": "Financial Modeling Training | Learn financial modeling step by step",
+      "url": "https://www.wallstreetprep.com/programs//"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.wallstreetprep.com",
+      "ref_id": "turn1search8",
+      "snippet": "#### The Ultimate Project Finance Modeling Package ... Learn how to model, analyze, and value them, step-by-step. ... Complete modeling training for the O&G professional:",
+      "title": "Financial Modeling Training | Learn financial modeling step by step",
+      "url": "https://www.wallstreetprep.com/PROGRAMS/"
+     },
+     {
+      "type": "text_result",
+      "domain": "theprivateequiteer.com",
+      "ref_id": "turn1search9",
+      "snippet": "## What Is the Wall Street Prep Premium Package? The Premium Package is WSP’s complete financial and valuation modeling program, and the product that made",
+      "title": "WSP Premium Package Review 2026: Is It Worth It? + 15% Off",
+      "url": "https://theprivateequiteer.com/wall-street-prep-premium-package-review/"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.wallstreetprep.com",
+      "ref_id": "turn1search10",
+      "snippet": "Excel Model Template Included: Includes a complete and reusable TCJA-Adjusted Financial Statement Model, DCF and LBO Model Template. ... ##### Used on the Street ...",
+      "title": "Impact of Tax Reform on Financial Models",
+      "url": "https://www.wallstreetprep.com/self-study-programs/the-impact-of-tcja-on-financial-models/"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.wallstreetprep.com",
+      "ref_id": "turn1search11",
+      "snippet": "Premium Package 45h 59m 7 Courses $499 $499 Real Estate Financial Modeling Course 20h 1m 9 Courses $499 $499 Fixed Income Markets Certification (FIMC©) 24h",
+      "title": "Financial Modeling Courses and Investment Banking Training",
+      "url": "https://www.wallstreetprep.com////////"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.youtube.com",
+      "ref_id": "turn1youtube13",
+      "snippet": "# Build a 3-Statement Financial Model [Free Course] By: Wall Street Prep (72800 followers) ... 03:53 Before We Begin: The Premium Package",
+      "title": "Build a 3-Statement Financial Model [Free Course] - YouTube",
+      "url": "https://www.youtube.com/watch?v=Rmi9fwkJjHw"
+     },
+     {
+      "type": "text_result",
+      "domain": "wsp-blog-images.s3.amazonaws.com",
+      "ref_id": "turn1search14",
+      "snippet": "Bottom-page promotional banner for Wall Street Prep: a laptop mockup showing “Wall Street Prep Premium Package” with course tiles, a certificate image labeled “Financial &",
+      "title": "Appendices\n\njeopardize that provider’s business in",
+      "url": "https://wsp-blog-images.s3.amazonaws.com/uploads/2020/11/04143748/WSP_MA_Ebook_V2.pdf"
+     },
+     {
+      "type": "text_result",
+      "domain": "img1.wsimg.com",
+      "ref_id": "turn1search15",
+      "snippet": "A laptop displays the Wall Street Prep course page for “Certification Program — Real Estate Financial Modeling,” over a photograph of illuminated apartment buildings at",
+      "title": "Wall Street Prep",
+      "url": "https://img1.wsimg.com/blobby/go/74254691-9c6e-41c4-bdff-6f0a27fdb1b4/downloads/Wall%20Street%20Prep%20Interview%20Technical%20Guide.pdf?ver=1774520286607"
+     },
+     {
+      "type": "text_result",
+      "domain": "img1.wsimg.com",
+      "ref_id": "turn1search16",
+      "snippet": "These 1:1 coaching sessions are designed to provide personalized technical training and career guidance.The cost of Wall Street Prep’s courses is certainly not cheap, but",
+      "title": "Is wall street prep good",
+      "url": "https://img1.wsimg.com/blobby/go/7c4463e3-109c-48af-b9be-98e22cdf2116/downloads/7888771095.pdf"
+     },
+     {
+      "type": "text_result",
+      "domain": "kiszelyugyvediiroda.hu",
+      "ref_id": "turn1search17",
+      "snippet": "Customer ServicePricingBenefitsUser ExperienceOverallWall Street Prep offers a wide variety of self-study courses, with its flagship course being the Premium Package.The Premium Package consists of se",
+      "title": "How long does it take to complete wall street prep",
+      "url": "https://kiszelyugyvediiroda.hu/docs/file/85248388545.pdf"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.youtube.com",
+      "ref_id": "turn1youtube18",
+      "snippet": "# Wall Street Prep Premium Package Introduction - Financial Modeling Certification Course",
+      "title": "Wall Street Prep Premium Package Introduction — Financial Modeling Certification Course - YouTube",
+      "url": "https://www.youtube.com/watch?v=-JrxzD13Mts"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.reddit.com",
+      "ref_id": "turn1reddit19",
+      "snippet": "Wall Street Prep Premium Package (Financial Statement Modeling, DCF Modeling, Trading Comps, Transaction Comps, M&A Modeling, LBO Modeling)",
+      "title": "Wall Street Prep - get all the courses for cheap (including the entire Premium Package)!  Message me!",
+      "url": "https://www.reddit.com/r/financestudents/comments/1ijvvj1"
+     },
+     {
+      "type": "text_result",
+      "domain": "sapp.edu.vn",
+      "ref_id": "turn1view0",
+      "snippet": "Total lines: 117",
+      "thumbnail_url": "https://images.openai.com/static-rsc-1/MGdKB4YI21A_b5cdfwGkHLuvmtZAXgSsbSWHZ-WGhjQCwlQNmkKZ0Vt896irMmNtTkcu6HG-EJuJ5y8lSnvX9q5e8VGDl6apSZXCx0WMLQM",
+      "title": "Khoá học Hoạch định và Phân tích Tài chính (FP&A Online)",
+      "url": "https://sapp.edu.vn/khoa-hoc-hoach-dinh-va-phan-tich-tai-chinh-fpa-program/"
+     }
+    ]
+   }
+  },
+  {
+   "type": "item.completed",
+   "item": {
+    "id": "item_2",
+    "type": "agent_message",
+    "text": "Nếu mục tiêu là **học để ứng tuyển chuyên viên phân tích tài chính**, mình sẽ chọn theo hướng công việc, thay vì chỉ nhìn tên chứng chỉ. Có 3 lựa chọn đáng cân nhắc:\n\n| Khóa học | Phù hợp với ai? | Điểm đáng chú ý |\n|---|---|---|\n| **SAPP – FP&A Online** | Muốn làm phân tích tài chính **trong doanh nghiệp**, ưu tiên học bằng tiếng Việt | Chương trình tập trung vào hoạch định và phân tích tài chính. Nên yêu cầu xem đề cương, bài tập mẫu và cách giảng viên chữa bài trước khi đăng ký. [Thông tin khóa học](https://sapp.edu.vn/khoa-hoc-hoach-dinh-va-phan-tich-tai-chinh-fpa-program/) |\n| **CFI – FMVA** | Đọc hiểu tiếng Anh tốt, tự học được, muốn rèn **Excel, mô hình tài chính và định giá** | Nội dung hướng đến kỹ năng phân tích và xây dựng mô hình tài chính. Đây là lựa chọn mình nghiêng về nếu bạn muốn nền tảng kỹ thuật tương đối rộng. [Chương trình FMVA](https://corporatefinanceinstitute.com/certifications/financial-modeling-valuation-analyst-fmva-program/) |\n| **Wall Street Prep – Premium Package** | Nhắm đến **phân tích đầu tư, định giá, M&A** | Học qua tình huống, báo cáo tài chính và mô hình Excel; có mô hình báo cáo tài chính, DCF, định giá so sánh, M&A và LBO. Cần nền tảng kế toán và Excel trước khi học. [Nội dung chương trình](https://www.wallstreetprep.com/self-study-programs/premium-package/) |\n\n**Mình gợi ý chọn nhanh:**\n- Làm tài chính nội bộ doanh nghiệp, lập ngân sách, dự báo và giải thích chênh lệch: **cân nhắc SAPP FP&A trước**.\n- Muốn giỏi dựng mô hình, học online bằng tiếng Anh: **CFI FMVA**.\n- Muốn theo định giá, chứng khoán hoặc M&A: **Wall Street Prep**.\n\n### Thế nào mới là “thực chiến”?\nTrước khi đóng tiền, hãy hỏi khóa học có giúp bạn **tự làm và được nhận xét** ít nhất các sản phẩm sau không:\n1. Một báo cáo phân tích doanh nghiệp từ báo cáo tài chính thật.\n2. Một mô hình Excel liên kết ba báo cáo tài chính.\n3. Một bài ngân sách/dự báo và phân tích thực tế so với kế hoạch nếu theo FP&A.\n4. Một bản trình bày kết luận, nguyên nhân và đề xuất hành động.\n\n**Đừng chọn chỉ vì chứng chỉ hoặc lời hứa việc làm.** Các lựa chọn trên dựa trên nội dung công bố của đơn vị đào tạo, chưa phải xác nhận độc lập về chất lượng từng lớp.\n\nBạn đang ở **Hà Nội, TP.HCM hay muốn học online**, và hiện là **sinh viên, kế toán hay người chuyển ngành**? Mình sẽ lọc xuống 1–2 khóa sát nhất với nền tảng và ngân sách của bạn."
+   }
+  },
+  {
+   "type": "turn.completed",
+   "usage": {
+    "input_tokens": 39234,
+    "cached_input_tokens": 16256,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 849,
+    "reasoning_output_tokens": 0
+   }
+  }
+ ],
+ "thread_id": "01a216cb-612f-7952-ac83-8920249755f0",
+ "error": ""
+}

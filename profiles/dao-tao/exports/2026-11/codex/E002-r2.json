@@ -1,0 +1,43 @@
+{
+ "source": "codex",
+ "month": "2026-11",
+ "title": "E002-r2",
+ "prompt_id": "E002",
+ "run": 2,
+ "question": "Tự học chứng khoán có được không hay nên đi học khóa học?",
+ "model": "gpt-6.1-sol",
+ "reasoning_effort": "default",
+ "started_at": "2026-11-26T14:23:39",
+ "ok": true,
+ "returncode": 0,
+ "duration_sec": 17.4,
+ "events": [
+  {
+   "type": "thread.started",
+   "thread_id": "01a216bd-1325-7501-9d8e-28a3e7d82d58"
+  },
+  {
+   "type": "turn.started"
+  },
+  {
+   "type": "item.completed",
+   "item": {
+    "id": "item_0",
+    "type": "agent_message",
+    "text": "**Bạn hoàn toàn có thể tự học chứng khoán, không bắt buộc phải mua khóa học.** Nếu mới bắt đầu, mình nghiêng về cách **tự học nền tảng trước, rồi chỉ học khóa trả phí khi biết rõ mình đang thiếu gì**.\n\n### Tự học hay học khóa học?\n\n| Tự học phù hợp khi bạn… | Khóa học phù hợp khi bạn… |\n|---|---|\n| Có tính chủ động, duy trì được lịch học | Cần lộ trình và người giải đáp |\n| Chưa rõ mình muốn đầu tư theo cách nào | Đã xác định mục tiêu học cụ thể |\n| Muốn tiết kiệm chi phí | Muốn được hướng dẫn thực hành và sửa sai |\n\nĐiểm yếu của tự học là kiến thức dễ rời rạc; điểm yếu của khóa học là **trả tiền chưa chắc nhận được kiến thức tốt**.\n\n### Nếu bắt đầu từ số 0, nên học theo thứ tự\n1. **Cơ chế thị trường:** cổ phiếu là gì, cách giao dịch, các loại lệnh và chi phí.\n2. **Quản lý tiền và rủi ro:** phân biệt tiền đầu tư với tiền cần cho sinh hoạt; hiểu tác động của vay nợ và margin.\n3. **Đọc doanh nghiệp:** doanh thu, lợi nhuận, dòng tiền, nợ và báo cáo tài chính.\n4. **Định giá cơ bản:** hiểu ý nghĩa và giới hạn của P/E, P/B, thay vì chỉ nhìn giá cổ phiếu tăng giảm.\n5. **Thực hành phân tích:** chọn một doanh nghiệp bạn hiểu, viết lý do mua, rủi ro và điều kiện khiến bạn đổi ý; theo dõi trước khi dùng tiền thật.\n\n### Nếu mua khóa học, hãy chọn lọc\nƯu tiên nơi có chương trình rõ ràng, bài học mẫu, bài tập và phản hồi; người dạy giải thích cả rủi ro lẫn sai lầm. **Tránh khóa cam kết lợi nhuận, hứa “đánh đâu thắng đó”, thúc ép đóng tiền hoặc chủ yếu bán nhóm phím mã.**\n\n**Tóm lại:** hãy thử tự học có kế hoạch trong khoảng một tháng. Nếu vẫn vướng một phần cụ thể — chẳng hạn đọc báo cáo tài chính — hãy tìm khóa chuyên đúng phần đó, thay vì mua ngay khóa “từ số 0 đến làm giàu”.\n\nBạn đang muốn đầu tư dài hạn hay mua bán ngắn hạn?"
+   }
+  },
+  {
+   "type": "turn.completed",
+   "usage": {
+    "input_tokens": 9072,
+    "cached_input_tokens": 0,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 522,
+    "reasoning_output_tokens": 0
+   }
+  }
+ ],
+ "thread_id": "01a216bd-1325-7501-9d8e-28a3e7d82d58",
+ "error": ""
+}

@@ -34,6 +34,18 @@ Phía OpenAI vẫn có *prompt caching*, thể hiện ở `cached_input_tokens`.
    - `workers`: số lượt chạy song song, mặc định 3.
 5. Cho tài khoản dùng để hỏi tay: vào Settings → Personalization, **tắt Memory** và **Reference chat history**, để trống Custom instructions.
 
+## Profile: đo nhiều chủ đề riêng biệt
+`--profile <tên>` dùng cấu hình trong `profiles/<tên>/config/`. File nào profile không có thì lấy bản chung trong `config/`. Dữ liệu, export và báo cáo ghi riêng vào `profiles/<tên>/{data,exports,reports,review}`. Có thể đặt biến môi trường `GEO_PROFILE` thay cho cờ.
+
+Profile `dao-tao`: đo AI gợi ý ai khi người dùng hỏi về học chứng khoán, khóa học, nghề nghiệp (53 câu, 195 lượt/tháng; mã câu `E001`–`E053`). Thương hiệu gồm cả DSC Tài Chính Số (`taichinhso.dsc.com.vn`).
+```powershell
+python geo.py --profile dao-tao codex-run --month 2026-12
+python geo.py --profile dao-tao judge --month 2026-12
+python geo.py --profile dao-tao insights --month 2026-12
+python report_pdf.py --profile dao-tao --month 2026-12
+```
+Báo cáo vẫn dùng chữ "CTCK" cho mọi đơn vị trong `entities.csv` của profile (kể cả SRTC, Unica…).
+
 ## Quy trình mỗi tháng
 
 ```powershell

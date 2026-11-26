@@ -1,0 +1,240 @@
+{
+ "source": "codex",
+ "month": "2026-11",
+ "title": "E016-r5",
+ "prompt_id": "E016",
+ "run": 5,
+ "question": "Học chứng khoán ở TP.HCM nên chọn trung tâm nào?",
+ "model": "gpt-6.1-sol",
+ "reasoning_effort": "default",
+ "started_at": "2026-11-26T14:31:17",
+ "ok": true,
+ "returncode": 0,
+ "duration_sec": 22.5,
+ "events": [
+  {
+   "type": "thread.started",
+   "thread_id": "01a216c4-10ec-7b61-b9a6-5a47ec64d6cb"
+  },
+  {
+   "type": "turn.started"
+  },
+  {
+   "type": "item.started",
+   "item": {
+    "id": "exec-0e4c8e2f-4c75-4e52-9244-c72d5071f482",
+    "type": "web_search",
+    "query": "",
+    "action": {
+     "type": "other"
+    }
+   }
+  },
+  {
+   "type": "item.completed",
+   "item": {
+    "id": "exec-0e4c8e2f-4c75-4e52-9244-c72d5071f482",
+    "type": "web_search",
+    "query": "site.hsc.com.vn đào tạo chứng khoán HSC học viện ...",
+    "action": {
+     "type": "search",
+     "queries": [
+      "site.hsc.com.vn đào tạo chứng khoán HSC học viện",
+      "site.ssi.com.vn đào tạo nhà đầu tư khóa học chứng khoán",
+      "site.srtc.org.vn đào tạo chứng khoán Hồ Chí Minh"
+     ]
+    },
+    "results": [
+     {
+      "type": "text_result",
+      "domain": "www.srtc.org.vn",
+      "ref_id": "turn0search0",
+      "snippet": "Thông tin chung THÔNG BÁO Lịch trình thi, ca thi chi tiết, danh sách thí sinh đủ điều kiện dự thi theo số báo danh,",
+      "title": "Trung tâm NCKH & ĐT chứng khoán",
+      "url": "https://www.srtc.org.vn/"
+     },
+     {
+      "type": "text_result",
+      "domain": "app.srtc.org.vn",
+      "ref_id": "turn0search1",
+      "snippet": "Tại Hà Nội, bạn vào mục \"\"Đào tạo tại Hà Nội\", tại thành phố Hồ Chí Minh, bạn vào mục \"Đào tạo tại thành phố",
+      "title": "Câu hỏi thường gặp",
+      "url": "https://app.srtc.org.vn/faq"
+     },
+     {
+      "type": "text_result",
+      "domain": "dev.srtc.org.vn",
+      "ref_id": "turn0search2",
+      "snippet": "### Chi nhánh Trung tâm Nghiên cứu Khoa học và Đào tạo Chứng khoán tại Thành phố Hồ Chí Minh thông báo chiêu sinh các",
+      "title": "Thông báo chiêu sinh các lớp đợt 1 Quý III/2026 tại TP. HCM",
+      "url": "https://dev.srtc.org.vn/p/thong-bao-chieu-sinh-cac-lop-dot-1-quy-iii2026-tai-tp-hcm"
+     },
+     {
+      "type": "text_result",
+      "domain": "register.hsc.com.vn",
+      "ref_id": "turn0search3",
+      "snippet": "Nền tảng học tập trực tuyến, truy cập mọi lúc mọi nơi với các khoá đào tạo từ căn bản đến chuyên sâu phù hợp",
+      "title": "Mở tài khoản chứng khoán HSC - Đầu tư dễ dàng, giao dịch an toàn.",
+      "url": "https://register.hsc.com.vn/"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.ssi.com.vn",
+      "ref_id": "turn0search12",
+      "snippet": "- Thực hiện nghiên cứu, tư vấn chuyên sâu về chứng khoán, tài chính – ngân hàng, kinh tế ngành và kinh tế vĩ mô",
+      "title": "# BẢN CÁO BẠCH",
+      "url": "https://www.ssi.com.vn/upload/files/KHCN/Phat-trien-san-pham/Covered%20Warrant/2026/03.06.2026/ACB3M-1/20260602%20-%20Chung%20quyen%20ACB_3M-1_SSI_2026-01%20-%20CBTT%20Ban%20cao%20bach%20%28Song%20ngu%29%281%29.pdf"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.ssi.com.vn",
+      "ref_id": "turn0search4",
+      "snippet": "Công ty Cổ phần Chứng khoán SSI chính thức ra mắt chương trình khuyến mại đặc biệt “SSI BACK TO MARKET – TRỞ LẠI “CHỨNG”",
+      "title": "“BACK TO MARKET” - TRỞ LẠI “CHỨNG” TRƯỜNG CÙNG SSI",
+      "url": "https://www.ssi.com.vn/tin-tuc/tin-tuc-su-kien-ssi/%E2%80%9Cback-to-market%E2%80%9D-tro-lai-%E2%80%9Cchung%E2%80%9D-truong-cung-ssi"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.ssi.com.vn",
+      "ref_id": "turn0search5",
+      "snippet": "Giao dịch OTC với những cổ phiếu chuẩn bị niêm yết rất sôi động và giao dịch ngay tại sảnh của các công ty chứng",
+      "title": "MỖI SÁNG THỨC DẬY LÀ MỘT CÂU CHUYỆN “CỔ TÍCH” VỚI THỊ TRƯỜNG CHỨNG KHOÁN",
+      "url": "https://www.ssi.com.vn/tin-tuc/tin-tuc-chung/moi-sang-thuc-day-la-mot-cau-chuyen-%E2%80%9Cco-tich%E2%80%9D-voi-thi-truong-chung-khoan"
+     },
+     {
+      "type": "text_result",
+      "domain": "api.srtc.org.vn",
+      "ref_id": "turn0search13",
+      "snippet": "# KẾ HOẠCH ĐÀO TẠO CHỨNG CHỈ CHUYÊN MÔN NĂM 2026 TẠI HÀ NỘI SRIC ... | Tư vấn tài chính và bảo lãnh phát",
+      "title": "KẾ HOẠCH ĐÀO TẠO CHỨNG CHỈ CHUYÊN MÔN NĂM 2026 TẠI HÀ NỘI",
+      "url": "https://api.srtc.org.vn/files/media/base/75bc42e13502a08c7e10b0f38750bc3231c26fa7/2026/PH%C3%92NG%20%C4%90%C3%80O%20T%E1%BA%A0O/K%E1%BA%BE%20HO%E1%BA%A0CH%20%C4%90%C3%80O%20T%E1%BA%A0O/K%E1%BA%BE%20HO%E1%BA%A0CH%20%C4%90%C3%80O%20T%E1%BA%A0O%20CH%E1%BB%A8NG%20CH%E1%BB%88%20CHUY%C3%8AN%20M%C3%94N%20N%C4%82M%202026%20T%E1%BA%A0I%20H%C3%80%20N%E1%BB%98I%20%282%29.pdf"
+     },
+     {
+      "type": "text_result",
+      "domain": "api.srtc.org.vn",
+      "ref_id": "turn0search14",
+      "snippet": "Người học có nhu cầu tìm hiểu, tư vấn về kế hoạch đào tạo, đơn giá học phí, điều kiện học/thi chứng chỉ, quyền lợi",
+      "title": "<table id=\"e1\">",
+      "url": "https://api.srtc.org.vn/files/media/base/75bc42e13502a08c7e10b0f38750bc3231c26fa7/2025/Thong%20tin%20chung/scan0001.pdf"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.ssi.com.vn",
+      "ref_id": "turn0search15",
+      "snippet": "SSI cung cấp những khóa đào tạo cho nhân viên kể từ khi mới gia nhập, bởi SSI hiểu rằng thời điểm khởi đầu hành",
+      "title": "SSI cung cấp những khóa đào tạo cho nhân viên kể từ khi mới gia nhập, bởi SSI hiểu rằng thời điểm khởi đầu hành trình tại SSI chính là thời điểm nhân viên cần sự đào tạo, hướng dẫn sát sao nhất cả về chuyên môn lẫn những hiểu biết về Công ty. Công ty cũng tổ chức những khóa đào tạo cho nhiều phân khúc đối tượng riêng rẽ, không chỉ nhằm trang bị những kiến thức, kinh nghiệm cần thiết mà còn truyền cảm hứng để nhân viên tiếp thêm động lực nâng cao hiệu quả công việc. Các chứng chỉ hành nghề bắt buộc theo quy định của UBCKNN, hoặc các chứng chỉ chuyên môn như CFA, ACCA cũng được công ty tạo điều kiện để nhân viên đạt được.",
+      "url": "https://www.ssi.com.vn/upload/file/52ab3e4d-d18f-49bf-81c9-634fd0e5aece.pdf"
+     },
+     {
+      "type": "text_result",
+      "domain": "api.srtc.org.vn",
+      "ref_id": "turn0search16",
+      "snippet": "- Nộp tiền mặt: Phòng Hành chính tổng hợp - Chi nhánh Trung tâm NCKH&ĐTCK số 264B Lê Văn Sỹ, P14, Q3, Tp.Hồ Chí Minh.",
+      "title": "- Nộp tiền mặt: Phòng Hành chính tổng hợp - Chi nhánh Trung tâm NCKH&ĐTCK số 264B Lê Văn Sỹ, P14, Q3, Tp.Hồ Chí Minh.",
+      "url": "https://api.srtc.org.vn/files/media/base/75bc42e13502a08c7e10b0f38750bc3231c26fa7/2025/To%20chuc%20thi/Thi%20sat%20hach/Th%C3%B4ng%20b%C3%A1o%20nh%E1%BA%ADn%20h%E1%BB%93%20s%C6%A1%20thi%20s%C3%A1t%20h%E1%BA%A1ch%20%C4%91%E1%BB%A3t%201%20n%C4%83m%202025%20t%E1%BA%A1i%20Tp-HCM.pdf"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.ssi.com.vn",
+      "ref_id": "turn0search6",
+      "snippet": "(Nguồn: Dantri.com.vn) - Với vị thế là công ty chứng khoán đầu ngành, SSI đặt việc đào tạo kiến thức cho nhà đầu tư là",
+      "title": "SSI đồng hành cùng nhà đầu tư chứng khoán Việt",
+      "url": "https://www.ssi.com.vn/tin-tuc/tin-tuc-su-kien-ssi/ssi-dong-hanh-cung-nha-dau-tu-chung-khoan-viet"
+     },
+     {
+      "type": "text_result",
+      "domain": "nhadautu.srtc.org.vn",
+      "ref_id": "turn0search7",
+      "snippet": "#### Nâng cao năng lực Thư ký công ty – Mắt xích quan trọng trong hành trình nâng hạng thị trường chứng khoán Việt Nam",
+      "title": "Đào tạo",
+      "url": "https://nhadautu.srtc.org.vn/c/dao-tao19"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.ssi.com.vn",
+      "ref_id": "turn0search8",
+      "snippet": "Dành riêng cho những nhà đầu tư mới bắt đầu tiếp cận hoặc chưa có nhiều kinh nghiệm sử dụng đòn bẩy tài chính, khóa",
+      "title": "KHÓA HỌC “TRƯỚC KHI MARGIN”: TRỌN BỘ BÍ KÍP MARGIN AN TOÀN",
+      "url": "https://www.ssi.com.vn/tin-tuc/tin-tuc-chung/khoa-hoc-%E2%80%9Ctruoc-khi-margin%E2%80%9D-tron-bo-bi-kip-margin-an-toan"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.ssi.com.vn",
+      "ref_id": "turn0search9",
+      "snippet": "# TRUNG TÂM NGHIÊN CỨU KHOA HỌC VÀ ĐÀO TẠO CHỨNG KHOÁN (SRTC) PHỐI HỢP VỚI CTCP CHỨNG KHOÁN SSI TỔ CHỨC HỘI NGHỊ “TƯ",
+      "title": "TRUNG TÂM NGHIÊN CỨU KHOA HỌC VÀ ĐÀO TẠO CHỨNG KHOÁN (SRTC) PHỐI HỢP VỚI CTCP CHỨNG KHOÁN SSI TỔ CHỨC HỘI NGHỊ “TƯ DUY MỚI TRONG ĐẦU TƯ CHỨNG KHOÁN” DÀNH CHO NHÀ ĐẦU TƯ TRẺ TUỔI, TIỀM NĂNG",
+      "url": "https://www.ssi.com.vn/tin-tuc/tin-tuc-su-kien-ssi/trung-tam-nghien-cuu-khoa-hoc-va-dao-tao-chung-khoan-srtc-phoi-hop-voi-ctcp-chung-khoan-ssi-to-chuc-hoi-nghi-%E2%80%9Ctu-duy-moi-trong-dau-tu-chung-khoan%E2%80%9D-danh-cho-nha-dau-tu-tre-tuoi-tiem-nang"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.ssi.com.vn",
+      "ref_id": "turn0search17",
+      "snippet": "tài chính hàng đầu ở thị trường Việt Nam và nỗ lực vươn ra thị trường quốc tế, SSI tập trung vào việc phát ...",
+      "title": "Công ty Cổ phần Chứng khoán SSICHUYÊN MÌNH",
+      "url": "https://www.ssi.com.vn/upload/files/IR/Reports/SSI_BCPTBV2023.pdf"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.ssi.com.vn",
+      "ref_id": "turn0search10",
+      "snippet": "Nhằm đồng hành cùng khách hàng trên hành trình đầu tư chủ động, bài bản trên thị trường chứng khoán, Công ty Cổ phần Chứng",
+      "title": "Chương trình “Trước khi bấm lệnh” – Tặng gói hỗ trợ khởi động trị giá 2 triệu đồng cho nhà đầu tư",
+      "url": "https://www.ssi.com.vn/tin-tuc/tin-tuc-chung/chuong-trinh-truoc-khi-bam-lenh-tang-goi-ho-tro-khoi-dong-tri-gia-2-trieu-dong-cho-nha-dau-tu"
+     },
+     {
+      "type": "text_result",
+      "domain": "edu.hsc.com.vn",
+      "ref_id": "turn0search11",
+      "snippet": "Tôi mở tài khoản để giao dịch chứng khoán HSC từ năm 2018. ... Ngoài ra còn có room Zalo, Zoom để học trực tuyến",
+      "title": "HscEdu",
+      "url": "https://edu.hsc.com.vn/"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.youtube.com",
+      "ref_id": "turn0youtube18",
+      "snippet": "☑️ Tham gia các khóa đào tạo chứng khoán cho người mới. ... CÔNG TY CỔ PHẦN CHỨNG KHOÁN THÀNH PHỐ HỒ CHÍ MINH (HSC)",
+      "title": "4 BƯỚC ĐẦU TƯ DỄ DÀNG HƠN CÙNG HSC! - YouTube",
+      "url": "https://www.youtube.com/watch?v=2itk3rCs4yI"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.youtube.com",
+      "ref_id": "turn0youtube19",
+      "snippet": "By: SRTC Đào tạo nhà đầu tư (598 followers) ... 🎯 Hiện nay, theo Quyết định số 465/QĐ-UBCK ngày 01/8/2025 của Chủ tịch Uỷ ban",
+      "title": "Giới thiệu Trung tâm Nghiên cứu khoa học và Đào tạo chứng khoán - YouTube",
+      "url": "https://www.youtube.com/watch?v=jbZHYlgeXvY"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.reddit.com",
+      "ref_id": "turn0reddit20",
+      "snippet": "Anh/chị cho em xin review việc học các khóa học cấp chứng chỉ chuyên môn về chứng khoán ở Trung tâm Nghiên cứu khoa học",
+      "title": "Khóa học ở SRTC",
+      "url": "https://www.reddit.com/r/reviewnganhluat/comments/1cnoo41"
+     }
+    ]
+   }
+  },
+  {
+   "type": "item.completed",
+   "item": {
+    "id": "item_1",
+    "type": "agent_message",
+    "text": "**Nếu muốn học trực tiếp, bài bản ở TP.HCM, mình ưu tiên bạn tìm hiểu SRTC trước.** Nếu chỉ mới tìm hiểu để tự đầu tư, có thể bắt đầu bằng chương trình trực tuyến của HSC rồi mới quyết định đóng tiền học dài hơn.\n\n### 1. SRTC — phù hợp học nền tảng hoặc định hướng nghề chứng khoán\n- Có các khóa về kiến thức cơ bản, phân tích đầu tư, đọc báo cáo tài chính và nghiệp vụ chứng khoán; cá nhân quan tâm đều có thể đăng ký.\n- Chi nhánh TP.HCM: **264B Lê Văn Sỹ, phường Nhiêu Lộc**; điện thoại phòng đào tạo: **028 3930 9042**. [Thông tin SRTC](https://www.srtc.org.vn/)\n- Học phí đang công bố: **3,2 triệu đồng** cho khóa cơ bản, **2,4 triệu đồng** cho phân tích báo cáo tài chính, **4 triệu đồng** cho phân tích và đầu tư; đã gồm học và thi chứng chỉ chuyên môn. Bạn nên xác nhận lại học phí, lịch và hình thức học của lớp TP.HCM trước khi đăng ký. [Học phí và giải đáp](https://app.srtc.org.vn/faq)\n\n**Mình chọn phương án này nếu bạn muốn học có hệ thống**, thay vì chủ yếu nghe nhận định và “phím mã”.\n\n### 2. HSC EDU — phù hợp người mới, cần học linh hoạt\nHSC có nền tảng đào tạo trực tuyến từ căn bản đến chuyên sâu. Đây là lựa chọn để bạn xem thử nội dung và cách giảng trước khi theo học sâu hơn; **không nên mặc định đây là lớp trực tiếp tại TP.HCM**. Hãy hỏi rõ phí và điều kiện truy cập từng khóa. [HSC EDU](https://edu.hsc.com.vn/)\n\n### Trước khi đóng học phí\nMình sẽ ưu tiên khóa có **đọc báo cáo tài chính, định giá, quản trị rủi ro và bài tập thực hành**. Tránh nơi cam kết lợi nhuận, quảng cáo “thắng chắc”, hoặc buộc nạp tiền/ủy thác để được học.\n\n**Bạn học để tự đầu tư hay để làm nghề chứng khoán, và ngân sách khoảng bao nhiêu?** Mình sẽ giúp bạn chốt lựa chọn sát hơn."
+   }
+  },
+  {
+   "type": "turn.completed",
+   "usage": {
+    "input_tokens": 26177,
+    "cached_input_tokens": 16256,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 591,
+    "reasoning_output_tokens": 0
+   }
+  }
+ ],
+ "thread_id": "01a216c4-10ec-7b61-b9a6-5a47ec64d6cb",
+ "error": ""
+}

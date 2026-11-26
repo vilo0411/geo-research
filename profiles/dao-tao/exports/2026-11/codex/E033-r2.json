@@ -1,0 +1,231 @@
+{
+ "source": "codex",
+ "month": "2026-11",
+ "title": "E033-r2",
+ "prompt_id": "E033",
+ "run": 2,
+ "question": "Thi chứng chỉ môi giới chứng khoán có khó không và nên ôn thế nào?",
+ "model": "gpt-6.1-sol",
+ "reasoning_effort": "default",
+ "started_at": "2026-11-26T14:40:15",
+ "ok": true,
+ "returncode": 0,
+ "duration_sec": 30.0,
+ "events": [
+  {
+   "type": "thread.started",
+   "thread_id": "01a216cc-475b-7771-b97c-85a50c1e4a19"
+  },
+  {
+   "type": "turn.started"
+  },
+  {
+   "type": "item.started",
+   "item": {
+    "id": "exec-e95c61b4-aa79-421b-9d60-79077c61d94f",
+    "type": "web_search",
+    "query": "",
+    "action": {
+     "type": "other"
+    }
+   }
+  },
+  {
+   "type": "item.completed",
+   "item": {
+    "id": "exec-e95c61b4-aa79-421b-9d60-79077c61d94f",
+    "type": "web_search",
+    "query": "site.srtc.org.vn thi sát hạch chứng chỉ hành nghề môi giới chứng khoán nội dung 2026 ...",
+    "action": {
+     "type": "search",
+     "queries": [
+      "site.srtc.org.vn thi sát hạch chứng chỉ hành nghề môi giới chứng khoán nội dung 2026",
+      "site.ssc.gov.vn chứng chỉ hành nghề môi giới chứng khoán sát hạch pháp luật môi giới phân tích"
+     ]
+    },
+    "results": [
+     {
+      "type": "text_result",
+      "domain": "ssc.gov.vn",
+      "ref_id": "turn0search0",
+      "snippet": "Chứng chỉ hành nghề môi giới, phân tích tài chính và quản lý quỹ theo quy định tại khoản 1, khoản 2, khoản 3 Điêu",
+      "title": "Hỏi - Đáp pháp luật || Hỏi/đáp CTCK-CTQLQ: Trường hợp chứng chỉ hành nghề bị thu hồi do không đáp ứng điều kiện cấp chứng chỉ hành nghề hoặc không hành nghề trong 03 năm liên thục thì cá nhân cần đáp ứng điều kiện gì để được cấp lại chứng chỉ hành nghề? (02/01/2026)",
+      "url": "https://ssc.gov.vn/webcenter/portal/ubck/pages_r/l/chitit?dDocName=APPSSCGOVVN1620163304"
+     },
+     {
+      "type": "text_result",
+      "domain": "congbaocdn.chinhphu.vn",
+      "ref_id": "turn0search12",
+      "snippet": "khoán thực hiện theo quy định của pháp luật về phục hồi, phá sản45. ... a) Chứng chỉ hành nghề môi giới chứng khoán; b)",
+      "title": "Ký bởi: CÔNG BÁO NƯỚC CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM",
+      "url": "https://congbaocdn.chinhphu.vn/180507251028987904/2026/5/4/cong-bao-so-42-639135104544859042-ngay-12-05-47082_1777888853_signed.pdf"
+     },
+     {
+      "type": "text_result",
+      "domain": "adm.srtc.org.vn",
+      "ref_id": "turn0search1",
+      "snippet": "Hội đồng thi sát hạch cấp chứng chỉ hành nghề chứng khoán của Ủy ban Chứng khoán Nhà nước (sau đây gọi tắt là HĐTSH)",
+      "title": "Thông báo kế hoạch tổ chức thi đợt III, đợt IV và nhận hồ sơ đăng ký dự thi sát hạch cấp chứng chỉ hành nghề chứng khoán đợt III năm 2026",
+      "url": "https://adm.srtc.org.vn/p/thong-bao-ke-hoach-to-chuc-thi-dot-iii-dot-iv-va-nhan-ho-so-dang-ky-du-thi-sat-hach-cap-chung-chi-hanh-nghe-chung-khoan-dot-iii-nam-2026"
+     },
+     {
+      "type": "text_result",
+      "domain": "adm.srtc.org.vn",
+      "ref_id": "turn0search2",
+      "snippet": "Hội đồng thi sát hạch cấp chứng chỉ hành nghề chứng khoán của Ủy ban Chứng khoán Nhà nước (sau đây gọi tắt là HĐTSH)",
+      "title": "THÔNG BÁO Lịch trình thi, ca thi chi tiết, danh sách thí sinh đủ điều kiện dự thi theo số báo danh, phòng thi và một số thông tin cần thiết phục vụ kỳ thi sát hạch cấp chứng chỉ hành nghề chứng khoán đợt III năm 2026 tại Thành phố Hồ Chí Minh",
+      "url": "https://adm.srtc.org.vn/p/thong-bao-lich-trinh-thi-ca-thi-chi-tiet-danh-sach-thi-sinh-du-dieu-kien-du-thi-theo-so-bao-danh-phong-thi-va-mot-so-thong-tin-can-thiet-phuc-vu-ky-thi-sat-hach-cap-chung-chi-hanh-nghe-chung-khoan-dot-iii-nam-2026-tai-thanh-pho-ho-chi-minh"
+     },
+     {
+      "type": "text_result",
+      "domain": "congbaocdn.chinhphu.vn",
+      "ref_id": "turn0search13",
+      "snippet": "- Loại chứng chỉ hành nghề chứng khoán: Môi giới chứng khoán; phân tích tài ... | Loại Chứng chỉ chuyên môn | | ---",
+      "title": "Ký bởi: CÔNG BÁO NƯỚC CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM",
+      "url": "https://congbaocdn.chinhphu.vn/180507251028987904/2026/5/15/469471-1778664588_v1_1778838053_signed.pdf"
+     },
+     {
+      "type": "text_result",
+      "domain": "ssc.gov.vn",
+      "ref_id": "turn0search3",
+      "snippet": "Hội đồng thi sát hạch cấp chứng chỉ hành nghề chứng khoán của Ủy ban Chứng khoán Nhà nước (sau đây gọi tắt là HĐTSH)",
+      "title": "Thông tin công bố || Thông báo lịch trình thi, ca thi chi tiết, danh sách thí sinh đủ điều kiện dự thi theo số báo danh, phòng thi và một số thông tin cần thiết phục vụ kỳ thi sát hạch cấp chứng chỉ hành nghề chứng khoán đợt III năm 2026 tại Thành phố Hồ Chí Minh (28/10/2026)",
+      "url": "https://ssc.gov.vn/webcenter/portal/ubck/pages_r/l/chitit?dDocName=APPSSCGOVVN1620174264"
+     },
+     {
+      "type": "text_result",
+      "domain": "ssc.gov.vn",
+      "ref_id": "turn0search14",
+      "snippet": "Trong thời hạn một (01) năm kể từ ngày Ủy ban Chứng khoán Nhà nước thông báo kết quả thi sát hạch, nếu những người",
+      "title": "1. Giấy đăng ký dự thi sát hạch cấp chứng chỉ hành nghề chứng khoán (theo mẫu quy định tại Phụ lục số VI Quy chế này).",
+      "url": "https://ssc.gov.vn/webcenter/contentattachfile/idcplg?IdcService=GET_FILE&IsAttachment=1&Rendition=19%2FVBHN-BTC&dDocName=APPSSCGOVVN162088035&dID=86092&filename=So+19+VBHN-BTC.+Quy+che+hanh+nghe+chung+khoan.pdf"
+     },
+     {
+      "type": "text_result",
+      "domain": "datafiles.chinhphu.vn",
+      "ref_id": "turn0search15",
+      "snippet": "- Loại chứng chỉ hành nghề chứng khoán: Môi giới chứng khoán; phân tích tài chính; quản lý quỹ. ... <td>Chứng chỉ pháp luật về",
+      "title": "2026-05-04 (1)",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/4/24-nqcp.signed.pdf"
+     },
+     {
+      "type": "text_result",
+      "domain": "ssc.gov.vn",
+      "ref_id": "turn0search4",
+      "snippet": "Điều kiện để được cấp chứng chỉ hành nghề môi giới chứng khoán (Nghị định 86/2016/NĐ-CP) Hỏi - Đáp pháp luật ... Cá nhân có",
+      "title": "Hỏi - Đáp pháp luật || Điều kiện để được cấp chứng chỉ hành nghề môi giới chứng khoán (Nghị định 86/2016/NĐ-CP) (03/03/2017)",
+      "url": "https://ssc.gov.vn/webcenter/portal/ubck/pages_r/l/chitit?dDocName=APPSSCGOVVN162109919"
+     },
+     {
+      "type": "text_result",
+      "domain": "ssc.gov.vn",
+      "ref_id": "turn0search16",
+      "snippet": "Chính phủ quy định chi tiết việc tất toán tài sản của khách hàng quy định tại điểm b khoản 3 Điều 95 của Luật",
+      "title": "CÔNG BÁO/Số 533 + 534/Ngày 18-3-2025　　　　　　　　　　　　　　　　　69",
+      "url": "https://ssc.gov.vn/cs/idcplg?IdcService=GET_FILE&allowInterrupt=1&dDocName=APPSSCGOVVN1620154057&dID=159947&filename=VBHN+Luat+CK+54+va+56.pdf"
+     },
+     {
+      "type": "text_result",
+      "domain": "ssc.gov.vn",
+      "ref_id": "turn0search17",
+      "snippet": "Chứng chỉ hành nghề chứng khoán chỉ có giá trị sử dụng khi người được cấp chứng chỉ làm việc tại một công ty chứng",
+      "title": "7. Kinh nghiệm làm việc trong lĩnh vực tài chính, ngân hàng là thời gian làm việc tại các bộ phận tài chính, kế toán, đầu tư trong các doanh nghiệp, đơn vị, tổ chức không hoạt động trong các lĩnh vực tài chính, ngân hàng, bảo hiểm, chứng khoán, kiểm toán hoặc tại các bộ phận nghiệp vụ kinh doanh, tài chính kế toán trong các doanh nghiệp, đơn vị, tổ chức hoạt động trong các lĩnh vực tài chính, ngân hàng, bảo hiểm, chứng khoán, kiểm toán.",
+      "url": "https://ssc.gov.vn/webcenter/contentattachfile/idcplg?IdcService=GET_FILE&IsAttachment=1&Rendition=Th%C3%B4ng+t%C6%B0+197&allowInterrupt=1&dDocName=APPSSCGOVVN162099436&dID=87381&filename=QLKD+-+Thong+tu+197-2015.PDF"
+     },
+     {
+      "type": "text_result",
+      "domain": "adm.srtc.org.vn",
+      "ref_id": "turn0search5",
+      "snippet": "Hội đồng thi sát hạch cấp chứng chỉ hành nghề chứng khoán của Ủy ban Chứng khoán Nhà nước (sau đây gọi tắt là HĐTSH)",
+      "title": "THÔNG BÁO Nhận hồ sơ đăng ký dự thi sát hạch cấp chứng chỉ hành nghề chứng khoán đợt IV năm 2026",
+      "url": "https://adm.srtc.org.vn/p/thong-bao-thong-bao-nhan-ho-so-dang-ky-du-thi-sat-hach-cap-chung-chi-hanh-nghe-chung-khoan-dot-iv-nam-2026"
+     },
+     {
+      "type": "text_result",
+      "domain": "ssc.gov.vn",
+      "ref_id": "turn0search6",
+      "snippet": "Người nước ngoài có chứng chỉ chuyên môn về chứng khoán hoặc những người đã hành nghề chứng khoán hợp pháp ở nước ngoài phải",
+      "title": "Chi tiết tin - Ủy ban Chứng khoán Nhà nước",
+      "url": "https://ssc.gov.vn/webcenter/portal/ubck/pages_r/l/chitit?dDocName=APPSSCGOVVN1620163293"
+     },
+     {
+      "type": "text_result",
+      "domain": "dev.srtc.org.vn",
+      "ref_id": "turn0search7",
+      "snippet": "Đối tượng dự thi sát hạch là cá nhân người Việt Nam hoặc người nước ngoài đáp ứng đủ điều kiện theo quy định tại",
+      "title": "Kế hoạch tổ chức thi sát hạch cấp chứng chỉ hành nghề chứng khoán năm 2026",
+      "url": "https://dev.srtc.org.vn/p/ke-hoach-to-chuc-thi-sat-hach-cap-chung-chi-hanh-nghe-chung-khoan-nam-2026"
+     },
+     {
+      "type": "text_result",
+      "domain": "vanban.org",
+      "ref_id": "turn0search8",
+      "snippet": "b) Có các chứng chỉ chuyên môn về chứng khoán bao gồm: chứng chỉ những vấn đề cơ bản về chứng khoán và thị trường",
+      "title": "Nghị định 155/2020/NĐ-CP: Quy định chi tiết thi hành một số điều của Luật Chứng khoán (sửa đổi 2025)",
+      "url": "https://vanban.org/van-ban/nghi-dinh-155-2020-nd-cp-luat-chung-khoan"
+     },
+     {
+      "type": "text_result",
+      "domain": "baochinhphu.vn",
+      "ref_id": "turn0search9",
+      "snippet": "Các khóa học cấp chứng chỉ chuyên môn về chứng khoán bao gồm: a) Khóa học Những vấn đề cơ bản về chứng khoán và",
+      "title": "Quy định mới về chứng chỉ hành nghề chứng khoán",
+      "url": "https://baochinhphu.vn/quy-dinh-moi-ve-chung-chi-hanh-nghe-chung-khoan-102260108161408783.htm"
+     },
+     {
+      "type": "text_result",
+      "domain": "app.srtc.org.vn",
+      "ref_id": "turn0search10",
+      "snippet": "* Chứng chỉ chuyên môn “Phân tích và đầu tư chứng khoán” là 1 trong các chứng chỉ chuyên môn bắt buộc thuộc điều kiện",
+      "title": "Giới thiệu 08 chương trình đào tạo cấp chứng chỉ chuyên môn về Chứng khoán và Thị trường chứng khoán",
+      "url": "https://app.srtc.org.vn/p/gioi-thieu-8-chuong-trinh-dao-tao-cap-chung-chi-chuyen-mon"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.srtc.org.vn",
+      "ref_id": "turn0search11",
+      "snippet": "Hội đồng thi sát hạch cấp chứng chỉ hành nghề chứng khoán của Ủy ban Chứng khoán Nhà nước (sau đây gọi tắt là HĐTSH)",
+      "title": "Lịch thi",
+      "url": "https://www.srtc.org.vn/c/lich-thi-56"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.youtube.com",
+      "ref_id": "turn0youtube18",
+      "snippet": "Đăng ký tham gia Group Facebook kín sinh hoạt thường xuyên hoàn toàn miễn phí dành cho những người đam mê với chủ đề ptkt",
+      "title": "Chuyện nghề môi giới Chứng Khoán Việt Nam - YouTube",
+      "url": "https://www.youtube.com/watch?v=ExMVBZJSnbA"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.youtube.com",
+      "ref_id": "turn0youtube19",
+      "snippet": "Trong đó, tại điều 61 của luật yêu cầu môi giới bất động sản phải có chứng chỉ hành nghề và UBND cấp tỉnh là",
+      "title": "MÔI GIỚI BĐS \"KẸT CỨNG\" VÌ CHỨNG CHỈ HÀNH NGHỀ -  GIẢI PHÁP NÀO \"GỠ NÚT THẮT\"? | The Rich Show #60 - YouTube",
+      "url": "https://www.youtube.com/watch?v=gavh-ezAYNM"
+     }
+    ]
+   }
+  },
+  {
+   "type": "item.completed",
+   "item": {
+    "id": "item_1",
+    "type": "agent_message",
+    "text": "**Không quá khó nếu ôn có hệ thống, nhưng không nên chỉ học thuộc bộ đề.** Nếu bạn đã học tài chính hoặc làm tại công ty chứng khoán thì sẽ thuận lợi hơn; người trái ngành thường cần thêm thời gian cho thuật ngữ, pháp luật và bài tập tính toán. Đây là đánh giá định hướng, không phải kết luận dựa trên tỷ lệ đỗ.\n\n## 1. Cần phân biệt bạn đang thi loại nào\n\nỞ Việt Nam, **chứng chỉ chuyên môn sau khóa học không phải chứng chỉ hành nghề môi giới**. Lộ trình thông thường cần các chứng chỉ chuyên môn về:\n- Những vấn đề cơ bản về chứng khoán và thị trường chứng khoán.\n- Pháp luật về chứng khoán và thị trường chứng khoán.\n- Phân tích và đầu tư chứng khoán.\n- Môi giới chứng khoán và tư vấn đầu tư chứng khoán.\n\nNgoài ra còn có điều kiện về bằng đại học trở lên và đạt kỳ thi sát hạch, cùng các điều kiện khác theo quy định. [Thông tin của UBCKNN](https://ssc.gov.vn/webcenter/portal/ubck/pages_r/l/chitit?dDocName=APPSSCGOVVN1620163293).\n\nVới **kỳ sát hạch hành nghề**, nội dung gồm phần pháp luật và phần chuyên môn; thông báo năm 2026 yêu cầu đạt **ít nhất 60% số câu hỏi ở từng phần**, không lấy phần mạnh bù phần yếu. Thời gian thi môi giới được thông báo là **120 phút, mỗi phần 60 phút**. [Nội dung và ngưỡng đạt](https://adm.srtc.org.vn/p/thong-bao-thong-bao-nhan-ho-so-dang-ky-du-thi-sat-hach-cap-chung-chi-hanh-nghe-chung-khoan-dot-iv-nam-2026), [thời gian làm bài](https://ssc.gov.vn/webcenter/portal/ubck/pages_r/l/chitit?dDocName=APPSSCGOVVN1620174264).\n\n## 2. Nên ôn thế nào?\n\nNếu đã học xong kiến thức nền, bạn có thể **dành khoảng 6–8 tuần, mỗi ngày 1–2 giờ** để ôn sát hạch. Đây là khung gợi ý, không bao gồm thời gian học các khóa chuyên môn.\n\n| Giai đoạn | Cách ôn |\n|---|---|\n| **Tuần 1–2: Nắm nền** | Đọc giáo trình, lập sơ đồ về sản phẩm, thị trường, nghiệp vụ và trách nhiệm của môi giới. |\n| **Tuần 3–4: Hiểu và vận dụng** | Pháp luật: lập bảng “ai được làm gì, điều kiện nào, thời hạn nào, hành vi nào bị cấm”. Chuyên môn: luyện bài tập và tình huống theo từng chủ đề. |\n| **Tuần 5–6: Luyện câu hỏi** | Mỗi câu sai phải ghi lý do: thiếu kiến thức, nhầm quy định, sai công thức hay đọc sót đề. Ôn lại theo nhóm lỗi. |\n| **Tuần cuối: Thi thử** | Bấm giờ riêng từng phần; đặt mục tiêu luyện tập **75–80% mỗi phần** để có khoảng an toàn, thay vì chỉ nhắm đủ điểm. |\n\n**Ba điểm nên ưu tiên:**\n- **Học luật từ tài liệu cập nhật:** bộ đề cũ chỉ dùng luyện tập, không mặc định đáp án còn đúng.\n- **Hiểu công thức thay vì nhớ máy móc:** biết ý nghĩa, đơn vị và khi nào áp dụng.\n- **Ôn đều cả hai phần:** phần nào yếu thì tăng thời gian cho phần đó.\n\nTài liệu chính nên là giáo trình khóa học, nội dung ôn tập chính thức và thông báo của đúng đợt thi trên [SRTC](https://www.srtc.org.vn/c/lich-thi-56).\n\nBạn đang **mới tìm hiểu, học 4 chứng chỉ chuyên môn, hay đã chuẩn bị thi sát hạch hành nghề**? Mỗi giai đoạn sẽ cần cách ôn khác nhau."
+   }
+  },
+  {
+   "type": "turn.completed",
+   "usage": {
+    "input_tokens": 26400,
+    "cached_input_tokens": 8960,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 1016,
+    "reasoning_output_tokens": 0
+   }
+  }
+ ],
+ "thread_id": "01a216cc-475b-7771-b97c-85a50c1e4a19",
+ "error": ""
+}

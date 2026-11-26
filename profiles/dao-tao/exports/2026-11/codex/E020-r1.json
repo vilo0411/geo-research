@@ -1,0 +1,240 @@
+{
+ "source": "codex",
+ "month": "2026-11",
+ "title": "E020-r1",
+ "prompt_id": "E020",
+ "run": 1,
+ "question": "Học phân tích báo cáo tài chính doanh nghiệp ở đâu?",
+ "model": "gpt-6.1-sol",
+ "reasoning_effort": "default",
+ "started_at": "2026-11-26T14:33:47",
+ "ok": true,
+ "returncode": 0,
+ "duration_sec": 22.7,
+ "events": [
+  {
+   "type": "thread.started",
+   "thread_id": "01a216c6-5a1c-7151-8f4b-db6a8036be30"
+  },
+  {
+   "type": "turn.started"
+  },
+  {
+   "type": "item.started",
+   "item": {
+    "id": "exec-feff8dd1-a583-4dd7-bb47-258ad0d805e6",
+    "type": "web_search",
+    "query": "",
+    "action": {
+     "type": "other"
+    }
+   }
+  },
+  {
+   "type": "item.completed",
+   "item": {
+    "id": "exec-feff8dd1-a583-4dd7-bb47-258ad0d805e6",
+    "type": "web_search",
+    "query": "site.sapp.edu.vn phân tích báo cáo tài chính CFA ...",
+    "action": {
+     "type": "search",
+     "queries": [
+      "site.sapp.edu.vn phân tích báo cáo tài chính CFA",
+      "site.ftmsglobal.edu.vn phân tích báo cáo tài chính ACCA",
+      "site.coursera.org financial statement analysis course"
+     ]
+    },
+    "results": [
+     {
+      "type": "text_result",
+      "domain": "www.coursera.org",
+      "ref_id": "turn0search0",
+      "snippet": "Get $70+ in savings and build skills with Coursera Plus. ... This beginner-friendly course provides a practical introduction to financial statement analysis and financial modelling",
+      "title": "Fundamentals of Financial Statement Analysis | Coursera",
+      "url": "https://www.coursera.org/learn/financial-statement-analysis-fundamentals"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.coursera.org",
+      "ref_id": "turn0search1",
+      "snippet": "Get $70+ in savings and build skills with Coursera Plus. ... By the end of the course, learners will be able to assess financial reporting",
+      "title": "Financial Statement Analysis for Analysts | Coursera",
+      "url": "https://www.coursera.org/learn/financial-statement-analysis-analysts"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.coursera.org",
+      "ref_id": "turn0search2",
+      "snippet": "4.7 stars, 57 reviews, Beginner, Course, 1 - 3 Months ... Skills you'll gain: Financial Statements, Financial Statement Analysis, Accrual Accounting, Financial Accounting, Financial Reporting,",
+      "title": "Best Financial Statements Courses & Certificates [2026] | Coursera",
+      "url": "https://www.coursera.org/courses?query=financial+statements"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.coursera.org",
+      "ref_id": "turn0search3",
+      "snippet": "Get $70+ in savings and build skills with Coursera Plus. ... This course takes you from core accounting concepts to advanced financial analysis, covering Income",
+      "title": "Accounting and Financial Statement Analysis | Coursera",
+      "url": "https://www.coursera.org/learn/accounting-financial-statement-analysis"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.coursera.org",
+      "ref_id": "turn0search4",
+      "snippet": "Financial Reporting & Financial Statement Analysis. ... Courses in this specialization include a mix of practice quizzes to self-assess understanding, graded quizzes to validate knowledge",
+      "title": "Financial Reporting | Coursera",
+      "url": "https://www.coursera.org/specializations/financial-reporting"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.coursera.org",
+      "ref_id": "turn0search5",
+      "snippet": "## Financial Statement Analysis and Ratio Metrics ... Get $70+ in savings and build skills with Coursera Plus. ... By the end of this course,",
+      "title": "Financial Statement Analysis and Ratio Metrics | Coursera",
+      "url": "https://www.coursera.org/learn/financial-statement-analysis-and-ratio-metrics"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.coursera.org",
+      "ref_id": "turn0search6",
+      "snippet": "Get $70+ in savings and build skills with Coursera Plus. ... Master financial statement analysis, cash flow evaluation, and equity research techniques used by professional",
+      "title": "Equity Research & Financial Statement Analysis | Coursera",
+      "url": "https://www.coursera.org/learn/equity-research-financial-statement-analysis"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.coursera.org",
+      "ref_id": "turn0search7",
+      "snippet": "Financial Reporting & Financial Statement Analysis. ... 4 course series",
+      "title": "Financial Reporting | Coursera",
+      "url": "https://www.coursera.org/specializations/financial-reporting?irgwc=1"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.coursera.org",
+      "ref_id": "turn0search8",
+      "snippet": "### Foundations of Financial Statement Analysis- Income Statements, Balance Sheets & Cash Flows ... * Quick Course Check-In•5 minutes",
+      "title": "Prepare for CFA Level 1: Financial Statements and Reporting | Coursera",
+      "url": "https://www.coursera.org/learn/prepare-for-cfa-level-1-financial-statements-and-reporting"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.coursera.org",
+      "ref_id": "turn0search9",
+      "snippet": "### Week 10: Financial Statement Analysis",
+      "title": "More Introduction to Financial Accounting | Coursera",
+      "url": "https://www.coursera.org/learn/wharton-financial-accounting/"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.coursera.org",
+      "ref_id": "turn0search10",
+      "snippet": "Get $70+ in savings and build skills with Coursera Plus. ... * Financial Statement Analysis ... This course is designed for anyone who wants to",
+      "title": "Reading Financial Statements | Coursera",
+      "url": "https://www.coursera.org/learn/reading-financial-statements"
+     },
+     {
+      "type": "text_result",
+      "domain": "sapp.edu.vn",
+      "ref_id": "turn0search11",
+      "snippet": "👉 Tham gia buổi học thử CFA Level 1 – môn Financial Statement Anslysis (Phân tích báo cáo tài chính) để: ... ### Trải nghiệm",
+      "title": "WEBINAR | Học thử CFA level 1 - Môn FSA: Ảnh hưởng của phương pháp ghi nhận doanh thu lên báo cáo tài chính",
+      "url": "https://sapp.edu.vn/su-kien-cfa/webinar-hoc-thu-cfa-level-1-mon-fsa-anh-huong-cua-phuong-phap-ghi-nhan-doanh-thu-len-bao-cao-tai-chinh/"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.open.edu",
+      "ref_id": "turn0search12",
+      "snippet": "In this course, you will learn how the ... You will learn how to carry out financial analysis using profitability,",
+      "title": "Financial statement analysis and interpretation",
+      "url": "https://www.open.edu/openlearn/11/fd/11fd8fba7b8338a405f8601a445daede799c2069?Expires=1778968320&Key-Pair-Id=K87HJKWMK329B&Signature=nIXOLZMXVOm3CzQGEwmymaOAF5k2vnXkRw4VL7KxQfQWJ4~NJ0HTMg~X0w-5EwI6O435ektIMhlKORSPIbb0QUIfImt9aqBbyMNoAxs4AXqEjYyxws4zwojJUfLDuKweNGpme8FX4UxwTRMWzRBUfXgtAUPK~9HMbwRsTo0y9v7-BngoZgzTZGHrh23dYI5F1jXwCMMWgMjyKpLmr80kFrIGrGIvcejlHYLtjscVD2xpxooMyKxtwh8loPMlcma9l1jZKIHjoSqIZoeBkeJu8ITytEqg-TkZ~ekNj47TIaUeiPi5U3jYJSQWQt5zipaiNx~yGf9QMFysZKnr0XXZjQ__&response-content-disposition=attachment%3Bfilename%3D%22financial_statement_analysis_and_interpretation_printable.pdf%22&response-content-type=application%2Fpdf"
+     },
+     {
+      "type": "text_result",
+      "domain": "page.sapp.edu.vn",
+      "ref_id": "turn0search13",
+      "snippet": "KHÓA HỌC CFA PHÂN TÍCH ĐẦU TƯ TÀI CHÍNH ... CHỌN SAPP?",
+      "title": "Brochure CFA-superfinal",
+      "url": "https://page.sapp.edu.vn/hubfs/%5BSAPP%20Academy%5D%20Brochure%20CFA%20.pdf"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.youtube.com",
+      "ref_id": "turn0youtube14",
+      "snippet": "# CFA Level I Crash Course | Session 1: Financial Statement Analysis - Day 1",
+      "title": "CFA Level I Crash Course | Session 1: Financial Statement Analysis - Day 1 - YouTube",
+      "url": "https://www.youtube.com/watch?v=3wkW0mD21BE"
+     },
+     {
+      "type": "text_result",
+      "domain": "aplicaciones.uc3m.es",
+      "ref_id": "turn0search15",
+      "snippet": "Next, the course will cover financial analysis techniques including the use of ratios to evaluate ... - Easton, McAnally, Sommers, and Zhang Financial Statement Analysis",
+      "title": "Financial statement analysis",
+      "url": "https://aplicaciones.uc3m.es/cpa/cpa/generaFichaPDF?ano=2026&asignatura=19328&idioma=2&plan=483"
+     },
+     {
+      "type": "text_result",
+      "domain": "jagsom.edu.in",
+      "ref_id": "turn0search16",
+      "snippet": "Course 1 https://www.coursera.org/learn/financial-accounting-advanced#syllabus<br> ... Penman: <i>Financial Statement Analysis and Security Valuation</i> McGraw Hill Education (latest edition)<br>",
+      "title": "<table id=\"e1\">",
+      "url": "https://jagsom.edu.in/wp-content/uploads/2025/05/Financial-Accounting-and-Financial-Statement-Analysis-JSPF209.pdf"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.rcpasc.ac.in",
+      "ref_id": "turn0search17",
+      "snippet": "Coursera — Search in course | Search | English ... These basic concepts will support the analysis of financial reports companies prepare. We will go",
+      "title": "Coursera — Search in course | Search | English",
+      "url": "https://www.rcpasc.ac.in/files/dvv/6.3.3-4.pdf"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.youtube.com",
+      "ref_id": "turn0youtube18",
+      "snippet": "🌟 Nếu bạn đang muốn nâng cao kỹ năng phân tích báo cáo tài chính hoặc tìm hiểu về chứng chỉ CFA - chứng chỉ",
+      "title": "WEBINAR “DOANH THU ẢO - DOANH THU THẬT? GIẢI MÃ BÁO CÁO TÀI CHÍNH TỪ HAI ÔNG LỚN NGÀNH XÂY DỰNG” - YouTube",
+      "url": "https://www.youtube.com/watch?v=3SjizIN41z8"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.reddit.com",
+      "ref_id": "turn0reddit19",
+      "snippet": "Is there a course on Coursera (or other free platforms) that focuses on and goes into detail explaining how to understand financial statements? I see",
+      "title": "Financial Statement Analysis courses",
+      "url": "https://www.reddit.com/r/PersonalFinanceCanada/comments/1ek1ok1"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.reddit.com",
+      "ref_id": "turn0reddit20",
+      "snippet": "Ví dụ như CFA Level 1 thì bao gồm 73 chủ đề và được chia thành 10 môn học với tỷ trọng câu hỏi của",
+      "title": "Ai ở đây đang hoặc đã học CFA chưa ạ",
+      "url": "https://www.reddit.com/r/vozforums/comments/1bk460t"
+     }
+    ]
+   }
+  },
+  {
+   "type": "item.completed",
+   "item": {
+    "id": "item_1",
+    "type": "agent_message",
+    "text": "Bạn nên chọn nơi học theo **mục tiêu và nền tảng kế toán**, thay vì chỉ nhìn chứng chỉ. Một vài lựa chọn đáng tham khảo:\n\n| Nhu cầu | Nơi học gợi ý | Điểm phù hợp |\n|---|---|---|\n| **Mới bắt đầu, học online bằng tiếng Anh** | [Fundamentals of Financial Statement Analysis – Coursera](https://www.coursera.org/learn/financial-statement-analysis-fundamentals) | Học ba báo cáo tài chính, phân tích tỷ số, xu hướng và thực hành Excel; dành cho người ít nền tảng kế toán. |\n| **Muốn học nền tảng kế toán bài bản hơn** | [Financial Reporting – University of Illinois trên Coursera](https://www.coursera.org/specializations/financial-reporting) | Chuỗi khóa về lập và phân tích báo cáo tài chính, có bài tập thực hành. |\n| **Hướng đến nghề phân tích đầu tư, muốn học tại đơn vị Việt Nam** | [SAPP Academy – chương trình CFA](https://sapp.edu.vn/khoa-hoc-cfa/) | Có nội dung Financial Statement Analysis trong CFA. Nên học thử và hỏi rõ ngôn ngữ giảng dạy, bài tập, học phí trước khi đăng ký. |\n\n**Nếu chỉ muốn đọc báo cáo để đầu tư hoặc quản lý doanh nghiệp, bạn chưa cần đăng ký cả chương trình CFA.** Tôi nghiêng về một khóa ngắn, có giảng viên sửa bài và thực hành trên báo cáo doanh nghiệp Việt Nam.\n\nTrước khi đóng học phí, hãy kiểm tra khóa học có:\n- Đọc đủ bảng cân đối kế toán, kết quả kinh doanh, lưu chuyển tiền tệ **và thuyết minh**.\n- Phân tích lợi nhuận so với dòng tiền, công nợ, hàng tồn kho, nợ vay.\n- Bài tập so sánh doanh nghiệp qua nhiều năm và với đối thủ, không chỉ học thuộc tỷ số.\n\nBạn học để **đầu tư chứng khoán, làm nghề tài chính hay quản lý doanh nghiệp**? Bạn muốn học online hay trực tiếp ở tỉnh/thành nào?"
+   }
+  },
+  {
+   "type": "turn.completed",
+   "usage": {
+    "input_tokens": 21905,
+    "cached_input_tokens": 16256,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 530,
+    "reasoning_output_tokens": 0
+   }
+  }
+ ],
+ "thread_id": "01a216c6-5a1c-7151-8f4b-db6a8036be30",
+ "error": ""
+}

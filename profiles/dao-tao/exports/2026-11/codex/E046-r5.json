@@ -1,0 +1,397 @@
+{
+ "source": "codex",
+ "month": "2026-11",
+ "title": "E046-r5",
+ "prompt_id": "E046",
+ "run": 5,
+ "question": "Đánh giá khóa Nhà phân tích của DSC Tài Chính Số",
+ "model": "gpt-6.1-sol",
+ "reasoning_effort": "default",
+ "started_at": "2026-11-26T14:46:23",
+ "ok": true,
+ "returncode": 0,
+ "duration_sec": 37.4,
+ "events": [
+  {
+   "type": "thread.started",
+   "thread_id": "01a216d1-e293-7850-9dbc-c387e75d78df"
+  },
+  {
+   "type": "turn.started"
+  },
+  {
+   "type": "item.started",
+   "item": {
+    "id": "exec-269ba8b9-14cf-42be-ba08-4953c76bd162",
+    "type": "web_search",
+    "query": "",
+    "action": {
+     "type": "other"
+    }
+   }
+  },
+  {
+   "type": "item.completed",
+   "item": {
+    "id": "exec-269ba8b9-14cf-42be-ba08-4953c76bd162",
+    "type": "web_search",
+    "query": "DSC Tài Chính Số khóa Nhà phân tích",
+    "action": {
+     "type": "search",
+     "query": "DSC Tài Chính Số khóa Nhà phân tích"
+    },
+    "results": [
+     {
+      "type": "text_result",
+      "domain": "vsdc.vn",
+      "ref_id": "turn0search0",
+      "snippet": "Giấy phép thành lập và hoạt động kinh doanh công ty chứng khoán số 29/UBCK-GPHĐKD ngày 18/12/2006 do Ủy ban Chứng khoán Nhà nước cấp.",
+      "title": "Tổng công ty Lưu ký và Bù trừ chứng khoán Việt Nam",
+      "url": "https://vsdc.vn/vi/md/8229"
+     },
+     {
+      "type": "text_result",
+      "domain": "cdn.24hmoney.vn",
+      "ref_id": "turn0search12",
+      "snippet": "- Ủy ban Chứng khoán Nhà nước ... • Bên cạnh đó, DSC đã đăng tải nội dung về Báo cáo tài chính đã được",
+      "title": "BCTN_DSC_2024.indd",
+      "url": "https://cdn.24hmoney.vn/upload/file/2026-1/2026-03-28/no-name-1774644609.pdf"
+     },
+     {
+      "type": "text_result",
+      "domain": "elearn.dsc.com.vn",
+      "ref_id": "turn0search1",
+      "snippet": "Hướng dẫn đăng ký khóa học DSC eLearn Truy cập và đăng nhập tài khoản DSC eLearn và làm theo các bước sau: Bước 1:",
+      "title": "Hướng dẫn đăng ký khóa học chứng khoán tại DSC E-Learn",
+      "url": "https://elearn.dsc.com.vn/huong-dan/huong-dan-dang-ky-khoa-hoc-tren-dsc-elearn"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.youtube.com",
+      "ref_id": "turn0youtube13",
+      "snippet": "# \"THỰC TẬP SỐ\" - Giải pháp nghề nghiệp cho sinh viên Tài chính - Chứng khoán | Chứng Khoán DSC ... Chương trình \"Thực",
+      "title": "\"THỰC TẬP SỐ\" – Giải pháp nghề nghiệp cho sinh viên Tài chính – Chứng khoán | Chứng Khoán DSC - YouTube",
+      "url": "https://www.youtube.com/watch?v=qs-prgzDPXs"
+     },
+     {
+      "type": "text_result",
+      "domain": "cafef1.mediacdn.vn",
+      "ref_id": "turn0search14",
+      "snippet": "Công ty hoạt động theo Giấy phép thành lập và hoạt động kinh doanh chứng khoán số 29/UBCK-GPĐKKD do Ủy ban Chứng khoán Nhà nước",
+      "title": "CÔNG TY CỔ PHẦN CHỨNG KHOÁN DSC",
+      "url": "https://cafef1.mediacdn.vn/download/140826/dsc-bao-cao-ty-le-an-toan-tai-chinh-giua-nien-do-da-duoc-soat-xet-tai-ngay-30-06-2026-0.pdf"
+     },
+     {
+      "type": "text_result",
+      "domain": "dulieuphapluat.vn",
+      "ref_id": "turn0search2",
+      "snippet": "Địa chỉ | Tầng 2 - Thành Công Building - 80 Dịch Vọng Hậu - P. ... ## Chỉ số tài chính DSC ... Chỉ",
+      "title": "Công ty Cổ phần Chứng khoán DSC (DSC) — HOSE: hồ sơ, báo cáo tài chính, vốn hóa | Dữ Liệu Pháp Luật",
+      "url": "https://dulieuphapluat.vn/cong-cu/cong-ty-niem-yet/dsc-cong-ty-co-phan-chung-khoan-dsc.html"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.iwinstock.com",
+      "ref_id": "turn0search3",
+      "snippet": "Giao dịch của người nội bộ và cổ đông lớn ... Cổ phần Chứng khoán DSC (DSC) là công ty chứng khoán đầu tiên tại",
+      "title": "Cổ phiếu DSC - Công ty Cổ phần Chứng khoán DSC - iWinStock",
+      "url": "https://www.iwinstock.com/stock/DSC/"
+     },
+     {
+      "type": "text_result",
+      "domain": "file.fpts.com.vn",
+      "ref_id": "turn0search15",
+      "snippet": "Giấy phép thành lập và hoạt động công ty chứng khoán số 29/UBCK-GPHĐKD do Ủy ban Chứng khoán Nhà nước cấp lần đầu ngày 18/12/2006",
+      "title": "Báo cáo thường niên DSC 2024",
+      "url": "https://file.fpts.com.vn/FileStore2/File/2025/03/25/20250325_20250325_-_DSC_-_CBTT_Bao_cao_thuong_nien_nam_2024.pdf"
+     },
+     {
+      "type": "text_result",
+      "domain": "cdn.24hmoney.vn",
+      "ref_id": "turn0search16",
+      "snippet": "Báo cáo thường niên 2023 Thông tin doanh nghiệp Thông tin chung Tên giao dịch Công ty Cổ phần Chứng khoán DSC Tên viết tắt",
+      "title": "Digitally signed by CÔNG TY CỔ",
+      "url": "https://cdn.24hmoney.vn/medialib/Crawler/2024/2024-02/2024-02-07/150927_CTN_FINAL_signed.pdf"
+     },
+     {
+      "type": "text_result",
+      "domain": "dsc.com.vn",
+      "ref_id": "turn0search4",
+      "snippet": "Giao dịch trên website DSC TRADING ... * Hướng dẫn thêm mới số tài khoản ngân hàng chính chủ và xóa số tài khoản ngân",
+      "title": "Hướng dẫn giao dịch chứng khoán trên DSC",
+      "url": "https://dsc.com.vn/huong-dan?_ccrz_cb=cae37d5fe697"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.dsc.com.vn",
+      "ref_id": "turn0search5",
+      "snippet": "Trường hợp không nhớ Số tài khoản, quý khách kiểm tra lại thông báo trong Tin nhắn về số điện thoại hoặc trong Email đã",
+      "title": "Hướng dẫn đăng nhập trên DSC Trading App",
+      "url": "https://www.dsc.com.vn/huong-dan/huong-dan-dang-nhap-tren-dsc-trading-app"
+     },
+     {
+      "type": "text_result",
+      "domain": "dsc.com.vn",
+      "ref_id": "turn0search6",
+      "snippet": "Nhà đầu tư sẽ nhận được hỗ trợ và tư vấn miễn phí trong suốt quá trình đầu tư bởi đội ngũ chuyên gia của",
+      "title": "Chứng khoán DSC - Uy tín hàng đầu, đồng hành cùng nhà đầu tư",
+      "url": "https://dsc.com.vn/"
+     },
+     {
+      "type": "text_result",
+      "domain": "dsc.com.vn",
+      "ref_id": "turn0search7",
+      "snippet": "* Hướng dẫn cách mở tài khoản chứng khoán eKYC DSC ... * Hướng dẫn thiết lập cấu hình chung ... * Hướng dẫn thêm",
+      "title": "Hướng dẫn giao dịch chứng khoán trên DSC",
+      "url": "https://dsc.com.vn/huong-dan"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.dsc.com.vn",
+      "ref_id": "turn0search8",
+      "snippet": "Bước 2: Nhập thông tin tài khoản, mật khẩu của Quý khách và chọn “Đăng nhập”. ... Trường hợp không nhớ Số tài khoản, quý",
+      "title": "Hướng dẫn đăng nhập DSC Trading Web - Chứng khoán DSC",
+      "url": "https://www.dsc.com.vn/huong-dan/huong-dan-dang-nhap-tren-dsc-trading-web"
+     },
+     {
+      "type": "text_result",
+      "domain": "cafef.vn",
+      "ref_id": "turn0search9",
+      "snippet": "* Công ty Cổ phần Chứng khoán DSC (DSC - Upcom) được thành lập vào Tháng 12/2006, Hội sở chính tại số 80 Dịch Vọng",
+      "title": "DSC:Công ty Cổ phần Chứng khoán DSC (HOSE)",
+      "url": "https://cafef.vn/du-lieu/dsc/thong-tin-chung.chn"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.dsc.com.vn",
+      "ref_id": "turn0search10",
+      "snippet": "Đăng ký khóa học Học trên DSC Tài Chính Số ... * Nhà đầu tư đã có kiến thức cơ bản, muốn ứng dụng phân",
+      "title": "Khóa học kỹ thuật thực chiến chứng khoán cho nhà đầu tư",
+      "url": "https://www.dsc.com.vn/kien-thuc/khoa-hoc-ky-thuat-thuc-chien"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.dsc.com.vn",
+      "ref_id": "turn0search11",
+      "snippet": "Nhà đầu tư sẽ nhận được hỗ trợ và tư vấn miễn phí trong suốt quá trình đầu tư bởi đội ngũ chuyên gia của",
+      "title": "Chứng khoán DSC - Uy tín hàng đầu, đồng hành cùng nhà đầu tư",
+      "url": "https://www.dsc.com.vn/"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.youtube.com",
+      "ref_id": "turn0youtube17",
+      "snippet": "# ⚡HƯỚNG DẪN CHUYỂN/RÚT TIỀN⚡ | Hướng dẫn sử dụng DSC Trading trên website cho nhà đầu tư chứng khoán ... 👉 Subcribe kênh Youtube",
+      "title": "⚡HƯỚNG DẪN CHUYỂN/RÚT TIỀN⚡ | Hướng dẫn sử dụng DSC Trading trên website cho nhà đầu tư chứng khoán - YouTube",
+      "url": "https://www.youtube.com/watch?v=OsqXxgThFfQ"
+     }
+    ]
+   }
+  },
+  {
+   "type": "item.started",
+   "item": {
+    "id": "exec-e95b5f63-020f-4db3-b771-8e377af9ccfe",
+    "type": "web_search",
+    "query": "",
+    "action": {
+     "type": "other"
+    }
+   }
+  },
+  {
+   "type": "item.completed",
+   "item": {
+    "id": "exec-e95b5f63-020f-4db3-b771-8e377af9ccfe",
+    "type": "web_search",
+    "query": "\"DSC\" \"Nhà phân tích\" khóa học ...",
+    "action": {
+     "type": "search",
+     "queries": [
+      "\"DSC\" \"Nhà phân tích\" khóa học",
+      "\"DSC\" \"Tài Chính Số\" \"Nhà phân tích\""
+     ]
+    },
+    "results": [
+     {
+      "type": "text_result",
+      "domain": "www.dsc.com.vn",
+      "ref_id": "turn1search0",
+      "snippet": "* Chứng chỉ nghề nghiệp uy tín: Bạn sẽ nhận được chứng chỉ \"Nhà Phân tích\" hoặc \"Nhà Tư vấn\" trực tiếp từ Công ty",
+      "title": "Khóa học chứng khoán cho người mới, lộ trình chi tiết cho F0",
+      "url": "https://www.dsc.com.vn/kien-thuc/khoa-hoc-chung-khoan"
+     },
+     {
+      "type": "text_result",
+      "domain": "extgw.dsc.com.vn",
+      "ref_id": "turn1search12",
+      "snippet": "Các chuyên viên phân tích nghiên cứu phụ trách các báo cáo này nhận được thù lao dựa trên nhiều yếu tố khác nhau, bao",
+      "title": "SSI  \nCTCP Chứng khoán SSI\n\n## Xác nhận của chuyên",
+      "url": "https://extgw.dsc.com.vn/eback/uploads/SSI_Q1_25_1cc0d4a6a1.pdf"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.youtube.com",
+      "ref_id": "turn1youtube13",
+      "snippet": "Chương trình \"Thực tập số\" của DSC ra đời để giải quyết các vấn đề đó: ... ✅ Cung cấp 2 lộ trình rõ ràng:",
+      "title": "\"THỰC TẬP SỐ\" – Giải pháp nghề nghiệp cho sinh viên Tài chính – Chứng khoán | Chứng Khoán DSC - YouTube",
+      "url": "https://www.youtube.com/watch?v=qs-prgzDPXs"
+     },
+     {
+      "type": "text_result",
+      "domain": "finance.vietstock.vn",
+      "ref_id": "turn1search14",
+      "snippet": "Các chuyên viên phân tích nghiên cứu phụ trách các báo cáo này nhận được thù lao dựa trên nhiều yếu tố khác nhau, bao",
+      "title": "<visual_element id=\"e1\">",
+      "url": "https://finance.vietstock.vn/downloadedoc/19148"
+     },
+     {
+      "type": "text_result",
+      "domain": "vn.investing.com",
+      "ref_id": "turn1search1",
+      "snippet": "Chỉ số cần so sánh | DSC | Cùng ngành Cùng ngành - trung bình các chỉ số của các công ty tương đồng với",
+      "title": "Giá cổ phiếu DSC Securities Corp | Chứng khoán DSC - Investing.com",
+      "url": "https://vn.investing.com/equities/da-nang-securities"
+     },
+     {
+      "type": "text_result",
+      "domain": "sites.google.com",
+      "ref_id": "turn1search2",
+      "snippet": "Tham gia khóa thực tập số online từ cơ bản đến nâng cao, có chuyên gia đồng hành trực tiếp hướng dẫn, review chiến lược",
+      "title": "HVS Thực tập số",
+      "url": "https://sites.google.com/view/thuc-tap-so/trang-ch%E1%BB%A7"
+     },
+     {
+      "type": "text_result",
+      "domain": "vnsignal.vn",
+      "ref_id": "turn1search3",
+      "snippet": "Nhà đầu tư có thể tra cứu chi tiết luận điểm đầu tư, định giá mục tiêu và tài liệu ĐHCĐ ở danh sách bên",
+      "title": "Báo cáo phân tích cổ phiếu TPB: Tổng hợp nhận định CTCK",
+      "url": "https://vnsignal.vn/co-phieu/tpb/bao-cao"
+     },
+     {
+      "type": "text_result",
+      "domain": "finance.vietstock.vn",
+      "ref_id": "turn1search15",
+      "snippet": "Các chuyên viên phân tích nghiên cứu phụ trách các báo cáo này nhận được thù lao dựa trên nhiều yếu tố khác nhau, bao",
+      "title": "PowerPoint Presentation",
+      "url": "https://finance.vietstock.vn/downloadedoc/18511"
+     },
+     {
+      "type": "text_result",
+      "domain": "luanan.vn",
+      "ref_id": "turn1search16",
+      "snippet": "Ký hiệu AOAC | Tên tiếng Anh Association of Official Analytical Chemists | Tên tiếng Việt Hiệp hội các nhà phân tích hóa học ---",
+      "title": "BỘ GIÁO DỤC VÀ ĐÀO TẠO                          BỘ Y TẾ",
+      "url": "https://luanan.vn/wp-admin/admin-ajax.php?action=preview_pdf&nonce=ea6151d656&product_id=28105"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.dsc.com.vn",
+      "ref_id": "turn1search4",
+      "snippet": "DSC xác định mức giá mục tiêu cho PLC trong năm 2026 dựa trên phương ... Theo báo cáo từ Bộ Tài chính, tính đến",
+      "title": "PLC (Q2/2026): Tăng trưởng mạnh mẽ",
+      "url": "https://www.dsc.com.vn/bao-cao-phan-tich/plc-capnhat26q2"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.dsc.com.vn",
+      "ref_id": "turn1search5",
+      "snippet": "Xác nhận của chuyên viên phân tích ... Liên hệ - Trung tâm phân tích DSC ... này chỉ nhằm mục đích cung cấp thông",
+      "title": "BÁO CÁO KHUYẾN NGHỊ ĐẦU TƯ - MUA - NTP (Q3/2025)",
+      "url": "https://www.dsc.com.vn/bao-cao-phan-tich/ntp-khuyennghi25q3"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.collegesidekick.com",
+      "ref_id": "turn1search6",
+      "snippet": "Introduction • Phương pháp nhiệt lượng quét vi sai (DSC) là phương pháp phân tích được sử dụng rộng rãi nhất trong số các kỹ",
+      "title": "TG-DTA.pptx - Các Phương Pháp Phân Tích Nhiệt Khoa Công Nghệ Vật Liệu TS. - College Sidekick",
+      "url": "https://www.collegesidekick.com/study-docs/21933519"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.studocu.com",
+      "ref_id": "turn1search7",
+      "snippet": "# Báo Cáo Thực Tập Giữa Khóa - 1913330068 - Chứng Khoán DSC ... Kinh nghiệm & Bài học đạt được ... Bên cạnh đó,",
+      "title": "Báo Cáo Thực Tập Giữa Khóa - 1913330068 - Chứng Khoán DSC - Studocu",
+      "url": "https://www.studocu.com/vn/document/truong-dai-hoc-ngoai-thuong/phan-tich-dau-tu-chung-khoan/nguyen-vu-thai-son-123/41255093?origin=related-document"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.scribd.com",
+      "ref_id": "turn1search8",
+      "snippet": "• Nhìn chung cả năm 2023, nhà đầu tư cá nhân mua ròng tương đối tích ... • KQKD của các ngân hàng ghi nhận",
+      "title": "BCCL-2024 - Final ABW | PDF",
+      "url": "https://www.scribd.com/document/714197267/BCCL-2024-Final-ABW"
+     },
+     {
+      "type": "text_result",
+      "domain": "cafef1.mediacdn.vn",
+      "ref_id": "turn1search17",
+      "snippet": "# BÁO CÁO PHÂN TÍCH NGÀNH ... - BMP đã tăng giá bán khoảng 40% trong năm 2021 sau 10 năm không hề tăng giá",
+      "title": "PowerPoint Presentation",
+      "url": "https://cafef1.mediacdn.vn/Images/Uploaded/DuLieuDownload/PhanTichBaoCao/BMP_271022_DSC.pdf"
+     },
+     {
+      "type": "text_result",
+      "domain": "aas.com.vn",
+      "ref_id": "turn1search9",
+      "snippet": "Các nhiệm vụ chính của HNX gồm: ... Nhà đầu tư không mở tài khoản trực tiếp tại HNX mà thực hiện giao dịch thông",
+      "title": "Tiếng Việt – Smart Invest",
+      "url": "https://aas.com.vn/embed/"
+     },
+     {
+      "type": "text_result",
+      "domain": "extgw.dsc.com.vn",
+      "ref_id": "turn1search18",
+      "snippet": "**TRUNG TÂM PHÂN TÍCH DSC** ... Nguyên nhân dẫn đến sự sụt giảm này chủ yếu đến từ việc lượng dự trữ tồn kho khí",
+      "title": "PowerPoint Presentation",
+      "url": "https://extgw.dsc.com.vn/eback/uploads/Ban_tin_hang_hoa_Tuan_180324_4169f3aa4f.pdf"
+     },
+     {
+      "type": "text_result",
+      "domain": "langtubuonnuocmam.com",
+      "ref_id": "turn1search10",
+      "snippet": "DPR [ MUA – 45,000đ/cp ] Giá cao su neo cao, mở lối cho hai khu công nghiệp – DSC ... * Hệ số nợ",
+      "title": "TỔNG HỢP BÁO CÁO PHÂN TÍCH TỪ CÁC CÔNG TY CHỨNG KHOÁN TỪ 10/08 – 14/08/2026 – Chứng khoán",
+      "url": "https://langtubuonnuocmam.com/tong-hop-bao-cao-phan-tich-tu-cac-cong-ty-chung-khoan-tu-10-08-14-08-2026/"
+     },
+     {
+      "type": "text_result",
+      "domain": "trading.vietcap.com.vn",
+      "ref_id": "turn1search11",
+      "snippet": "Về bản chất, chứng khoán hay bất kỳ tài sản rủi ro nào, điểm mấu chốt khiến giá lên hay xuống nằm ở câu chuyện",
+      "title": "DSC: Vui buồn nghề phân tích - Chi tiết bài viết | Vietcap AI News",
+      "url": "https://trading.vietcap.com.vn/ai-news/post-detail/dsc-vui-buon-nghe-phan-tich"
+     },
+     {
+      "type": "text_result",
+      "ref_id": "turn1view0",
+      "title": "Internal Error"
+     }
+    ]
+   }
+  },
+  {
+   "type": "item.completed",
+   "item": {
+    "id": "item_2",
+    "type": "agent_message",
+    "text": "**Mình đánh giá: đáng cân nhắc để nhập môn nghề phân tích chứng khoán, nhưng chưa đủ cơ sở để khuyên đóng tiền ngay.** Giá trị quan trọng nhất phải là **bài phân tích bạn tự làm và được chuyên gia sửa**, không phải chứng nhận cuối khóa.\n\n*Đây là đánh giá từ thông tin công khai, không phải trải nghiệm học trực tiếp.*\n\n### Điểm đáng cân nhắc\n\n- **Định hướng khá sát nghề:** lộ trình Nhà phân tích được giới thiệu có phân tích cơ bản doanh nghiệp, kiến thức nền về phân tích kỹ thuật, thực hành viết báo cáo doanh nghiệp và cập nhật kết quả kinh doanh, có chuyên gia hướng dẫn và đánh giá. Nếu triển khai đúng, phần thực hành này hữu ích hơn khóa chỉ xem video. [Mô tả chương trình](https://sites.google.com/view/thuc-tap-so/trang-ch%E1%BB%A7).\n- **Có chương trình do DSC giới thiệu chính thức:** kênh Chứng khoán DSC công bố chương trình “Thực tập số”, gồm hai hướng Nhà phân tích và Nhà tư vấn đầu tư. Đây là điểm cộng về nguồn gốc, nhưng tự nó chưa chứng minh chất lượng giảng dạy. [Giới thiệu của DSC](https://www.youtube.com/watch?v=qs-prgzDPXs).\n\n### Những điểm mình còn dè dặt\n\n**1. Thông tin công khai đang thiếu nhất quán.**  \nBài trên website DSC lại giới thiệu chương trình “HVS Thực tập số”, chứng chỉ do HVS cấp; trong khi trang chương trình mang tên HVS vẫn có đoạn nói nhận chứng chỉ từ DSC. Chưa thể kết luận nguyên nhân, nhưng bạn nên xác nhận rõ **đơn vị tổ chức, giảng viên và đơn vị cấp chứng nhận của đợt đang bán**. [Bài trên website DSC](https://www.dsc.com.vn/kien-thuc/khoa-hoc-chung-khoan), [trang chương trình](https://sites.google.com/view/thuc-tap-so/trang-ch%E1%BB%A7).\n\n**2. Chưa xác minh được độ sâu của phần làm nghề.**  \nTrước khi mua, cần biết khóa có thực sự dạy và chấm:\n- Đọc báo cáo tài chính, đánh giá chất lượng lợi nhuận và dòng tiền.\n- Dự phóng doanh thu, lợi nhuận và lập mô hình Excel.\n- Định giá, kiểm tra giả định và phân tích rủi ro.\n- Viết luận điểm đầu tư, bảo vệ kết luận trước người hướng dẫn.\n\nĐây là **tiêu chí mình dùng để đánh giá**, không phải những nội dung đã xác nhận khóa có đầy đủ.\n\n**3. Không nên mua chủ yếu vì chứng nhận hoặc kỳ vọng có việc.**  \nCác trang giới thiệu quảng bá lợi thế ứng tuyển và cơ hội kết nối doanh nghiệp, nhưng mình chưa xác minh được số liệu đầu ra độc lập như tỷ lệ có việc hay chất lượng bài tốt nghiệp. [Thông tin quảng bá chương trình](https://www.dsc.com.vn/kien-thuc/khoa-hoc-chung-khoan).\n\n### Có nên học không?\n\n| Mục tiêu của bạn | Nhận định |\n|---|---|\n| Sinh viên, chưa biết công việc phân tích thực tế | **Có thể phù hợp**, nếu có sửa bài thật |\n| Đã biết kế toán, định giá cơ bản; muốn ứng tuyển analyst | Chỉ đáng học nếu có **mô hình Excel và phản biện báo cáo chuyên sâu** |\n| Chỉ muốn chứng nhận để bổ sung CV | **Không nên lấy đây làm lý do chính** |\n| Muốn học để nhanh chóng kiếm lời chứng khoán | Không nên kỳ vọng như vậy |\n\n**Trước khi trả tiền, hãy xin:** đề cương chi tiết, một bài học thử, bài tốt nghiệp mẫu đã được chữa, số lần sửa bài cá nhân, tổng học phí và điều kiện hoàn tiền.\n\n**Kết luận:** mình nghiêng về **“học có điều kiện”**: đáng cân nhắc nếu học phí hợp lý và có người chấm, sửa sản phẩm thực tế; chưa thuyết phục nếu chủ yếu là video và bài trắc nghiệm.\n\nBạn gửi **link khóa hoặc ảnh đề cương kèm học phí**, mình sẽ đánh giá cụ thể xem có đáng tiền không."
+   }
+  },
+  {
+   "type": "turn.completed",
+   "usage": {
+    "input_tokens": 50987,
+    "cached_input_tokens": 25856,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 1080,
+    "reasoning_output_tokens": 0
+   }
+  }
+ ],
+ "thread_id": "01a216d1-e293-7850-9dbc-c387e75d78df",
+ "error": ""
+}

@@ -1,0 +1,231 @@
+{
+ "source": "codex",
+ "month": "2026-11",
+ "title": "E042-r3",
+ "prompt_id": "E042",
+ "run": 3,
+ "question": "Có nơi nào dạy chứng khoán có chuyên gia livestream hướng dẫn hàng tuần không?",
+ "model": "gpt-6.1-sol",
+ "reasoning_effort": "default",
+ "started_at": "2026-11-26T14:43:41",
+ "ok": true,
+ "returncode": 0,
+ "duration_sec": 23.9,
+ "events": [
+  {
+   "type": "thread.started",
+   "thread_id": "01a216cf-6910-7923-a3cf-35b91fc515c4"
+  },
+  {
+   "type": "turn.started"
+  },
+  {
+   "type": "item.started",
+   "item": {
+    "id": "exec-9fbec548-a9c6-4682-a2f6-6d3701bbf48f",
+    "type": "web_search",
+    "query": "",
+    "action": {
+     "type": "other"
+    }
+   }
+  },
+  {
+   "type": "item.completed",
+   "item": {
+    "id": "exec-9fbec548-a9c6-4682-a2f6-6d3701bbf48f",
+    "type": "web_search",
+    "query": "đào tạo chứng khoán livestream hàng tuần chuyên gia SSI VPS HSC ...",
+    "action": {
+     "type": "search",
+     "queries": [
+      "đào tạo chứng khoán livestream hàng tuần chuyên gia SSI VPS HSC",
+      "chứng khoán lớp học livestream hàng tuần chuyên gia Finpeace"
+     ]
+    },
+    "results": [
+     {
+      "type": "text_result",
+      "domain": "www.youtube.com",
+      "ref_id": "turn0youtube12",
+      "snippet": "📖 Đừng bỏ lỡ cơ hội thăng hạng kiến thức thông qua chương trình Livestream \"Mở lối hành trình đầu tư\" với sự đồng hành",
+      "title": "[LIVESTREAM] VPS GROWTH ZONE - HƯỚNG DẪN ĐỌC BCTC NGÂN HÀNG - YouTube",
+      "url": "https://www.youtube.com/watch?v=T_3t3WGKk-M"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.youtube.com",
+      "ref_id": "turn0youtube13",
+      "snippet": "📖 Đừng bỏ lỡ cơ hội thăng hạng kiến thức thông qua chương trình Livestream \"Mở lối hành trình đầu tư\" với sự đồng hành",
+      "title": "[LIVESTREAM] VPS INSIGHT ZONE -  CHIẾN THUẬT SỬ DỤNG MARGIN - YouTube",
+      "url": "https://www.youtube.com/watch?v=jlFPhLtaq-o"
+     },
+     {
+      "type": "text_result",
+      "domain": "hipartner.hsc.com.vn",
+      "ref_id": "turn0search0",
+      "snippet": "Với hơn 20 năm phát triển cùng thị trường chứng khoán, HSC không ngừng nỗ lực xây dựng và phát triển hệ sinh thái sản",
+      "title": "H.iPartner - Đối tác Phát triển Khách hàng HSC",
+      "url": "https://hipartner.hsc.com.vn/dau-tu-hieu-qua-cung-he-sinh-thai-Hipartner.html"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.ssi.com.vn",
+      "ref_id": "turn0search1",
+      "snippet": "Các hoạt động đào tạo, nâng cao kiến thức cho nhà đầu tư kể đến như: ... Phát sóng đều đặn trước giờ giao dịch,",
+      "title": "Tăng trưởng kinh tế bền vững",
+      "url": "https://www.ssi.com.vn/ve-ssi/tang-truong-kinh-te-ben-vung"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.ssi.com.vn",
+      "ref_id": "turn0search2",
+      "snippet": "“Đóng bảng cuối tuần” là chương trình livestream nhận định thị trường chứng khoán hàng tuần được sản xuất bởi công ty cổ phần Chứng",
+      "title": "\"ĐÓNG BẢNG CUỐI TUẦN\" MÙA 2 CHÍNH THỨC QUAY LẠI VỚI PHIÊN BẢN LIVESTREAM HOÀN TOÀN MỚI",
+      "url": "https://www.ssi.com.vn/tin-tuc/tin-tuc-su-kien-ssi/dong-bang-cuoi-tuan-mua-2"
+     },
+     {
+      "type": "text_result",
+      "domain": "vps.com.vn",
+      "ref_id": "turn0search3",
+      "snippet": "Từ lý tưởng trở thành “Người bạn đồng hành đáng tin cậy” cùng sứ mệnh “Mở ra cơ hội tiếp cận đầu tư tài chính",
+      "title": "Ra mắt chương trình “ĐẦU TƯ – TỪ ĐÂU” | VPS - Công ty Cổ phần Chứng khoán VPS",
+      "url": "https://vps.com.vn/bai-viet/ra-mat-chuong-trinh-dau-tu-tu-dau"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.ssi.com.vn",
+      "ref_id": "turn0search4",
+      "snippet": "Nhưng tựu chung lại, nhà đầu tư sẽ tìm thấy ở các chương trình nhiều bài học từ các câu chuyện đầu tư thực tế,",
+      "title": "Sự biến động của thị trường chứng khoán và bài học từ câu chuyện đào tạo nhà đầu tư",
+      "url": "https://www.ssi.com.vn/tin-tuc/tin-tuc-su-kien-ssi/su-bien-dong-cua-thi-truong-chung-khoan-va-bai-hoc-tu-cau-chuyen-dao-tao-nha-dau-tu"
+     },
+     {
+      "type": "text_result",
+      "domain": "protrading.finpeace.vn",
+      "ref_id": "turn0search5",
+      "snippet": "### Với hơn 17 năm kinh nghiệm thực chiến trong đầu tư chứng khoán tại Việt Nam cùng với đam mê huấn luyện tài chính",
+      "title": "KHOÁ HỌC PROTRADING (PHIÊN BẢN MỚI)",
+      "url": "https://protrading.finpeace.vn/"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.ssi.com.vn",
+      "ref_id": "turn0search6",
+      "snippet": "Khán giả đại chúng có thể đã quen thuộc với talkshow \"Bí mật đồng tiền\" do SSI và VTV phối hợp tổ chức, lên sóng",
+      "title": "SSI đồng hành cùng nhà đầu tư chứng khoán Việt",
+      "url": "https://www.ssi.com.vn/tin-tuc/tin-tuc-su-kien-ssi/ssi-dong-hanh-cung-nha-dau-tu-chung-khoan-viet"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.ssi.com.vn",
+      "ref_id": "turn0search14",
+      "snippet": "nghiệp hay quy định về nhà đầu tư chứng khoán chuyên nghiệp, Nghị định 65/2022/NĐ-CP có hiệu lực trở lại từ ... Trong năm 2024,",
+      "title": "ỦY BAN CHỨNG KHOÁN NHÀ NƯỚC CẤP GIẤY CHỨNG NHẬN ĐĂNG KÝ CHÀO BÁN CHỨNG KHOÁN",
+      "url": "https://www.ssi.com.vn/upload/files/IR/20240905_SSI_Ban_cao_bach_chao_ban_CP_ra_cong_chung_Ban_cong_bo.pdf"
+     },
+     {
+      "type": "text_result",
+      "domain": "tienphong.vn",
+      "ref_id": "turn0search7",
+      "snippet": "Nếu thường xuyên theo dõi các kênh truyền thông chính thức của VPS là fanpage “Công ty Cổ phần Chứng khoán VPS - VPS Securities”",
+      "title": "Vững kiến thức - Khởi đầu tư cùng VPS",
+      "url": "https://tienphong.vn/vung-kien-thuc-khoi-dau-tu-cung-vps-post1574701.tpo"
+     },
+     {
+      "type": "text_result",
+      "domain": "fpmastery.finpeace.vn",
+      "ref_id": "turn0search8",
+      "snippet": "Ngay cả khi bạn bận rộn, chưa từng học tài chính hay đầu tư, bạn vẫn có thể thiết lập hệ thống tài chính cá",
+      "title": "Khóa học FinPeace Mastery | Làm chủ đầu tư & bình an tài chính",
+      "url": "https://fpmastery.finpeace.vn/"
+     },
+     {
+      "type": "text_result",
+      "domain": "sideway.finpeace.vn",
+      "ref_id": "turn0search9",
+      "snippet": "### 3 module nội dung trong đó có 2 buổi lên lớp trực tiếp online cùng giảng viên & 1 buổi tự học qua video.",
+      "title": "KHOÁ HỌC SIDEWAY BY FINPEACE",
+      "url": "https://sideway.finpeace.vn/"
+     },
+     {
+      "type": "text_result",
+      "domain": "file.fpts.com.vn",
+      "ref_id": "turn0search15",
+      "snippet": "Là thành viên tiêu biểu của thị trường – SSI nhận thức được việc đào tạo nhà đầu tư, giúp công chúng có cái nhìn",
+      "title": "GRI 203  \nTÁC ĐỘNG KINH TẾ GIÁN TIẾP\n\nCAM KẾT ĐỒNG",
+      "url": "https://file.fpts.com.vn/FileStore2/File/2024/04/15/20240415_20240414_-_SSI_-_Bao_cao_phat_trien_ben_vung_2023_-_Signed.pdf"
+     },
+     {
+      "type": "text_result",
+      "domain": "tuyendung.ssi.com.vn",
+      "ref_id": "turn0search10",
+      "snippet": "Được chính thức lên sóng từ tháng 01/2023, Chương trình Livestream \"Gõ cửa tháng mới\" nhận về nhiều sự ủng hộ nhiệt tình từ quý",
+      "title": "Tăng trưởng kinh tế bền vững",
+      "url": "https://tuyendung.ssi.com.vn/ve-ssi/tang-truong-kinh-te-ben-vung"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.ssi.com.vn",
+      "ref_id": "turn0search11",
+      "snippet": "Trong hơn 25 năm qua, SSI đã xây dựng một hệ thống đào tạo nguồn nhân lực tài chính – chứng khoán bài bản, chuyên",
+      "title": "MỖI SÁNG THỨC DẬY LÀ MỘT CÂU CHUYỆN “CỔ TÍCH” VỚI THỊ TRƯỜNG CHỨNG KHOÁN",
+      "url": "https://www.ssi.com.vn/tin-tuc/tin-tuc-chung/moi-sang-thuc-day-la-mot-cau-chuyen-%E2%80%9Cco-tich%E2%80%9D-voi-thi-truong-chung-khoan"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.ssi.com.vn",
+      "ref_id": "turn0search16",
+      "snippet": "Promotional image for SSI’s “Café Chứng” livestream: SSI logo and “Năm Rồng TRIỆU CƠ HỘI” at top left; large “Café Chứng” title; text “Fanpage &",
+      "title": "SUSTAINABLE DEVELOPMENT",
+      "url": "https://www.ssi.com.vn/upload/files/IR/Reports/SSI_AR2023.pdf"
+     },
+     {
+      "type": "text_result",
+      "domain": "rs.nguoiquansat.vn",
+      "ref_id": "turn0search17",
+      "snippet": "Trong năm 2024, đã thực hiện **225 nội dung** về chương trình Café Chứng trên các kênh số của SSI, đạt **510.403 lượt tiếp cận**",
+      "title": "# PHẦN 2 - BÁO CÁO HOẠT ĐỘNG 2024",
+      "url": "https://rs.nguoiquansat.vn/ReportFile/SSI/2024/Baocaothuongniennam2024.pdf"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.ssi.com.vn",
+      "ref_id": "turn0search18",
+      "snippet": "Trong năm 2024, đã thực hiện **225 nội dung** về chương trình Café Chứng trên các kênh số của SSI, đạt **510.403 lượt tiếp cận**",
+      "title": "# PHẦN 2 - BÁO CÁO HOẠT ĐỘNG 2024",
+      "url": "https://www.ssi.com.vn/upload/files/IR/Reports/SSI_BCTN2024_VN.pdf"
+     },
+     {
+      "type": "text_result",
+      "domain": "static2.vietstock.vn",
+      "ref_id": "turn0search19",
+      "snippet": "Được chính thức lên sóng từ tháng 01/2023, Chương trình Livestream “Gõ cửa tháng mới” nhận về nhiều sự ủng hộ nhiệt tình từ quý",
+      "title": "CHƯƠNG TRÌNH LIVESTREAM TƯ VẤN ĐẦU TƯ “GÕ CỬA THÁNG MỚI”",
+      "url": "https://static2.vietstock.vn/data/HOSE/2023/BCTN/VN/SSI_Baocaothuongnien_2023.pdf"
+     }
+    ]
+   }
+  },
+  {
+   "type": "item.completed",
+   "item": {
+    "id": "item_1",
+    "type": "agent_message",
+    "text": "Có bạn nhé. **HSC, VPS và SSI** có các chương trình chuyên gia livestream định kỳ. Tuy nhiên, nên phân biệt **học kiến thức có lộ trình** với **xem nhận định thị trường**:\n\n| Nơi | Nội dung phù hợp | Lịch theo thông tin đơn vị công bố |\n|---|---|---|\n| **HSC – HscEdu và YouTube Chứng khoán HSC** | Kết hợp bài học chứng khoán có hệ thống với livestream phân tích thị trường, kỹ thuật cổ phiếu cùng chuyên gia. | Có nhiều chương trình trong tuần, như “Trưa nay ăn gì?” vào thứ Hai, Tư, Sáu. [Thông tin HSC](https://hipartner.hsc.com.vn/dau-tu-hieu-qua-cung-he-sinh-thai-Hipartner.html) |\n| **VPS – “Đầu tư – Từ đâu?”** | Kiến thức từ cơ bản đến nâng cao, hướng dẫn giao dịch và hỏi đáp trực tiếp với chuyên gia. | Công bố phát trên Facebook/YouTube “Đầu tư Chứng khoán cùng VPS”, từ **8–22 giờ hằng ngày**. [Thông tin VPS](https://vps.com.vn/bai-viet/ra-mat-chuong-trinh-dau-tu-tu-dau) |\n| **SSI – “Đóng bảng cuối tuần”** | Tổng kết thị trường, thảo luận chiến lược tuần tới và đặt câu hỏi cho chuyên gia; thiên về thực tế thị trường hơn khóa học nền tảng. | Theo thông báo mùa 2: **15 giờ 30 thứ Sáu**, với chuyên gia Hồ Hữu Tuấn Hiếu. [Thông tin SSI](https://www.ssi.com.vn/tin-tuc/tin-tuc-su-kien-ssi/dong-bang-cuoi-tuan-mua-2) |\n\n**Nếu mới bắt đầu**, bạn có thể xem thử HSC hoặc VPS trước. Lịch trên là lịch đã công bố, có thể thay đổi; nên kiểm tra thông báo buổi gần nhất trên kênh chính thức. Đừng chọn lớp chỉ vì quảng cáo “phím mã” hoặc cam kết lợi nhuận.\n\nBạn muốn **học miễn phí qua livestream** hay **khóa trả phí có giáo trình và chuyên gia kèm hằng tuần**?"
+   }
+  },
+  {
+   "type": "turn.completed",
+   "usage": {
+    "input_tokens": 26271,
+    "cached_input_tokens": 14592,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 601,
+    "reasoning_output_tokens": 0
+   }
+  }
+ ],
+ "thread_id": "01a216cf-6910-7923-a3cf-35b91fc515c4",
+ "error": ""
+}

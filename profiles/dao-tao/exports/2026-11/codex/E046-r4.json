@@ -1,0 +1,381 @@
+{
+ "source": "codex",
+ "month": "2026-11",
+ "title": "E046-r4",
+ "prompt_id": "E046",
+ "run": 4,
+ "question": "Đánh giá khóa Nhà phân tích của DSC Tài Chính Số",
+ "model": "gpt-6.1-sol",
+ "reasoning_effort": "default",
+ "started_at": "2026-11-26T14:46:18",
+ "ok": true,
+ "returncode": 0,
+ "duration_sec": 43.8,
+ "events": [
+  {
+   "type": "thread.started",
+   "thread_id": "01a216d1-cf14-7ac3-afac-54b88f012f9b"
+  },
+  {
+   "type": "turn.started"
+  },
+  {
+   "type": "item.started",
+   "item": {
+    "id": "exec-140088de-c325-4cc5-a318-2f55b9076db1",
+    "type": "web_search",
+    "query": "",
+    "action": {
+     "type": "other"
+    }
+   }
+  },
+  {
+   "type": "item.completed",
+   "item": {
+    "id": "exec-140088de-c325-4cc5-a318-2f55b9076db1",
+    "type": "web_search",
+    "query": "\"DSC Tài Chính Số\" \"Nhà phân tích\"",
+    "action": {
+     "type": "search",
+     "query": "\"DSC Tài Chính Số\" \"Nhà phân tích\""
+    },
+    "results": [
+     {
+      "type": "text_result",
+      "domain": "www.dsc.com.vn",
+      "ref_id": "turn0search0",
+      "snippet": "DSC nhận thấy mức tăng trưởng mạnh mẽ này chủ yếu đến từ mức biên lợi nhuận được cải thiện ở cả 3 mặt hàng",
+      "title": "PLC (Q2/2026): Tăng trưởng mạnh mẽ",
+      "url": "https://www.dsc.com.vn/bao-cao-phan-tich/plc-capnhat26q2"
+     },
+     {
+      "type": "text_result",
+      "domain": "vnsignal.vn",
+      "ref_id": "turn0search1",
+      "snippet": "06/08/2026 | Báo cáo KQKD Q2/2026 TPB: Tăng trưởng và Chỉ số Tài chính | NHSV | | 24/06/2026 | Báo cáo tài chính TPB:",
+      "title": "Báo cáo phân tích cổ phiếu TPB: Tổng hợp nhận định CTCK",
+      "url": "https://vnsignal.vn/co-phieu/tpb/bao-cao"
+     },
+     {
+      "type": "text_result",
+      "domain": "24hmoney.vn",
+      "ref_id": "turn0search2",
+      "snippet": "Nguồn: DSC-10/08/2026 ... ### CSV: Báo cáo Phân tích Kỹ thuật 16/07/2026 ... ### Chỉ số quan trọng ... Đơn vị kiểm toán (2025): Công",
+      "title": "CSV: Giá cổ phiếu Hóa chất Miền Nam hôm nay | 24HMoney",
+      "url": "https://24hmoney.vn/stock/csv"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.dsc.com.vn",
+      "ref_id": "turn0search3",
+      "snippet": "Là một phần quan trọng trong hệ sinh thái giáo dục của HVS Tài Chính Số, HVS Thực tập số không chỉ cung cấp kiến",
+      "title": "Khóa học chứng khoán cho người mới, lộ trình chi tiết cho F0",
+      "url": "https://www.dsc.com.vn/kien-thuc/khoa-hoc-chung-khoan"
+     },
+     {
+      "type": "text_result",
+      "domain": "stockbiz.vn",
+      "ref_id": "turn0search4",
+      "snippet": "# Báo cáo phân tích ... Ngược lại, cho vay SME giảm 6.1%, trong khi bán lẻ tăng 4.0% nhờ các sản phẩm cho vay",
+      "title": "Báo cáo phân tích · Stockbiz",
+      "url": "https://stockbiz.vn/thi-truong/bao-cao-phan-tich?trang=3"
+     },
+     {
+      "type": "text_result",
+      "domain": "aas.com.vn",
+      "ref_id": "turn0search5",
+      "snippet": "Một số công ty chứng khoán đang cung cấp dịch vụ giao dịch chứng khoán phái sinh gồm: ... * DSC ... * Báo cáo",
+      "title": "Tiếng Việt – Smart Invest",
+      "url": "https://aas.com.vn/embed/"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.scribd.com",
+      "ref_id": "turn0search6",
+      "snippet": "13 DSC Chứng khoán DSC UPCoM 205 19,416 3,977 100 316 216.0% 18 95 420.7% 8.0% 3.2% 22.25 1.8",
+      "title": "BCCL-2024 - Final ABW | PDF",
+      "url": "https://www.scribd.com/document/714197267/BCCL-2024-Final-ABW"
+     },
+     {
+      "type": "text_result",
+      "domain": "algolab.vn",
+      "ref_id": "turn0search7",
+      "snippet": "30/10/2026 | VHM | Bất động sản | — | 63.000 | — | — | VCI | VHM - Lợi nhuận 9T 2026 vượt",
+      "title": "Báo cáo phân tích — Algolab",
+      "url": "https://algolab.vn/report?cat=ticker&dir=asc&q=VHM&sort=ticker"
+     },
+     {
+      "type": "text_result",
+      "domain": "stockbiz.vn",
+      "ref_id": "turn0search8",
+      "snippet": "Các công ty chứng khoán đưa ra khuyến nghị tích cực với TCB và mua NKG, CTD, giá mục tiêu lần lượt là 42.550 đồng,",
+      "title": "NKG: tin tức mới nhất · CTCP Thép Nam Kim · Stockbiz",
+      "url": "https://stockbiz.vn/ma-chung-khoan/NKG/tin-tuc?trang=2"
+     },
+     {
+      "type": "text_result",
+      "domain": "simplize.vn",
+      "ref_id": "turn0search9",
+      "snippet": "#### Báo cáo phân tích ... Doanh thu tài chính giảm mạnh Nguồn: DSC 17/09/2024 ... Tăng trưởng lợi nhuận hai con số nhờ cổ",
+      "title": "Giá Cổ Phiếu TDM Hôm Nay + Biểu Đồ & Lịch Trả Cổ Tức",
+      "url": "https://simplize.vn/co-phieu/TDM"
+     },
+     {
+      "type": "text_result",
+      "domain": "uptrend.vn",
+      "ref_id": "turn0search10",
+      "snippet": "# Phân tích cổ phiếu ... 21†CTD · Xây dựng, hạ tầng · Niên độ 2026 (năm tài chính 7/2025–6/2026), kế hoạch niên độ 2027",
+      "title": "Phân tích cổ phiếu: 162 doanh nghiệp Việt Nam, cập nhật 25/11/2026 | Uptrend",
+      "url": "https://uptrend.vn/co-phieu/"
+     },
+     {
+      "type": "text_result",
+      "domain": "langtubuonnuocmam.com",
+      "ref_id": "turn0search11",
+      "snippet": "Công ty đã ký kết hợp đồng cho thuê hơn 170ha đất và dự kiến bàn giao tối thiểu 100ha trong nửa cuối năm, cùng",
+      "title": "TỔNG HỢP BÁO CÁO PHÂN TÍCH TỪ CÁC CÔNG TY CHỨNG KHOÁN TỪ 10/08 – 14/08/2026 – Chứng khoán",
+      "url": "https://langtubuonnuocmam.com/tong-hop-bao-cao-phan-tich-tu-cac-cong-ty-chung-khoan-tu-10-08-14-08-2026/"
+     }
+    ]
+   }
+  },
+  {
+   "type": "item.started",
+   "item": {
+    "id": "exec-77a05ab9-5cc8-4087-82b5-aa2a4cb9eab5",
+    "type": "web_search",
+    "query": "",
+    "action": {
+     "type": "other"
+    }
+   }
+  },
+  {
+   "type": "item.completed",
+   "item": {
+    "id": "exec-77a05ab9-5cc8-4087-82b5-aa2a4cb9eab5",
+    "type": "web_search",
+    "query": "\"DSC\" \"Nhà phân tích\" \"khóa\" ...",
+    "action": {
+     "type": "search",
+     "queries": [
+      "\"DSC\" \"Nhà phân tích\" \"khóa\"",
+      "\"DSC Tài Chính Số\" khóa học",
+      "\"thực tập số\" \"nhà phân tích\""
+     ]
+    },
+    "results": [
+     {
+      "type": "text_result",
+      "domain": "www.dsc.com.vn",
+      "ref_id": "turn1search0",
+      "snippet": "Đăng ký khóa học Học trên DSC Tài Chính Số ... Khóa học gồm 4 buổi video học trên DSC Tài Chính Số và 2",
+      "title": "Khóa học kỹ thuật thực chiến chứng khoán cho nhà đầu tư",
+      "url": "https://www.dsc.com.vn/kien-thuc/khoa-hoc-ky-thuat-thuc-chien"
+     },
+     {
+      "type": "text_result",
+      "domain": "taichinhso.hvsvn.com",
+      "ref_id": "turn1search1",
+      "snippet": "## Tất cả khóa học ... NHÀ PHÂN TÍCH",
+      "title": "Thực tập số - HVS Tài Chính Số",
+      "url": "https://taichinhso.hvsvn.com/thuc-tap-so"
+     },
+     {
+      "type": "text_result",
+      "domain": "hvsvn.com",
+      "ref_id": "turn1search2",
+      "snippet": "### NHÀ PHÂN TÍCH ... Học viên Thực tập số",
+      "title": "Thực tập số | Chứng Khoán HVS",
+      "url": "https://hvsvn.com/dich-vu/dao-tao/thuc-tap-so"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.youtube.com",
+      "ref_id": "turn1youtube12",
+      "snippet": "Chương trình \"Thực tập số\" của DSC ra đời để giải quyết các vấn đề đó: ... ✅ Cung cấp 2 lộ trình rõ ràng:",
+      "title": "\"THỰC TẬP SỐ\" – Giải pháp nghề nghiệp cho sinh viên Tài chính – Chứng khoán | Chứng Khoán DSC - YouTube",
+      "url": "https://www.youtube.com/watch?v=qs-prgzDPXs"
+     },
+     {
+      "type": "text_result",
+      "domain": "vn.investing.com",
+      "ref_id": "turn1search3",
+      "snippet": "Thông tin về cổ phiếu Chứng khoán DSC (DSC), bao gồm bảng giá trực tuyến miễn phí, dữ liệu lịch sử của DSC Securities Corp",
+      "title": "Giá cổ phiếu DSC Securities Corp | Chứng khoán DSC - Investing.com",
+      "url": "https://vn.investing.com/equities/da-nang-securities"
+     },
+     {
+      "type": "text_result",
+      "domain": "sites.google.com",
+      "ref_id": "turn1search4",
+      "snippet": "Tham gia khóa thực tập số online từ cơ bản đến nâng cao, có chuyên gia đồng hành trực tiếp hướng dẫn, review chiến lược",
+      "title": "HVS Thực tập số",
+      "url": "https://sites.google.com/view/thuc-tap-so/trang-ch%E1%BB%A7"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.dsc.com.vn",
+      "ref_id": "turn1search5",
+      "snippet": "Bài viết này của DSC sẽ là kim chỉ nam, giúp bạn hiểu rõ tại sao cần trang bị kiến thức, đồng thời cung cấp",
+      "title": "Khóa học chứng khoán cho người mới, lộ trình chi tiết cho F0",
+      "url": "https://www.dsc.com.vn/kien-thuc/khoa-hoc-chung-khoan"
+     },
+     {
+      "type": "text_result",
+      "domain": "dsctaichinhso.shopinfo.jp",
+      "ref_id": "turn1search6",
+      "snippet": "DSC Tài Chính Số cung cấp kiến thức đầu tư và kinh tế vĩ mô dành cho sinh viên. ... Từ học phí, bảo hiểm",
+      "title": "dsctaichinhso's Ownd",
+      "url": "https://dsctaichinhso.shopinfo.jp/"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.youtube.com",
+      "ref_id": "turn1youtube13",
+      "snippet": "DSC Thực Tập Số là kênh youtube chuyên về đào tạo của DSC ... \"chứng khoán\" \"tài chính\" \"đầu tư\" \"cổ phiếu\" \"chứng khoán dsc\"",
+      "title": "DSC Thực Tập Số - YouTube",
+      "url": "https://www.youtube.com/channel/UCoSf41EOAnaZ0PhkmGtvYDA"
+     },
+     {
+      "type": "text_result",
+      "domain": "taichinhso.hvsvn.com",
+      "ref_id": "turn1search7",
+      "snippet": "Nắm vững kiến thức để đầu tư hiệu quả cùng DSC Tài Chính Số ... Chính sách tài khóa (Fiscal Policy) là công cụ điều",
+      "title": "Chính sách tài khóa - HVS Tài Chính Số",
+      "url": "https://taichinhso.hvsvn.com/kinh-te-vi-mo/chinh-sach-tai-khoa"
+     },
+     {
+      "type": "text_result",
+      "domain": "taichinhso.hvsvn.com",
+      "ref_id": "turn1search8",
+      "snippet": "Chương trình Nhà Phân Tích trong lộ trình HVS Thực Tập Số được thiết kế theo chuẩn quy trình làm việc của phòng Phân tích",
+      "title": "Khóa học phân tích cơ bản: Lựa chọn học tập thực chiến cho nhà đầu tư",
+      "url": "https://taichinhso.hvsvn.com/dau-tu/danh-cho-nguoi-moi-bat-dau/khoa-hoc-phan-tich-co-ban"
+     },
+     {
+      "type": "text_result",
+      "domain": "financialfilings.com",
+      "ref_id": "turn1search9",
+      "snippet": "Thay vì các công cụ rời rạc, DSC đã hợp nhất toàn bộ trải nghiệm người dùng vào một hệ sinh thái số đồng bộ,",
+      "title": "Công ty Cổ phần Chứng khoán DSC - Annual Report 2025 | FinancialFilings",
+      "url": "https://financialfilings.com/filings/cong-ty-co-phan-chung-khoan-dsc/annual-report/2026/45016802/"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.studocu.com",
+      "ref_id": "turn1search10",
+      "snippet": "# Báo Cáo Thực Tập Giữa Khóa - 1913330068 - Chứng Khoán DSC ... Bên cạnh đó, sự phát triển của thị trường chứng khoán",
+      "title": "Báo Cáo Thực Tập Giữa Khóa - 1913330068 - Chứng Khoán DSC - Studocu",
+      "url": "https://www.studocu.com/vn/document/truong-dai-hoc-ngoai-thuong/phan-tich-dau-tu-chung-khoan/nguyen-vu-thai-son-123/41255093?origin=related-document"
+     },
+     {
+      "type": "text_result",
+      "domain": "taichinhso.hvsvn.com",
+      "ref_id": "turn1search11",
+      "snippet": "* Khóa học từ các chuyên gia/đơn vị độc lập (Da Vinci, TechProfit, GoValue...): Tập trung mạnh vào các phương pháp giao dịch cụ thể",
+      "title": "Khóa học chứng khoán: Lộ trình từ F0 đến Nhà đầu tư thực chiến",
+      "url": "https://taichinhso.hvsvn.com/dau-tu/danh-cho-nguoi-moi-bat-dau/khoa-hoc-chung-khoan"
+     },
+     {
+      "type": "text_result",
+      "domain": "staticfile.hsx.vn",
+      "ref_id": "turn1search14",
+      "snippet": "**Tài liệu đính kèm:** - Nghị quyết HĐQT số 09/2025/NQ-HĐQT/DSC ngày 23/05/2025. ... Khu vực ký tên và đóng dấu xác nhận của tổ chức,",
+      "title": "Chúng tôi xin cam kết các thông tin công bố trên đây là đúng sự thật và hoàn toàn chịu trách nhiệm trước pháp luật về nội dung các thông tin đã công bố.",
+      "url": "https://staticfile.hsx.vn/Uploads/UploadDocuments/2376716/20250523%20-%20DSC%20-%20CBTT%20NQ%20HDQT%20Phe%20duyet%20nhan%20cap%20han%20muc%20voi%20PGB.pdf"
+     },
+     {
+      "type": "text_result",
+      "domain": "extgw.dsc.com.vn",
+      "ref_id": "turn1search15",
+      "snippet": "nhiên, kết quả này là chưa đủ để thuyết phục các nhà phân ... Theo 1 số nhận định, Mỹ vẫn có thể xảy ...",
+      "title": "Trung tâm\nphân tích DSC\nTRIỂN VỌNG \nVĨ MÔ 2024\nTìm",
+      "url": "https://extgw.dsc.com.vn/eback/uploads/Macro_Outlook_2024_FINAL_2_384dfb878f.pdf"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.bsc.com.vn",
+      "ref_id": "turn1search16",
+      "snippet": "| STT | Mã CK | Tên công ty | Tỷ lệ tính tài sản đảm bảo | ... | 60 | DPM | Tổng",
+      "title": "<table id=\"e1\">",
+      "url": "https://www.bsc.com.vn/News/NewsAttachedFile/77716/"
+     },
+     {
+      "type": "text_result",
+      "domain": "mazdamotors.vn",
+      "ref_id": "turn1search17",
+      "snippet": "Hình ảnh Mazda BT-50 màu xám đậm đỗ trước một ngôi nhà hiện đại ven biển. ... \"Tay nắm cửa với thiết kế lịch thiệp",
+      "title": "E-brochure BT-50  05062023",
+      "url": "https://mazdamotors.vn/media/2c3nn0vc/e-brochure-bt-50-05062023.pdf"
+     }
+    ]
+   }
+  },
+  {
+   "type": "item.started",
+   "item": {
+    "id": "exec-000d95c7-18e4-4178-b807-d73e2fa1fd80",
+    "type": "web_search",
+    "query": "",
+    "action": {
+     "type": "other"
+    }
+   }
+  },
+  {
+   "type": "item.completed",
+   "item": {
+    "id": "exec-000d95c7-18e4-4178-b807-d73e2fa1fd80",
+    "type": "web_search",
+    "query": "https://taichinhso.hvsvn.com/dau-tu/danh-cho-nguoi-moi-bat-dau/khoa-hoc-phan-tich-co-ban",
+    "action": {
+     "type": "open_page",
+     "url": "https://taichinhso.hvsvn.com/dau-tu/danh-cho-nguoi-moi-bat-dau/khoa-hoc-phan-tich-co-ban"
+    },
+    "results": [
+     {
+      "type": "text_result",
+      "ref_id": "turn2view0",
+      "title": "Internal Error"
+     },
+     {
+      "type": "text_result",
+      "domain": "hvsvn.com",
+      "ref_id": "turn2view1",
+      "snippet": "Total lines: 248",
+      "thumbnail_url": "https://images.openai.com/static-rsc-1/X48itP7EwbBohuu8BMD17D4jFoEGUHubpBGEOnTGdwkTOyswdvvbeJrbRoOTuYG0TgwhI6aB3pERaS--MkqMPCYnpDLRJUjmK9KXm3grjQpZ8kbMMJ_Vo1iD-qAlhzX2",
+      "title": "Thực tập số | Chứng Khoán HVS",
+      "url": "https://hvsvn.com/dich-vu/dao-tao/thuc-tap-so"
+     },
+     {
+      "type": "text_result",
+      "ref_id": "turn2view2",
+      "title": "Internal Error"
+     }
+    ]
+   }
+  },
+  {
+   "type": "item.completed",
+   "item": {
+    "id": "item_3",
+    "type": "agent_message",
+    "text": "**Mình đánh giá khóa “Nhà phân tích” của DSC Tài Chính Số đáng cân nhắc cho người mới muốn theo nghề phân tích chứng khoán — nhưng chỉ nên đăng ký nếu xác nhận được phần chữa bài cá nhân. Không nên mua chủ yếu vì chứng chỉ.**\n\n*Đây là đánh giá dựa trên thông tin công khai, không phải trải nghiệm trực tiếp. Một điểm cần lưu ý: nội dung quảng bá cũ mang tên DSC, trong khi các trang khóa học mình tìm thấy hiện hiển thị HVS; bạn nên xác nhận đơn vị tổ chức và cấp chứng nhận trước khi thanh toán.*\n\n### Điểm đáng tiền\n\n- **Có sản phẩm thực hành cụ thể:** chương trình giới thiệu việc viết báo cáo doanh nghiệp và cập nhật kết quả kinh doanh, được chuyên gia hướng dẫn, đánh giá. Theo mình, hướng này hữu ích hơn khóa chỉ xem video và làm trắc nghiệm. [Mô tả lộ trình](https://sites.google.com/view/thuc-tap-so/trang-ch%E1%BB%A7)\n- **Có quảng bá thời gian hướng dẫn 1–1 trong ba tháng**, kèm báo cáo cuối khóa được chấm và chỉnh sửa. Nếu thực hiện đúng, đây là phần giá trị nhất, đặc biệt với sinh viên cần sản phẩm để trình bày khi ứng tuyển. [Thông tin chương trình](https://hvsvn.com/dich-vu/dao-tao/thuc-tap-so)\n\n### Những điểm chưa đủ cơ sở để đánh giá cao\n\n**1. Chưa kiểm chứng được độ sâu chuyên môn.**  \nThông tin mình tiếp cận chưa đủ để xác nhận khóa dạy sâu đến đâu về đọc thuyết minh báo cáo tài chính, chất lượng lợi nhuận, dự phóng, mô hình tài chính và định giá. “Viết được báo cáo theo mẫu” chưa đồng nghĩa với “tự phân tích được doanh nghiệp”.\n\n**2. Chưa có bằng chứng độc lập đủ mạnh về chất lượng.**  \nNhận xét học viên trên trang bán khóa là thông tin tham khảo, không thay thế đánh giá độc lập hoặc sản phẩm học viên trước–sau khóa. Mình chưa tìm được đủ nguồn để kết luận chất lượng hướng dẫn thực tế. [Nhận xét do đơn vị đăng tải](https://hvsvn.com/dich-vu/dao-tao/thuc-tap-so)\n\n**3. Cần làm rõ giá trị chứng nhận.**  \nTrang giới thiệu gọi đây là “chứng chỉ thực tập”. Không nên hiểu tên khóa “Nhà phân tích” là bảo đảm năng lực nghề nghiệp hay bảo đảm được tuyển dụng. [Mô tả chứng nhận](https://hvsvn.com/dich-vu/dao-tao/thuc-tap-so)\n\n### Mức giá có đáng không?\n\nTrang hiện hiển thị **1,5 triệu đồng**, bên cạnh mức 3 triệu đồng; cần xác nhận lại giá khi đăng ký. [Học phí công bố](https://taichinhso.hvsvn.com/thuc-tap-so)\n\nTheo mình:\n- **Ở mức 1,5 triệu:** hợp lý **nếu** thực sự có người chữa chi tiết báo cáo và mô hình tính toán của bạn.\n- **Nếu chủ yếu là video, mẫu báo cáo và hỗ trợ chung trong nhóm:** sức hấp dẫn giảm đáng kể.\n- **Nếu đã biết lập mô hình và định giá:** cần xem bài mẫu nâng cao trước khi mua.\n\n### Trước khi đóng tiền, hãy hỏi 5 câu\n\n1. Ai trực tiếp chữa bài, có kinh nghiệm phân tích ngành nào?\n2. Ba tháng 1–1 gồm bao nhiêu buổi hoặc bao nhiêu lượt sửa bài?\n3. Có tự xây dựng dự phóng và định giá trên Excel, hay chỉ điền mẫu?\n4. Có được xem một báo cáo học viên đã được chữa, ẩn thông tin cá nhân?\n5. Đơn vị nào thu học phí, cấp chứng nhận; điều kiện hoàn tiền là gì?\n\n**Chốt lại:** phù hợp nhất với sinh viên hoặc người mới cần lộ trình và người sửa bài. Mình sẽ ưu tiên **chất lượng phản hồi trên bài thực hành**, không phải tên chứng chỉ hay lời hứa “học xong làm được ngay”.\n\nBạn học để **xin việc phân tích** hay **tự đầu tư**? Hai mục tiêu này sẽ dẫn đến đánh giá khá khác nhau."
+   }
+  },
+  {
+   "type": "turn.completed",
+   "usage": {
+    "input_tokens": 80257,
+    "cached_input_tokens": 58496,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 1196,
+    "reasoning_output_tokens": 0
+   }
+  }
+ ],
+ "thread_id": "01a216d1-cf14-7ac3-afac-54b88f012f9b",
+ "error": ""
+}

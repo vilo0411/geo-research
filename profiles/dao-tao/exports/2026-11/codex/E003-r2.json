@@ -1,0 +1,43 @@
+{
+ "source": "codex",
+ "month": "2026-11",
+ "title": "E003-r2",
+ "prompt_id": "E003",
+ "run": 2,
+ "question": "Học chứng khoán mất bao lâu thì có thể tự đầu tư?",
+ "model": "gpt-6.1-sol",
+ "reasoning_effort": "default",
+ "started_at": "2026-11-26T14:23:56",
+ "ok": true,
+ "returncode": 0,
+ "duration_sec": 13.8,
+ "events": [
+  {
+   "type": "thread.started",
+   "thread_id": "01a216bd-54d0-75a1-8dc3-d057d95cefe9"
+  },
+  {
+   "type": "turn.started"
+  },
+  {
+   "type": "item.completed",
+   "item": {
+    "id": "item_0",
+    "type": "agent_message",
+    "text": "Thông thường, bạn cần **1–3 tháng học nền tảng để bắt đầu tự đầu tư với số tiền nhỏ**, và **6–12 tháng vừa học vừa thực hành** để hình thành quy trình riêng. Đây là mốc tham khảo nếu học đều vài giờ mỗi tuần, không phải thời hạn bảo đảm có lãi.\n\nThời gian còn tùy cách đầu tư:\n- **Đầu tư dài hạn qua quỹ/ETF:** ít phải phân tích từng doanh nghiệp hơn, nhưng vẫn cần hiểu rủi ro và cách chọn quỹ.\n- **Tự chọn cổ phiếu:** cần thêm thời gian học đọc báo cáo tài chính, đánh giá doanh nghiệp và định giá.\n- **Lướt sóng:** khó hơn, áp lực cao hơn; học lâu cũng không bảo đảm kiếm lời đều đặn.\n\n**Bạn có thể bắt đầu khi tự trả lời được 5 câu hỏi:**\n1. Mình mua vì lý do gì, ngoài việc “nghe người khác mách”?\n2. Tiền này có cần dùng trong vài năm tới không?\n3. Nếu khoản đầu tư giảm 20–30%, mình sẽ xử lý thế nào?\n4. Mỗi khoản chiếm bao nhiêu trong tổng tiền đầu tư?\n5. Khi nào mình sẽ bán hoặc xem xét lại quyết định?\n\nĐừng lấy vài giao dịch có lãi làm bằng chứng đã thành thạo. Ban đầu, nên ưu tiên **số tiền nhỏ, không vay để đầu tư và ghi lại lý do mỗi lần mua bán**.\n\nBạn muốn học để **đầu tư dài hạn hay mua bán ngắn hạn**?"
+   }
+  },
+  {
+   "type": "turn.completed",
+   "usage": {
+    "input_tokens": 9065,
+    "cached_input_tokens": 0,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 338,
+    "reasoning_output_tokens": 0
+   }
+  }
+ ],
+ "thread_id": "01a216bd-54d0-75a1-8dc3-d057d95cefe9",
+ "error": ""
+}

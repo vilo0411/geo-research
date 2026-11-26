@@ -1,0 +1,43 @@
+{
+ "source": "codex",
+ "month": "2026-11",
+ "title": "E035-r1",
+ "prompt_id": "E035",
+ "run": 1,
+ "question": "Muốn thực tập ở công ty chứng khoán cần chuẩn bị gì?",
+ "model": "gpt-6.1-sol",
+ "reasoning_effort": "default",
+ "started_at": "2026-11-26T14:41:13",
+ "ok": true,
+ "returncode": 0,
+ "duration_sec": 19.4,
+ "events": [
+  {
+   "type": "thread.started",
+   "thread_id": "01a216cd-2706-7520-887a-2ed43e3ad633"
+  },
+  {
+   "type": "turn.started"
+  },
+  {
+   "type": "item.completed",
+   "item": {
+    "id": "item_0",
+    "type": "agent_message",
+    "text": "Để thực tập ở công ty chứng khoán, bạn nên chuẩn bị theo **vị trí muốn ứng tuyển**, không nhất thiết phải giỏi đầu tư hay từng giao dịch thực tế.\n\n### 1. Chọn hướng thực tập\n- **Môi giới, chăm sóc khách hàng:** hợp với người thích giao tiếp, tư vấn và kinh doanh. Nên hỏi rõ công việc có yêu cầu tìm khách hàng hay chỉ tiêu doanh số không.\n- **Phân tích đầu tư:** cần đọc báo cáo tài chính, phân tích doanh nghiệp, viết nhận định và dùng Excel tốt.\n- **Vận hành, hỗ trợ giao dịch:** cần cẩn thận, nắm quy trình và xử lý dữ liệu chính xác.\n- **Dữ liệu, công nghệ:** phù hợp nếu bạn có nền tảng SQL, Python hoặc phát triển phần mềm.\n\n### 2. Ôn kiến thức nền\nBạn nên giải thích được:\n- Cổ phiếu, trái phiếu, quỹ ETF là gì.\n- Lợi nhuận và rủi ro khi đầu tư; margin là gì.\n- Ba báo cáo tài chính chính và mối liên hệ cơ bản.\n- Ý nghĩa của doanh thu, lợi nhuận, dòng tiền, EPS, P/E, P/B.\n\n**Không cần học thuộc mọi chỉ số:** hiểu ý nghĩa và giới hạn của chúng quan trọng hơn.\n\n### 3. Chuẩn bị kỹ năng và một sản phẩm mẫu\n- **Excel:** hàm cơ bản, tra cứu dữ liệu, PivotTable, biểu đồ.\n- **Trình bày:** viết email rõ ràng, làm slide ngắn gọn, diễn đạt có căn cứ.\n- **Tiếng Anh:** ưu tiên khả năng đọc tài liệu chuyên ngành.\n\nMột sản phẩm nhỏ giúp hồ sơ thuyết phục hơn:\n- Ứng tuyển phân tích: bản phân tích doanh nghiệp 2–3 trang, có nguồn số liệu và phần rủi ro.\n- Ứng tuyển môi giới: bài giải thích một sản phẩm cho người mới, không hứa hẹn lợi nhuận.\n- Ứng tuyển dữ liệu/vận hành: bảng tổng hợp dữ liệu hoặc báo cáo Excel đã kiểm tra lỗi.\n\n### 4. Làm CV và luyện phỏng vấn\n**CV khoảng một trang**, nêu rõ ngành học, thời gian có thể thực tập, kỹ năng và dự án liên quan. Chưa có kinh nghiệm thì dùng bài tập lớn, hoạt động câu lạc bộ hoặc công việc làm thêm — không cần “làm đẹp” quá mức.\n\nChuẩn bị trả lời:\n- Vì sao bạn chọn chứng khoán và vị trí này?\n- Bạn hiểu công việc thực tế gồm những gì?\n- Hãy giới thiệu một doanh nghiệp bạn đã tìm hiểu.\n- Bạn có thể làm bao nhiêu buổi mỗi tuần, trong bao lâu?\n\n### 5. Kiểm tra kỹ trước khi nhận việc\nHỏi rõ **nhiệm vụ, người hướng dẫn, thời gian, phụ cấp, chỉ tiêu và tiêu chí đánh giá**. Cảnh giác nếu bên tuyển dụng yêu cầu đóng phí, chuyển tiền vào tài khoản cá nhân hoặc ép nạp tiền để được nhận thực tập.\n\n**Bạn đang học năm mấy, ngành gì và thích hướng phân tích hay môi giới hơn?** Mình có thể giúp bạn lên danh sách chuẩn bị sát với vị trí đó."
+   }
+  },
+  {
+   "type": "turn.completed",
+   "usage": {
+    "input_tokens": 9067,
+    "cached_input_tokens": 7296,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 701,
+    "reasoning_output_tokens": 0
+   }
+  }
+ ],
+ "thread_id": "01a216cd-2706-7520-887a-2ed43e3ad633",
+ "error": ""
+}

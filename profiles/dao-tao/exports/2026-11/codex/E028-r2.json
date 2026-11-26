@@ -1,0 +1,363 @@
+{
+ "source": "codex",
+ "month": "2026-11",
+ "title": "E028-r2",
+ "prompt_id": "E028",
+ "run": 2,
+ "question": "Học Excel tài chính để phân tích cổ phiếu ở đâu?",
+ "model": "gpt-6.1-sol",
+ "reasoning_effort": "default",
+ "started_at": "2026-11-26T14:37:14",
+ "ok": true,
+ "returncode": 0,
+ "duration_sec": 22.6,
+ "events": [
+  {
+   "type": "thread.started",
+   "thread_id": "01a216c9-8191-7b12-a531-d8546859fe81"
+  },
+  {
+   "type": "turn.started"
+  },
+  {
+   "type": "item.started",
+   "item": {
+    "id": "exec-b5450a98-12c5-4044-88fa-19ebd8d11f74",
+    "type": "web_search",
+    "query": "",
+    "action": {
+     "type": "other"
+    }
+   }
+  },
+  {
+   "type": "item.completed",
+   "item": {
+    "id": "exec-b5450a98-12c5-4044-88fa-19ebd8d11f74",
+    "type": "web_search",
+    "query": "khóa học Excel mô hình tài chính định giá cổ phiếu Việt Nam ...",
+    "action": {
+     "type": "search",
+     "queries": [
+      "khóa học Excel mô hình tài chính định giá cổ phiếu Việt Nam",
+      "CFI financial modeling valuation analyst Excel course",
+      "Coursera business financial modeling Wharton Excel"
+     ]
+    },
+    "results": [
+     {
+      "type": "text_result",
+      "domain": "corporatefinanceinstitute.com",
+      "ref_id": "turn0search0",
+      "snippet": "This Financial Modeling Guidelines course covers all the principles of financial modeling that we adhere to here at CFI. ... * Excel Fundamentals - Formulas",
+      "title": "Financial Modeling Guidelines Course | CFI",
+      "url": "https://corporatefinanceinstitute.com/course/financial-modeling-guidelines/"
+     },
+     {
+      "type": "text_result",
+      "domain": "credentials.corporatefinanceinstitute.com",
+      "ref_id": "turn0search1",
+      "snippet": "The CFI Financial Modeling and Valuation Program covers a critical body of knowledge necessary for becoming a world-class financial analyst. The core curriculum for the",
+      "title": "Financial Modeling & Valuation Analyst (FMVA®) • Giancarlo Colpani • Corporate Finance Institute",
+      "url": "https://credentials.corporatefinanceinstitute.com/5508fa49-be3c-4a0e-adf4-5a722e44cdf1"
+     },
+     {
+      "type": "text_result",
+      "domain": "corporatefinanceinstitute.com",
+      "ref_id": "turn0search2",
+      "snippet": "Valuation is probably the most fundamental concept in finance and is a necessary skill to become a world-class financial analyst. ... This course is structured",
+      "title": "Introduction to Business Valuation Course | CFI",
+      "url": "https://corporatefinanceinstitute.com/course/intro-business-valuation/"
+     },
+     {
+      "type": "text_result",
+      "domain": "corporatefinanceinstitute.com",
+      "ref_id": "turn0search3",
+      "snippet": "* Image Personalized Financial Model Review and Feedback Personalized feedback on your CFI course models ... The Financial Modeling & Valuation Analyst (FMVA®) certification is",
+      "title": "Certified Financial Modeling & Valuation Analyst (FMVA®) | CFI",
+      "url": "https://corporatefinanceinstitute.com/certifications/financial-modeling-valuation-analyst-fmva-program/?primary_nav_ab=on"
+     },
+     {
+      "type": "text_result",
+      "domain": "ndt.srtc.org.vn",
+      "ref_id": "turn0search4",
+      "snippet": "### Chiêu sinh khóa học \"Xây dựng mô hình tài chính và định giá doanh nghiệp\" tại TP. ... - Thành thạo Excel trong xây",
+      "title": "Chiêu sinh khóa học \"Xây dựng mô hình tài chính và định giá doanh nghiệp\" tại TP. HCM",
+      "url": "https://ndt.srtc.org.vn/p/chieu-sinh-khoa-hoc-xay-dung-mo-hinh-tai-chinh-va-dinh-gia-doanh-nghiep-tai-tp-hcm"
+     },
+     {
+      "type": "text_result",
+      "domain": "khoatc.hub.edu.vn",
+      "ref_id": "turn0search5",
+      "snippet": "Các chủ đề của khóa học bao gồm các nguyên tắc chung của việc xây dựng mô hình tài chính trên nền tảng Excel, lập",
+      "title": "Bộ môn Tài chính doanh nghiệp",
+      "url": "https://khoatc.hub.edu.vn/gioi-thieu-khoa/cac-bo-mon-truc-thuoc/tai-chinh-doanh-nghiep"
+     },
+     {
+      "type": "text_result",
+      "domain": "corporatefinanceinstitute.com",
+      "ref_id": "turn0search6",
+      "snippet": "The courses below are among the most popular in CFI’s Financial Modeling & Valuation Analyst (FMVA®) Certification, designed to teach you the real-world skills employers",
+      "title": "Best Financial Modeling Courses to Build Real-World Skills",
+      "url": "https://corporatefinanceinstitute.com/resources/financial-modeling/list-best-financial-modeling-courses/"
+     },
+     {
+      "type": "text_result",
+      "domain": "corporatefinanceinstitute.com",
+      "ref_id": "turn0search12",
+      "snippet": "CFI’s Financial Modeling & Valuation Analyst (FMVA)® Certification Program covers the most important skills required to become a world-class financial analyst including finance, accounting, Excel,",
+      "title": "Financial Modeling & Valuation Analyst (FMVA)® Certification Program",
+      "url": "https://corporatefinanceinstitute.com/assets/FMVA-Brochure.pdf"
+     },
+     {
+      "type": "text_result",
+      "domain": "studyvn.academy",
+      "ref_id": "turn0search7",
+      "snippet": "# Từ Cơ Bản đến Chuyên Gia trong Excel: Mô Hình Tài Chính và Định Giá Image: Từ Cơ Bản đến Chuyên Gia trong Excel:",
+      "title": "Từ Cơ Bản đến Chuyên Gia trong Excel: Mô Hình Tài Chính và Định Giá | 365 Careers | Khóa học online giá tốt - studyvn.academy",
+      "url": "https://studyvn.academy/beginner-to-pro-in-excel-financial-modeling-and-valuation/"
+     },
+     {
+      "type": "text_result",
+      "domain": "higherlogicdownload.s3.amazonaws.com",
+      "ref_id": "turn0search13",
+      "snippet": "The CFI Program covers a critical body of knowledge necessary for becoming a world-class financial analyst. ... Screenshot of an Excel financial model spreadsheet with",
+      "title": "Learning Objectives",
+      "url": "https://higherlogicdownload.s3.amazonaws.com/IMANET/I1VuXNbgTmXWdP7Rv1W5_CFI_FMVA%20certification%20program.pdf?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=ASIAVRDO7IERPQ7DQVB4%2F20251220%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20251220T134803Z&X-Amz-Expires=3600&X-Amz-Security-Token=IQoJb3JpZ2luX2VjEP3%2F%2F%2F%2F%2F%2F%2F%2F%2F%2FwEaCXVzLWVhc3QtMSJHMEUCIQCFbtoc05lQF4yiehZpyWxAl3P0BRhbHPDw8hTI5vrB8QIgYaG41WKwPHcUq1twlU3A0YE0zZyteZJ%2B3%2Bj1%2B0%2B%2BZqkqugUIxv%2F%2F%2F%2F%2F%2F%2F%2F%2F%2FARAAGgwzODAzMzczNDA3MDYiDGQqUv2NfO%2BZEgDd5yqOBSXnDLhKMTKEK%2FzMm3B91XVdRbq0kYEoLbIL3VvM%2Ff%2BNAUQPMIJi2cvoLfp7xEKKcT6iU8xPOM9k7wJKBp5YQrMzN1fXzZhlslTdWTBEiJS7hxrX3choh5%2FvOai2sICO2GsCWiuZU64KfT3jh%2FHaNy481SPCJXS6AaM5sqEk6DeV2FFHLN1g%2Bgj4NqNfkGthC4V5Eh6P9QGbOQGrsMMCqO96KtUfjCvyK4ee5bKjLjs%2FOXVkADL7six%2BnExAjg2Bw0%2FuaYB5AdaxlLmdJu%2B0xbaP%2FIfi1ZyOQkIjK6khq34YItvPV4scAmjCI9hrIm10AAAG76OLKJ2RoxFyFm%2BPraXsYX7ZlSJXxCTevpS%2B7n2JSmGM%2Bmhn%2FuPVwMQCNlTVF48b%2BV2a49DmJIFur%2F5yfO%2Bev7RRJwhqZlElxBKsx9ocax0qCZEuNygV1U%2FbIih0Y2lcGTh1CGCzA5J64AIHsVZHP2jGHmvnO79449aCKfYeJT382oAEOIG1eIVbK6PQXGCuVXCyA%2B4yQbNN67PpWFkvevgdIPqie5%2BPeelrm4X2c1zMewvElLmOa0uMZu4vTEDX11GzGyZVNqSx4LoJGsDMMG51QvqEZCasvVcUImnIQdcsuBLmCrwmF36Exu08Htn0SIMELGPQvJI0z24S0fsvkEskSEmJgNVGspzzbiNN3Q2Qy%2BYXelab0W3F%2Fh%2Fzdnn%2BeFE%2B68UpS3nBEtAYDWDjc138qUJB2yNEKH%2Bu2Isw3YxgymE10A03B1DOZwlmVsk86DEffxI2C039aCWP7hWDa6RKWTFqNK9WYyCjz3%2Fl1SOpNai80yBROH64uYkVd%2BPMHbjVlzniEU7jbH2Y9r2Tk%2FsX5mQmyJLUUL4V9jDXvJrKBjqxAdCP%2BRCs0Nzw7nGZuDKOYK9DA%2FcdobNeAO3UU0Alr10ODQ0%2B1qXYv9cvQR01dSKf4Q742oNEP%2FyQJJboOwSV09kSuzGY5HwFfkKItcfx8MGr8DuQ51lCbtJvprREc35SXlPqsy5ufMwnK8WRBpfO5zfJ1wSG296mtEM8DjsA0B5dxkK2H%2F9mflRJQXabc6s3kzvdTTsJ%2BGAVrDahrHe9%2FXrQyxHWX%2FPDzWLz7aULlmMPHg%3D%3D&X-Amz-Signature=0b68ac2edfa2b26738158060ee35b029ecb247ef24b618e993682fe7ae19aa6f&X-Amz-SignedHeaders=host"
+     },
+     {
+      "type": "text_result",
+      "domain": "corporatefinanceinstitute.com",
+      "ref_id": "turn0search8",
+      "snippet": "In this course, you’ll construct a complete, multi-schedule financial model incorporating operational drivers, working capital, depreciation, tax schedules, and an unlevered free cash flow build.",
+      "title": "Applied DCF Valuation Modeling Course | CFI",
+      "url": "https://corporatefinanceinstitute.com/course/applied-dcf-valuation-modeling/"
+     },
+     {
+      "type": "text_result",
+      "domain": "corporatefinanceinstitute.com",
+      "ref_id": "turn0search14",
+      "snippet": "Financial Modeling & Valuation Analyst (FMVA)® Certification Program ... FMVA curriculum topics donut chart with labeled segments and percentages: Financial Modeling (25%), Finance (23%), Excel",
+      "title": "Financial Modeling & Valuation Analyst (FMVA)® Certification Program",
+      "url": "https://corporatefinanceinstitute.com/assets/CFI-All-Brochures.pdf"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.vietdemy.vn",
+      "ref_id": "turn0search9",
+      "snippet": "Mô hình tài chính là tệp Excel nối giả định kinh doanh với ba báo cáo tài chính trong tương lai, rồi tính ra dòng",
+      "title": "Khoá học mô hình tài chính trên Excel: DCF, 3 báo cáo",
+      "url": "https://www.vietdemy.vn/khoa-hoc/mo-hinh-tai-chinh-excel/"
+     },
+     {
+      "type": "text_result",
+      "domain": "vsdc.vn",
+      "ref_id": "turn0search10",
+      "snippet": "Hồ Chí Minh đã tổ chức khóa học theo nhu cầu xã hội “Xây dựng mô hình tài chính và định giá doanh nghiệp –",
+      "title": "Tổng công ty Lưu ký và Bù trừ chứng khoán Việt Nam Tin tức",
+      "url": "https://vsdc.vn/vi/ad/196436"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.coursera.org",
+      "ref_id": "turn0search11",
+      "snippet": "Through short, easy-to-follow demonstrations, you’ll learn how to use Excel or Sheets so that you can begin to build models and decision trees in future",
+      "title": "Business and Financial Modeling | Coursera",
+      "url": "https://www.coursera.org/specializations/wharton-business-financial-modeling?msockid=22b8549d23136ef32c7d426c22856f27"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.youtube.com",
+      "ref_id": "turn0youtube15",
+      "snippet": "In this free, hands-on course, CFI's CEO, Tim Vipond, guides you step-by-step through the entire process of creating a dynamic and fully integrated financial model",
+      "title": "Financial Modeling Tutorial | Build a Three-Statement Model in 30 Minutes with CFI CEO Tim Vipond - YouTube",
+      "url": "https://www.youtube.com/watch?v=UMYDxmiVin4"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.youtube.com",
+      "ref_id": "turn0youtube16",
+      "snippet": "🎓 Financial Modeling & Valuation Analyst (FMVA®) Certification: URL ... #DCFModel #FinancialModeling #FMVA #Valuation #ExcelFinance #CorporateFinance #FinanceTutorial #WACC #TerminalValue #TimVipond #",
+      "title": "Build a Discounted Cash Flow (DCF) Model in Excel | Step-by-Step Valuation Guide - YouTube",
+      "url": "https://www.youtube.com/watch?v=CfkFFk-r9aA"
+     },
+     {
+      "type": "text_result",
+      "domain": "sacpinc.org",
+      "ref_id": "turn0search17",
+      "snippet": "Link: https://www.coursera.org/learn/wharton-risk-models?specialization=wharton-business-financial-modeling",
+      "title": "Course: Modeling Risk and Realities",
+      "url": "https://sacpinc.org/wp-content/uploads/2025/07/SACP-Online-Data-Science-Catalog-2025-26-Version.pdf"
+     },
+     {
+      "type": "text_result",
+      "domain": "static1.squarespace.com",
+      "ref_id": "turn0search18",
+      "snippet": "Top-left circular Coursera seal reads “LEARNING WITHOUT LIMITS” and “SPECIALIZATION CERTIFICATE,” with Coursera logo in the center. ... This learner has successfully completed all five",
+      "title": "<visual_element id=\"e1\">",
+      "url": "https://static1.squarespace.com/static/5fd8824d481f942658c4c43b/t/5feb5cfbb29faa07a8602012/1609260316832/Business%2B%26%2BFinancial%2BModeling"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.reddit.com",
+      "ref_id": "turn0reddit19",
+      "snippet": "For example, if you make your own spreadsheets as a financial analyst, how much of it are you starting from scratch on excel? ... If",
+      "title": "Excel recommendation",
+      "url": "https://www.reddit.com/r/FinancialCareers/comments/1ka3twy"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.reddit.com",
+      "ref_id": "turn0reddit20",
+      "snippet": "FMVA from CFI. ... Financial Modeling and Valuation Analyst (FMVA) From the Corporate Finance Institute is good. ... Their course is also detailed regarding excel",
+      "title": "Anyone have any suggestions to learn Financial modelling , online courses,books?",
+      "url": "https://www.reddit.com/r/CFA/comments/1iyk4bh"
+     },
+     {
+      "type": "text_result",
+      "domain": "en.wikipedia.org",
+      "ref_id": "turn0search21",
+      "snippet": "It provides courses and certifications in financial modeling, valuation, and other corporate finance topics, including Microsoft Excel, Microsoft Powerpoint, accounting, and business strategy. ... CFI",
+      "title": "Corporate Finance Institute",
+      "url": "https://en.wikipedia.org/wiki/Corporate_Finance_Institute"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.reddit.com",
+      "ref_id": "turn0reddit22",
+      "snippet": "I would start with a full understanding of Excel, the higher functions give you a huge leg up on creative modeling. ... There is a",
+      "title": "how can I learn financial modelling",
+      "url": "https://www.reddit.com/r/financestudents/comments/1tvvnsh/how_can_i_learn_financial_modelling/"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.reddit.com",
+      "ref_id": "turn0reddit23",
+      "snippet": "CFI I would say, I learned financial modeling through this course back when it was free ... I think now they produce their own books",
+      "title": "Financial modeling- best way to learn it?",
+      "url": "https://www.reddit.com/r/CFA/comments/1f3o4jb"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.reddit.com",
+      "ref_id": "turn0reddit24",
+      "snippet": "Hey guys, has anyone done the FMVA course, can we gain practical knowledge of financial modeling in Excel after completing this course? ... CFI right?",
+      "title": "Has anyone done the financial modeling and valuation analyst (FMVA) course?",
+      "url": "https://www.reddit.com/r/CFA/comments/eu9wl9/has_anyone_done_the_financial_modeling_and/"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.reddit.com",
+      "ref_id": "turn0reddit25",
+      "snippet": "The company I work for has given some employees the CFI course. ... Real Estate Financial Modeling| | ... If you are working in valuation",
+      "title": "CFI FMVA elective election",
+      "url": "https://www.reddit.com/r/FinancialCareers/comments/1ek94n5"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.reddit.com",
+      "ref_id": "turn0reddit26",
+      "snippet": "I want to learn financial modeling and get myself into an analyst role at a decent company. ... The CFI is very cost effective for",
+      "title": "Completely new to the financial modeling world. I want tips on where to begin in order to become industry ready.",
+      "url": "https://www.reddit.com/r/financialmodelling/comments/1xdcs7w/completely_new_to_the_financial_modeling_world_i/"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.reddit.com",
+      "ref_id": "turn0reddit27",
+      "snippet": "It focuses heavily on financial modeling, from building 3-statement models to forecasting and valuation, and ties everything back to how it’s actually used in corporate",
+      "title": "Recommend me a financial modeling course worth taking",
+      "url": "https://www.reddit.com/r/FPandA/comments/1lea0m0/recommend_me_a_financial_modeling_course_worth/"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.reddit.com",
+      "ref_id": "turn0reddit28",
+      "snippet": "The valuation school fmva course on yt ... The FMVA certification from the CFI is very practical and great at learning financial modeling.",
+      "title": "Financial modelling course!",
+      "url": "https://www.reddit.com/r/financialmodelling/comments/1mps4df/financial_modelling_course/"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.reddit.com",
+      "ref_id": "turn0reddit29",
+      "snippet": "I know of CFI's FMVA course but heard from a senior taht it wasnt worth it. that I could watch YouTube. any recommendations? ... The",
+      "title": "videos or notes or courses that would be best to help learn financial modelling for someone with zero financial knowledge",
+      "url": "https://www.reddit.com/r/financialmodelling/comments/1oiewny/videos_or_notes_or_courses_that_would_be_best_to/"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.reddit.com",
+      "ref_id": "turn0reddit30",
+      "snippet": "The Corporate Finance Institute (CFI) offers good options, including **Financial Modeling Fundamentals**, **Crash Excel Course** and Advance Financial Modeling (when you have grip on basics).",
+      "title": "Intro to financial modeling",
+      "url": "https://www.reddit.com/r/financialmodelling/comments/1f20vhj/intro_to_financial_modeling/"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.techradar.com",
+      "ref_id": "turn0news34",
+      "snippet": "Since then, Excel has become the default spreadsheet software for most businesses, whether for recording numerical data like expenses and income, or for calculating and",
+      "thumbnail_url": "https://images.openai.com/static-rsc-1/aJHlBA-3ZonFilARRqDZSPWa-bfkTmmTi2wFcVLJbo9DzuG1Twb_5pYI1KvOKvrHAIekS4UlX3RX9CiTYXzi_SZgFimE73fEeu1Bb2pCrHkxX6nt2HatQztcJWB0Nwuv",
+      "title": "Best Excel online course of 2026",
+      "url": "https://www.techradar.com/best/excel-online-courses"
+     },
+     {
+      "type": "text_result",
+      "domain": "time.com",
+      "ref_id": "turn0news37",
+      "snippet": "On the list are Duolingo(no. 41) and Coursera(no. 183), \"both examples of companies that are not necessarily ESG heroes, but they are democratizing learning and",
+      "title": "The World's Most Impactful Companies of 2026",
+      "url": "https://time.com/article/2026/05/12/worlds-most-impactful-companies-2026/"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.techradar.com",
+      "ref_id": "turn0news38",
+      "snippet": "[Image 1: Website screenshot of Coursera (November, 2025)] ... There are now MOOC's for business so that education can occur for corporate learners. ... Some",
+      "thumbnail_url": "https://images.openai.com/static-rsc-1/4m1AGFjlFXIgQoCMqPqSz5b_mYe1ntM7zqWEPlAz1c7HmjWDEW78VtVjKxVVI1NYjpomy_svoJVI50lc9sGlNMrAmzpFKA65Ls5UvFKS50Er0tSn-MhhlMlKD9enb3AQ",
+      "title": "Best online courses and online class sites of 2025",
+      "url": "https://www.techradar.com/best/online-class-sites-do-these-online-courses-from-the-comfort-of-home"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.techradar.com",
+      "ref_id": "turn0news40",
+      "snippet": "From beginner-friendly coding tutorials to advanced business strategy, Coursera Plus has it all.",
+      "thumbnail_url": "https://cdn.mos.cms.futurecdn.net/87Gx29DUNfFARMngDSHvZQ-1280-80.jpg",
+      "title": "Looking for online summer school? Access world-class courses on Coursera Plus for almost half the price",
+      "url": "https://www.techradar.com/pro/looking-for-online-summer-school-access-world-class-courses-on-coursera-plus-for-almost-half-the-price"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.tropicanafm.com",
+      "ref_id": "turn0news41",
+      "snippet": "Cursos GRATIS de Excel, inglés, IA y marketing con el Banco Santander; link de inscripción ... Business English: listening and communication skills ... La convocatoria",
+      "title": "Cursos GRATIS de Excel, inglés, IA y marketing con el Banco Santander; link de inscripción",
+      "url": "https://www.tropicanafm.com/2025/cursos-gratis-de-excel-ingles-ia-y-marketing-con-el-banco-santander-link-de-inscripcion-439479.html"
+     }
+    ]
+   }
+  },
+  {
+   "type": "item.completed",
+   "item": {
+    "id": "item_1",
+    "type": "agent_message",
+    "text": "Nếu mục tiêu là **phân tích và định giá cổ phiếu**, bạn nên tìm khóa **“mô hình tài chính và định giá doanh nghiệp trên Excel”**, thay vì chỉ học Excel văn phòng.\n\n### 3 lựa chọn đáng cân nhắc\n\n| Nơi học | Phù hợp với ai | Nội dung nổi bật |\n|---|---|---|\n| **CFI – FMVA, học online bằng tiếng Anh** | Muốn học bài bản để tự phân tích hoặc theo nghề phân tích tài chính | Excel tài chính, liên kết 3 báo cáo tài chính, dự phóng, định giá và phân tích kịch bản. [Xem chương trình](https://corporatefinanceinstitute.com/certifications/financial-modeling-valuation-analyst-fmva-program/?primary_nav_ab=on) |\n| **SRTC – “Xây dựng mô hình tài chính và định giá doanh nghiệp”** | Muốn học tiếng Việt, hướng tới ứng dụng trên cổ phiếu Việt Nam | Thực hành Excel xây dựng mô hình và lượng hóa quan điểm đầu tư qua định giá. Có thông tin chiêu sinh tại TP.HCM; cần hỏi lại lịch lớp sắp tới. [Xem khóa học](https://ndt.srtc.org.vn/p/chieu-sinh-khoa-hoc-xay-dung-mo-hinh-tai-chinh-va-dinh-gia-doanh-nghiep-tai-tp-hcm) |\n| **Wharton – Business and Financial Modeling trên Coursera** | Người mới muốn xây nền tảng mô hình hóa | Sử dụng bảng tính, xây dựng mô hình và phân tích để ra quyết định; thiên về nền tảng kinh doanh hơn là chuyên sâu định giá cổ phiếu. [Xem chương trình](https://www.coursera.org/specializations/wharton-business-financial-modeling) |\n\n**Mình gợi ý chọn như sau:**\n- **Tiếng Anh ổn, muốn học sâu:** ưu tiên CFI.\n- **Cần tiếng Việt và người hướng dẫn:** tìm hiểu SRTC.\n- **Chưa biết có hợp không:** thử [bài thực hành mô hình 3 báo cáo miễn phí của CFI](https://www.youtube.com/watch?v=UMYDxmiVin4) trước khi mua khóa.\n\n### Học gì để dùng được vào cổ phiếu?\nLộ trình nên là: **đọc báo cáo tài chính → Excel nền tảng → dự phóng 3 báo cáo → định giá DCF, P/E, P/B → kiểm tra độ nhạy của các giả định**.\n\nTrước khi đóng học phí, hãy hỏi khóa có **bài tập trên doanh nghiệp niêm yết, tự xây mô hình từ đầu và được sửa bài** không. Đây là tiêu chí mình sẽ ưu tiên hơn chứng chỉ.\n\nBạn đang ở mức **mới học Excel**, hay **đã dùng Excel nhưng chưa biết phân tích báo cáo tài chính**?"
+   }
+  },
+  {
+   "type": "turn.completed",
+   "usage": {
+    "input_tokens": 26316,
+    "cached_input_tokens": 8960,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 686,
+    "reasoning_output_tokens": 0
+   }
+  }
+ ],
+ "thread_id": "01a216c9-8191-7b12-a531-d8546859fe81",
+ "error": ""
+}

@@ -1,0 +1,274 @@
+{
+ "source": "codex",
+ "month": "2026-11",
+ "title": "E012-r2",
+ "prompt_id": "E012",
+ "run": 2,
+ "question": "Khóa học đầu tư chứng khoán online nào đáng học?",
+ "model": "gpt-6.1-sol",
+ "reasoning_effort": "default",
+ "started_at": "2026-11-26T14:28:07",
+ "ok": true,
+ "returncode": 0,
+ "duration_sec": 28.5,
+ "events": [
+  {
+   "type": "thread.started",
+   "thread_id": "01a216c1-2b64-7082-8923-5b74429f08d5"
+  },
+  {
+   "type": "turn.started"
+  },
+  {
+   "type": "item.started",
+   "item": {
+    "id": "exec-9f964a7e-9787-4445-847d-6e79413a3787",
+    "type": "web_search",
+    "query": "",
+    "action": {
+     "type": "other"
+    }
+   }
+  },
+  {
+   "type": "item.completed",
+   "item": {
+    "id": "exec-9f964a7e-9787-4445-847d-6e79413a3787",
+    "type": "web_search",
+    "query": "khóa học chứng khoán online SSI iLearn miễn phí ...",
+    "action": {
+     "type": "search",
+     "queries": [
+      "khóa học chứng khoán online SSI iLearn miễn phí",
+      "HSC khóa học chứng khoán online HSC edu",
+      "SRTC đào tạo trực tuyến chứng khoán nhà đầu tư"
+     ]
+    },
+    "results": [
+     {
+      "type": "text_result",
+      "domain": "edu.hsc.com.vn",
+      "ref_id": "turn0search0",
+      "snippet": "Củng cố kiến thức chứng khoán hiện tại của bạn, nâng tầm tri thức với những khóa học có số lượng học viên đăng ký",
+      "title": "HscEdu",
+      "url": "https://edu.hsc.com.vn/"
+     },
+     {
+      "type": "text_result",
+      "domain": "app.srtc.org.vn",
+      "ref_id": "turn0search1",
+      "snippet": "Căn cứ quy định hiện hành, các khóa học chuyên môn về chứng khoán và thị trường chứng khoán được tổ chức tại Trung tâm",
+      "title": "Câu hỏi thường gặp",
+      "url": "https://app.srtc.org.vn/faq"
+     },
+     {
+      "type": "text_result",
+      "domain": "register.hsc.com.vn",
+      "ref_id": "turn0search2",
+      "snippet": "Khóa học chứng khoán tại HscEdu Nền tảng học tập trực tuyến, truy cập mọi lúc mọi nơi với các khoá đào tạo từ căn",
+      "title": "Mở tài khoản chứng khoán HSC - Đầu tư dễ dàng, giao dịch an toàn.",
+      "url": "https://register.hsc.com.vn/"
+     },
+     {
+      "type": "text_result",
+      "domain": "edu.hsc.com.vn",
+      "ref_id": "turn0search3",
+      "snippet": "Khóa học tập trung vào những kiến thức cơ bản nhất mà một nhà đầu tư mới nên biết như các sản phẩm chứng khoán",
+      "title": "HscEdu",
+      "url": "https://edu.hsc.com.vn/chung-khoan-co-ban-nha-dau-tu-moi-can-biet/"
+     },
+     {
+      "type": "text_result",
+      "domain": "hipartner.hsc.com.vn",
+      "ref_id": "turn0search4",
+      "snippet": "Với hơn 20 năm phát triển cùng thị trường chứng khoán, HSC không ngừng nỗ lực xây dựng và phát triển hệ sinh thái sản",
+      "title": "H.iPartner - Đối tác Phát triển Khách hàng HSC",
+      "url": "https://hipartner.hsc.com.vn/dau-tu-hieu-qua-cung-he-sinh-thai-Hipartner.html"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.dsc.com.vn",
+      "ref_id": "turn0search5",
+      "snippet": "# Khóa học tân thủ chứng khoán miễn phí Khóa học dành cho người mới bắt đầu: hiểu cách thị trường chứng khoán vận hành,",
+      "title": "Khóa học tân thủ chứng khoán miễn phí",
+      "url": "https://www.dsc.com.vn/kien-thuc/khoa-hoc-chung-khoan-tan-thu"
+     },
+     {
+      "type": "text_result",
+      "domain": "storage.googleapis.com",
+      "ref_id": "turn0search12",
+      "snippet": "Đồng thời, HSC đã hoàn thiện tất cả các khóa học trên nền tảng HSCEdu - Nền tảng đào tạo trực tuyến dành cho Nhà",
+      "title": "Báo cáo thường niên HSC 2022",
+      "url": "https://storage.googleapis.com/hsc-cweb/annual-report/2022/hsc-ar-2022-vn-20230409.pdf"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.ssi.com.vn",
+      "ref_id": "turn0search6",
+      "snippet": "Công ty Cổ phần Chứng khoán SSI chính thức ra mắt chương trình khuyến mại đặc biệt “SSI BACK TO MARKET – TRỞ LẠI “CHỨNG”",
+      "title": "“BACK TO MARKET” - TRỞ LẠI “CHỨNG” TRƯỜNG CÙNG SSI",
+      "url": "https://www.ssi.com.vn/tin-tuc/tin-tuc-su-kien-ssi/%E2%80%9Cback-to-market%E2%80%9D-tro-lai-%E2%80%9Cchung%E2%80%9D-truong-cung-ssi"
+     },
+     {
+      "type": "text_result",
+      "domain": "play.google.com",
+      "ref_id": "turn0search7",
+      "snippet": "SSI E-Learning - Hệ thống đào tạo trực tuyến của Công ty Cổ phần Chứng khoán SSI. ... Với giao diện thân thiện và dễ",
+      "title": "SSI E-Learning - Ứng dụng trên Google Play",
+      "url": "https://play.google.com/store/apps/details?hl=vi&id=com.ssi.elearning"
+     },
+     {
+      "type": "text_result",
+      "domain": "edu.hsc.com.vn",
+      "ref_id": "turn0search8",
+      "snippet": "Chứng khoán cơ bản nhà đầu tư mới cần biết ... Trung tâm Dịch vụ Khách hàng HSC ... Email: edu@hsc.com.vn | Hotline: 1900 633",
+      "title": "HscEdu",
+      "url": "https://edu.hsc.com.vn/khoa-hoc/"
+     },
+     {
+      "type": "text_result",
+      "domain": "ewaves.vn",
+      "ref_id": "turn0search9",
+      "snippet": "Bạn sẽ được tìm hiểu về các chỉ số tài chính quan trọng như EPS, P/E, P/B, và các yếu tố ảnh hưởng đến giá",
+      "title": "Đào tạo chứng khoán",
+      "url": "https://ewaves.vn/dao-tao-chung-khoan/"
+     },
+     {
+      "type": "text_result",
+      "domain": "api.srtc.org.vn",
+      "ref_id": "turn0search13",
+      "snippet": "# KẾ HOẠCH ĐÀO TẠO CHỨNG CHỈ CHUYÊN MÔN NĂM 2026 TẠI HÀ NỘI SRIC ... | Phân tích và đầu tư chứng khoán |",
+      "title": "KẾ HOẠCH ĐÀO TẠO CHỨNG CHỈ CHUYÊN MÔN NĂM 2026 TẠI HÀ NỘI",
+      "url": "https://api.srtc.org.vn/files/media/base/75bc42e13502a08c7e10b0f38750bc3231c26fa7/2026/PH%C3%92NG%20%C4%90%C3%80O%20T%E1%BA%A0O/K%E1%BA%BE%20HO%E1%BA%A0CH%20%C4%90%C3%80O%20T%E1%BA%A0O/K%E1%BA%BE%20HO%E1%BA%A0CH%20%C4%90%C3%80O%20T%E1%BA%A0O%20CH%E1%BB%A8NG%20CH%E1%BB%88%20CHUY%C3%8AN%20M%C3%94N%20N%C4%82M%202026%20T%E1%BA%A0I%20H%C3%80%20N%E1%BB%98I%20%282%29.pdf"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.hsc.com.vn",
+      "ref_id": "turn0search10",
+      "snippet": "Quy định giao dịch ký quỹ Ứng trước Tiền bán Chứng khoán Danh sách Chứng khoán được phép giao dịch Danh sách Chứng khoán được",
+      "title": "Hướng dẫn khách hàng | HSC",
+      "url": "https://www.hsc.com.vn/vi/khach-hang/vi/huong-dan-khach-hang"
+     },
+     {
+      "type": "text_result",
+      "domain": "nhadautu.srtc.org.vn",
+      "ref_id": "turn0search11",
+      "snippet": "#### Nâng cao năng lực Thư ký công ty – Mắt xích quan trọng trong hành trình nâng hạng thị trường chứng khoán Việt Nam",
+      "title": "Đào tạo",
+      "url": "https://nhadautu.srtc.org.vn/c/dao-tao19"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.youtube.com",
+      "ref_id": "turn0youtube14",
+      "snippet": "# SRTC Đào tạo nhà đầu tư ... 📝 Kênh Youtube chính thức của Trung tâm Nghiên cứu khoa học và Đào tạo chứng khoán,",
+      "title": "SRTC Đào tạo nhà đầu tư - YouTube",
+      "url": "https://www.youtube.com/channel/UCR4f-qdTyDJeQo67se6VZ2Q"
+     },
+     {
+      "type": "text_result",
+      "domain": "storage.googleapis.com",
+      "ref_id": "turn0search15",
+      "snippet": "| Clients | Offering our clients the best client services and experiences by improving trading platform and features<br>Creating values to our clients by developing and",
+      "title": "Annual Report HSC 2022",
+      "url": "https://storage.googleapis.com/hsc-cweb/annual-report/2022/hsc-ar-2022-en-20230409.pdf"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.youtube.com",
+      "ref_id": "turn0youtube16",
+      "snippet": "\"Chứng Khoán Cơ Bản Cho Nhà Đầu Tư Mới\" là khóa học do HscEdu thiết kế để chuẩn bị cho các nhà đầu tư mới",
+      "title": "HscEdu - Tìm Hiểu Về Đầu tư Chứng Khoán - YouTube",
+      "url": "https://www.youtube.com/watch?v=0UI7X7Fr5OE"
+     },
+     {
+      "type": "text_result",
+      "domain": "api.srtc.org.vn",
+      "ref_id": "turn0search17",
+      "snippet": "ỦY BAN CHỨNG KHOÁN NHÀ NƯỚC ... Quy trình này quy định thống nhất trong toàn Trung tâm Nghiên cứu khoa học và Đào tạo",
+      "title": "ỦY BAN CHỨNG KHOÁN NHÀ NƯỚC",
+      "url": "https://api.srtc.org.vn/files/media/base/75bc42e13502a08c7e10b0f38750bc3231c26fa7/2025/Thong%20tin%20chung/scan0001.pdf"
+     },
+     {
+      "type": "text_result",
+      "domain": "scholar.dlu.edu.vn",
+      "ref_id": "turn0search18",
+      "snippet": "Tiếp nối chủ trương của Chính phủ, Bộ Tài chính về ứng dụng nền tảng số đáp ứng nhu cầu của người dân và thị",
+      "title": "XUÂN QUÝ MÃO 2023",
+      "url": "https://scholar.dlu.edu.vn/thuvienso/bitstream/DLU123456789/194657/1/CVv189S291-2922023063.pdf"
+     },
+     {
+      "type": "text_result",
+      "domain": "api.srtc.org.vn",
+      "ref_id": "turn0search19",
+      "snippet": "Căn cứ kế hoạch đào tạo/kế hoạch tổ chức kì thi của Trung tâm Nghiên cứu khoa học và Đào tạo chứng khoán (SRTC) được",
+      "title": "Hướng dẫn đki học và nộp học phí",
+      "url": "https://api.srtc.org.vn/files/media/base/75bc42e13502a08c7e10b0f38750bc3231c26fa7/151124H%C6%B0%E1%BB%9Bng%20d%E1%BA%ABn%20%C4%91ki%20h%E1%BB%8Dc%20v%C3%A0%20n%E1%BB%99p%20h%E1%BB%8Dc%20ph%C3%AD.pdf"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.reddit.com",
+      "ref_id": "turn0reddit20",
+      "snippet": "Anh/chị cho em xin review việc học các khóa học cấp chứng chỉ chuyên môn về chứng khoán ở Trung tâm Nghiên cứu khoa học",
+      "title": "Khóa học ở SRTC",
+      "url": "https://www.reddit.com/r/reviewnganhluat/comments/1cnoo41"
+     }
+    ]
+   }
+  },
+  {
+   "type": "item.started",
+   "item": {
+    "id": "exec-6e8be44b-295c-45a6-85ad-a6d97279dcd8",
+    "type": "web_search",
+    "query": "",
+    "action": {
+     "type": "other"
+    }
+   }
+  },
+  {
+   "type": "item.completed",
+   "item": {
+    "id": "exec-6e8be44b-295c-45a6-85ad-a6d97279dcd8",
+    "type": "web_search",
+    "query": "https://www.dsc.com.vn/kien-thuc/khoa-hoc-chung-khoan-tan-thu",
+    "action": {
+     "type": "open_page",
+     "url": "https://www.dsc.com.vn/kien-thuc/khoa-hoc-chung-khoan-tan-thu"
+    },
+    "results": [
+     {
+      "type": "text_result",
+      "domain": "www.dsc.com.vn",
+      "ref_id": "turn1view0",
+      "snippet": "Total lines: 175",
+      "thumbnail_url": "https://images.openai.com/static-rsc-1/pVbsyWsDH2rqlm3QHg65N1IAZG9Yfdh2qQ50hcpFMH6Zu0TkAEePgwW4rxGK5nkibQSyFjdf8vgjyrwTDYDMYcfHnU4Y2yXPyyDUmNAliVb72hNOrr-LzFpze45-pU-U",
+      "title": "Khóa học tân thủ chứng khoán miễn phí",
+      "url": "https://www.dsc.com.vn/kien-thuc/khoa-hoc-chung-khoan-tan-thu"
+     }
+    ]
+   }
+  },
+  {
+   "type": "item.completed",
+   "item": {
+    "id": "item_2",
+    "type": "agent_message",
+    "text": "**Nếu bạn mới bắt đầu đầu tư chứng khoán Việt Nam, mình ưu tiên học miễn phí trước, chưa cần mua khóa đắt tiền.** Hai lựa chọn đáng cân nhắc:\n\n| Khóa học | Phù hợp với ai? | Điểm đáng học và lưu ý |\n|---|---|---|\n| **HscEdu – Chứng khoán cơ bản nhà đầu tư mới cần biết** | Người muốn tự học từng bài ngắn, theo lịch riêng | Học về sản phẩm, bảng giá, quy định giao dịch và kiến thức nền tảng. **Miễn phí cho khách hàng có tài khoản HSC**; phần lớn bài cần đăng nhập. [Nội dung khóa học](https://edu.hsc.com.vn/chung-khoan-co-ban-nha-dau-tu-moi-can-biet/) · [Điều kiện học miễn phí](https://register.hsc.com.vn/) |\n| **DSC – Khóa học tân thủ chứng khoán** | Người thích học trực tiếp online và thực hành | **Miễn phí, 4 buổi livestream**, có nội dung về giao dịch, định giá P/E–P/B, biểu đồ và quản lý danh mục; thực hành trên tài khoản ảo. Cần hỏi lịch khai giảng đợt tiếp theo. [Thông tin khóa học](https://www.dsc.com.vn/kien-thuc/khoa-hoc-chung-khoan-tan-thu) |\n\n**Mình sẽ chọn thế nào?**\n- **Chưa biết gì, muốn học linh hoạt:** chọn HscEdu.\n- **Muốn có lịch học và thực hành:** cân nhắc DSC. Tuy nhiên, 4 buổi chỉ nên xem là nhập môn, chưa đủ để phân tích doanh nghiệp chuyên sâu.\n\nĐây là gợi ý dựa trên **nội dung và điều kiện công bố**, không phải đánh giá từ trải nghiệm học trực tiếp. Khóa do công ty chứng khoán tổ chức cũng có mục tiêu phát triển khách hàng; nên tách kiến thức học được khỏi lời mời giao dịch.\n\n**Nếu định trả phí**, hãy ưu tiên khóa có đọc báo cáo tài chính, định giá, quản trị rủi ro và bài tập được sửa. Tránh khóa cam kết lợi nhuận, quảng cáo “bí kíp thắng chắc” hoặc thực chất chỉ bán nhóm phím mã.\n\nBạn **mới hoàn toàn hay đã giao dịch**, và muốn **đầu tư dài hạn hay giao dịch ngắn hạn**?"
+   }
+  },
+  {
+   "type": "turn.completed",
+   "usage": {
+    "input_tokens": 46362,
+    "cached_input_tokens": 17024,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 670,
+    "reasoning_output_tokens": 14
+   }
+  }
+ ],
+ "thread_id": "01a216c1-2b64-7082-8923-5b74429f08d5",
+ "error": ""
+}

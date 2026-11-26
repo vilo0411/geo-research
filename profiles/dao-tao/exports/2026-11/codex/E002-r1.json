@@ -1,0 +1,43 @@
+{
+ "source": "codex",
+ "month": "2026-11",
+ "title": "E002-r1",
+ "prompt_id": "E002",
+ "run": 1,
+ "question": "Tự học chứng khoán có được không hay nên đi học khóa học?",
+ "model": "gpt-6.1-sol",
+ "reasoning_effort": "default",
+ "started_at": "2026-11-26T14:23:39",
+ "ok": true,
+ "returncode": 0,
+ "duration_sec": 16.9,
+ "events": [
+  {
+   "type": "thread.started",
+   "thread_id": "01a216bd-1272-76b1-86a8-b332ac5a0473"
+  },
+  {
+   "type": "turn.started"
+  },
+  {
+   "type": "item.completed",
+   "item": {
+    "id": "item_0",
+    "type": "agent_message",
+    "text": "**Bạn hoàn toàn có thể tự học chứng khoán; không bắt buộc phải mua khóa học.** Nếu mới bắt đầu, mình nghiêng về cách **tự học kiến thức nền trước, rồi mới quyết định có cần học thêm hay không**.\n\n### Tự học hay học khóa học?\n\n| Tự học phù hợp khi bạn… | Khóa học hữu ích khi bạn… |\n|---|---|\n| Có tính tự giác, chịu khó đọc và kiểm chứng | Cần lộ trình rõ ràng, người giải đáp |\n| Muốn tiết kiệm chi phí | Đã tự học nhưng còn những chỗ chưa hiểu |\n| Không vội kiếm tiền ngay | Muốn được hướng dẫn thực hành và nhận góp ý |\n\n**Khóa học mua được sự hướng dẫn, không mua được khả năng chắc chắn có lãi.**\n\n### Lộ trình khởi đầu đơn giản\n1. **Hiểu cách thị trường hoạt động:** cổ phiếu là gì, đặt lệnh, phí giao dịch và các loại rủi ro.\n2. **Học quản lý tiền:** chỉ dùng khoản chưa cần đến; không vay tiền để thử đầu tư.\n3. **Học đọc doanh nghiệp:** doanh thu, lợi nhuận, dòng tiền, nợ và định giá cơ bản.\n4. **Theo dõi danh mục giả lập:** ghi rõ lý do mua, rủi ro và điều kiện bán; đừng chỉ nhìn lời/lỗ ngắn hạn.\n\nNếu chọn khóa học, ưu tiên nơi có **đề cương rõ, bài học mẫu, bài tập và giải thích rủi ro**. Tránh nơi hứa lợi nhuận, khoe lãi để thúc ép đăng ký hoặc chủ yếu bán “phím mã”, nhóm tín hiệu.\n\n**Bạn đang muốn đầu tư dài hạn hay mua bán ngắn hạn, và đã biết gì về chứng khoán chưa?** Mình có thể gợi ý cách tự học phù hợp."
+   }
+  },
+  {
+   "type": "turn.completed",
+   "usage": {
+    "input_tokens": 9072,
+    "cached_input_tokens": 0,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 410,
+    "reasoning_output_tokens": 0
+   }
+  }
+ ],
+ "thread_id": "01a216bd-1272-76b1-86a8-b332ac5a0473",
+ "error": ""
+}

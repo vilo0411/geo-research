@@ -1,0 +1,228 @@
+{
+ "source": "codex",
+ "month": "2026-11",
+ "title": "E045-r3",
+ "prompt_id": "E045",
+ "run": 3,
+ "question": "Khóa học chứng khoán của Chứng khoán DSC có tốt không?",
+ "model": "gpt-6.1-sol",
+ "reasoning_effort": "default",
+ "started_at": "2026-11-26T14:45:11",
+ "ok": true,
+ "returncode": 0,
+ "duration_sec": 26.9,
+ "events": [
+  {
+   "type": "thread.started",
+   "thread_id": "01a216d0-c8ec-74a2-9749-fd4f95b3e7a6"
+  },
+  {
+   "type": "turn.started"
+  },
+  {
+   "type": "item.started",
+   "item": {
+    "id": "exec-3a87457e-4f89-452b-a8d0-bee3ff15f125",
+    "type": "web_search",
+    "query": "",
+    "action": {
+     "type": "other"
+    }
+   }
+  },
+  {
+   "type": "item.completed",
+   "item": {
+    "id": "exec-3a87457e-4f89-452b-a8d0-bee3ff15f125",
+    "type": "web_search",
+    "query": "DSC chứng khoán khóa học đào tạo chứng khoán DSC Academy học phí",
+    "action": {
+     "type": "search",
+     "query": "DSC chứng khoán khóa học đào tạo chứng khoán DSC Academy học phí"
+    },
+    "results": [
+     {
+      "type": "text_result",
+      "domain": "elearn.dsc.com.vn",
+      "ref_id": "turn0search0",
+      "snippet": "Hướng dẫn đăng ký khóa học DSC eLearn ... + Tất cả các mức giá+ Miễn phí+ Có phí ... Quý khách có thể theo",
+      "title": "Hướng dẫn đăng ký khóa học chứng khoán tại DSC E-Learn",
+      "url": "https://elearn.dsc.com.vn/huong-dan/huong-dan-dang-ky-khoa-hoc-tren-dsc-elearn"
+     },
+     {
+      "type": "text_result",
+      "domain": "elearn.dsc.com.vn",
+      "ref_id": "turn0search1",
+      "snippet": "# DSC eLearn cùng bạn nâng cao kiến thức tài chính, thiết kế cuộc sống riêng ý nghĩa ... Đánh giá kiến thức khi kết",
+      "title": "Khóa học chứng khoán online từ cơ bản đến nâng cao cho người mới - DSC",
+      "url": "https://elearn.dsc.com.vn/"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.dsc.com.vn",
+      "ref_id": "turn0search2",
+      "snippet": "Tổng kết kiến thức toàn khóa, chữa bài trên một số trường hợp cụ thể và giải đáp thắc mắc của học viên. ... Sau",
+      "title": "Khóa học kỹ thuật thực chiến chứng khoán cho nhà đầu tư",
+      "url": "https://www.dsc.com.vn/kien-thuc/khoa-hoc-ky-thuat-thuc-chien"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.dsc.com.vn",
+      "ref_id": "turn0search3",
+      "snippet": "# Khóa học tân thủ chứng khoán miễn phí Khóa học dành cho người mới bắt đầu: hiểu cách thị trường chứng khoán vận hành,",
+      "title": "Khóa học tân thủ chứng khoán miễn phí",
+      "url": "https://www.dsc.com.vn/kien-thuc/khoa-hoc-chung-khoan-tan-thu"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.dsc.com.vn",
+      "ref_id": "turn0search4",
+      "snippet": "Thay vì \"trả học phí\" cho thị trường bằng những khoản lỗ đau đớn, việc trang bị kiến thức PTKT từ các khóa học uy",
+      "title": "Khóa học phân tích kỹ thuật chứng khoán cho người mới [2026]",
+      "url": "https://www.dsc.com.vn/kien-thuc/khoa-hoc-phan-tich-ky-thuat-chung-khoan"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.dsc.com.vn",
+      "ref_id": "turn0search5",
+      "snippet": "Các trung tâm đào tạo, tổ chức giáo dục hoặc các công ty chứng khoán thường cung cấp các khóa học ôn luyện chuyên sâu.",
+      "title": "Chứng chỉ hành nghề chứng khoán là gì? Thông tin chi tiết",
+      "url": "https://www.dsc.com.vn/kien-thuc/chung-chi-hanh-nghe-chung-khoan-la-gi"
+     },
+     {
+      "type": "text_result",
+      "domain": "elearn.dsc.com.vn",
+      "ref_id": "turn0search6",
+      "snippet": "DSC eLearn được phát triển bởi Công ty cổ phần Chứng khoán DSC. Nền tảng trực tuyến cung cấp khóa học tài chính - chứng",
+      "title": "DSC E-Learn là nền tảng cung cấp khóa học đầu tư chứng khoán trực tuyến cho người mới",
+      "url": "https://elearn.dsc.com.vn/gioi-thieu"
+     },
+     {
+      "type": "text_result",
+      "domain": "portainer.srtc.org.vn",
+      "ref_id": "turn0search7",
+      "snippet": "Căn cứ quy định hiện hành, các khóa học chuyên môn về chứng khoán và thị trường chứng khoán được tổ chức tại Trung tâm",
+      "title": "Câu hỏi thường gặp",
+      "url": "https://portainer.srtc.org.vn/faq"
+     },
+     {
+      "type": "text_result",
+      "domain": "extgw.dsc.com.vn",
+      "ref_id": "turn0search12",
+      "snippet": "▪ DSC Elearn: Nền tảng học trực tuyến cung cấp khóa học tài chính, chứng khoán từ cơ ... giao dịch nộp tiền vào tài",
+      "title": "CÔNG TY \nCỔ PHẦN \nCHỨNG \nKHOÁN \nDSC\nDigitally sign",
+      "url": "https://extgw.dsc.com.vn/eback/uploads/Tai_lieu_hop_DHDCD_thuong_nien_2025_ver_2_5_d0001c5c3c.pdf"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.dsc.com.vn",
+      "ref_id": "turn0search8",
+      "snippet": "Bước chân vào thị trường chứng khoán đầy tiềm năng nhưng cũng lắm rủi ro, nhà đầu tư F0 thường cảm thấy hoang mang và",
+      "title": "Khóa học chứng khoán cho người mới, lộ trình chi tiết cho F0",
+      "url": "https://www.dsc.com.vn/kien-thuc/khoa-hoc-chung-khoan"
+     },
+     {
+      "type": "text_result",
+      "domain": "financialfilings.com",
+      "ref_id": "turn0search9",
+      "snippet": "* Sản phẩm, Dịch vụ đối với chừng khoán niêm yết: Mỡ tài khoản giao dịch, Mối giới, Tư vấn giao dịch, Thực hiện lệnh,",
+      "title": "Công ty Cổ phần Chứng khoán DSC - Annual Report 2025 | FinancialFilings",
+      "url": "https://financialfilings.com/filings/cong-ty-co-phan-chung-khoan-dsc/annual-report/2026/45016802/"
+     },
+     {
+      "type": "text_result",
+      "domain": "ad.srtc.org.vn",
+      "ref_id": "turn0search10",
+      "snippet": "Căn cứ quy định hiện hành, các khóa học chuyên môn về chứng khoán và thị trường chứng khoán được tổ chức tại Trung tâm",
+      "title": "Câu hỏi thường gặp",
+      "url": "https://ad.srtc.org.vn/faq"
+     },
+     {
+      "type": "text_result",
+      "domain": "vbpl.attachments5.freshdesk.com",
+      "ref_id": "turn0search13",
+      "snippet": "học và Đào tạo chứng khoán cấp cho học viên trong vòng mười lăm (15) ngày sau khi ... đã hoàn thành khóa học do",
+      "title": "BỘ TÀI CHÍNH",
+      "url": "https://vbpl.attachments5.freshdesk.com/data/helpdesk/attachments/production/16149436105/original/135_2025_TT_BTC_Vv_Quy_dinh_ve_hanh_nghe_chung_khoan.pdf?Expires=1778459633&Key-Pair-Id=APKAJ7JARUX3F6RQIXLA&Signature=mmiOwOR0Tn3nHB73JBGETm72qYuYjVOBA1-2734AR90Hz5zCqD5oux795F4IZBHCNt1JTLSl1bq3NSw21lTdylHvCGwAsHcCCgEiVj4ecaqYJwf8XiYTTYnt8rTKH6rOlUtCU1Shjoux7dEZ4Wt52vNGW64-ICGC5nRxofuSLnHY701Mi2k-hvxadPzOdWOBd1PNzaR3yHL~w~96bISrMfhuB8Gh75gOHM8QAwvUkG~1zEw3tIdJCz9Tx8IOCl2hZF~AVsJJGuAqQiVEB5NcI3XmWOfcHuyx5TMB6uaMfuGl2V0E5eQSDXok3cJ0myB9C79J6YzKN0lBjIkkxWSs3Q__&response-content-disposition=attachment&response-content-type=application%2Fpdf"
+     },
+     {
+      "type": "text_result",
+      "domain": "ssc.gov.vn",
+      "ref_id": "turn0search14",
+      "snippet": "Người hành nghề chứng khoán được cấp, cấp lại, chuyển đổi chứng chỉ hành nghề chứng khoán phải nộp lệ phí theo quy định của",
+      "title": "**Điều 9. Lệ phí cấp, cấp lại, chuyển đổi chứng chỉ hành nghề chứng khoán**",
+      "url": "https://ssc.gov.vn/webcenter/contentattachfile/idcplg?IdcService=GET_FILE&IsAttachment=1&Rendition=19%2FVBHN-BTC&dDocName=APPSSCGOVVN162088035&dID=86092&filename=So+19+VBHN-BTC.+Quy+che+hanh+nghe+chung+khoan.pdf"
+     },
+     {
+      "type": "text_result",
+      "domain": "ndt.srtc.org.vn",
+      "ref_id": "turn0search11",
+      "snippet": "Căn cứ Điều 5, Quyết định số 422/QĐ-TTNC ngày 05/11/2025 của Giám đốc Trung tâm Nghiên cứu Khoa học và đào tạo chứng khoán, Chi",
+      "title": "Quy chế - Hướng dẫn học viên",
+      "url": "https://ndt.srtc.org.vn/c/quy-che-huong-dan-hoc-vien-36"
+     },
+     {
+      "type": "text_result",
+      "domain": "cdn.24hmoney.vn",
+      "ref_id": "turn0search15",
+      "snippet": "Công ty chú trọng thu hút nhân sự có kinh nghiệm trong lĩnh vực tài chính – chứng khoán, công nghệ và quản trị rủi",
+      "title": "BCTN_DSC_2024.indd",
+      "url": "https://cdn.24hmoney.vn/upload/file/2026-1/2026-03-28/no-name-1774644609.pdf"
+     },
+     {
+      "type": "text_result",
+      "domain": "cdn.thuvienphapluat.vn",
+      "ref_id": "turn0search16",
+      "snippet": "*Chứng chỉ chuyên môn về chứng khoán* là văn bản (bản giấy hoặc điện tử) do Trung tâm Nghiên cứu khoa học và Đào tạo",
+      "title": "2\n\ndo Ủy ban Chứng khoán Nhà nước cấp để xác nhận",
+      "url": "https://cdn.thuvienphapluat.vn/uploads/Hoidapphapluat/2025/NNL/25112025/6842f131-b806-46e3-847b-4e4a502c4242.pdf"
+     },
+     {
+      "type": "text_result",
+      "domain": "rs.nguoiquansat.vn",
+      "ref_id": "turn0search17",
+      "snippet": "hạn), song áp lực trả nợ của DSC là không lớn do khả năng thanh toán ổn định với lượng tài ... Trong đó, chi",
+      "title": "Digitally signed by CÔNG TY CỔ",
+      "url": "https://rs.nguoiquansat.vn/ReportFile/DSC/2024/Baocaothuongniennam2024.pdf"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.youtube.com",
+      "ref_id": "turn0youtube18",
+      "snippet": "# \"THỰC TẬP SỐ\" - Giải pháp nghề nghiệp cho sinh viên Tài chính - Chứng khoán | Chứng Khoán DSC ... Thị trường chứng",
+      "title": "\"THỰC TẬP SỐ\" – Giải pháp nghề nghiệp cho sinh viên Tài chính – Chứng khoán | Chứng Khoán DSC - YouTube",
+      "url": "https://www.youtube.com/watch?v=qs-prgzDPXs"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.youtube.com",
+      "ref_id": "turn0youtube19",
+      "snippet": "DSC Thực Tập Số là kênh youtube chuyên về đào tạo của DSC ... \"chứng khoán\" \"tài chính\" \"đầu tư\" \"cổ phiếu\" \"chứng khoán dsc\"",
+      "title": "DSC Thực Tập Số - YouTube",
+      "url": "https://www.youtube.com/channel/UCoSf41EOAnaZ0PhkmGtvYDA"
+     }
+    ]
+   }
+  },
+  {
+   "type": "item.completed",
+   "item": {
+    "id": "item_1",
+    "type": "agent_message",
+    "text": "**Khóa học DSC đáng cân nhắc nếu bạn mới bắt đầu, nhưng chưa đủ cơ sở để khẳng định chất lượng “rất tốt” hay học xong sẽ đầu tư hiệu quả.** Mình đánh giá dựa trên chương trình công khai, không phải trải nghiệm học trực tiếp.\n\n### Điểm đáng cân nhắc\n- **Khóa Tân thủ miễn phí:** gồm 4 buổi livestream, có kiến thức giao dịch, rủi ro, phân tích cơ bản và kỹ thuật; thực hành trên tài khoản ảo. Theo mình, đây là lựa chọn hợp lý để học thử trước khi bỏ tiền. [Nội dung khóa Tân thủ](https://www.dsc.com.vn/kien-thuc/khoa-hoc-chung-khoan-tan-thu)\n- **Khóa Kỹ thuật thực chiến:** trang DSC hiện niêm yết **390.000 đồng**, gồm 4 buổi video, 2 buổi Zoom hỏi đáp/chữa bài và 2 khóa tặng kèm. Có phần chữa bài là điểm cộng, nhưng lịch Zoom được xếp theo số lượng học viên nên cần hỏi rõ trước khi đăng ký. [Thông tin khóa học](https://www.dsc.com.vn/kien-thuc/khoa-hoc-ky-thuat-thuc-chien)\n\n### Những điểm cần thận trọng\n- **Nội dung giới thiệu không chứng minh được chất lượng giảng dạy.** Trong những nguồn mình kiểm tra, chưa có đủ đánh giá độc lập đáng tin cậy về mức độ hỗ trợ và kết quả học tập.\n- **Thời lượng ngắn chỉ phù hợp xây nền tảng**, không nên kỳ vọng học vài buổi là thành thạo giao dịch.\n- Vì bên đào tạo cũng cung cấp dịch vụ môi giới, bạn nên phân biệt kiến thức với lời mời mở tài khoản, giao dịch hoặc dùng margin; không cần sử dụng các dịch vụ đó chỉ vì tham gia học.\n\n**Kết luận:** Nếu là người mới, mình nghiêng về **học khóa miễn phí trước**. Nếu muốn học trả phí, hãy xem bài mẫu và hỏi rõ giảng viên, lịch chữa bài, thời hạn xem lại, điều kiện hoàn phí và có bắt buộc mở/nạp tiền tài khoản không. Nếu mục tiêu là đầu tư dài hạn, đừng chỉ học chỉ báo kỹ thuật mà cần thêm đọc báo cáo tài chính, định giá và quản trị danh mục.\n\nBạn đang xem **khóa Tân thủ, Kỹ thuật thực chiến hay một khóa khác của DSC**?"
+   }
+  },
+  {
+   "type": "turn.completed",
+   "usage": {
+    "input_tokens": 26032,
+    "cached_input_tokens": 8960,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 584,
+    "reasoning_output_tokens": 0
+   }
+  }
+ ],
+ "thread_id": "01a216d0-c8ec-74a2-9749-fd4f95b3e7a6",
+ "error": ""
+}

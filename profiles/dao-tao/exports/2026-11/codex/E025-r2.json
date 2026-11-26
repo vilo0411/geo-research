@@ -1,0 +1,168 @@
+{
+ "source": "codex",
+ "month": "2026-11",
+ "title": "E025-r2",
+ "prompt_id": "E025",
+ "run": 2,
+ "question": "Học đầu tư chứng chỉ quỹ và ETF ở đâu?",
+ "model": "gpt-6.1-sol",
+ "reasoning_effort": "default",
+ "started_at": "2026-11-26T14:36:00",
+ "ok": true,
+ "returncode": 0,
+ "duration_sec": 21.9,
+ "events": [
+  {
+   "type": "thread.started",
+   "thread_id": "01a216c8-60e8-76d0-915b-581ef3a9cf52"
+  },
+  {
+   "type": "turn.started"
+  },
+  {
+   "type": "item.started",
+   "item": {
+    "id": "exec-f715ac6c-3605-46c1-a098-bd9931edf8d2",
+    "type": "web_search",
+    "query": "",
+    "action": {
+     "type": "other"
+    }
+   }
+  },
+  {
+   "type": "item.completed",
+   "item": {
+    "id": "exec-f715ac6c-3605-46c1-a098-bd9931edf8d2",
+    "type": "web_search",
+    "query": "site.hnx.vn ETF quỹ hoán đổi danh mục nhà đầu tư ...",
+    "action": {
+     "type": "search",
+     "queries": [
+      "site.hnx.vn ETF quỹ hoán đổi danh mục nhà đầu tư",
+      "site.vina capital.com kiến thức đầu tư chứng chỉ quỹ",
+      "site.dragoncapital.com.vn kiến thức đầu tư quỹ ETF"
+     ]
+    },
+    "results": [
+     {
+      "type": "text_result",
+      "domain": "congbao.cdnchinhphu.vn",
+      "ref_id": "turn0search12",
+      "snippet": "*Lệnh giao dịch hoán đổi* bao gồm lệnh mua, trong đó thành viên lập quỹ, nhà đầu tư yêu cầu quỹ tiếp nhận danh mục",
+      "title": "CÔNG BÁO/Số 180/Ngày 03-04-2026 4",
+      "url": "https://congbao.cdnchinhphu.vn/180507251028987904/2026/4/3/469150-1775099595_v1_1775178498_signed.pdf"
+     },
+     {
+      "type": "text_result",
+      "domain": "dautu.dragoncapital.com.vn",
+      "ref_id": "turn0search0",
+      "snippet": "Mỗi video là một câu hỏi của nhà đầu tư được chuyên gia Dragon Capital trả lời: quỹ ETF, quỹ mở, cách dùng DragonX và",
+      "title": "Video kiến thức đầu tư quỹ | Dragon Capital",
+      "url": "https://dautu.dragoncapital.com.vn/video"
+     },
+     {
+      "type": "text_result",
+      "domain": "staticfile.hsx.vn",
+      "ref_id": "turn0search13",
+      "snippet": "Nhà đầu tư sở hữu chứng khoán cơ cấu và đáp ứng yêu cầu về tỷ trọng, số lượng chứng khoán trong Danh mục chứng",
+      "title": "Điều 16. Điều kiện đối với Nhà đầu tư tham gia giao dịch hoán đổi quỹ ETF",
+      "url": "https://staticfile.hsx.vn/Uploads/UploadDocuments/2427821/20251230%20-%20FUEBFVND%20-%20Documents%20of%20the%202026%20EGM.pdf"
+     },
+     {
+      "type": "text_result",
+      "domain": "congbao.cdnchinhphu.vn",
+      "ref_id": "turn0search14",
+      "snippet": "ETF còn lại của thành viên lập quỹ sau khi bán không thấp hơn số lượng tối thiểu ... e) Giao dịch hoán đổi danh",
+      "title": "Người ký: Cổng Thông tin điện tử Chính phủ",
+      "url": "https://congbao.cdnchinhphu.vn/CongBaoCP/VanBan/2020/11/33373/35094-1-2021439-44098-2020-tt-btc.pdf"
+     },
+     {
+      "type": "text_result",
+      "domain": "vinacapital.com",
+      "ref_id": "turn0search1",
+      "snippet": "Quỹ mở là quỹ được góp vốn bởi nhiều nhà đầu tư có cùng mục tiêu đầu tư và được quản lý chuyên nghiệp bởi",
+      "title": "Kiến thức đầu tư - VinaCapital",
+      "url": "https://vinacapital.com/vi/investment-education/"
+     },
+     {
+      "type": "text_result",
+      "domain": "dautu.dragoncapital.com.vn",
+      "ref_id": "turn0search2",
+      "snippet": "Cẩm nang đầu tư quỹ mở Dragon Capital ... Dragon Capital đã tổng hợp 30+ bài viết kiến thức thành 4 series theo đúng hành",
+      "title": "Cẩm nang đầu tư quỹ mở Dragon Capital",
+      "url": "https://dautu.dragoncapital.com.vn/kien-thuc/cam-nang-dau-tu-quy-mo-lo-trinh-cho-nguoi-moi"
+     },
+     {
+      "type": "text_result",
+      "domain": "wm.vinacapital.com",
+      "ref_id": "turn0search3",
+      "snippet": "* NĐT xem danh mục đầu tư của các Quỹ mở do VinaCapital quản lý theo hướng dẫn sau: https://vinacapital.com/ → “công bố thông tin”",
+      "title": "Kiến thức đầu tư - VinaCapital",
+      "url": "https://wm.vinacapital.com/vi/investment-education/"
+     },
+     {
+      "type": "text_result",
+      "domain": "dautu.dragoncapital.com.vn",
+      "ref_id": "turn0search4",
+      "snippet": "ETF (Exchange Traded Fund) là quỹ hoán đổi danh mục, một loại quỹ đầu tư mô phỏng theo biến động của một chỉ số thị",
+      "title": "Quỹ ETF Dragon Capital: E1VFVN30, FUEVFVND, FUEDCMID – Giao dịch trên DragonX",
+      "url": "https://dautu.dragoncapital.com.vn/product/etf"
+     },
+     {
+      "type": "text_result",
+      "domain": "irday.dragoncapital.com.vn",
+      "ref_id": "turn0search5",
+      "snippet": "Từ Dragon Capital ... Góc F0 DragonEdu - Hướng dẫn 9 bước hoàn chỉnh cho nhà đầu tư mới bắt dầu Hãy xây nền tài",
+      "title": "DRAGON CAPITAL – INVESTOR DAY",
+      "url": "https://irday.dragoncapital.com.vn/"
+     },
+     {
+      "type": "text_result",
+      "domain": "dautu.dragoncapital.com.vn",
+      "ref_id": "turn0search6",
+      "snippet": "Kiến thức ... Bạn không cần tham gia vào nó, nhưng cần biết nó tồn tại — vì đây là lý do giá ETF trên",
+      "title": "Cơ chế tạo và hủy chứng chỉ quỹ ETF | Khóa học đầu tư quỹ DragonX",
+      "url": "https://dautu.dragoncapital.com.vn/kien-thuc/bai-hoc/co-che-tao-va-huy-etf"
+     },
+     {
+      "type": "text_result",
+      "domain": "thuvienphapluat.vn",
+      "ref_id": "turn0search7",
+      "snippet": "Giao dịch hoán đổi là việc đổi danh mục CKCC lấy lô chứng chỉ quỹ ETF và ngược lại, được thực hiện giữa quỹ ETF",
+      "title": "Quyết định 41/QĐ-HĐTV 2025 Quy chế giao dịch hoán đổi chứng chỉ quỹ hoán đổi danh mục",
+      "url": "https://thuvienphapluat.vn/van-ban/Chung-khoan/Decision-41-QD-HDTV-2025-Operation-of-creation-redemption-exchange-traded-fund-ETF-certificates-658148.aspx?tab=1%3Ftab%3D7"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.youtube.com",
+      "ref_id": "turn0youtube15",
+      "snippet": "Bạn sẽ được hướng dẫn cách phân biệt rõ ràng các loại hình quỹ phổ biến nhất tại Việt Nam hiện nay, bao gồm: Quỹ",
+      "title": "Quỹ Cổ Phiếu, Trái Phiếu, ETF Khác Nhau Thế Nào? | Quỹ Mở 101 #2 — Dragon Capital - YouTube",
+      "url": "https://www.youtube.com/watch?v=aZbcVHUhJqE"
+     }
+    ]
+   }
+  },
+  {
+   "type": "item.completed",
+   "item": {
+    "id": "item_1",
+    "type": "agent_message",
+    "text": "Nếu mới bắt đầu ở Việt Nam, bạn có thể **học từ tài liệu miễn phí của các công ty quản lý quỹ trước, chưa cần mua khóa học**.\n\n### Nên học ở đâu?\n\n| Nguồn | Phù hợp để học |\n|---|---|\n| **[Dragon Capital – Video kiến thức đầu tư](https://dautu.dragoncapital.com.vn/video)** | Người thích xem video. Có chuỗi **Quỹ Mở 101, ETF 101**, hướng dẫn chọn quỹ, đọc báo cáo và hiểu các chỉ số. |\n| **[VinaCapital – Kiến thức đầu tư](https://vinacapital.com/vi/investment-education/)** | Người thích đọc và tra cứu: bản chất quỹ mở, ETF, NAV, đầu tư định kỳ và cách giao dịch. |\n| **[Dragon Capital – Cẩm nang quỹ mở](https://dautu.dragoncapital.com.vn/kien-thuc/cam-nang-dau-tu-quy-mo-lo-trinh-cho-nguoi-moi)** | Người muốn học theo trình tự; tài liệu được chia thành các chuỗi dành cho người mới. |\n\n**Lưu ý:** Đây cũng là các đơn vị bán sản phẩm đầu tư. Hãy học kiến thức từ họ, nhưng đối chiếu nhiều bên trước khi chọn quỹ.\n\n### Học theo thứ tự nào?\n\n1. **Hiểu đúng sản phẩm:** ETF cũng phát hành chứng chỉ quỹ. Khi so sánh, thường bạn đang muốn phân biệt **quỹ mở thông thường và ETF**.\n2. **Nắm nền tảng:** NAV là gì, quỹ cổ phiếu/trái phiếu khác nhau ra sao, đầu tư chủ động và mô phỏng chỉ số.\n3. **Học cách đánh giá:** danh mục, mức biến động, phí, hiệu quả so với chỉ số tham chiếu; không chỉ nhìn lợi nhuận năm gần nhất.\n4. **Học cách mua bán:** lịch giao dịch và thời gian nhận tiền của quỹ mở; giá thị trường so với NAV, thanh khoản và chênh lệch giá mua–bán của ETF.\n5. **Thực hành đọc:** lấy báo cáo tháng của một quỹ mở và một ETF, thử giải thích chúng đầu tư vào gì, rủi ro ở đâu, bạn phải trả phí gì.\n\n**Tránh khóa học cam kết lợi nhuận, “không bao giờ lỗ” hoặc ép mở tài khoản/nạp tiền.** Đầu tư quỹ vẫn có thể mất vốn.\n\nBạn đang bắt đầu từ số 0, hay đã có tài khoản chứng khoán rồi?"
+   }
+  },
+  {
+   "type": "turn.completed",
+   "usage": {
+    "input_tokens": 22112,
+    "cached_input_tokens": 7296,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 635,
+    "reasoning_output_tokens": 0
+   }
+  }
+ ],
+ "thread_id": "01a216c8-60e8-76d0-915b-581ef3a9cf52",
+ "error": ""
+}

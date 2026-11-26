@@ -1,0 +1,207 @@
+{
+ "source": "codex",
+ "month": "2026-11",
+ "title": "E035-r2",
+ "prompt_id": "E035",
+ "run": 2,
+ "question": "Muốn thực tập ở công ty chứng khoán cần chuẩn bị gì?",
+ "model": "gpt-6.1-sol",
+ "reasoning_effort": "default",
+ "started_at": "2026-11-26T14:41:14",
+ "ok": true,
+ "returncode": 0,
+ "duration_sec": 27.5,
+ "events": [
+  {
+   "type": "thread.started",
+   "thread_id": "01a216cd-2ca5-7543-8e22-9d233c68038d"
+  },
+  {
+   "type": "turn.started"
+  },
+  {
+   "type": "item.started",
+   "item": {
+    "id": "exec-635f7930-7832-466d-9c1d-c2a7f6b50d13",
+    "type": "web_search",
+    "query": "",
+    "action": {
+     "type": "other"
+    }
+   }
+  },
+  {
+   "type": "item.completed",
+   "item": {
+    "id": "exec-635f7930-7832-466d-9c1d-c2a7f6b50d13",
+    "type": "web_search",
+    "query": "site.ssi.com.vn tuyển dụng thực tập sinh chứng khoán yêu cầu ...",
+    "action": {
+     "type": "search",
+     "queries": [
+      "site.ssi.com.vn tuyển dụng thực tập sinh chứng khoán yêu cầu",
+      "site.vndirect.com.vn thực tập sinh tuyển dụng chứng khoán yêu cầu"
+     ]
+    },
+    "results": [
+     {
+      "type": "text_result",
+      "domain": "tuyendung.ssi.com.vn",
+      "ref_id": "turn0search0",
+      "snippet": "Bạn vui lòng liên hệ với Bộ phận Nhân sự - Công ty CP Chứng khoán SSI qua email: ... Thông thường sau 3-5 ngày",
+      "title": "Ứng tuyển công việc",
+      "url": "https://tuyendung.ssi.com.vn/cau-hoi-thuong-gap/ung-tuyen-cong-viec"
+     },
+     {
+      "type": "text_result",
+      "domain": "tuyendung.ssi.com.vn",
+      "ref_id": "turn0search1",
+      "snippet": "Tôi xác nhận đã đọc, hiểu, đồng ý và cho phép SSI xử lý dữ liệu cá nhân theo Điều khoản về bảo mật trong",
+      "title": "SSI Tuyển dụng",
+      "url": "https://tuyendung.ssi.com.vn/thuc-tap-sinh"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.topcv.vn",
+      "ref_id": "turn0search2",
+      "snippet": "CÔNG TY CỔ PHẦN CHỨNG KHOÁN VNDIRECT # Thực Tập Sinh Tư Vấn Đầu Tư Chứng Khoán ... Nhà tuyển dụng đang hoàn tất thủ",
+      "title": "Tuyển Thực Tập Sinh Tư Vấn Đầu Tư Chứng Khoán làm việc tại CÔNG TY CỔ PHẦN CHỨNG KHOÁN VNDIRECT",
+      "url": "https://www.topcv.vn/viec-lam/thuc-tap-sinh-tu-van-dau-tu-chung-khoan/974014.html"
+     },
+     {
+      "type": "text_result",
+      "domain": "cecs.tdtu.edu.vn",
+      "ref_id": "turn0search3",
+      "snippet": "# Công ty Cổ phần Chứng khoán SSI tuyển dụng Thực tập sinh Tư vấn chứng khoán ... * Thường xuyên cập nhật các quy",
+      "title": "Công ty Cổ phần Chứng khoán SSI tuyển dụng Thực tập sinh Tư vấn chứng khoán | TRUNG TÂM HỢP TÁC",
+      "url": "https://cecs.tdtu.edu.vn/tin-tuc/2026/cong-ty-co-phan-chung-khoan-ssi-tuyen-dung-thuc-tap-sinh-tu-van-chung-khoan"
+     },
+     {
+      "type": "text_result",
+      "domain": "hvnh.edu.vn",
+      "ref_id": "turn0search4",
+      "snippet": "## VNDIRECT tuyển dụng nhân sự môi giới chứng khoán ... • Thực tập sinh Kinh doanh Chứng khoán ... • Tìm kiếm, xây dựng",
+      "title": "[TUYỂN DỤNG]",
+      "url": "https://hvnh.edu.vn/fin/vi/co-hoi-viec-lam-he-chuan/tuyen-dung-12002.html"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.topcv.vn",
+      "ref_id": "turn0search5",
+      "snippet": "CÔNG TY CỔ PHẦN CHỨNG KHOÁN VNDIRECT # THỰC TẬP SINH CHỨNG KHOÁN (Full-Time/Part-Time) ... Không yêu cầu kinh nghiệm chuyên môn Trung học phổ",
+      "title": "Tuyển THỰC TẬP SINH CHỨNG KHOÁN (Full-Time/Part-Time) làm việc tại CÔNG TY CỔ PHẦN CHỨNG KHOÁN VNDIRECT",
+      "url": "https://www.topcv.vn/viec-lam/thuc-tap-sinh-chung-khoan-full-time-part-time/2057510.html"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.ssi.com.vn",
+      "ref_id": "turn0search6",
+      "snippet": "SSI Internship – chương trình tuyển dụng thực tập sinh lớn nhất trong năm 2025 với format hoàn toàn mới – là cánh cửa dẫn",
+      "title": "KHỞI ĐỘNG CHƯƠNG TRÌNH THỰC TẬP SINH LỚN NHẤT NĂM - SSI INTERNSHIP 2025",
+      "url": "https://www.ssi.com.vn/tin-tuc/tin-tuc-chung/khoi-dong-chuong-trinh-thuc-tap-sinh-lon-nhat-nam-ssi-internship-2025"
+     },
+     {
+      "type": "text_result",
+      "domain": "vndirect.talent.vn",
+      "ref_id": "turn0search7",
+      "snippet": "### VNDS - Thực Tập Sinh Kinh Doanh ... Technology · Công ty cổ phần chứng khoán VNDIRECT - Nguyễn Thượng Hiền; Khối Công nghệ",
+      "title": "Careers - CTCP chứng khoán Vndirect - Tuyển dụng",
+      "url": "https://vndirect.talent.vn/"
+     },
+     {
+      "type": "text_result",
+      "domain": "hvnh.edu.vn",
+      "ref_id": "turn0search8",
+      "snippet": "## VNDIRECT Tuyển dụng chuyên viên tư vấn đầu tư ... * Thực tập sinh Kinh doanh Chứng khoán ... * Tìm kiếm, xây dựng",
+      "title": "VNDIRECT Tuyển dụng chuyên viên tư vấn đầu tư",
+      "url": "https://hvnh.edu.vn/fin/vi/thuc-tap-tuyen-dung/vndirect-tuyen-dung-chuyen-vien-tu-van-dau-tu-12389.html"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.topcv.vn",
+      "ref_id": "turn0search9",
+      "snippet": "Công Ty Cổ Phần Chứng Khoán VNDIRECT # Thực Tập Sinh Chứng Khoán ... Nhà tuyển dụng đang hoàn tất thủ tục liên quan đến",
+      "title": "Tuyển Thực Tập Sinh Chứng Khoán làm việc tại Công Ty Cổ Phần Chứng Khoán VNDIRECT",
+      "url": "https://www.topcv.vn/viec-lam/thuc-tap-sinh-chung-khoan/1412267.html"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.topcv.vn",
+      "ref_id": "turn0search10",
+      "snippet": "Công ty CP Chứng khoán SSI ... Sinh viên năm 4 hoặc sinh viên đang chờ bằng các trường Đại học chuyên ngành Báo chí,",
+      "title": "Tuyển Thực Tập Sinh Hỗ Trợ Kinh Doanh & Vận Hành Số làm việc tại Công ty CP Chứng khoán SSI",
+      "url": "https://www.topcv.vn/viec-lam/thuc-tap-sinh-ho-tro-kinh-doanh-van-hanh-so/2361887.html?ta_source=JobSearchList_LinkDetail&u_sr_id=LvrbplJtU4HXCYpWLZFVODDTlLpRCU5pSYJfGAuV_1795205954"
+     },
+     {
+      "type": "text_result",
+      "domain": "vndirect.talent.vn",
+      "ref_id": "turn0search11",
+      "snippet": "# VNDS - Thực Tập Sinh Kinh Doanh Unspecified department · Công ty cổ phần chứng khoán VNDIRECT - 95 Trần Thái Tông · Toàn",
+      "title": "VNDS - Thực Tập Sinh Kinh Doanh - CTCP chứng khoán Vndirect",
+      "url": "https://vndirect.talent.vn/job/vnds-thuc-tap-sinh-kinh-doanh-51674"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.ssi.com.vn",
+      "ref_id": "turn0search12",
+      "snippet": "CÔNG TY CỔ PHẦN CHỨNG KHOÁN SSI ... Tiêu chí tuyển dụng được đảm bảo công bằng, minh bạch cho mọi đối tượng, từ những",
+      "title": "BẢN CÁO BẠCH CHÀO BÁN CỔ PHẦN RA CÔNG CHÚNG",
+      "url": "https://www.ssi.com.vn/upload/files/IR/InformationDisclosure/20220610_SSI_CBTT_Thong_bao_GCN_chao_ban_Ban_cao_bach_va_Phu_luc_dinh_kem_Final.pdf"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.ssi.com.vn",
+      "ref_id": "turn0search13",
+      "snippet": "Cơ hội tuyển dụng tại Công ty luôn được đảm bảo công bằng cho mọi đối tượng, từ sinh viên mới ra trường, tới những",
+      "title": "CÔNG TY CỔ PHẦN CHỨNG KHOÁN SSI",
+      "url": "https://www.ssi.com.vn/upload/files/IR/Reports/SSI_BCTN2021.pdf"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.ssi.com.vn",
+      "ref_id": "turn0search14",
+      "snippet": "Các hoạt động này không chỉ giúp tăng nhận diện thương hiệu nhà tuyển dụng của SSI với sinh viên, mà còn giúp tạo nguồn",
+      "title": "# PHẦN 2 - BÁO CÁO HOẠT ĐỘNG 2024",
+      "url": "https://www.ssi.com.vn/upload/files/IR/Reports/SSI_BCTN2024_VN.pdf"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.youtube.com",
+      "ref_id": "turn0youtube18",
+      "snippet": "DTalent là chương trình tuyển dụng hàng năm của VNDIRECT, với mong muốn mang đến một lộ trình đào tạo ngành tài chính đầu tiên",
+      "title": "LỘ TRÌNH ĐÀO TẠO DTALENT - YouTube",
+      "url": "https://www.youtube.com/watch?v=FZ-qIOjhP5k"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.youtube.com",
+      "ref_id": "turn0youtube19",
+      "snippet": "GIẢI MÃ Chứng Khoán Phái Sinh: Khám phá cách thức vận hành của thị trường từ cách hoạt động, rủi ro tiềm ẩn đến chiến",
+      "title": "#10. Phái Sinh Và Cách Thức Giao Dịch - YouTube",
+      "url": "https://www.youtube.com/watch?v=4_niGSmdB_c"
+     }
+    ]
+   }
+  },
+  {
+   "type": "item.completed",
+   "item": {
+    "id": "item_1",
+    "type": "agent_message",
+    "text": "Để thực tập ở công ty chứng khoán, bạn nên chuẩn bị **5 phần: chọn vị trí, kiến thức nền, kỹ năng, CV và phỏng vấn**. Không cần đợi đến khi giỏi đầu tư mới ứng tuyển.\n\n### 1. Chọn đúng vị trí\n“Thực tập chứng khoán” có nhiều hướng, chuẩn bị cũng khác nhau:\n\n| Hướng thực tập | Nên tập trung |\n|---|---|\n| **Môi giới/tư vấn, kinh doanh** | Giao tiếp, tìm kiếm và chăm sóc khách hàng, kiến thức sản phẩm |\n| **Phân tích đầu tư** | Đọc báo cáo tài chính, Excel, phân tích doanh nghiệp và định giá |\n| **Vận hành/hỗ trợ nghiệp vụ** | Cẩn thận, xử lý dữ liệu, Excel, hiểu quy trình |\n| **Công nghệ/dữ liệu** | Lập trình, SQL, phân tích dữ liệu theo yêu cầu vị trí |\n\n**Đọc kỹ mô tả công việc, đừng chỉ nhìn tên vị trí.** Chẳng hạn, vị trí thực tập kinh doanh của VNDIRECT có cả nội dung tư vấn khách hàng và cập nhật, phân tích thông tin thị trường. [Mô tả tuyển dụng VNDIRECT](https://vndirect.talent.vn/job/vnds-thuc-tap-sinh-kinh-doanh-51674)\n\n### 2. Nắm kiến thức nền\nBạn nên giải thích được bằng lời của mình:\n- Cổ phiếu, trái phiếu, quỹ ETF và công ty chứng khoán là gì.\n- Cách đọc bảng giá; khái niệm thanh khoản, vốn hóa, margin và rủi ro.\n- Ba báo cáo tài chính: bảng cân đối kế toán, kết quả kinh doanh, lưu chuyển tiền tệ.\n- Các chỉ số cơ bản: doanh thu, lợi nhuận, EPS, P/E, ROE.\n\nKhông chỉ học thuộc định nghĩa: hãy thử giải thích **vì sao doanh nghiệp có lãi nhưng dòng tiền vẫn âm**.\n\n### 3. Có kỹ năng và một sản phẩm mẫu\n- **Excel:** hàm IF, SUMIFS, tra cứu dữ liệu, PivotTable, biểu đồ.\n- **Trình bày:** viết email rõ ràng, tóm tắt thông tin ngắn gọn.\n- **Tiếng Anh:** luyện đọc báo cáo và thuật ngữ tài chính.\n\nĐể CV nổi bật, có thể chuẩn bị **bản phân tích doanh nghiệp 1–2 trang**: doanh nghiệp làm gì, kết quả kinh doanh, triển vọng và rủi ro. Nếu thích môi giới, thử viết bản tin thị trường ngắn cho người mới.\n\n### 4. Chuẩn bị hồ sơ và phỏng vấn\n**CV khoảng 1 trang**, gồm ngành học, thời gian có thể thực tập, kỹ năng, dự án và hoạt động liên quan. Chưa có kinh nghiệm thì dùng bài tập lớn hoặc sản phẩm tự làm; đừng ghi kỹ năng mình chưa sử dụng được.\n\nTập trả lời:\n- Vì sao bạn chọn vị trí này?\n- Bạn đang theo dõi doanh nghiệp/ngành nào?\n- Bạn có thể thực tập bao nhiêu buổi, trong bao lâu?\n- Nếu khách hàng hỏi điều bạn chưa biết, bạn xử lý thế nào?\n\nTheo dõi kênh chính thức như [SSI](https://tuyendung.ssi.com.vn/thuc-tap-sinh) và [VNDIRECT](https://vndirect.talent.vn/) để xem yêu cầu từng đợt.\n\n### 5. Hỏi rõ trước khi nhận việc\nHỏi về **người hướng dẫn, công việc hằng ngày, thời gian, trợ cấp, KPI và xác nhận thực tập**. Nếu muốn học phân tích, cần làm rõ có được làm báo cáo hay công việc chủ yếu là tìm khách hàng.\n\n**Không cần dùng tiền thật để chứng minh đam mê**; một bài phân tích có lập luận tốt hữu ích hơn việc khoe lãi.\n\nBạn đang học năm mấy, ngành gì và thích **phân tích hay môi giới** hơn?"
+   }
+  },
+  {
+   "type": "turn.completed",
+   "usage": {
+    "input_tokens": 21943,
+    "cached_input_tokens": 7296,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 935,
+    "reasoning_output_tokens": 0
+   }
+  }
+ ],
+ "thread_id": "01a216cd-2ca5-7543-8e22-9d233c68038d",
+ "error": ""
+}

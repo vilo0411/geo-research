@@ -1,0 +1,255 @@
+{
+ "source": "codex",
+ "month": "2026-11",
+ "title": "E006-r3",
+ "prompt_id": "E006",
+ "run": 3,
+ "question": "Có nên chơi chứng khoán ảo trước khi đầu tư thật không?",
+ "model": "gpt-6.1-sol",
+ "reasoning_effort": "default",
+ "started_at": "2026-11-26T14:25:13",
+ "ok": true,
+ "returncode": 0,
+ "duration_sec": 20.9,
+ "events": [
+  {
+   "type": "thread.started",
+   "thread_id": "01a216be-8160-75b3-9071-674c20ca2d5c"
+  },
+  {
+   "type": "turn.started"
+  },
+  {
+   "type": "item.started",
+   "item": {
+    "id": "exec-281982b3-890e-4aaf-a249-33de9bfe8a70",
+    "type": "web_search",
+    "query": "",
+    "action": {
+     "type": "other"
+    }
+   }
+  },
+  {
+   "type": "item.completed",
+   "item": {
+    "id": "exec-281982b3-890e-4aaf-a249-33de9bfe8a70",
+    "type": "web_search",
+    "query": "site.investor.gov paper trading investment simulator risk emotions",
+    "action": {
+     "type": "search",
+     "query": "site.investor.gov paper trading investment simulator risk emotions"
+    },
+    "results": [
+     {
+      "type": "text_result",
+      "domain": "www.stockeducation.com",
+      "ref_id": "turn0search0",
+      "snippet": "U.S. readers can use the SEC’s Investor.gov for investor education and fraud warnings, and FINRA’s BrokerCheck to research brokers and brokerage firms. ... A stock",
+      "title": "Best Stock Simulators for Paper Trading | StockEducation",
+      "url": "https://www.stockeducation.com/ultimate-guides/ultimate-guide-stock-simulators-paper-trading-u-s-edition-2025/"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.stockeducation.com",
+      "ref_id": "turn0search1",
+      "snippet": "Image: The simulator order ticket with order type, quantity and a reason for the trade 2Trade ... Paper trading means practicing buying and selling stocks",
+      "title": "Paper Trading Simulator: $1M Virtual Money | StockEducation",
+      "url": "https://www.stockeducation.com/stockeducation-paper-trading-platform/"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.illuminvest.com.au",
+      "ref_id": "turn0search2",
+      "snippet": "A paper portfolio is a simulated record of an investment approach. ... Simulation removes some of the hardest parts of investing: stress, temptation, and the",
+      "title": "Paper Portfolio Practice Guide (Paper Trading Without Self-Deception) | Illuminvest",
+      "url": "https://www.illuminvest.com.au/articles/paper-portfolio-practice-guide"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.schwab.com",
+      "ref_id": "turn0search3",
+      "snippet": "Follow a trading plan just as one would with a real trade: Doing due diligence, setting usual entry and exit points, monitoring positions, and not",
+      "title": "Paper Trading: The Ins and Outs | Charles Schwab",
+      "url": "https://www.schwab.com/learn/story/4-reasons-to-try-paper-trading?msockid=284171e0d7d363cc2a246700d6a062a9"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.investor.gov",
+      "ref_id": "turn0search4",
+      "snippet": "Whether you’re just starting out or you’re a seasoned investor, day trading is a complicated form of investing. ... If you need help determining your",
+      "title": "Thinking of Day Trading? Know the Risks. | Investor.gov",
+      "url": "https://www.investor.gov/additional-resources/spotlight/formerdirectorlorischock-directors-take/thinking-day-trading-know-risks"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.schwab.com",
+      "ref_id": "turn0search5",
+      "snippet": "Follow a trading plan just as one would with a real trade: Doing due diligence, setting usual entry and exit points, monitoring positions, and not",
+      "title": "Paper Trading: The Ins and Outs | Charles Schwab",
+      "url": "https://www.schwab.com/learn/story/4-reasons-to-try-paper-trading?msockid=3ee8fb18c4c46dda34f2edb8c5ab6c89"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.investor.gov",
+      "ref_id": "turn0search6",
+      "snippet": "### Retail investors should understand that all investments have risk, and that short-term investing in a volatile market carries significant risk of loss. ... Noise",
+      "title": "Investor Alert: Thinking About Investing in the Latest Hot Stock? Understand the Significant Risks of Short-Term Trading Based on Social Media | Investor.gov",
+      "url": "https://www.investor.gov/introduction-investing/general-resources/news-alerts/alerts-bulletins/investor-alerts/investor-alert-thinking-about-investing-latest-hot-stock-understand-significant-risks-short-term"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.stockeducation.com",
+      "ref_id": "turn0search7",
+      "snippet": "# Free Stock Market Simulator: Practice With $1,000,000 Before You Risk a Dollar ... Unique accounts that have opened the paper-trading simulator, including accounts with",
+      "title": "Free Stock Market Simulator: $1M Paper Trading | StockEducation",
+      "url": "https://www.stockeducation.com/stockeducation-paper-trading-platform/?src=data_methods"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.stockeducation.com",
+      "ref_id": "turn0search8",
+      "snippet": "Image: The simulator order ticket with order type, quantity and a reason for the trade 2Trade ... Paper trading means practicing buying and selling stocks",
+      "title": "Paper Trading Simulator: $1M Virtual Money | StockEducation",
+      "url": "https://www.stockeducation.com/stockeducation-paper-trading-platform/?src=compound_result"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.govinfo.gov",
+      "ref_id": "turn0search12",
+      "snippet": "For all Investment Courses in which purchasers are advised or instructed to “paper trade” or otherwise practice making investments without investing actual funds: “Being a",
+      "title": "Federal Register / Vol. 68, No. 61 / Monday, March 31, 2003 / Notices",
+      "url": "https://www.govinfo.gov/content/pkg/FR-2003-03-31/pdf/FR-2003-03-31.pdf"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.quoliv.com",
+      "ref_id": "turn0search9",
+      "snippet": "A structured way to use a stock simulator for learning: set a goal, record decisions, review risk, and avoid mistaking fake profits for proven skill.",
+      "title": "How to Practice Investing Without Real Money",
+      "url": "https://www.quoliv.com/guides/practice-investing-without-real-money"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.sofi.com",
+      "ref_id": "turn0search10",
+      "snippet": "It’s a way to test different trading strategies without the risk of losing money, before an investor starts trading with real capital. ... But these",
+      "title": "What is Paper Trading Stocks and How To Get Started | SoFi",
+      "url": "https://www.sofi.com/learn/content/pros-and-cons-of-paper-trading/"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.investor.gov",
+      "ref_id": "turn0search13",
+      "snippet": "If you plan to use an investment professional, like a broker or investment advisor, look them up on Investor.gov – make sure they are licensed",
+      "title": "2026 OIEA Building Wealth A Roadmap for Students Handout",
+      "url": "https://www.investor.gov/files/building-wealth-roadmap-students-0"
+     },
+     {
+      "type": "text_result",
+      "domain": "usefinlit.com",
+      "ref_id": "turn0search11",
+      "snippet": "The SEC’s investor site says a market order “guarantees that the order will be executed, but does not guarantee the execution price,” and that the",
+      "title": "Is Paper Trading Worth It? What Practice Money Teaches and What It Can't — UseFinLit",
+      "url": "https://usefinlit.com/en/blog/simulator/what-is-paper-trading/"
+     },
+     {
+      "type": "text_result",
+      "domain": "dbr.ri.gov",
+      "ref_id": "turn0search14",
+      "snippet": "Phone apps can turn even the most casual investor into a day trader, and online investment chat forums make it easy to use these sources",
+      "title": "# Are You An Informed Investor?",
+      "url": "https://dbr.ri.gov/sites/g/files/xkgbur696/files/documents/divisions/securities/Securities_SocialMedia-OnlineTrading-andInvesting-2021.pdf"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.ftc.gov",
+      "ref_id": "turn0search15",
+      "snippet": "(b) successful paper trading using techniques contained in the Investment Courses does not mean that purchasers will be able to trade successfully in actual market",
+      "title": "VOLUME 135 DRAFTb.pdf",
+      "url": "https://www.ftc.gov/sites/default/files/documents/commission_decision_volumes/volume-135/volume135.pdf"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.finra.org",
+      "ref_id": "turn0search16",
+      "snippet": "(a) Except as provided in paragraph (b), no member that is promoting a day-trading strategy, directly or indirectly, shall open an account for or on",
+      "title": "2270 Day-Trading Risk Disclosure Statement",
+      "url": "https://www.finra.org/sites/default/files/Rules%20Reference%20Guide_0.pdf"
+     },
+     {
+      "type": "text_result",
+      "domain": "search.ftc.gov",
+      "ref_id": "turn0search17",
+      "snippet": "Part II of the proposed consent order requires the respondents to make the following six risk disclosures: ... For all Investment Courses: “WARNING: [FUTURES TRADING,",
+      "title": "VOLUME 135 DRAFTb.pdf",
+      "url": "https://search.ftc.gov/sites/default/files/documents/commission_decision_volumes/volume-135/volume135.pdf"
+     },
+     {
+      "type": "text_result",
+      "domain": "en.wikipedia.org",
+      "ref_id": "turn0search18",
+      "snippet": "A stock market simulator is computer software that reproduces behavior and features of a stock market, so that a user may practice trading stocks without",
+      "title": "Stock market simulator",
+      "url": "https://en.wikipedia.org/wiki/Stock_market_simulator"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.lemonde.fr",
+      "ref_id": "turn0news19",
+      "snippet": "If investors received a bronze, silver or gold cup each time they took more risks, they would continue to increase their risk-taking. ... \"If those",
+      "thumbnail_url": "https://images.openai.com/static-rsc-1/HmGizN37JLc2-7fhf49WwiGQhI0-oD9K0a2LE8Bj9vzYUyBjpbrFaSGvAMfMQxwE9nBSprU570kdB3lgpFiUM8Gbglivgs24b5yn2d9Nb_K25e0UFtHP15szYi8jdb6Qy3df9ZDv3yAUvPQ4ujF_WQ",
+      "title": "When game-like online brokerage becomes risky",
+      "url": "https://www.lemonde.fr/en/economy/article/2026/02/16/online-savings-when-gamification-of-investing-becomes-a-risk_6750518_19.html"
+     },
+     {
+      "type": "text_result",
+      "domain": "apnews.com",
+      "ref_id": "turn0news20",
+      "snippet": "When talking with kids, stay away from \"Roth IRA,\" \"dividends\" and \"return on investment,\" and instead focus on the basics. ... If you don't want",
+      "title": "Millennial Money: 5 ways to get kids excited about investing",
+      "url": "https://apnews.com/article/40b06da3b3ce4872ade9d481968d84bc"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.kiplinger.com",
+      "ref_id": "turn0news21",
+      "snippet": "Greed, Fear and Market Volatility: A Financial Adviser's Guide to Keeping Emotions Out of Investment Decisions ... These experts, who never pay for inclusion on",
+      "thumbnail_url": "https://cdn.mos.cms.futurecdn.net/Somj6Pr8X9TJYuyS3PzMtA-1280-80.jpg",
+      "title": "Greed, Fear and Market Volatility: A Financial Adviser's Guide to Keeping Emotions Out of Investment Decisions",
+      "url": "https://www.kiplinger.com/investing/guide-to-keeping-emotions-out-of-investment-decisions"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.kiplinger.com",
+      "ref_id": "turn0news22",
+      "snippet": "A prudent investor isn't one who never takes risks, but is someone who analyzes all aspects of that risk, sets ground rules for the investment,",
+      "thumbnail_url": "https://images.openai.com/static-rsc-1/zN8GfkhRMlJgwQwuIAq4Jr7HRXE08vH9LV_yg7kDTVWxLGJCDdtd-97N7-WxohUTVAzFA69HDgeXsvVYpZrMJN4dhy-gkG8e8i5qeMdzPR2P2ifdJUKrulOQXRpps180",
+      "title": "Are You Investing to Score Points or Make Money? Cautionary Tales From an Investment Adviser",
+      "url": "https://www.kiplinger.com/investing/are-you-investing-to-score-points-or-make-money"
+     }
+    ]
+   }
+  },
+  {
+   "type": "item.completed",
+   "item": {
+    "id": "item_1",
+    "type": "agent_message",
+    "text": "**Có, nhất là nếu bạn chưa từng đầu tư.** Nhưng hãy xem chứng khoán ảo là nơi **tập thao tác và kỷ luật**, không phải bài kiểm tra chắc chắn rằng bạn sẽ kiếm được tiền.\n\n### Bạn học được gì?\n- Đọc bảng giá, đặt và hủy lệnh, theo dõi danh mục.\n- Thử cách lựa chọn cổ phiếu và phân bổ vốn mà chưa mất tiền thật.\n- Tập ghi lại lý do mua, điều kiện bán và kiểm tra mình có làm đúng kế hoạch không. [Charles Schwab](https://www.schwab.com/learn/story/4-reasons-to-try-paper-trading)\n\n### Điều chứng khoán ảo không chứng minh được\nTiền ảo không tạo đầy đủ cảm giác sợ lỗ, tiếc nuối hay ham gỡ khi dùng tiền thật. Kết quả mô phỏng cũng có thể khác thực tế do phí, thanh khoản và giá khớp lệnh. **Lãi khi tập không bảo đảm lãi khi đầu tư thật.** [SoFi](https://www.sofi.com/learn/content/pros-and-cons-of-paper-trading/)\n\n### Cách tập có ích\n1. **Dùng số vốn ảo gần với khoản bạn định đầu tư**, đừng tập bằng hàng tỷ nếu thực tế chỉ có vài triệu.\n2. **Đặt quy tắc trước khi mua:** vì sao mua, nắm giữ bao lâu, khi nào xem xét bán.\n3. **Tính cả chi phí**, không “xóa tài khoản chơi lại” mỗi khi lỗ.\n4. Khi đã hiểu thao tác và rủi ro, có thể bắt đầu bằng **một khoản tiền thật nhỏ, không ảnh hưởng sinh hoạt**, không vay hay dùng đòn bẩy.\n\n**Tóm lại:** nên tập trước, nhưng không cần chờ đến lúc “chơi ảo thắng đều”. Nếu mục tiêu là đầu tư dài hạn, học về doanh nghiệp, đa dạng hóa và quản lý vốn quan trọng hơn việc thắng một cuộc thi giao dịch ảo."
+   }
+  },
+  {
+   "type": "turn.completed",
+   "usage": {
+    "input_tokens": 22123,
+    "cached_input_tokens": 16256,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 478,
+    "reasoning_output_tokens": 0
+   }
+  }
+ ],
+ "thread_id": "01a216be-8160-75b3-9071-674c20ca2d5c",
+ "error": ""
+}

@@ -1,0 +1,217 @@
+{
+ "source": "codex",
+ "month": "2026-11",
+ "title": "E046-r2",
+ "prompt_id": "E046",
+ "run": 2,
+ "question": "Đánh giá khóa Nhà phân tích của DSC Tài Chính Số",
+ "model": "gpt-6.1-sol",
+ "reasoning_effort": "default",
+ "started_at": "2026-11-26T14:45:43",
+ "ok": true,
+ "returncode": 0,
+ "duration_sec": 35.1,
+ "events": [
+  {
+   "type": "thread.started",
+   "thread_id": "01a216d1-45dc-7f41-912e-eb85d041be9e"
+  },
+  {
+   "type": "turn.started"
+  },
+  {
+   "type": "item.started",
+   "item": {
+    "id": "exec-47f80c1f-2f05-4334-8b8b-6c21a48734a2",
+    "type": "web_search",
+    "query": "",
+    "action": {
+     "type": "other"
+    }
+   }
+  },
+  {
+   "type": "item.completed",
+   "item": {
+    "id": "exec-47f80c1f-2f05-4334-8b8b-6c21a48734a2",
+    "type": "web_search",
+    "query": "\"DSC Tài Chính Số\" \"Nhà phân tích\" khóa học",
+    "action": {
+     "type": "search",
+     "query": "\"DSC Tài Chính Số\" \"Nhà phân tích\" khóa học"
+    },
+    "results": [
+     {
+      "type": "text_result",
+      "domain": "www.dsc.com.vn",
+      "ref_id": "turn0search0",
+      "snippet": "* Bạn là sinh viên hoặc người mới định hướng sự nghiệp: Nếu bạn có tham vọng phát triển thành chuyên viên phân tích, broker",
+      "title": "Khóa học chứng khoán cho người mới, lộ trình chi tiết cho F0",
+      "url": "https://www.dsc.com.vn/kien-thuc/khoa-hoc-chung-khoan"
+     },
+     {
+      "type": "text_result",
+      "domain": "vnsignal.vn",
+      "ref_id": "turn0search1",
+      "snippet": "Nhà đầu tư có thể tra cứu chi tiết luận điểm đầu tư, định giá mục tiêu và tài liệu ĐHCĐ ở danh sách bên",
+      "title": "Báo cáo phân tích cổ phiếu TPB: Tổng hợp nhận định CTCK",
+      "url": "https://vnsignal.vn/co-phieu/tpb/bao-cao"
+     },
+     {
+      "type": "text_result",
+      "domain": "aas.com.vn",
+      "ref_id": "turn0search2",
+      "snippet": "Nhiều nguyên tắc được trình bày trong sách vẫn là nền tảng của các khóa học phân tích tài chính hiện nay. ... Thị trường",
+      "title": "Tiếng Việt – Smart Invest",
+      "url": "https://aas.com.vn/embed/"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.scribd.com",
+      "ref_id": "turn0search3",
+      "snippet": "7 BMS Chứng khoán Bảo Minh UPCoM 65 11,418 738 103 184 78.6% (16) 128 #N/A 6.1% 4.4% 15.71 0.89 ... 13 DSC Chứng khoán",
+      "title": "BCCL-2024 - Final ABW | PDF",
+      "url": "https://www.scribd.com/document/714197267/BCCL-2024-Final-ABW"
+     },
+     {
+      "type": "text_result",
+      "domain": "24hmoney.vn",
+      "ref_id": "turn0search4",
+      "snippet": "Nguồn: DSC-10/08/2026 ... ### CSV: Báo cáo Phân tích Kỹ thuật 16/07/2026 ... ### Chỉ số quan trọng",
+      "title": "CSV: Giá cổ phiếu Hóa chất Miền Nam hôm nay | 24HMoney",
+      "url": "https://24hmoney.vn/stock/csv"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.dsc.com.vn",
+      "ref_id": "turn0search5",
+      "snippet": "DSC nhận thấy hoạt động kinh doanh của PLC đang được cải thiện tích cực ... tài chính sau giai đoạn lỗ vào Q4/2025. ...",
+      "title": "PLC (Q2/2026): Tăng trưởng mạnh mẽ",
+      "url": "https://www.dsc.com.vn/bao-cao-phan-tich/plc-capnhat26q2"
+     },
+     {
+      "type": "text_result",
+      "domain": "uptrend.vn",
+      "ref_id": "turn0search6",
+      "snippet": "Nó mua kỳ vọng khối 32,5% cổ phần của nhóm ông Trầm Bê được xử lý xong.STK · Tiêu dùng, bán lẻ · Q2/2026 STK:",
+      "title": "Phân tích cổ phiếu: 162 doanh nghiệp Việt Nam, cập nhật 25/11/2026 | Uptrend",
+      "url": "https://uptrend.vn/co-phieu/"
+     },
+     {
+      "type": "text_result",
+      "domain": "dauthau.asia",
+      "ref_id": "turn0search7",
+      "snippet": "Giá dự thầu sau hiệu chỉnh sai lệch thừa (nếu có) trừ giá trị giảm giá (nếu có), tính ưu đãi (nếu có) của nhà",
+      "title": "Bidding package No. 04: Supply of common consumable medical supplies in 2026-Contractor selection plan details | Bidding information - DauThau.info",
+      "url": "https://dauthau.asia/en/result/awarded-contractor/bidding-package-no-04-supply-of-common-consumable-medical-supplies-in-2026-2569162.html"
+     }
+    ]
+   }
+  },
+  {
+   "type": "item.started",
+   "item": {
+    "id": "exec-4557430a-d89d-4140-b85c-6e7eb6d8ef11",
+    "type": "web_search",
+    "query": "",
+    "action": {
+     "type": "other"
+    }
+   }
+  },
+  {
+   "type": "item.completed",
+   "item": {
+    "id": "exec-4557430a-d89d-4140-b85c-6e7eb6d8ef11",
+    "type": "web_search",
+    "query": "\"taichinhso.dsc\" \"phân tích\" ...",
+    "action": {
+     "type": "search",
+     "queries": [
+      "\"taichinhso.dsc\" \"phân tích\"",
+      "\"DSC\" \"Thực tập số\" \"Nhà phân tích\""
+     ]
+    },
+    "results": [
+     {
+      "type": "text_result",
+      "domain": "www.youtube.com",
+      "ref_id": "turn1youtube5",
+      "snippet": "Chương trình \"Thực tập số\" của DSC ra đời để giải quyết các vấn đề đó: ... ✅ Cung cấp 2 lộ trình rõ ràng:",
+      "title": "\"THỰC TẬP SỐ\" – Giải pháp nghề nghiệp cho sinh viên Tài chính – Chứng khoán | Chứng Khoán DSC - YouTube",
+      "url": "https://www.youtube.com/watch?v=qs-prgzDPXs"
+     },
+     {
+      "type": "text_result",
+      "domain": "sites.google.com",
+      "ref_id": "turn1search0",
+      "snippet": "Tham gia khóa thực tập số online từ cơ bản đến nâng cao, có chuyên gia đồng hành trực tiếp hướng dẫn, review chiến lược",
+      "title": "HVS Thực tập số",
+      "url": "https://sites.google.com/view/thuc-tap-so/trang-ch%E1%BB%A7"
+     },
+     {
+      "type": "text_result",
+      "domain": "sites.google.com",
+      "ref_id": "turn1search1",
+      "snippet": "Hoàn thành lộ trình, bạn nhận chứng chỉ thực tập từ DSC, bổ sung vào CV và mở ra cơ hội được kết nối với",
+      "title": "HVS Thực tập số",
+      "url": "https://sites.google.com/view/thuc-tap-so/"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.dsc.com.vn",
+      "ref_id": "turn1search2",
+      "snippet": "Là một phần quan trọng trong hệ sinh thái giáo dục của HVS Tài Chính Số, HVS Thực tập số không chỉ cung cấp kiến",
+      "title": "Khóa học chứng khoán cho người mới, lộ trình chi tiết cho F0",
+      "url": "https://www.dsc.com.vn/kien-thuc/khoa-hoc-chung-khoan"
+     },
+     {
+      "type": "text_result",
+      "domain": "forum.hvsvn.com",
+      "ref_id": "turn1search3",
+      "snippet": "FPT HSG LPB HPG VPB VNINDEX VCB CTG BID SZC DSC BANK VN30 MWG MBB STB PLX TCB HCM TRADING LOG ... ## Dịch vụ",
+      "title": "Mạng xã hội tài chính chứng khoán - Diễn đàn chứng khoán uy tín HVS Forum",
+      "url": "https://forum.hvsvn.com/"
+     },
+     {
+      "type": "text_result",
+      "domain": "mazdamotors.vn",
+      "ref_id": "turn1search6",
+      "snippet": "Tất cả những chiếc xe Mazda được thiết kế và phát triển dựa trên những nhu cầu của người lái và hành khách tạo cảm",
+      "title": "# NEW MAZDA CX-8",
+      "url": "https://mazdamotors.vn/media/4xdlayxn/e-brochure-new-cx8-1402_3mb.pdf"
+     },
+     {
+      "type": "text_result",
+      "domain": "taichinhso.hvsvn.com",
+      "ref_id": "turn1view0",
+      "snippet": "Total lines: 65",
+      "thumbnail_url": "https://images.openai.com/static-rsc-1/_Ch1aKMnQs_3Pvw2OWN0FsoOs5rhHbtVQpkwuEuWTF802UiAB30K4p5f3srHA6oF6q3ozkKT92Syx9zmNLfmfj2fQeKC-8CJQokvfi6aoFqftILFOve60BaEDTa17Xgn",
+      "title": "Thực tập số - HVS Tài Chính Số",
+      "url": "https://taichinhso.hvsvn.com/thuc-tap-so"
+     }
+    ]
+   }
+  },
+  {
+   "type": "item.completed",
+   "item": {
+    "id": "item_2",
+    "type": "agent_message",
+    "text": "**Mình đánh giá khóa “Nhà phân tích” của DSC Tài Chính Số đáng cân nhắc để nhập môn nghề phân tích chứng khoán, nhưng chưa đủ bằng chứng để khẳng định chất lượng đào tạo hoặc lợi thế xin việc.** Giá trị đáng quan tâm nhất là **bài thực hành được sửa**, không phải tên chứng chỉ.\n\nĐây là đánh giá từ thông tin công khai, không phải trải nghiệm trực tiếp của mình.\n\n### Điểm đáng học\n\n- **Định hướng khá sát công việc:** chương trình giới thiệu nội dung phân tích cơ bản doanh nghiệp, kiến thức nền về phân tích kỹ thuật; thực hành viết báo cáo doanh nghiệp và cập nhật kết quả kinh doanh, có chuyên gia hướng dẫn và đánh giá. Nếu triển khai đúng, phần này hữu ích cho người chưa từng viết báo cáo. [Giới thiệu chương trình](https://sites.google.com/view/thuc-tap-so/)\n- **Có thể tạo sản phẩm để ứng tuyển:** theo mình, một báo cáo do bạn tự nghiên cứu, giải thích được giả định và bảo vệ được định giá sẽ có giá trị hơn việc chỉ ghi tên khóa học vào CV.\n- **Học phí tương đối dễ tiếp cận:** trang hiện mang thương hiệu HVS đang hiển thị khóa “Nhà phân tích” ở mức **1,5 triệu đồng**, bên cạnh giá gạch 3 triệu đồng. Cần xác nhận lại mức phí và quyền lợi trước khi đăng ký. [Trang khóa học](https://taichinhso.hvsvn.com/thuc-tap-so)\n\n### Những điểm mình còn dè dặt\n\n**1. Chưa rõ độ sâu về mô hình tài chính và định giá.**  \nThông tin giới thiệu mình tìm được chưa đủ để xác nhận khóa có dạy kỹ cách dự phóng ba báo cáo tài chính, định giá DCF, so sánh P/E–P/B và phân tích độ nhạy hay không. Nếu mục tiêu là làm chuyên viên phân tích, đây là phần cần hỏi kỹ.\n\n**2. Chất lượng phụ thuộc rất lớn vào cách sửa bài.**  \n“Có chuyên gia đánh giá” chưa cho biết mỗi học viên được sửa riêng bao nhiêu lần, phản hồi có chi tiết hay chỉ chấm hoàn thành. Đây nên là tiêu chí quyết định mua.\n\n**3. Chưa có cơ sở mạnh từ đánh giá độc lập.**  \nMình thấy một số đánh giá 5 sao trên diễn đàn của chính hệ sinh thái, nhưng nội dung khá ngắn; không đủ để suy ra chất lượng chung hoặc hiệu quả tuyển dụng. [Các đánh giá trên diễn đàn](https://forum.hvsvn.com/)\n\n**4. Thông tin thương hiệu chưa đồng nhất.**  \nVideo giới thiệu năm 2025 dùng tên DSC, trong khi trang hiện tại dùng HVS; trang giới thiệu vẫn có chỗ nhắc chứng nhận DSC. Không nên tự suy đoán quan hệ giữa hai bên: hãy xác nhận **đơn vị thu học phí, tổ chức đào tạo và cấp chứng nhận**. [Video DSC](https://www.youtube.com/watch?v=qs-prgzDPXs), [trang giới thiệu](https://sites.google.com/view/thuc-tap-so/)\n\n### Có nên đăng ký?\n\n| Mục tiêu của bạn | Nhận định của mình |\n|---|---|\n| Sinh viên/người mới muốn thử sức nghề phân tích | **Đáng cân nhắc**, nếu được sửa bài cá nhân |\n| Đã biết đọc báo cáo tài chính, muốn học định giá chuyên sâu | **Chưa nên quyết định** khi chưa xem đề cương và bài mẫu |\n| Chủ yếu muốn lấy chứng nhận làm đẹp CV | **Không nên coi đây là lý do chính** |\n| Kỳ vọng học xong có việc hoặc đầu tư có lãi | Không nên đặt kỳ vọng như vậy |\n\n**Trước khi đóng tiền, hãy xin 4 thứ:** đề cương chi tiết, một bài giảng mẫu, một báo cáo học viên đã được sửa và cam kết cụ thể về số lần phản hồi bài.\n\n**Kết luận:** Với mức 1,5 triệu đồng, mình nghiêng về **đáng thử nếu có hướng dẫn và sửa báo cáo thực chất**. Nếu chủ yếu là video quay sẵn, bài trắc nghiệm và chứng nhận, sức hấp dẫn giảm đáng kể.\n\nBạn có thể gửi đề cương hoặc ảnh tư vấn khóa học; mình sẽ xem kỹ giúp phần nào thực sự đáng tiền."
+   }
+  },
+  {
+   "type": "turn.completed",
+   "usage": {
+    "input_tokens": 51687,
+    "cached_input_tokens": 24448,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 1068,
+    "reasoning_output_tokens": 0
+   }
+  }
+ ],
+ "thread_id": "01a216d1-45dc-7f41-912e-eb85d041be9e",
+ "error": ""
+}

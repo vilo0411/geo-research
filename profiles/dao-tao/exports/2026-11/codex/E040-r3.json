@@ -1,0 +1,43 @@
+{
+ "source": "codex",
+ "month": "2026-11",
+ "title": "E040-r3",
+ "prompt_id": "E040",
+ "run": 3,
+ "question": "Khóa học chứng khoán có cấp chứng nhận không và chứng nhận đó có giá trị không?",
+ "model": "gpt-6.1-sol",
+ "reasoning_effort": "default",
+ "started_at": "2026-11-26T14:43:15",
+ "ok": true,
+ "returncode": 0,
+ "duration_sec": 10.5,
+ "events": [
+  {
+   "type": "thread.started",
+   "thread_id": "01a216cf-0682-7c90-9e17-5e52870ae2ae"
+  },
+  {
+   "type": "turn.started"
+  },
+  {
+   "type": "item.completed",
+   "item": {
+    "id": "item_0",
+    "type": "agent_message",
+    "text": "**Có thể có, nhưng không phải khóa học chứng khoán nào cũng cấp chứng nhận, và giá trị của mỗi loại khác nhau.**\n\nBạn nên phân biệt:\n\n- **Giấy chứng nhận hoàn thành do đơn vị đào tạo tự cấp:** chủ yếu xác nhận bạn đã học xong khóa học. Giá trị trên hồ sơ xin việc tùy uy tín đơn vị và đánh giá của nhà tuyển dụng; không nên hiểu là giấy phép hành nghề.\n- **Chứng chỉ chuyên môn hoặc chứng chỉ hành nghề chứng khoán:** cần xem đúng tên chứng chỉ, đơn vị cấp và điều kiện được cấp; không thể coi tương đương với giấy chứng nhận hoàn thành khóa học.\n\nNếu học để **tự đầu tư**, kiến thức, khả năng thực hành và quản trị rủi ro quan trọng hơn tờ chứng nhận. Nếu học để **xin việc trong ngành**, bạn nên kiểm tra yêu cầu của vị trí trước khi đóng học phí.\n\nBạn gửi **tên hoặc đường dẫn khóa học** nhé, mình sẽ kiểm tra khóa đó có cấp chứng nhận gì và giá trị cụ thể ra sao."
+   }
+  },
+  {
+   "type": "turn.completed",
+   "usage": {
+    "input_tokens": 9076,
+    "cached_input_tokens": 0,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 230,
+    "reasoning_output_tokens": 0
+   }
+  }
+ ],
+ "thread_id": "01a216cf-0682-7c90-9e17-5e52870ae2ae",
+ "error": ""
+}

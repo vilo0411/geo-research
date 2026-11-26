@@ -1,0 +1,291 @@
+{
+ "source": "codex",
+ "month": "2026-11",
+ "title": "E039-r2",
+ "prompt_id": "E039",
+ "run": 2,
+ "question": "Khóa học chứng khoán giá vài triệu đồng có đáng tiền không?",
+ "model": "gpt-6.1-sol",
+ "reasoning_effort": "default",
+ "started_at": "2026-11-26T14:42:46",
+ "ok": true,
+ "returncode": 0,
+ "duration_sec": 22.1,
+ "events": [
+  {
+   "type": "thread.started",
+   "thread_id": "01a216ce-91d1-7c53-91be-46dc81f28a06"
+  },
+  {
+   "type": "turn.started"
+  },
+  {
+   "type": "item.started",
+   "item": {
+    "id": "exec-2e1c74b8-e5ca-452d-af5a-c6ca05e809d6",
+    "type": "web_search",
+    "query": "",
+    "action": {
+     "type": "other"
+    }
+   }
+  },
+  {
+   "type": "item.completed",
+   "item": {
+    "id": "exec-2e1c74b8-e5ca-452d-af5a-c6ca05e809d6",
+    "type": "web_search",
+    "query": "site.investor.gov investment seminar education fraud guaranteed returns ...",
+    "action": {
+     "type": "search",
+     "queries": [
+      "site.investor.gov investment seminar education fraud guaranteed returns",
+      "site.finra.org investment seminars investor education"
+     ]
+    },
+    "results": [
+     {
+      "type": "text_result",
+      "domain": "www.fbi.gov",
+      "ref_id": "turn0search0",
+      "snippet": "Scammers often ask for upfront cash in exchange for guaranteed future returns—but there is no such thing as a guaranteed return on investment. ... Visit",
+      "title": "Business and Investment Fraud — FBI",
+      "url": "https://www.fbi.gov/how-we-can-help-you/common-frauds-and-scams/business-and-investment-fraud"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.investor.gov",
+      "ref_id": "turn0search1",
+      "snippet": "But there’s no such thing as high guaranteed investment returns, and every investment involves risk. ... PRO TIP: Conduct a background check of any investment",
+      "title": "Protect Your Money: How to Avoid Investment Scams | Investor.gov",
+      "url": "https://www.investor.gov/protect-your-investments/fraud/protect-your-money"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.investor.gov",
+      "ref_id": "turn0search12",
+      "snippet": "Office of Investor Education and Advocacy Before You Invest, **Investor.gov** ... Here are some red flags of investment fraud to keep an eye out for:",
+      "title": "2024 OIEA Protect Your Money: How to Avoid Investment Scams",
+      "url": "https://www.investor.gov/files/protect-your-money-handout"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.sec.gov",
+      "ref_id": "turn0search13",
+      "snippet": "SENIORS - BEWARE OF INVESTMENT SEMINARS ... Product sponsors, like mutual fund companies or insurance companies, may fund the seminar with the expectation that their",
+      "title": "Seniors — Beware of Investment Seminars (No Free Lunches)",
+      "url": "https://www.sec.gov/spotlight/seniors/nofreelunch.pdf"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.investor.gov",
+      "ref_id": "turn0search2",
+      "snippet": "# Red Flags of Investment Fraud Checklist ... Image: small red flag Promises of great wealth and guaranteed returns ... professional at Investor.gov",
+      "title": "Red Flags of Investment Fraud Checklist | Investor.gov",
+      "url": "https://www.investor.gov/protect-your-investments/fraud/how-avoid-fraud/red-flags-investment-fraud-checklist"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.investor.gov",
+      "ref_id": "turn0search14",
+      "snippet": "The SEC’s Office of Investor Education and Advocacy is issuing this Investor Alert to help law enforcement professionals and others identify if an older investor",
+      "title": "Spotting and Reporting Investment Scams Targeting Older Investors",
+      "url": "https://www.investor.gov/sites/investorgov/files/2024-02/SpottingandReportingInvestmentScamsTargetingOlderInvestors.pdf"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.investor.gov",
+      "ref_id": "turn0search3",
+      "snippet": "The SEC’s Office of Investor Education and Advocacy is issuing this Investor Alert to help law enforcement professionals and others identify if an older investor",
+      "title": "Spotting and Reporting Investment Scams Targeting Older Investors | Investor.gov",
+      "url": "https://www.investor.gov/introduction-investing/general-resources/news-alerts/alerts-bulletins/investor-alerts/spotting-and-reporting-investment-scams-targeting-older-investors"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.investor.gov",
+      "ref_id": "turn0search4",
+      "snippet": "A Ponzi scheme is an investment fraud that pays existing investors with funds collected from new investors. ... Be highly suspicious of any “guaranteed” investment",
+      "title": "Ponzi Scheme | Investor.gov",
+      "url": "https://www.investor.gov/protect-your-investments/fraud/types-fraud/ponzi-scheme"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.investor.gov",
+      "ref_id": "turn0search5",
+      "snippet": "\"Guaranteed returns\" (they don't exist) ... Call the SEC’s toll-free investor assistance line at 800-732-0330. ... If you see something that might be an investment",
+      "title": "Protecting Your Money | Investor.gov",
+      "url": "https://www.investor.gov/additional-resources/information/military/protecting-your-money"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.investor.gov",
+      "ref_id": "turn0search6",
+      "snippet": "To research an investment professional, use the free tool on Investor.gov — you’ll be able to check if they are currently licensed and registered, and",
+      "title": "Investment Scams Targeting Groups | Investor.gov",
+      "url": "https://www.investor.gov/protect-your-investments/fraud/types-fraud/investment-scams-targeting-groups"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.investor.gov",
+      "ref_id": "turn0search7",
+      "snippet": "Even if a radio program does disclose that it received compensation for promoting a stock, be aware that fraudsters may make those disclosures to create",
+      "title": "Investor Alert: Investment-Related Radio Programs Used to Defraud | Investor.gov",
+      "url": "https://www.investor.gov/introduction-investing/general-resources/news-alerts/alerts-bulletins/investor-alerts/investor-43?height=100%25&iframe=true&width=100%25"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.investor.gov",
+      "ref_id": "turn0search15",
+      "snippet": "RED FLAGS of INVESTMENT FRAUD checklist ... - Conduct a background check on any investment professional at Investor.gov ... Office of Investor Education and Advocacy",
+      "title": "Red Flags Fraud Checklist of Investment",
+      "url": "https://www.investor.gov/media/136/download"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.sec.gov",
+      "ref_id": "turn0search8",
+      "snippet": "# Seniors — Beware of Investment Seminars ... Product sponsors, like mutual fund companies or insurance companies, may fund the seminar with the expectation that",
+      "title": "No Free Lunches: Seniors — Beware of Investment Seminars",
+      "url": "https://www.sec.gov/spotlight/seniors/nofreelunch.htm"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.sec.gov",
+      "ref_id": "turn0search9",
+      "snippet": "Investor.gov also has a vast library of educational resources on investing, different investment products and how the market works. ... Fraudsters may use persuasion tactics",
+      "title": "SEC.gov | Saving and Investing for Teachers",
+      "url": "https://www.sec.gov/featured-topics/saving-investing-teachers"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.investor.gov",
+      "ref_id": "turn0search16",
+      "snippet": "Check out our investor education initiative, called HoweyTrade, which includes videos to show you what investment scams can look like, along with how to spot",
+      "title": "A Guide for Older Investors",
+      "url": "https://www.investor.gov/sites/investorgov/files/2023-10/guideforolderinvestors.pdf"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.investor.gov",
+      "ref_id": "turn0search10",
+      "snippet": "By Lori Schock, former Director of the SEC’s Office of Investor Education and Assistance. ... A great first step toward protecting your hard-earned money is",
+      "title": "Trick or Treat? Don’t Get Tricked When It Comes to Investing for Your Future | Investor.gov",
+      "url": "https://www.investor.gov/additional-resources/spotlight/formerdirectorlorischock-directors-take/trick-or-treat-dont-get-tricked-when-it-comes-investing-your-future"
+     },
+     {
+      "type": "text_result",
+      "domain": "consumer.ftc.gov",
+      "ref_id": "turn0search11",
+      "snippet": "## Signs of an Investment Scam ... Scammers promise you’ll make big money, guaranteed income, or guaranteed profits or returns. Only scammers will guarantee that",
+      "title": "Investment Scams | Consumer Advice",
+      "url": "https://consumer.ftc.gov/articles/investment-scams?ufm_source=govdelivery"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.sec.gov",
+      "ref_id": "turn0search17",
+      "snippet": "An investment pitch made through an online group of which you are a member, or on a chat room or bulletin board catered to an",
+      "title": "# How to Avoid Affinity Fraud",
+      "url": "https://www.sec.gov/investor/alerts/affinityfraud.pdf"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.youtube.com",
+      "ref_id": "turn0youtube18",
+      "snippet": "# How to Protect Yourself From Fraud Aimed at Older Investors - Investor.gov ... Imposter scams are when a person pretends to be someone else,",
+      "title": "How to Protect Yourself From Fraud Aimed at Older Investors – Investor.gov - YouTube",
+      "url": "https://www.youtube.com/watch?v=S3NvLQglyy0"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.youtube.com",
+      "ref_id": "turn0youtube19",
+      "snippet": "Investor.gov has answers to your investing questions. ... You can learn the basics of saving and investing, do a free and simple background check to",
+      "title": "Does this seem right? Investor.gov has answers to your investing questions. - YouTube",
+      "url": "https://www.youtube.com/watch?v=hNcl85ukNeg"
+     },
+     {
+      "type": "text_result",
+      "domain": "apnews.com",
+      "ref_id": "turn0news20",
+      "snippet": "NEW YORK (AP) - Social media is full of scammers promising guaranteed returns on investment, and consumers lost billions of dollars to them last year.",
+      "title": "Investment scams are everywhere on social media. Here's how to spot one",
+      "url": "https://apnews.com/article/f9e053a6c555c25c90e5f7330607d90c"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.kiplinger.com",
+      "ref_id": "turn0news21",
+      "snippet": "Watch for red flags, including promises of guaranteed or massive returns. ... It's also imperative to ask questions and do your research on any potential",
+      "thumbnail_url": "https://images.openai.com/static-rsc-1/HrlNwqXx9emlj-AGSpkzp47HN-rDrbAlEERXGF26jRaGZylN6UWnSXjSnXnVGC24o8Ak7XC8fhwXc0e8SPua-9GFo_7cD_ombF_BlVnMrLqBYJ0lsywtgB0c7XK0udEa",
+      "title": "Investing Scams: How to Protect Yourself and Your Money",
+      "url": "https://www.kiplinger.com/investing/investing-scams-how-to-protect-yourself-and-your-money"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.kiplinger.com",
+      "ref_id": "turn0news22",
+      "snippet": "Closer to home, a FINRA Investor Education Foundation study (pdf) found that 61% of investors ages 18 to 34 had made an investment decision based",
+      "thumbnail_url": "https://images.openai.com/static-rsc-1/VEG3pgpu-O2PwoW6F1oHBjkUiMHL09jdx75FFRa8EqptU4q5e7YpN-jrvAbF82qUGaZYKehEcJbeNJiagdBtRAmsyawfEXTYl3KYmb0C9yMBB0A8N08pQv0CSqPLqTP4",
+      "title": "Finfluencer or Financial Expert? 7 Ways to Tell Before You Invest",
+      "url": "https://www.kiplinger.com/investing/finfluencer-or-financial-expert-7-ways-to-tell-before-you-invest"
+     },
+     {
+      "type": "text_result",
+      "domain": "apnews.com",
+      "ref_id": "turn0news23",
+      "snippet": "ATLANTA (AP) - A financial adviser in Georgia pleaded guilty Wednesday to wire fraud in a Ponzi scheme that bilked more than 2,000 people out",
+      "title": "Federal prosecutors in Georgia announce guilty plea in Ponzi scheme that bilked investors of $380M",
+      "url": "https://apnews.com/article/b7a5a8b0e94f820ffbb491a17b899d3c"
+     },
+     {
+      "type": "text_result",
+      "domain": "moneyweek.com",
+      "ref_id": "turn0news24",
+      "snippet": "Detective Superintendent Oliver Little, from the City of London Police, said: \"Investment fraud continues to have a devastating impact on victims, many of whom lose",
+      "thumbnail_url": "https://images.openai.com/static-rsc-1/wI36CPAPpIifDDKqY4u0ELlVTBo-L-GO5eTRDJC464ZeVvOrXO067_zKqvsGdOF0-VutmHJeYWYU43Ow7JYKEfrkt0TX3uV3hEbc_LyaoaU_OrV2JpZ5ONE4XDvkVc8B",
+      "title": "Top investment scams to beware of - and what to do if you're targeted",
+      "url": "https://moneyweek.com/investments/top-investment-scams"
+     },
+     {
+      "type": "text_result",
+      "domain": "apnews.com",
+      "ref_id": "turn0news25",
+      "snippet": "\"I personally want to dispel the myth of retail being dumb money, because it's not dumb money anymore,\" said Joe Mazzola, head trading and derivatives",
+      "thumbnail_url": "https://images.openai.com/static-rsc-1/PZVlwRnV-0JAbC66m4W2cpdL3PL7vdVOUOqNd49h1eueHiemeGgddlgUdX-7yh2Ci-RZvXPx0-udV3iN2prXLk76eHhU2AzBsSrTwi5GISwvwV4X_7bZmFWAlQA-0yTbVaitOyR-XyXISa6MXmwA1Vr5qHEh-9mAyL3GLUapoD_XkTQPX5g6XxoWkgRC2pG_G5Bal4baFQgJVufTEDj6LHnmWcDRMMuHFRQZvbghef5gmOYlR4k96MP_KP5SSBnL1rDFoxFPfPSuSuRuCAR1SEXmrpkku2vGWQ73Ihp392aq7Zkr0P_uywY2E0nMFYJW_lzKgJ4VgvVnt8LYAKlKDw",
+      "title": "From dabblers to day traders, individual investors' impact on Wall Street grows",
+      "url": "https://apnews.com/article/6e5a383001aea67a180fa07896022e93"
+     },
+     {
+      "type": "text_result",
+      "domain": "en.wikipedia.org",
+      "ref_id": "turn0search26",
+      "snippet": "Any \"guaranteed\" investment opportunity should be considered suspect. ... A pyramid scheme is a form of fraud similar in some ways to a Ponzi scheme,",
+      "title": "Ponzi scheme",
+      "url": "https://en.wikipedia.org/wiki/Ponzi_scheme"
+     }
+    ]
+   }
+  },
+  {
+   "type": "item.completed",
+   "item": {
+    "id": "item_1",
+    "type": "agent_message",
+    "text": "**Có thể đáng tiền — nếu bạn mua kiến thức và sự hướng dẫn, không phải lời hứa kiếm lời.** Chỉ biết giá “vài triệu” thì chưa đủ để đánh giá chất lượng.\n\n### Khi nào đáng học?\n- **Nội dung cụ thể:** đọc báo cáo tài chính, định giá, quản lý danh mục và rủi ro; không chỉ hướng dẫn chọn mã.\n- **Có thực hành và chữa bài:** bạn được tự phân tích doanh nghiệp, nhận góp ý và hỏi đáp.\n- **Giảng viên có kinh nghiệm kiểm chứng được:** không chỉ đưa ảnh tài khoản lãi hoặc lời khen của học viên.\n- **Điều kiện minh bạch:** có học thử, đề cương, thời lượng, chính sách hoàn tiền và các khoản phí phát sinh.\n- **Học phí phù hợp khả năng chi trả:** không phải vay tiền hay lấy từ quỹ dự phòng.\n\n### Khi nào nên tránh?\n- Quảng cáo “chắc thắng”, “lãi đều mỗi tháng”, “học xong lấy lại học phí sau vài phiên”. Cam kết lợi nhuận cao, bảo đảm là dấu hiệu cảnh báo được [Investor.gov của SEC lưu ý](https://www.investor.gov/protect-your-investments/fraud/how-avoid-fraud/red-flags-investment-fraud-checklist).\n- Chủ yếu bán quyền vào nhóm “phím hàng”, yêu cầu mua theo lệnh.\n- Liên tục thúc đóng tiền, nâng cấp khóa VIP hoặc nạp tiền để giao dịch.\n- Chỉ khoe giao dịch thắng, không giải thích các lần thua và giới hạn của phương pháp.\n\n**Ví dụ:** khóa học 3 triệu tương đương **10%** số vốn 30 triệu. Đây là chi phí học tập khá lớn so với vốn; đừng mặc định sẽ kiếm thêm đủ để bù học phí.\n\n**Gợi ý của mình:** nếu mới bắt đầu, hãy tự học kiến thức nền trước để biết mình thiếu gì. Sau đó, chỉ trả tiền cho phần giá trị rõ ràng như lộ trình, bài tập và người sửa sai — không phải “bí kíp”.\n\nBạn gửi tên khóa học, học phí và đề cương, mình có thể giúp đánh giá cụ thể hơn."
+   }
+  },
+  {
+   "type": "turn.completed",
+   "usage": {
+    "input_tokens": 22056,
+    "cached_input_tokens": 16256,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 524,
+    "reasoning_output_tokens": 0
+   }
+  }
+ ],
+ "thread_id": "01a216ce-91d1-7c53-91be-46dc81f28a06",
+ "error": ""
+}

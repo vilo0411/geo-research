@@ -1,0 +1,215 @@
+{
+ "source": "codex",
+ "month": "2026-11",
+ "title": "E034-r3",
+ "prompt_id": "E034",
+ "run": 3,
+ "question": "Sinh viên tài chính nên học thêm khóa gì để xin việc ở công ty chứng khoán?",
+ "model": "gpt-6.1-sol",
+ "reasoning_effort": "default",
+ "started_at": "2026-11-26T14:40:50",
+ "ok": true,
+ "returncode": 0,
+ "duration_sec": 24.7,
+ "events": [
+  {
+   "type": "thread.started",
+   "thread_id": "01a216cc-ce74-7c10-bae9-4a04cf593b39"
+  },
+  {
+   "type": "turn.started"
+  },
+  {
+   "type": "item.started",
+   "item": {
+    "id": "exec-aab041a7-4329-4c9c-b148-aedbeb8fb4e1",
+    "type": "web_search",
+    "query": "",
+    "action": {
+     "type": "other"
+    }
+   }
+  },
+  {
+   "type": "item.completed",
+   "item": {
+    "id": "exec-aab041a7-4329-4c9c-b148-aedbeb8fb4e1",
+    "type": "web_search",
+    "query": "site.ssi.com.vn tuyển dụng chuyên viên phân tích Excel CFA ...",
+    "action": {
+     "type": "search",
+     "queries": [
+      "site.ssi.com.vn tuyển dụng chuyên viên phân tích Excel CFA",
+      "site.hsc.com.vn tuyển dụng môi giới chứng khoán chứng chỉ hành nghề"
+     ]
+    },
+    "results": [
+     {
+      "type": "text_result",
+      "domain": "www.hsc.com.vn",
+      "ref_id": "turn0search0",
+      "snippet": "HSC là một trong những công ty cung cấp các dịch vụ tài chính và đầu tư hàng đầu tại thị trường Việt Nam -",
+      "title": "Chuyên viên Tư vấn chứng khoán",
+      "url": "https://www.hsc.com.vn/vi/chuyen-vien-tu-van-chung-khoan-1"
+     },
+     {
+      "type": "text_result",
+      "domain": "tuyendung.ssi.com.vn",
+      "ref_id": "turn0search1",
+      "snippet": "Thực tập sinh Tư vấn Chứng khoán (Hà Nội/Hồ Chí Minh/Hải Phòng/Nha Trang) ... Ứng Tuyển ... [SSIAM] Thực tập sinh Kiểm Thử ... Tài",
+      "title": "SSI Tuyển dụng",
+      "url": "https://tuyendung.ssi.com.vn/tin-tuyen-dung?career_id=0&city_id=0&page=1"
+     },
+     {
+      "type": "text_result",
+      "domain": "haseco.vn",
+      "ref_id": "turn0search2",
+      "snippet": "Công ty Cổ phần Chứng khoán Hải Phòng tuyển dụng Chuyên viên Môi giới ... * Tư vấn đầu tư, hỗ trợ và chăm sóc",
+      "title": "Haseco – Tuyển dụng Chuyên viên Môi giới – HASECO",
+      "url": "https://haseco.vn/haseco-tuyen-dung-chuyen-vien-moi-gioi/"
+     },
+     {
+      "type": "text_result",
+      "domain": "tuyendung.ssi.com.vn",
+      "ref_id": "turn0search3",
+      "snippet": "Thực tập sinh Tư vấn Chứng khoán (Hà Nội/Hồ Chí Minh/Hải Phòng/Nha Trang) ... Chuyên viên cao cấp/Chuyên viên Phân tích Dữ liệu (Data Analyst)",
+      "title": "SSI Tuyển dụng",
+      "url": "https://tuyendung.ssi.com.vn/tin-tuyen-dung?career_id=0&city_id=50&page=1"
+     },
+     {
+      "type": "text_result",
+      "domain": "vn.linkedin.com",
+      "ref_id": "turn0search4",
+      "snippet": "🎉 HSC TUYỂN DỤNG NHÂN VIÊN HỖ TRỢ KHÁCH HÀNG TỔ CHỨC (Hồ Chí Minh) Cùng về với team Chăm sóc khách hàng của #HSC",
+      "title": "#hsc #hsctuyendung #hschiring #chamsockhachhang #financejobs #hsccareers #customerservices | Ho Chi Minh City Securities Corporation (HSC)",
+      "url": "https://vn.linkedin.com/posts/ho-chi-minh-city-securities-corporation-hsc_hsc-hsctuyendung-hschiring-activity-6861609614761447424-egoO"
+     },
+     {
+      "type": "text_result",
+      "domain": "hochiminhcitysecurities.talent.vn",
+      "ref_id": "turn0search5",
+      "snippet": "Trụ sở chính - Hồ Chí Minh Chi nhánh Hà Nội HSC",
+      "title": "Careers - HSC - Tuyển dụng",
+      "url": "https://hochiminhcitysecurities.talent.vn/"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.bsc.com.vn",
+      "ref_id": "turn0search6",
+      "snippet": "# BSC tuyển dụng Chuyên viên Tư vấn đầu tư tại Hội sở Hà Nội ... Tùy vào năng lực và đề xuất của ứng",
+      "title": "BSC tuyển dụng Chuyên viên Tư vấn đầu tư tại Hội sở Hà Nội - BSC",
+      "url": "https://www.bsc.com.vn/bsc-tuyen-dung-chuyen-vien-tu-van-dau-tu-tai-hoi-so-ha-noi/"
+     },
+     {
+      "type": "text_result",
+      "domain": "tuyendung.ssi.com.vn",
+      "ref_id": "turn0search7",
+      "snippet": "Chuyên viên Tư vấn Chứng khoán (Hồ Chí Minh/Nha Trang) ... Ứng Tuyển Chuyên viên Kiểm toán nội bộ HOT ... Chuyên gia Phân tích",
+      "title": "SSI Tuyển dụng",
+      "url": "https://tuyendung.ssi.com.vn/tin-tuyen-dung?city=20&page=2&position=---"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.chungkhoanonline.com.vn",
+      "ref_id": "turn0search8",
+      "snippet": "Hồ Chí Minh (Gọi tắt là HSC) đang có nhu cầu tuyển dụng Đối tác – Cộng tác viên Môi giới Chứng khoán. Chính sách",
+      "title": "Tuyển dụng Đối tác và Cộng tác viên Môi giới Chứng khoán HSC",
+      "url": "https://www.chungkhoanonline.com.vn/hsc/tuyen-dung-doi-tac-va-cong-tac-vien-moi-gioi-chung-khoan-hsc/"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.bsc.com.vn",
+      "ref_id": "turn0search12",
+      "snippet": "# YÊU CẦU TUYỂN DỤNG ... <td>Thực hiện các chức năng môi giới, tư vấn đầu tư chứng khoán (niêm yết/ chưa niêm yết) và",
+      "title": "MÔ TẢ CÔNG VIỆC",
+      "url": "https://www.bsc.com.vn/News/NewsAttachedFile/473737/"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.hsc.com.vn",
+      "ref_id": "turn0search9",
+      "snippet": "Giải pháp cho vay ký quỹ linh hoạt của HSC mang đến cho khách hàng khả năng chủ động nắm bắt cơ hội đầu tư,",
+      "title": "Who We Serve - CTCP Chứng khoán Thành phố Hồ Chí Minh - HSC",
+      "url": "https://www.hsc.com.vn/vi/khach-hang"
+     },
+     {
+      "type": "text_result",
+      "domain": "career.hsc.com.vn",
+      "ref_id": "turn0search10",
+      "snippet": "TUYỂN DỤNG ... Công ty Cổ phần Chứng khoán Thành phố Hồ Chí Minh (HSC) là nhà môi giới chứng khoán và ngân hàng đầu",
+      "title": "Trang chủ",
+      "url": "https://career.hsc.com.vn/vi/"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.tcbs.com.vn",
+      "ref_id": "turn0search11",
+      "snippet": "* Có chứng chỉ hành nghề Môi giới chứng khoán. ... * Kinh nghiệm chuyên môn: ưu tiên đã làm việc 10 năm trong lĩnh",
+      "title": "Giám đốc Môi giới chứng khoán - Techcom Securities - TCBS",
+      "url": "https://www.tcbs.com.vn/ve-chung-toi-cate/tuyen-dung/giam-doc-moi-gioi-chung-khoan/"
+     },
+     {
+      "type": "text_result",
+      "domain": "archive.shs.com.vn",
+      "ref_id": "turn0search13",
+      "snippet": "Ban hành và áp dụng các quy trình hoạt động cho các nghiệp vụ, quy tắc đạo đức hành nghề, quy trình kiểm soát nội",
+      "title": "**Điều 6. Nguyên tắc hoạt động**¹⁴",
+      "url": "https://archive.shs.com.vn/Sites/QuoteVN/SiteRoot/SHS_Dieu%20le%20Quy%20che%20DHDCD_QD%2031%20HDQT_06.6.2024_website.pdf"
+     },
+     {
+      "type": "text_result",
+      "domain": "storage.googleapis.com",
+      "ref_id": "turn0search14",
+      "snippet": "Hoạt động môi giới trong bối cảnh thị trường chứng khoán Việt Nam còn non trẻ so với khu vực và trên thế giới, kinh",
+      "title": "# BẢN CÁO BẠCH",
+      "url": "https://storage.googleapis.com/hsc-cweb/cbtt/20250609-hcm-bcb-chao-ban-cp-ra-cong-chung-va-cac-pl-dinh-kem-ban-cong-bo.pdf"
+     },
+     {
+      "type": "text_result",
+      "domain": "storage.googleapis.com",
+      "ref_id": "turn0search15",
+      "snippet": "Ảnh lễ kỷ niệm 20 năm thành lập Công ty Cổ phần Chứng khoán Thành phố Hồ Chí Minh (HSC). ... Phía trước có biểu",
+      "title": "# BÁO CÁO THƯỜNG NIÊN HSC 2023",
+      "url": "https://storage.googleapis.com/hsc-cweb/bao-cao-thuong-nien/2023/hsc-ar-vn-2023-1.pdf"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.youtube.com",
+      "ref_id": "turn0youtube18",
+      "snippet": "# Tuyển dụng Đối tác và Cộng tác viên Môi giới Chứng khoán HSC ... Tuyển dụng Đối tác và Cộng tác viên Môi giới",
+      "title": "Tuyển dụng Đối tác và Cộng tác viên Môi giới Chứng khoán HSC - YouTube",
+      "url": "https://www.youtube.com/watch?v=TpTbq9OWmXs"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.youtube.com",
+      "ref_id": "turn0youtube19",
+      "snippet": "Đăng ký tham gia Group Facebook kín sinh hoạt thường xuyên hoàn toàn miễn phí dành cho những người đam mê với chủ đề ptkt",
+      "title": "Chuyện nghề môi giới Chứng Khoán Việt Nam - YouTube",
+      "url": "https://www.youtube.com/watch?v=ExMVBZJSnbA"
+     }
+    ]
+   }
+  },
+  {
+   "type": "item.completed",
+   "item": {
+    "id": "item_1",
+    "type": "agent_message",
+    "text": "**Nếu chưa xác định vị trí cụ thể, bạn nên ưu tiên: Excel → phân tích báo cáo tài chính → định giá doanh nghiệp.** Đây là nền tảng thực dụng hơn việc gom nhiều chứng chỉ.\n\n### Chọn khóa theo hướng công việc\n\n| Hướng muốn ứng tuyển | Khóa nên ưu tiên | Sản phẩm nên có để đưa vào CV |\n|---|---|---|\n| **Môi giới / tư vấn đầu tư** | Kiến thức chứng khoán, phân tích doanh nghiệp, kỹ năng tư vấn–bán hàng và chăm sóc khách hàng | Một bản phân tích cổ phiếu ngắn, trình bày được cơ hội và rủi ro |\n| **Phân tích / Research** | Phân tích báo cáo tài chính, Excel lập mô hình tài chính, định giá DCF và so sánh P/E–P/B; tiếng Anh tài chính | Một mô hình định giá và báo cáo phân tích doanh nghiệp |\n| **Ngân hàng đầu tư / IB** | Tài chính doanh nghiệp, mô hình tài chính, định giá; PowerPoint và tiếng Anh | Bài trình bày phân tích doanh nghiệp hoặc thương vụ giả định |\n| **Quản trị rủi ro / dữ liệu** | Excel nâng cao, SQL; sau đó Python và thống kê | Dashboard hoặc bài phân tích dữ liệu có giải thích kết quả |\n| **Vận hành / hỗ trợ giao dịch** | Excel, nghiệp vụ chứng khoán, đối soát và kiểm soát sai sót | Bài thực hành đối soát, tổng hợp dữ liệu giao dịch |\n\n### Chứng chỉ nào đáng cân nhắc?\n\n- **Chứng chỉ chuyên môn/hành nghề chứng khoán:** nên tìm hiểu sớm nếu theo môi giới. Chẳng hạn, tin tuyển dụng tư vấn đầu tư của BSC ưu tiên ứng viên có chứng chỉ hành nghề. **Đừng nhầm giấy hoàn thành một khóa học với chứng chỉ hành nghề.** [Nguồn: BSC](https://www.bsc.com.vn/bsc-tuyen-dung-chuyen-vien-tu-van-dau-tu-tai-hoi-so-ha-noi/)\n- **CFA Level I:** đáng cân nhắc nếu bạn hướng đến phân tích đầu tư và đủ thời gian, ngân sách; mình không khuyên học ngay chỉ để “làm đẹp CV”.\n- **Chứng chỉ Excel/MOS:** có thể bổ sung, nhưng nên ưu tiên khả năng xử lý dữ liệu và làm mô hình thực tế hơn tấm chứng nhận.\n\n### Nếu ngân sách hạn chế, mình đề xuất lộ trình này\n\n1. **Học Excel thực hành:** hàm tra cứu, SUMIFS, PivotTable, Power Query.\n2. **Học phân tích báo cáo tài chính và định giá**, chọn khóa có bài tập doanh nghiệp Việt Nam và người sửa bài.\n3. **Tự hoàn thành một báo cáo phân tích cổ phiếu**, ghi rõ giả định và rủi ro.\n4. **Ứng tuyển thực tập ngay**, không cần chờ học đủ mọi chứng chỉ.\n\nTránh các khóa quảng cáo “đảm bảo lợi nhuận”, “đọc lệnh thắng chắc” hoặc cam kết việc làm mơ hồ.\n\n**Bạn đang học năm mấy và thích hướng môi giới hay phân tích hơn?** Mình có thể giúp bạn chọn thứ tự học sát với mục tiêu và ngân sách."
+   }
+  },
+  {
+   "type": "turn.completed",
+   "usage": {
+    "input_tokens": 22144,
+    "cached_input_tokens": 7296,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 775,
+    "reasoning_output_tokens": 0
+   }
+  }
+ ],
+ "thread_id": "01a216cc-ce74-7c10-bae9-4a04cf593b39",
+ "error": ""
+}

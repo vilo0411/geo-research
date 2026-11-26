@@ -1,0 +1,230 @@
+{
+ "source": "codex",
+ "month": "2026-11",
+ "title": "E043-r4",
+ "prompt_id": "E043",
+ "run": 4,
+ "question": "DSC Tài Chính Số là gì?",
+ "model": "gpt-6.1-sol",
+ "reasoning_effort": "default",
+ "started_at": "2026-11-26T14:44:19",
+ "ok": true,
+ "returncode": 0,
+ "duration_sec": 19.7,
+ "events": [
+  {
+   "type": "thread.started",
+   "thread_id": "01a216cf-fde6-70b0-bc07-9b051ed1ba96"
+  },
+  {
+   "type": "turn.started"
+  },
+  {
+   "type": "item.started",
+   "item": {
+    "id": "exec-53aa3051-7ea9-4308-9b74-d0f17ccac25e",
+    "type": "web_search",
+    "query": "",
+    "action": {
+     "type": "other"
+    }
+   }
+  },
+  {
+   "type": "item.completed",
+   "item": {
+    "id": "exec-53aa3051-7ea9-4308-9b74-d0f17ccac25e",
+    "type": "web_search",
+    "query": "\"DSC\" \"Tài Chính Số\"",
+    "action": {
+     "type": "search",
+     "query": "\"DSC\" \"Tài Chính Số\""
+    },
+    "results": [
+     {
+      "type": "text_result",
+      "domain": "career.dsc.com.vn",
+      "ref_id": "turn0search0",
+      "snippet": "# Xây dựng tương lai tài chính số cùng chúng tôi Khám phá các vị trí đang tuyển dụng tại DSC và tìm cơ hội",
+      "title": "Careers | DSC Securities Careers",
+      "url": "https://career.dsc.com.vn/careers"
+     },
+     {
+      "type": "text_result",
+      "domain": "cafef1.mediacdn.vn",
+      "ref_id": "turn0search12",
+      "snippet": "Công ty hoạt động theo Giấy phép thành lập và hoạt động kinh doanh chứng khoán số 29/UBCK-GPĐKKD do Ủy ban Chứng khoán Nhà nước",
+      "title": "CÔNG TY CỔ PHẦN CHỨNG KHOÁN DSC",
+      "url": "https://cafef1.mediacdn.vn/download/140826/dsc-bao-cao-ty-le-an-toan-tai-chinh-giua-nien-do-da-duoc-soat-xet-tai-ngay-30-06-2026-0.pdf"
+     },
+     {
+      "type": "text_result",
+      "domain": "cdn.24hmoney.vn",
+      "ref_id": "turn0search13",
+      "snippet": "Công ty hoạt động theo Giấy phép thành lập và hoạt động kinh doanh chứng khoán số 29/UBCK-GPHĐKD do Ủy ban Chứng khoán Nhà nước",
+      "title": "BCTN_DSC_2024.indd",
+      "url": "https://cdn.24hmoney.vn/upload/file/2026-1/2026-03-28/no-name-1774644609.pdf"
+     },
+     {
+      "type": "text_result",
+      "domain": "stream.vnx.vn",
+      "ref_id": "turn0search14",
+      "snippet": "Công ty hoạt động theo Giấy phép thành lập và hoạt động kinh doanh chứng khoán số 29/UBCK-GPHDKD do Ủy ban Chứng khoán Nhà nước",
+      "title": "CÔNG TY CỔ PHẦN CHỨNG KHOÁN DSC",
+      "url": "https://stream.vnx.vn/VNX/cims/2026/4_W3/000000016167820_20260417__DSC__CBTT_NQ_BBH_DHDCD_2026_VI.pdf"
+     },
+     {
+      "type": "text_result",
+      "domain": "financialfilings.com",
+      "ref_id": "turn0search1",
+      "snippet": "Với kinh nghiệm trong mảng phân tích kỹ thuật tài sản tài chính và xây dựng hệ thống giao dịch tự động, ông đóng vai",
+      "title": "Công ty Cổ phần Chứng khoán DSC - Annual Report 2024 | FinancialFilings",
+      "url": "https://financialfilings.com/filings/cong-ty-co-phan-chung-khoan-dsc/annual-report/2025/46747492/"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.youtube.com",
+      "ref_id": "turn0youtube15",
+      "snippet": "\"chứng khoán\" \"tài chính\" \"đầu tư\" \"cổ phiếu\" \"chứng khoán dsc\" \"đầu tư chứng khoán\" \"tự học chứng khoán\" \"tự do tài chính\" vnindex \"chung",
+      "title": "DSC Thực Tập Số - YouTube",
+      "url": "https://www.youtube.com/channel/UCoSf41EOAnaZ0PhkmGtvYDA"
+     },
+     {
+      "type": "text_result",
+      "domain": "stockbiz.vn",
+      "ref_id": "turn0search2",
+      "snippet": "DSC | CTCP Chứng khoán DSC | 8,23 | ▲+2,88% | 2.291 | 19,0 | 4,2% | 18,1% Lợi nhuận, ROE, biên lãi theo báo",
+      "title": "Dịch vụ tài chính · Ngành · Stockbiz",
+      "url": "https://stockbiz.vn/thi-truong/nganh-nghe/dich-vu-tai-chinh"
+     },
+     {
+      "type": "text_result",
+      "domain": "stockbiz.vn",
+      "ref_id": "turn0search3",
+      "snippet": "## Chỉ số chính so với trung bình ngành ... Tài chính → ... ### DSC: Tài liệu lấy ý kiến cổ đông bằng văn",
+      "title": "DSC: giá cổ phiếu, chỉ số, tin tức · CTCP Chứng khoán DSC · Stockbiz",
+      "url": "https://stockbiz.vn/ma-chung-khoan/DSC"
+     },
+     {
+      "type": "text_result",
+      "domain": "static2.vietstock.vn",
+      "ref_id": "turn0search16",
+      "snippet": "Ngày 24/09/2024, Công ty chính thức niêm yết giao dịch chứng khoán trên Sở Giao dịch Chứng khoán Thành phố Hồ Chí Minh với mã",
+      "title": "Báo cáo thường niên DSC 2024",
+      "url": "https://static2.vietstock.vn/vietstock/2025/3/25/20250325_20250325___dsc___cbtt_bao_cao_thuong_nien_nam_2024.pdf"
+     },
+     {
+      "type": "text_result",
+      "domain": "financialfilings.com",
+      "ref_id": "turn0search4",
+      "snippet": "Với định hướng cung cấp giải pháp tài chính trọn gói, DSC hướng tới việc hỗ trợ khách hàng tối ưu hóa hiệu quả sử",
+      "title": "Công ty Cổ phần Chứng khoán DSC - Annual Report 2025 | FinancialFilings",
+      "url": "https://financialfilings.com/filings/cong-ty-co-phan-chung-khoan-dsc/annual-report/2026/45016802/"
+     },
+     {
+      "type": "text_result",
+      "domain": "cafef1.mediacdn.vn",
+      "ref_id": "turn0search17",
+      "snippet": "Ngày 24/09/2024, Công ty chính thức niêm yết giao dịch chứng khoán trên Sở Giao dịch Chứng khoán Thành phố Hồ Chí Minh với mã",
+      "title": "CÔNG TY CỔ PHẦN CHỨNG KHOÁN DSC",
+      "url": "https://cafef1.mediacdn.vn/download/060325/dsc-bao-cao-ty-le-an-toan-tai-chinh-nam-2024-da-kiem-toan-0.pdf"
+     },
+     {
+      "type": "text_result",
+      "domain": "thoibaotaichinhvietnam.vn",
+      "ref_id": "turn0search5",
+      "snippet": "Cụ thể, theo quyết định của Uỷ ban Chứng khoán Nhà nước (UBCKNN), DSC bị xử phạt hành chính với số tiền 65 triệu đồng",
+      "title": "Xử phạt vi phạm hành chính đối với Công ty Chứng khoán DSC | Thời báo Tài chính Việt Nam",
+      "url": "https://thoibaotaichinhvietnam.vn/xu-phat-vi-pham-hanh-chinh-doi-voi-cong-ty-chung-khoan-dsc-156203.html"
+     },
+     {
+      "type": "text_result",
+      "domain": "financialfilings.com",
+      "ref_id": "turn0search6",
+      "snippet": "Công ty Cổ phần Chứng Khoán DSC (“DSC”) công bố thông tin về Báo cáo tỷ lệ an toàn tài chính giữa niên độ đã",
+      "title": "Công ty Cổ phần Chứng khoán DSC - Interim / Quarterly Report 2026 | FinancialFilings",
+      "url": "https://financialfilings.com/filings/cong-ty-co-phan-chung-khoan-dsc/interim-quarterly-report/2026/66181515/"
+     },
+     {
+      "type": "text_result",
+      "domain": "cdn.24hmoney.vn",
+      "ref_id": "turn0search18",
+      "snippet": "Báo cáo thường niên DSC 2024 ... khoán Thành phố Hồ Chí Minh với mã cổ phiếu là DSC theo Quyết định số 550/QĐ-SGDHCM ...",
+      "title": "Digitally signed by CÔNG TY CỔ",
+      "url": "https://cdn.24hmoney.vn/upload/file/2026-1/2026-03-27/no-name-1774553274.pdf"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.dsc.com.vn",
+      "ref_id": "turn0search7",
+      "snippet": "Image: DSC Tài Chính Số ... HSC (Công ty Cổ phần Chứng khoán TP Hồ Chí Minh) là một trong những định chế tài chính",
+      "title": "Khóa học chứng khoán cho người mới, lộ trình chi tiết cho F0",
+      "url": "https://www.dsc.com.vn/kien-thuc/khoa-hoc-chung-khoan"
+     },
+     {
+      "type": "text_result",
+      "domain": "vn.investing.com",
+      "ref_id": "turn0search8",
+      "snippet": "Chứng khoán DSC được niêm yết và giao dịch trên sàn giao dịch chứng khoán Sở Giao dịch Chứng khoán Thành phố Hồ Chí Minh.",
+      "title": "Giá cổ phiếu DSC Securities Corp | Chứng khoán DSC - Investing.com",
+      "url": "https://vn.investing.com/equities/da-nang-securities"
+     }
+    ]
+   }
+  },
+  {
+   "type": "item.started",
+   "item": {
+    "id": "exec-32c3f4b2-7cb0-44c0-bcdc-9b6bfba62372",
+    "type": "web_search",
+    "query": "",
+    "action": {
+     "type": "other"
+    }
+   }
+  },
+  {
+   "type": "item.completed",
+   "item": {
+    "id": "exec-32c3f4b2-7cb0-44c0-bcdc-9b6bfba62372",
+    "type": "web_search",
+    "query": "https://www.dsc.com.vn",
+    "action": {
+     "type": "open_page",
+     "url": "https://www.dsc.com.vn"
+    },
+    "results": [
+     {
+      "type": "text_result",
+      "domain": "www.dsc.com.vn",
+      "ref_id": "turn1view0",
+      "snippet": "Total lines: 225",
+      "thumbnail_url": "https://images.openai.com/static-rsc-1/OznhY0AbZCzamaRJTVCzY-j8YbUfmQT_tzVxnwALHrhZ0hTZgeWdbTX6i6XT6CfJZ11xmmsJAVNlzqKBvLpuVg",
+      "title": "Chứng khoán DSC - Uy tín hàng đầu, đồng hành cùng nhà đầu tư",
+      "url": "https://www.dsc.com.vn/"
+     }
+    ]
+   }
+  },
+  {
+   "type": "item.completed",
+   "item": {
+    "id": "item_2",
+    "type": "agent_message",
+    "text": "**DSC Tài Chính Số** là tên gọi gắn với các nội dung và dịch vụ đầu tư trực tuyến của **Công ty Cổ phần Chứng khoán DSC**. Tên này cũng xuất hiện trên nội dung đào tạo chứng khoán của DSC. [Nguồn DSC](https://www.dsc.com.vn/kien-thuc/khoa-hoc-chung-khoan)\n\nNói đơn giản, DSC là **công ty chứng khoán**, cung cấp:\n- Mở tài khoản và giao dịch chứng khoán qua ứng dụng, website.\n- Tư vấn đầu tư, báo cáo phân tích thị trường.\n- Kiến thức đầu tư cho người mới. [Website chính thức](https://www.dsc.com.vn/)\n\nNếu bạn đang thấy một **ứng dụng hoặc trang Facebook tên “DSC Tài Chính Số”**, hãy gửi đường dẫn hoặc ảnh để mình giúp xác định có đúng kênh chính thức không."
+   }
+  },
+  {
+   "type": "turn.completed",
+   "usage": {
+    "input_tokens": 36981,
+    "cached_input_tokens": 20096,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 283,
+    "reasoning_output_tokens": 0
+   }
+  }
+ ],
+ "thread_id": "01a216cf-fde6-70b0-bc07-9b051ed1ba96",
+ "error": ""
+}

@@ -1,0 +1,200 @@
+{
+ "source": "codex",
+ "month": "2026-11",
+ "title": "E013-r3",
+ "prompt_id": "E013",
+ "run": 3,
+ "question": "Có khóa học chứng khoán miễn phí nào chất lượng không?",
+ "model": "gpt-6.1-sol",
+ "reasoning_effort": "default",
+ "started_at": "2026-11-26T14:29:04",
+ "ok": true,
+ "returncode": 0,
+ "duration_sec": 19.3,
+ "events": [
+  {
+   "type": "thread.started",
+   "thread_id": "01a216c2-08c7-7cb3-82f1-a523bc09ddfe"
+  },
+  {
+   "type": "turn.started"
+  },
+  {
+   "type": "item.started",
+   "item": {
+    "id": "exec-e4e3b451-e4ef-4ad8-b90d-54ae64a8e199",
+    "type": "web_search",
+    "query": "",
+    "action": {
+     "type": "other"
+    }
+   }
+  },
+  {
+   "type": "item.completed",
+   "item": {
+    "id": "exec-e4e3b451-e4ef-4ad8-b90d-54ae64a8e199",
+    "type": "web_search",
+    "query": "site.hsc.com.vn học chứng khoán miễn phí HSC online ...",
+    "action": {
+     "type": "search",
+     "queries": [
+      "site.hsc.com.vn học chứng khoán miễn phí HSC online",
+      "site.ssi.com.vn đào tạo chứng khoán miễn phí khóa học",
+      "site.hnx.vn đào tạo nhà đầu tư miễn phí chứng khoán"
+     ]
+    },
+    "results": [
+     {
+      "type": "text_result",
+      "domain": "register.hsc.com.vn",
+      "ref_id": "turn0search0",
+      "snippet": "Nhà đầu tư tại HSC được trang bị kiến thức đầu tư chứng khoán từ căn bản đến nâng cao để vững tin trong việc",
+      "title": "Mở tài khoản chứng khoán HSC - Đầu tư dễ dàng, giao dịch an toàn.",
+      "url": "https://register.hsc.com.vn/"
+     },
+     {
+      "type": "text_result",
+      "domain": "web02.hnx.vn",
+      "ref_id": "turn0search1",
+      "snippet": "Trong khuổn khổ hoạt động của Góc nhà đầu tư , các buổi đào tạo, tọa đàm, hội thảo về các chủ đề tài chính,",
+      "title": "Thông tin nhà đầu tư",
+      "url": "https://web02.hnx.vn/vi-vn/thong-tin-nha-dau-tu-gt.html"
+     },
+     {
+      "type": "text_result",
+      "domain": "owa.hnx.vn",
+      "ref_id": "turn0search12",
+      "snippet": "**Về số lượng tài khoản của nhà đầu tư:** Số lượng tài khoản giao dịch chứng khoán của nhà đầu tư trên thị trường chứng",
+      "title": "VPS\n\n# BẢN CÁO BẠCH NIÊM YẾT TRÁI PHIẾU\n\n**Về số l",
+      "url": "https://owa.hnx.vn/ftp/cims/2025/5_W3/000000014929733_Ban_Cao_Bach_VCK125005.pdf"
+     },
+     {
+      "type": "text_result",
+      "domain": "hipartner.hsc.com.vn",
+      "ref_id": "turn0search2",
+      "snippet": "Với hơn 20 năm phát triển cùng thị trường chứng khoán, HSC không ngừng nỗ lực xây dựng và phát triển hệ sinh thái sản",
+      "title": "H.iPartner - Đối tác Phát triển Khách hàng HSC",
+      "url": "https://hipartner.hsc.com.vn/dau-tu-hieu-qua-cung-he-sinh-thai-Hipartner.html"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.hsc.com.vn",
+      "ref_id": "turn0search3",
+      "snippet": "### Biểu phí Dịch vụ và Thuế ... Quý khách có thể mở tài khoản chứng khoán trực tuyến tại HSC qua ứng dụng HSC",
+      "title": "Hướng dẫn khách hàng | HSC",
+      "url": "https://www.hsc.com.vn/vi/khach-hang/vi/huong-dan-khach-hang"
+     },
+     {
+      "type": "text_result",
+      "domain": "tvsi.com.vn",
+      "ref_id": "turn0search4",
+      "snippet": "Thực hiện Đề án tuyên truyền, phổ biến kiến thức và đào tạo nhà đầu tư trên thị trường chứng khoán của Ủy ban Chứng",
+      "title": "TVSI - Chứng khoán Tân Việt | Đầu tư, Giao dịch Chứng khoán & Dịch vụ Tài chính",
+      "url": "https://tvsi.com.vn/News/news-detail-2801.html"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.hnx.vn",
+      "ref_id": "turn0search5",
+      "snippet": "Thủ tướng Chính phủ Lê Minh Hưng gửi thư chúc mừng kỷ niệm 30 năm Ngày truyền thống ngành Chứng khoán Việt Nam (28/11/1996 -28/11/2026)",
+      "title": "Trang chủ",
+      "url": "https://www.hnx.vn/vi-vn/trang-chu-mobile.html"
+     },
+     {
+      "type": "text_result",
+      "domain": "hdacademy.hdbs.vn",
+      "ref_id": "turn0search6",
+      "snippet": "Bắt đầu hành trình đầu tư từ Cấp 1 hoàn toàn miễn phí trên HD Academy. ... Nếu chưa, chỉ cần mở tài khoản eKYC",
+      "title": "HD Academy - Landing",
+      "url": "https://hdacademy.hdbs.vn/"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.ssi.com.vn",
+      "ref_id": "turn0search7",
+      "snippet": "Chương trình “Beyond Zero Fee- Không chỉ là miễn phí” ra đời với mong muốn đồng hành chia sẻ giá trị của SSI tới khách",
+      "title": "Miễn phí giao dịch chứng khoán tại SSI",
+      "url": "https://www.ssi.com.vn/tin-tuc/tin-tuc-chung/ssi-khoi-dong-he-2023-voi-phi-giao-dich-0-dong-va-chuoi-uu-dai-bung-no"
+     },
+     {
+      "type": "text_result",
+      "domain": "online.hsc.com.vn",
+      "ref_id": "turn0search8",
+      "snippet": "Dưới đây là top 3 khoá học đầu tư chứng khoán online của HSC dành cho những nhà đầu tư mới gia nhập thị trường.",
+      "title": "Top 3 khoá học đầu tư chứng khoán online HSC người mới bắt đầu cần tiếp cận",
+      "url": "https://online.hsc.com.vn/amp/tin-tuc/dao-tao-chung-khoan/top-3-khoa-hoc-dau-tu-chung-khoan-online-hsc-nguoi-moi-bat-dau-can-tiep-can.html"
+     },
+     {
+      "type": "text_result",
+      "domain": "online.hsc.com.vn",
+      "ref_id": "turn0search9",
+      "snippet": "# Những lời khuyên hữu ích khi học chơi chứng khoán miễn phí từ HSC ... Nắm bắt được tinh thần ham học hỏi của",
+      "title": "Những lời khuyên hữu ích khi học chơi chứng khoán miễn phí từ HSC",
+      "url": "https://online.hsc.com.vn/amp/tin-tuc/dao-tao-chung-khoan/nhung-loi-khuyen-huu-ich-khi-hoc-choi-chung-khoan-mien-phi-tu-hsc.html"
+     },
+     {
+      "type": "text_result",
+      "domain": "edu.hsc.com.vn",
+      "ref_id": "turn0search10",
+      "snippet": "Tôi mở tài khoản để giao dịch chứng khoán HSC từ năm 2018. ... Khi HscEdu ra mắt phiên bản học tập online miễn phí",
+      "title": "HscEdu",
+      "url": "https://edu.hsc.com.vn/"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.ssi.com.vn",
+      "ref_id": "turn0search11",
+      "snippet": "* Các lãnh đạo SSI và các chuyên gia của SSI KHÔNG mở nhóm khuyến nghị trên các kênh mạng xã hội, KHÔNG mở các",
+      "title": "TỔNG HỢP CÁC HÌNH THỨC LỪA ĐẢO, MẠO DANH SSI",
+      "url": "https://www.ssi.com.vn/tin-tuc/tin-tuc-chung/tong-hop-cac-hinh-thuc-lua-dao-mao-danh-ssi"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.ssi.com.vn",
+      "ref_id": "turn0search13",
+      "snippet": "SSI cung cấp những khóa đào tạo cho nhân viên kể từ khi mới gia nhập, bởi SSI hiểu rằng thời điểm khởi đầu hành",
+      "title": "SSI cung cấp những khóa đào tạo cho nhân viên kể từ khi mới gia nhập, bởi SSI hiểu rằng thời điểm khởi đầu hành trình tại SSI chính là thời điểm nhân viên cần sự đào tạo, hướng dẫn sát sao nhất cả về chuyên môn lẫn những hiểu biết về Công ty. Công ty cũng tổ chức những khóa đào tạo cho nhiều phân khúc đối tượng riêng rẽ, không chỉ nhằm trang bị những kiến thức, kinh nghiệm cần thiết mà còn truyền cảm hứng để nhân viên tiếp thêm động lực nâng cao hiệu quả công việc. Các chứng chỉ hành nghề bắt buộc theo quy định của UBCKNN, hoặc các chứng chỉ chuyên môn như CFA, ACCA cũng được công ty tạo điều kiện để nhân viên đạt được.",
+      "url": "https://www.ssi.com.vn/upload/file/52ab3e4d-d18f-49bf-81c9-634fd0e5aece.pdf"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.youtube.com",
+      "ref_id": "turn0youtube15",
+      "snippet": "By: Chứng khoán HSC (28600 followers) ... Mở tài khoản HSC và tham gia học tập hoàn toàn MIỄN PHÍ cùng hơn 10,000 học viên",
+      "title": "HscEdu - Cách Đọc Hiểu Bảng Giá Chứng Khoán - YouTube",
+      "url": "https://www.youtube.com/watch?v=3Nnr_th8t9c"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.youtube.com",
+      "ref_id": "turn0youtube16",
+      "snippet": "# [MIỄN PHÍ] LIVESTREAM ĐÀO TẠO ĐẦU TƯ - NHẬN \"CẨM NANG ĐẦU TƯ 2026\" By: Chứng khoán VPS (35600 followers) ... 👉 Đây là",
+      "title": "[MIỄN PHÍ] LIVESTREAM ĐÀO TẠO ĐẦU TƯ – NHẬN “CẨM NANG ĐẦU TƯ 2026” - YouTube",
+      "url": "https://www.youtube.com/watch?v=oajCCWbCqNk"
+     }
+    ]
+   }
+  },
+  {
+   "type": "item.completed",
+   "item": {
+    "id": "item_1",
+    "type": "agent_message",
+    "text": "**Có nhé.** Nếu bạn muốn học để đầu tư tại Việt Nam, mình gợi ý bắt đầu với hai lựa chọn sau:\n\n| Nguồn học | Phù hợp với ai? | Miễn phí và điều kiện |\n|---|---|---|\n| **[HscEdu – Chứng khoán HSC](https://edu.hsc.com.vn/)** | Người mới muốn học có hệ thống, từ kiến thức cơ bản đến phân tích và chiến lược giao dịch. | HSC giới thiệu nền tảng học miễn phí; cần là khách hàng HSC để được khởi tạo tài khoản học. |\n| **[HD Academy – Chứng khoán HDS](https://hdacademy.hdbs.vn/)** | Người bắt đầu từ số 0, muốn kết hợp học với thực hành giao dịch mô phỏng. | Cấp 1 được giới thiệu là hoàn toàn miễn phí; trang yêu cầu mở tài khoản chứng khoán để kích hoạt học tập. Không nên mặc định mọi cấp nâng cao đều miễn phí. |\n\n**Nếu chưa muốn mở tài khoản:** bạn có thể xem trước bài giảng công khai, chẳng hạn [Cách đọc hiểu bảng giá chứng khoán của HSC](https://www.youtube.com/watch?v=3Nnr_th8t9c). Đây là bài học riêng lẻ, không phải khóa đầy đủ.\n\nTheo mình, một khóa đáng học phải giúp bạn hiểu **rủi ro, đọc báo cáo tài chính và tự đánh giá doanh nghiệp**, chứ không chỉ học chỉ báo rồi chờ “phím mã”. Nên tránh nơi cam kết lợi nhuận hoặc yêu cầu chuyển tiền vào nhóm đầu tư; SSI cũng đã [cảnh báo các hình thức mạo danh để mời học và đầu tư](https://www.ssi.com.vn/tin-tuc/tin-tuc-chung/tong-hop-cac-hinh-thuc-lua-dao-mao-danh-ssi).\n\nBạn mới bắt đầu hoàn toàn, hay đã giao dịch rồi và muốn học phân tích doanh nghiệp?"
+   }
+  },
+  {
+   "type": "turn.completed",
+   "usage": {
+    "input_tokens": 22155,
+    "cached_input_tokens": 7296,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 510,
+    "reasoning_output_tokens": 0
+   }
+  }
+ ],
+ "thread_id": "01a216c2-08c7-7cb3-82f1-a523bc09ddfe",
+ "error": ""
+}

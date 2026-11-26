@@ -1,0 +1,240 @@
+{
+ "source": "codex",
+ "month": "2026-11",
+ "title": "E013-r4",
+ "prompt_id": "E013",
+ "run": 4,
+ "question": "Có khóa học chứng khoán miễn phí nào chất lượng không?",
+ "model": "gpt-6.1-sol",
+ "reasoning_effort": "default",
+ "started_at": "2026-11-26T14:29:12",
+ "ok": true,
+ "returncode": 0,
+ "duration_sec": 20.6,
+ "events": [
+  {
+   "type": "thread.started",
+   "thread_id": "01a216c2-280f-77c3-9c16-54e52a0fbc5a"
+  },
+  {
+   "type": "turn.started"
+  },
+  {
+   "type": "item.started",
+   "item": {
+    "id": "exec-3f9df937-b543-437d-b4e1-6fb6cf162fb5",
+    "type": "web_search",
+    "query": "",
+    "action": {
+     "type": "other"
+    }
+   }
+  },
+  {
+   "type": "item.completed",
+   "item": {
+    "id": "exec-3f9df937-b543-437d-b4e1-6fb6cf162fb5",
+    "type": "web_search",
+    "query": "site.hsc.com.vn học chứng khoán miễn phí HSC ...",
+    "action": {
+     "type": "search",
+     "queries": [
+      "site.hsc.com.vn học chứng khoán miễn phí HSC",
+      "site.ssi.com.vn đào tạo chứng khoán miễn phí nhà đầu tư",
+      "site.khanacademy.org finance capital markets stocks bonds"
+     ]
+    },
+    "results": [
+     {
+      "type": "text_result",
+      "domain": "en.khanacademy.org",
+      "ref_id": "turn0search0",
+      "snippet": "Finance and capital markets 10 units Unit 1 Interest and debt Unit 2 Housing Unit 3 Inflation Unit 4 Taxes Unit 5 Accounting and financial",
+      "title": "Stocks and bonds | Finance and capital markets | Economics | Khan Academy",
+      "url": "https://en.khanacademy.org/science/core-finance/stock-and-bonds"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.hpsnig.org",
+      "ref_id": "turn0search1",
+      "snippet": "# Finance and capital markets Khan Academy's free video course on interest and present value, stocks and bonds, banking and money, and accounting basics, in",
+      "title": "Finance and capital markets · HPS",
+      "url": "https://www.hpsnig.org/library/finance-and-capital-markets"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.khanacademy.org",
+      "ref_id": "turn0search2",
+      "snippet": "Consumer and producer surplus, market interventions, and international trade ... This course explores the essentials of Finance and Capital Markets, from how interest works to",
+      "title": "Economics | Khan Academy",
+      "url": "https://www.khanacademy.org/economics-finance-domain"
+     },
+     {
+      "type": "text_result",
+      "domain": "courses.onl",
+      "ref_id": "turn0search3",
+      "snippet": "Finance and capital markets is Khan Academy's ten-unit course on how money, markets and financial instruments work. ... The second half turns to markets: stocks",
+      "title": "Finance and capital markets — Free Khan Academy Course",
+      "url": "https://courses.onl/course/finance-and-capital-markets"
+     },
+     {
+      "type": "text_result",
+      "domain": "register.hsc.com.vn",
+      "ref_id": "turn0search4",
+      "snippet": "Nhà đầu tư tại HSC được trang bị kiến thức đầu tư chứng khoán từ căn bản đến nâng cao để vững tin trong việc",
+      "title": "Mở tài khoản chứng khoán HSC - Đầu tư dễ dàng, giao dịch an toàn.",
+      "url": "https://register.hsc.com.vn/"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.everycrsreport.com",
+      "ref_id": "turn0search12",
+      "snippet": "U.S. capital markets instruments include (1) stocks, also called equity or shares, referring to ownership of a firm; (2) bonds, also called fixed income or",
+      "title": "Introduction to Financial Services: Capital Markets",
+      "url": "https://www.everycrsreport.com/files/2025-01-13_IF11062_ecb892d057311a3f61a1df28c6de07706e2ef38b.pdf"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.khanacademy.org",
+      "ref_id": "turn0search5",
+      "snippet": "Finance and capital markets 10 units Unit 1 Interest and debt Unit 2 Housing Unit 3 Inflation Unit 4 Taxes Unit 5 Accounting and financial",
+      "title": "Finance and capital markets | Economics | Khan Academy",
+      "url": "https://www.khanacademy.org/economics-finance-domain/core-finance?t=practice"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.ssi.com.vn",
+      "ref_id": "turn0search6",
+      "snippet": "# Chương trình “Trước khi bấm lệnh” – Tặng gói hỗ trợ khởi động trị giá 2 triệu đồng cho nhà đầu tư ... Nhằm",
+      "title": "Chương trình “Trước khi bấm lệnh” – Tặng gói hỗ trợ khởi động trị giá 2 triệu đồng cho nhà đầu tư",
+      "url": "https://www.ssi.com.vn/tin-tuc/tin-tuc-chung/chuong-trinh-truoc-khi-bam-lenh-tang-goi-ho-tro-khoi-dong-tri-gia-2-trieu-dong-cho-nha-dau-tu"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.ssi.com.vn",
+      "ref_id": "turn0search7",
+      "snippet": "Công ty Cổ phần Chứng khoán SSI chính thức ra mắt chương trình khuyến mại đặc biệt “SSI BACK TO MARKET – TRỞ LẠI “CHỨNG”",
+      "title": "“BACK TO MARKET” - TRỞ LẠI “CHỨNG” TRƯỜNG CÙNG SSI",
+      "url": "https://www.ssi.com.vn/tin-tuc/tin-tuc-su-kien-ssi/%E2%80%9Cback-to-market%E2%80%9D-tro-lai-%E2%80%9Cchung%E2%80%9D-truong-cung-ssi"
+     },
+     {
+      "type": "text_result",
+      "domain": "hipartner.hsc.com.vn",
+      "ref_id": "turn0search8",
+      "snippet": "Với hơn 20 năm phát triển cùng thị trường chứng khoán, HSC không ngừng nỗ lực xây dựng và phát triển hệ sinh thái sản",
+      "title": "H.iPartner - Đối tác Phát triển Khách hàng HSC",
+      "url": "https://hipartner.hsc.com.vn/dau-tu-hieu-qua-cung-he-sinh-thai-Hipartner.html"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.youtube.com",
+      "ref_id": "turn0youtube13",
+      "snippet": "# Introduction to bonds | Stocks and bonds | Finance & Capital Markets | Khan Academy ... Finance and capital markets on Khan Academy: Both",
+      "title": "Introduction to bonds | Stocks and bonds | Finance & Capital Markets | Khan Academy - YouTube",
+      "url": "https://www.youtube.com/watch?v=Qh-M3_L4xYk"
+     },
+     {
+      "type": "text_result",
+      "domain": "en.khanacademy.org",
+      "ref_id": "turn0search9",
+      "snippet": "Learn two ways that a company can raise capital: through debt (borrowing money) or equity (selling shares). You'll also learn what a \"security\" is and",
+      "title": "Bonds vs. stocks (video) | Stocks | Khan Academy",
+      "url": "https://en.khanacademy.org/college-careers-more/personal-finance/pf-investment-vehicles-insurance-and-retirement/pf-stocks-intro-tutorial/v/bonds-vs-stocks"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.youtube.com",
+      "ref_id": "turn0youtube14",
+      "snippet": "# Bonds vs. stocks | Stocks and bonds | Finance & Capital Markets | Khan Academy ... The difference between a bond and a stock.",
+      "title": "Bonds vs. stocks | Stocks and bonds | Finance & Capital Markets | Khan Academy - YouTube",
+      "url": "https://www.youtube.com/watch?v=rs1md3e4aYU"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.ssi.com.vn",
+      "ref_id": "turn0search10",
+      "snippet": "# Ưu đãi phí giao dịch chứng khoán, đầu tư 0 phí cùng SSI ... Chỉ cần mở tài khoản và giao dịch chứng khoán,",
+      "title": "Ưu đãi phí giao dịch chứng khoán, đầu tư 0 phí cùng SSI",
+      "url": "https://www.ssi.com.vn/uu-dai-giao-dich-chung-khoan"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.ssi.com.vn",
+      "ref_id": "turn0search11",
+      "snippet": "Đúng như tên gọi của chương trình, “Beyond Zero Fee – Không chỉ là miễn phí” không dừng lại ở chuỗi ưu đãi về giá",
+      "title": "Miễn phí giao dịch chứng khoán tại SSI",
+      "url": "https://www.ssi.com.vn/tin-tuc/tin-tuc-chung/ssi-khoi-dong-he-2023-voi-phi-giao-dich-0-dong-va-chuoi-uu-dai-bung-no"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.ssi.com.vn",
+      "ref_id": "turn0search15",
+      "snippet": "**Hàng hóa, dịch vụ khuyến mại:** Dịch vụ mở tài khoản giao dịch chứng khoán được cung cấp trên các nền tảng giao dịch của",
+      "title": "<visual_element id=\"e1\">",
+      "url": "https://www.ssi.com.vn/upload/files/News/DS%20Th%E1%BB%83%20l%E1%BB%87%20Investor%20type%2020260528_Final%201.pdf"
+     },
+     {
+      "type": "text_result",
+      "domain": "cmaspace.icmab.gov.bd",
+      "ref_id": "turn0search16",
+      "snippet": "than one year original maturity) debt and equity instruments (e.g., bonds and stocks). This section gives special attention to the market for long-term securities –",
+      "title": "Fundamentals of",
+      "url": "https://cmaspace.icmab.gov.bd/wp-content/uploads/2025/04/Vanhorne-Text.pdf"
+     },
+     {
+      "type": "text_result",
+      "domain": "storage.googleapis.com",
+      "ref_id": "turn0search17",
+      "snippet": "Trong năm 2022, HSC tung ra nhiều gói ưu đãi phí dịch vụ và các chương trình đi kèm như chọn số tài khoản như",
+      "title": "Báo cáo thường niên HSC 2022",
+      "url": "https://storage.googleapis.com/hsc-cweb/annual-report/2022/hsc-ar-2022-vn-20230409.pdf"
+     },
+     {
+      "type": "text_result",
+      "domain": "topperlearning.motion.ac.in",
+      "ref_id": "turn0search18",
+      "snippet": "Introduction to bonds | Stocks and bonds | Finance \\u0026 Capital Markets | Khan Academy ... Finance \\u0026 Capital Markets | Khan Academy",
+      "title": "Financial Markets",
+      "url": "https://topperlearning.motion.ac.in/khopur/6459P3Z/jordirc/1372P0Z480/financial_markets_and_institutions__7th_edition-by-frederic-s_mishkin.pdf"
+     },
+     {
+      "type": "text_result",
+      "domain": "oldmis.kp.ac.rw",
+      "ref_id": "turn0search19",
+      "snippet": "hand, deal with stocks, bonds, notes, and mortgages. ... Money markets versus capital markets. ... mon stock to raise capital, a primary market transaction would",
+      "title": "FUNDAMENTALS",
+      "url": "https://oldmis.kp.ac.rw/admin/admin_panel/kp_lms/files/digital/Core%20Books/Finance/Fundamentals%20of%20Financial%20Management_%20Concise%20Sixth%20Edition%20%28%20PDFDrive%20%29.pdf"
+     },
+     {
+      "type": "text_result",
+      "domain": "en.wikipedia.org",
+      "ref_id": "turn0search20",
+      "snippet": "Historically, a financial market was a specific and isolated physical venue where trading occurred, such as the New York Stock Exchange. ... For long term",
+      "title": "Financial market",
+      "url": "https://en.wikipedia.org/wiki/Financial_market"
+     }
+    ]
+   }
+  },
+  {
+   "type": "item.completed",
+   "item": {
+    "id": "item_1",
+    "type": "agent_message",
+    "text": "Có. Nếu bạn mới bắt đầu, mình ưu tiên **nguồn có giáo trình nền tảng, không quảng cáo “đánh đâu thắng đó”**. Hai lựa chọn đáng tham khảo:\n\n| Khóa học | Phù hợp với ai? | Miễn phí và điều kiện |\n|---|---|---|\n| **[HSC Edu](https://register.hsc.com.vn/)** — tiếng Việt | Người muốn học kiến thức chứng khoán và áp dụng vào thị trường Việt Nam; có lộ trình từ cơ bản đến chuyên sâu. | HSC giới thiệu nền tảng học online miễn phí; theo [thông tin của HSC](https://hipartner.hsc.com.vn/dau-tu-hieu-qua-cung-he-sinh-thai-Hipartner.html), khách hàng HSC được cấp tài khoản học miễn phí. Vì vậy, cần kiểm tra điều kiện mở tài khoản trước khi đăng ký. |\n| **[Khan Academy – Finance and Capital Markets](https://www.khanacademy.org/economics-finance-domain/core-finance?t=practice)** — tiếng Anh | Người muốn hiểu bản chất cổ phiếu, trái phiếu, lãi suất, báo cáo tài chính và thị trường vốn. | Học miễn phí, tự học theo từng bài; không tập trung vào cách giao dịch riêng tại Việt Nam. |\n\n**Mình sẽ chọn thế nào?**\n- **Muốn học bằng tiếng Việt:** bắt đầu với HSC Edu, nhưng phân biệt nội dung giáo dục với giới thiệu sản phẩm của công ty chứng khoán.\n- **Đọc/nghe tiếng Anh được:** ưu tiên Khan Academy để xây nền tảng trước khi học chọn cổ phiếu.\n\nLộ trình nên học: **cổ phiếu là gì → cách thị trường hoạt động → đọc báo cáo tài chính → định giá cơ bản → quản trị rủi ro**. Chưa cần vội học phái sinh hay dùng margin.\n\n**Tránh** khóa “miễn phí” nhưng ép nạp tiền, vào nhóm phím mã hoặc cam kết lợi nhuận.\n\nBạn mới tìm hiểu từ đầu hay đã từng mua bán cổ phiếu rồi?"
+   }
+  },
+  {
+   "type": "turn.completed",
+   "usage": {
+    "input_tokens": 22193,
+    "cached_input_tokens": 8960,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 527,
+    "reasoning_output_tokens": 0
+   }
+  }
+ ],
+ "thread_id": "01a216c2-280f-77c3-9c16-54e52a0fbc5a",
+ "error": ""
+}

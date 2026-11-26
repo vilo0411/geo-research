@@ -1,0 +1,215 @@
+{
+ "source": "codex",
+ "month": "2026-11",
+ "title": "E034-r2",
+ "prompt_id": "E034",
+ "run": 2,
+ "question": "Sinh viên tài chính nên học thêm khóa gì để xin việc ở công ty chứng khoán?",
+ "model": "gpt-6.1-sol",
+ "reasoning_effort": "default",
+ "started_at": "2026-11-26T14:40:46",
+ "ok": true,
+ "returncode": 0,
+ "duration_sec": 27.7,
+ "events": [
+  {
+   "type": "thread.started",
+   "thread_id": "01a216cc-c046-7de2-8853-95379b90a669"
+  },
+  {
+   "type": "turn.started"
+  },
+  {
+   "type": "item.started",
+   "item": {
+    "id": "exec-c6884ffc-8d49-4aef-8090-e1df888b4147",
+    "type": "web_search",
+    "query": "",
+    "action": {
+     "type": "other"
+    }
+   }
+  },
+  {
+   "type": "item.completed",
+   "item": {
+    "id": "exec-c6884ffc-8d49-4aef-8090-e1df888b4147",
+    "type": "web_search",
+    "query": "site.ssi.com.vn tuyển dụng thực tập sinh phân tích đầu tư Excel chứng khoán ...",
+    "action": {
+     "type": "search",
+     "queries": [
+      "site.ssi.com.vn tuyển dụng thực tập sinh phân tích đầu tư Excel chứng khoán",
+      "site.hsc.com.vn tuyển dụng môi giới chứng khoán chứng chỉ hành nghề"
+     ]
+    },
+    "results": [
+     {
+      "type": "text_result",
+      "domain": "tuyendung.ssi.com.vn",
+      "ref_id": "turn0search0",
+      "snippet": "Bạn vui lòng liên hệ với Bộ phận Nhân sự - Công ty CP Chứng khoán SSI qua email: ... Thông tin tuyển dụng thực",
+      "title": "Ứng tuyển công việc",
+      "url": "https://tuyendung.ssi.com.vn/cau-hoi-thuong-gap/ung-tuyen-cong-viec"
+     },
+     {
+      "type": "text_result",
+      "domain": "tuyendung.ssi.com.vn",
+      "ref_id": "turn0search1",
+      "snippet": "Tôi xác nhận đã đọc, hiểu, đồng ý và cho phép SSI xử lý dữ liệu cá nhân theo Điều khoản về bảo mật trong",
+      "title": "SSI Tuyển dụng",
+      "url": "https://tuyendung.ssi.com.vn/thuc-tap-sinh"
+     },
+     {
+      "type": "text_result",
+      "domain": "vieclam.uel.edu.vn",
+      "ref_id": "turn0search2",
+      "snippet": "Thực tập sinh / Intern ... • Hướng dẫn, tư vấn cho khách hàng, hỗ trợ khách hàng đặt lệnh và thực hiện các thủ",
+      "title": "Thực tập sinh Tư vấn chứng khoán tại CÔNG TY CỔ PHẦN CHỨNG KHOÁN SSI | Cổng thông tin việc làm UEL",
+      "url": "https://vieclam.uel.edu.vn/vi/job-detail/6aae2facc0b09b800b4dba1c"
+     },
+     {
+      "type": "text_result",
+      "domain": "tuyendung.ssi.com.vn",
+      "ref_id": "turn0search3",
+      "snippet": "Thực tập sinh Tư vấn Chứng khoán (Hà Nội/Hồ Chí Minh/Hải Phòng/Nha Trang) ... Ứng Tuyển [SSIAM] Thực tập sinh Kiểm Thử",
+      "title": "SSI Tuyển dụng",
+      "url": "https://tuyendung.ssi.com.vn/tin-tuyen-dung?page=1"
+     },
+     {
+      "type": "text_result",
+      "domain": "tuyendung.ssi.com.vn",
+      "ref_id": "turn0search4",
+      "snippet": "Thực tập sinh Tư vấn Chứng khoán (Hà Nội/Hồ Chí Minh/Hải Phòng/Nha Trang) ... Thực tập sinh ... [SSIAM] Chuyên Viên/Chuyên Viên Cao Cấp Phát",
+      "title": "SSI Tuyển dụng",
+      "url": "https://tuyendung.ssi.com.vn/tin-tuyen-dung?career_id=0&city_id=50&page=1"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.topcv.vn",
+      "ref_id": "turn0search5",
+      "snippet": "Thực hiện các công việc hỗ trợ khác theo yêu cầu của quản lý ... - Sinh viên năm cuối hoặc đã tốt nghiệp chuyên",
+      "title": "Tuyển Thực Tập Sinh Phát Triển Sản Phẩm Tài Chính làm việc tại Công ty CP Chứng khoán SSI",
+      "url": "https://www.topcv.vn/viec-lam/thuc-tap-sinh-phat-trien-san-pham-tai-chinh/2342863.html?ta_source=JobSearchList_LinkDetail&u_sr_id=p1hUGFlEbnAC86rcfyNhe7TK7hQu0n7qdGSgbyGD_1794606801"
+     },
+     {
+      "type": "text_result",
+      "domain": "cecs.tdtu.edu.vn",
+      "ref_id": "turn0search6",
+      "snippet": "# Công ty Cổ phần Chứng khoán SSI tuyển dụng Thực tập sinh Tư vấn chứng khoán ... * Được đào tạo và tiếp cận",
+      "title": "Công ty Cổ phần Chứng khoán SSI tuyển dụng Thực tập sinh Tư vấn chứng khoán | TRUNG TÂM HỢP TÁC",
+      "url": "https://cecs.tdtu.edu.vn/tin-tuc/2026/cong-ty-co-phan-chung-khoan-ssi-tuyen-dung-thuc-tap-sinh-tu-van-chung-khoan"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.hsc.com.vn",
+      "ref_id": "turn0search7",
+      "snippet": "HSC là một trong những công ty cung cấp các dịch vụ tài chính và đầu tư hàng đầu tại thị trường Việt Nam -",
+      "title": "Chuyên viên Tư vấn chứng khoán",
+      "url": "https://www.hsc.com.vn/vi/chuyen-vien-tu-van-chung-khoan-1"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.ssi.com.vn",
+      "ref_id": "turn0search8",
+      "snippet": "SSI Internship – chương trình tuyển dụng thực tập sinh lớn nhất trong năm 2025 với format hoàn toàn mới – là cánh cửa dẫn",
+      "title": "KHỞI ĐỘNG CHƯƠNG TRÌNH THỰC TẬP SINH LỚN NHẤT NĂM - SSI INTERNSHIP 2025",
+      "url": "https://www.ssi.com.vn/tin-tuc/tin-tuc-su-kien-ssi/khoi-dong-chuong-trinh-thuc-tap-sinh-lon-nhat-nam-ssi-internship-2025"
+     },
+     {
+      "type": "text_result",
+      "domain": "haseco.vn",
+      "ref_id": "turn0search9",
+      "snippet": "Công ty Cổ phần Chứng khoán Hải Phòng tuyển dụng Chuyên viên Môi giới ... * Tư vấn đầu tư, hỗ trợ và chăm sóc",
+      "title": "Haseco – Tuyển dụng Chuyên viên Môi giới – HASECO",
+      "url": "https://haseco.vn/haseco-tuyen-dung-chuyen-vien-moi-gioi/"
+     },
+     {
+      "type": "text_result",
+      "domain": "vn.linkedin.com",
+      "ref_id": "turn0search10",
+      "snippet": "🎉 HSC TUYỂN DỤNG NHÂN VIÊN HỖ TRỢ KHÁCH HÀNG TỔ CHỨC (Hồ Chí Minh) Cùng về với team Chăm sóc khách hàng của #HSC",
+      "title": "#hsc #hsctuyendung #hschiring #chamsockhachhang #financejobs #hsccareers #customerservices | Ho Chi Minh City Securities Corporation (HSC)",
+      "url": "https://vn.linkedin.com/posts/ho-chi-minh-city-securities-corporation-hsc_hsc-hsctuyendung-hschiring-activity-6861609614761447424-egoO"
+     },
+     {
+      "type": "text_result",
+      "domain": "hochiminhcitysecurities.talent.vn",
+      "ref_id": "turn0search11",
+      "snippet": "Trụ sở chính - Hồ Chí Minh Chi nhánh Hà Nội HSC",
+      "title": "Careers - HSC - Tuyển dụng",
+      "url": "https://hochiminhcitysecurities.talent.vn/"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.bsc.com.vn",
+      "ref_id": "turn0search12",
+      "snippet": "# YÊU CẦU TUYỂN DỤNG ... <td>Thực hiện các chức năng môi giới, tư vấn đầu tư chứng khoán (niêm yết/ chưa niêm yết) và",
+      "title": "MÔ TẢ CÔNG VIỆC",
+      "url": "https://www.bsc.com.vn/News/NewsAttachedFile/473737/"
+     },
+     {
+      "type": "text_result",
+      "domain": "archive.shs.com.vn",
+      "ref_id": "turn0search13",
+      "snippet": "Ban hành và áp dụng các quy trình hoạt động cho các nghiệp vụ, quy tắc đạo đức hành nghề, quy trình kiểm soát nội",
+      "title": "**Điều 6. Nguyên tắc hoạt động**¹⁴",
+      "url": "https://archive.shs.com.vn/Sites/QuoteVN/SiteRoot/SHS_Dieu%20le%20Quy%20che%20DHDCD_QD%2031%20HDQT_06.6.2024_website.pdf"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.ssi.com.vn",
+      "ref_id": "turn0search14",
+      "snippet": "- Thực hiện nghiên cứu, tư vấn chuyên sâu về chứng khoán, tài chính – ngân hàng, kinh tế ngành và kinh tế vĩ mô",
+      "title": "# BẢN CÁO BẠCH",
+      "url": "https://www.ssi.com.vn/upload/files/KHCN/Phat-trien-san-pham/Covered%20Warrant/2026/03.06.2026/ACB3M-1/20260602%20-%20Chung%20quyen%20ACB_3M-1_SSI_2026-01%20-%20CBTT%20Ban%20cao%20bach%20%28Song%20ngu%29%281%29.pdf"
+     },
+     {
+      "type": "text_result",
+      "domain": "storage.googleapis.com",
+      "ref_id": "turn0search15",
+      "snippet": "Hoạt động môi giới trong bối cảnh thị trường chứng khoán Việt Nam còn non trẻ so với khu vực và trên thế giới, kinh",
+      "title": "# BẢN CÁO BẠCH",
+      "url": "https://storage.googleapis.com/hsc-cweb/cbtt/20250609-hcm-bcb-chao-ban-cp-ra-cong-chung-va-cac-pl-dinh-kem-ban-cong-bo.pdf"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.youtube.com",
+      "ref_id": "turn0youtube18",
+      "snippet": "# Tuyển dụng Đối tác và Cộng tác viên Môi giới Chứng khoán HSC ... Tuyển dụng Đối tác và Cộng tác viên Môi giới",
+      "title": "Tuyển dụng Đối tác và Cộng tác viên Môi giới Chứng khoán HSC - YouTube",
+      "url": "https://www.youtube.com/watch?v=TpTbq9OWmXs"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.youtube.com",
+      "ref_id": "turn0youtube19",
+      "snippet": "Đăng ký tham gia Group Facebook kín sinh hoạt thường xuyên hoàn toàn miễn phí dành cho những người đam mê với chủ đề ptkt",
+      "title": "Chuyện nghề môi giới Chứng Khoán Việt Nam - YouTube",
+      "url": "https://www.youtube.com/watch?v=ExMVBZJSnbA"
+     }
+    ]
+   }
+  },
+  {
+   "type": "item.completed",
+   "item": {
+    "id": "item_1",
+    "type": "agent_message",
+    "text": "**Nếu chưa xác định vị trí cụ thể, bạn nên ưu tiên: Excel tài chính → phân tích báo cáo tài chính → định giá doanh nghiệp.** Đây là nền tảng dễ dùng để làm bài tuyển dụng và thể hiện năng lực, thay vì chỉ bổ sung chứng nhận vào CV.\n\n### Chọn khóa theo công việc bạn muốn làm\n\n| Hướng ứng tuyển | Khóa nên ưu tiên | Sản phẩm nên có để đi phỏng vấn |\n|---|---|---|\n| **Môi giới / tư vấn chứng khoán** | Kiến thức thị trường, phân tích cơ bản, kỹ năng bán hàng và chăm sóc khách hàng | Bản tư vấn một cổ phiếu, trình bày được cơ hội và rủi ro |\n| **Phân tích đầu tư** | Phân tích báo cáo tài chính, Excel lập mô hình tài chính, định giá DCF và phương pháp so sánh | Một báo cáo phân tích doanh nghiệp kèm mô hình định giá |\n| **Ngân hàng đầu tư — IB** | Tài chính doanh nghiệp, định giá, mô hình tài chính và PowerPoint | Một bài giới thiệu doanh nghiệp hoặc thương vụ mẫu |\n| **Vận hành / hỗ trợ giao dịch** | Excel, nghiệp vụ chứng khoán, đối soát và kiểm soát dữ liệu | Bảng theo dõi, đối soát giao dịch mẫu |\n| **Dữ liệu / quản trị rủi ro** | Excel nâng cao, SQL, Python; bổ sung thống kê | Một dự án phân tích dữ liệu giá hoặc rủi ro danh mục |\n\n### Chứng chỉ nào đáng cân nhắc?\n\n- **Chứng chỉ chuyên môn chứng khoán:** đáng tìm hiểu nếu theo môi giới. Chẳng hạn, HSC từng nêu yêu cầu có chứng chỉ hành nghề hoặc các chứng chỉ chuyên môn trong tin tuyển tư vấn chứng khoán. **Chứng nhận hoàn thành khóa học không đồng nghĩa với chứng chỉ hành nghề.** [Tin tuyển dụng HSC](https://www.hsc.com.vn/vi/chuyen-vien-tu-van-chung-khoan-1)\n- **CFA Level I:** mình khuyên cân nhắc nếu theo phân tích đầu tư và có đủ ngân sách, thời gian, tiếng Anh. Không nên mặc định phải học CFA trước khi xin thực tập.\n- **Tiếng Anh tài chính:** nên học song song, tập trung đọc báo cáo thường niên và viết nhận định ngắn, không chỉ luyện điểm thi.\n\n### Nếu ngân sách hạn chế, đi theo lộ trình này\n\n1. **Tháng 1:** Excel thực hành — hàm tra cứu, SUMIFS, PivotTable, biểu đồ, xử lý dữ liệu.\n2. **Tháng 2:** đọc báo cáo tài chính và phân tích một doanh nghiệp niêm yết.\n3. **Tháng 3:** làm mô hình định giá đơn giản, viết báo cáo 3–5 trang rồi ứng tuyển thực tập.\n\n**Đừng chờ học đủ chứng chỉ mới nộp CV.** Có các chương trình thực tập dành cho sinh viên để tiếp cận công việc thực tế; bạn có thể theo dõi [trang thực tập sinh SSI](https://tuyendung.ssi.com.vn/thuc-tap-sinh).\n\nKhi chọn khóa, ưu tiên **bài tập dùng dữ liệu thật, được sửa bài và có sản phẩm cuối khóa**; tránh khóa chỉ quảng cáo “đọc lệnh”, “phím hàng” hay cam kết lợi nhuận.\n\nBạn đang học năm mấy và thích **môi giới, phân tích đầu tư hay IB** hơn?"
+   }
+  },
+  {
+   "type": "turn.completed",
+   "usage": {
+    "input_tokens": 22220,
+    "cached_input_tokens": 14592,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 825,
+    "reasoning_output_tokens": 0
+   }
+  }
+ ],
+ "thread_id": "01a216cc-c046-7de2-8853-95379b90a669",
+ "error": ""
+}

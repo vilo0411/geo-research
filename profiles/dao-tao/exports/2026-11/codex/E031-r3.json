@@ -1,0 +1,478 @@
+{
+ "source": "codex",
+ "month": "2026-11",
+ "title": "E031-r3",
+ "prompt_id": "E031",
+ "run": 3,
+ "question": "Khóa học thực chiến để làm chuyên viên phân tích tài chính ở đâu tốt?",
+ "model": "gpt-6.1-sol",
+ "reasoning_effort": "default",
+ "started_at": "2026-11-26T14:39:16",
+ "ok": true,
+ "returncode": 0,
+ "duration_sec": 39.1,
+ "events": [
+  {
+   "type": "thread.started",
+   "thread_id": "01a216cb-5e91-7f20-bca1-c3deaafdff88"
+  },
+  {
+   "type": "turn.started"
+  },
+  {
+   "type": "item.started",
+   "item": {
+    "id": "exec-91654045-70ca-4705-9099-036e6717c7dd",
+    "type": "web_search",
+    "query": "",
+    "action": {
+     "type": "other"
+    }
+   }
+  },
+  {
+   "type": "item.completed",
+   "item": {
+    "id": "exec-91654045-70ca-4705-9099-036e6717c7dd",
+    "type": "web_search",
+    "query": "site.sapp.edu.vn khóa học financial modeling phân tích tài chính ...",
+    "action": {
+     "type": "search",
+     "queries": [
+      "site.sapp.edu.vn khóa học financial modeling phân tích tài chính",
+      "site.fmac.edu.vn khóa học phân tích tài chính mô hình tài chính",
+      "site.bfc.edu.vn khóa học phân tích tài chính"
+     ]
+    },
+    "results": [
+     {
+      "type": "text_result",
+      "domain": "sapp.edu.vn",
+      "ref_id": "turn0search0",
+      "snippet": "Tập trung kiểm tra nền tảng về Kế toán Tài chính (Financial Accounting), Kế toán Quản trị (Management Accounting) và tiếng Anh chuyên ngành ...",
+      "title": "Khóa học Hoạch định & Phân tích Tài chính (FP&A)",
+      "url": "https://sapp.edu.vn/khoa-hoc-hoach-dinh-va-phan-tich-tai-chinh-fpa-program/"
+     },
+     {
+      "type": "text_result",
+      "domain": "sapp.edu.vn",
+      "ref_id": "turn0search1",
+      "snippet": "Nếu bạn vẫn đang “lấn cấn” về lời giải cho những câu hỏi trên, hoặc đơn giản muốn xem trong chương trình học của một",
+      "title": "Học thử CFA Level I: Financial Statement Modeling",
+      "url": "https://sapp.edu.vn/su-kien-cfa/hoc-thu-cfa-level-i-financial-statement-modeling/"
+     },
+     {
+      "type": "text_result",
+      "domain": "sapp.edu.vn",
+      "ref_id": "turn0search2",
+      "snippet": "🎉 Nhân dịp ra mắt khoá học \"Đọc hiểu báo cáo tài chính dưới góc nhìn chiến lược\" trên nền tảng LMS Pro từ SAPP",
+      "title": "Finhub_Đăng ký học thử khóa học\"Đọc hiểu Báo cáo Tài chính dưới góc nhìn chiến lược\"",
+      "url": "https://sapp.edu.vn/co-hoi-dang-ky-hoc-thu-khoa-doc-hieu-bao-cao-tai-chinh-duoi-goc-nhin-chien-luoc-cho-2026/"
+     },
+     {
+      "type": "text_result",
+      "domain": "sapp.edu.vn",
+      "ref_id": "turn0search3",
+      "snippet": "Các chương trình đào tạo tại SAPP đều được nghiên cứu kỹ lưỡng, liên tục cập nhật và đổi mới nhằm cung cấp các hiểu",
+      "title": "SAPP Academy - Học viện đào tạo ACCA, CFA, CMA, CGMA",
+      "url": "https://sapp.edu.vn/"
+     },
+     {
+      "type": "text_result",
+      "domain": "knowledge.sapp.edu.vn",
+      "ref_id": "turn0search4",
+      "snippet": "PSM Financial Modeling bao gồm 10 unit (bài học) với những nội dung và mục tiêu học tập khác nhau. ... * Nghiên cứu cách",
+      "title": "Financial Modeling Là Gì? Cấu Trúc Và Nội Dung Học Phần Đào Tạo",
+      "url": "https://knowledge.sapp.edu.vn/migration/knowledge/financial-modeling-l%C3%A0-g%C3%AC-c%E1%BA%A5u-tr%C3%BAc-v%C3%A0-n%E1%BB%99i-dung-h%E1%BB%8Dc-ph%E1%BA%A7n-%C4%91%C3%A0o-t%E1%BA%A1o-1"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.youtube.com",
+      "ref_id": "turn0youtube12",
+      "snippet": "🔅Được tổ chức bởi SAPP Academy, sự kiện hứa hẹn sẽ đem đến cho bạn trải nghiệm sâu sắc với chương trình CFA, đặc biệt",
+      "title": "Học thử CFA Level I: Financial Statement Modeling - YouTube",
+      "url": "https://www.youtube.com/watch?v=VXxVigJQhuo"
+     },
+     {
+      "type": "text_result",
+      "domain": "fe.srtc.org.vn",
+      "ref_id": "turn0search5",
+      "snippet": "### Chiêu sinh khóa học \"Xây dựng mô hình tài chính và định giá doanh nghiệp\" tại TP. ... Bước 03: Người học có nhu",
+      "title": "Chiêu sinh khóa học \"Xây dựng mô hình tài chính và định giá doanh nghiệp\" tại TP. HCM",
+      "url": "https://fe.srtc.org.vn/p/chieu-sinh-khoa-hoc-xay-dung-mo-hinh-tai-chinh-va-dinh-gia-doanh-nghiep-tai-tp-hcm"
+     },
+     {
+      "type": "text_result",
+      "domain": "khoatc.hub.edu.vn",
+      "ref_id": "turn0search6",
+      "snippet": "Các chủ đề của khóa học bao gồm các nguyên tắc chung của việc xây dựng mô hình tài chính trên nền tảng Excel, lập",
+      "title": "Bộ môn Tài chính doanh nghiệp",
+      "url": "https://khoatc.hub.edu.vn/gioi-thieu-khoa/cac-bo-mon-truc-thuoc/tai-chinh-doanh-nghiep"
+     },
+     {
+      "type": "text_result",
+      "domain": "sapp.edu.vn",
+      "ref_id": "turn0search7",
+      "snippet": "Hoàn toàn không có nền tảng về tài chính hay kế toán thì có theo học phân tích BCTC tại SAPP được không? ... Phương",
+      "title": "Học phân tích báo cáo tài chính cho Nhà điều hành thực chiến",
+      "url": "https://sapp.edu.vn/tai-chinh-cho-lanh-dao/hoc-phan-tich-bao-cao-tai-chinh/"
+     },
+     {
+      "type": "text_result",
+      "domain": "sapp.edu.vn",
+      "ref_id": "turn0search8",
+      "snippet": "> Để giúp các Chủ doanh nghiệp và cấp Quản lý làm chủ bức tranh kinh doanh, SAPP Academy chính thức ra mắt khóa học",
+      "title": "Nâng Cấp Năng Lực Lãnh Đạo Với Khóa Học Quản Trị Tài Chính Doanh Nghiệp (Thực Chiến 2026)",
+      "url": "https://sapp.edu.vn/tai-chinh-cho-lanh-dao/nang-cap-nang-luc-lanh-dao-voi-khoa-hoc-quan-tri-tai-chinh-doanh-nghiep-thuc-chien-2026/"
+     },
+     {
+      "type": "text_result",
+      "domain": "page.sapp.edu.vn",
+      "ref_id": "turn0search13",
+      "snippet": "KHÓA HỌC CFA ... Tập trung nâng cao, phát triển chuyên sâu vào kỹ năng phân tích tài chính, xây dựng các mô hình định",
+      "title": "Brochure CFA-superfinal",
+      "url": "https://page.sapp.edu.vn/hubfs/%5BSAPP%20Academy%5D%20Brochure%20CFA%20.pdf"
+     },
+     {
+      "type": "text_result",
+      "domain": "sapp.edu.vn",
+      "ref_id": "turn0search9",
+      "snippet": "Financial Management ... Trang bị hiểu biết và các kỹ năng phân tích, đánh giá, đề xuất, tham gia vào quy trình quản trị chiến",
+      "title": "Khoá học CGMA - 90 ngày nâng tầm vị thế CFO, bứt phá 40% thu nhập",
+      "url": "https://sapp.edu.vn/khoa-hoc-cgma/"
+     },
+     {
+      "type": "text_result",
+      "domain": "business-test.sapp.edu.vn",
+      "ref_id": "turn0search10",
+      "snippet": "SAPP Academy đồng hành cùng hơn 50,000 học viên trên hành trình chinh phục các chứng chỉ tài chính kế toán quốc tế uy tín",
+      "title": "SAPP Academy — Chinh phục ACCA, CFA, CMA",
+      "url": "https://business-test.sapp.edu.vn/"
+     },
+     {
+      "type": "text_result",
+      "domain": "page.sapp.edu.vn",
+      "ref_id": "turn0search14",
+      "snippet": "SAPP Academy - Đối tác đào tạo chính thức cấp độ Vàng của ACCA, là Học viện dẫn đầu trong lĩnh vực đào tạo kế",
+      "title": "GIỚI THIỆU  \nVỀ SAPP ACADEMY\n\nSAPP Academy - Đối t",
+      "url": "https://page.sapp.edu.vn/hubfs/T%C3%A0i%20li%E1%BB%87u%20CFA%20Level%201/B%E1%BB%99%20t%E1%BB%AB%20%C4%91i%E1%BB%83n%20CFA%202019/T%E1%BB%AB%20%C4%91i%E1%BB%83n%20Economics%20CFA.pdf"
+     },
+     {
+      "type": "text_result",
+      "domain": "ktckt.huit.edu.vn",
+      "ref_id": "turn0search15",
+      "snippet": "Tên học phần (tiếng Việt): Mô hình tài chính ... | Họ và tên [2] T.S Nguyễn Văn Tuấn | Email [3] tuannv@hufi.edu.vn | Đơn",
+      "title": "ĐỀ CƯƠNG HỌC PHẦN MÔ HÌNH TÀI CHÍNH",
+      "url": "https://ktckt.huit.edu.vn/Images/Documents/N00CT/mo-hinh-tai-chinh.pdf"
+     },
+     {
+      "type": "text_result",
+      "domain": "sapp.edu.vn",
+      "ref_id": "turn0search11",
+      "snippet": "Trong lĩnh vực Phân tích – Tài chính – Đầu tư, chứng chỉ CFA (Chartered Financial Analyst) từ lâu đã được ví như “tấm vé",
+      "title": "Khóa học CFA tại SAPP: Giải pháp toàn diện giúp bạn chinh phục kỳ thi CFA ngay từ lần đầu",
+      "url": "https://sapp.edu.vn/bai-viet-cfa/khoa-hoc-cfa-toan-dien-tai-sapp/"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.youtube.com",
+      "ref_id": "turn0youtube16",
+      "snippet": "On April 10th, the \"Financial Statement & Analysis\" workshop, organized by SAPP Academy in collaboration with the Finance Club - RMIT, featured speaker Mr. ...",
+      "title": "Workshop Financial Statement & Analysis - YouTube",
+      "url": "https://www.youtube.com/watch?v=qwJijrIgo_8"
+     },
+     {
+      "type": "text_result",
+      "domain": "khoakttc.ntu.edu.vn",
+      "ref_id": "turn0search17",
+      "snippet": "- Tiếng việt: MÔ HÌNH TÀI CHÍNH ... dụng vốn, mô hình quản lý danh mục đầu tư và tính toán danh mục đầu tư",
+      "title": "TRƯỜNG ĐẠI HỌC NHA TRANG",
+      "url": "https://khoakttc.ntu.edu.vn/Uploads/33/images/bomontcnh/de-cuong-hoc-phan/686.%20Mo%20hinh%20tai%20chinh%203TC_BM%20Tai%20chinh%20Ngan%20hang.pdf"
+     },
+     {
+      "type": "text_result",
+      "domain": "page.sapp.edu.vn",
+      "ref_id": "turn0search18",
+      "snippet": "# Vê SAPP Academy ... + Nhận chứng chỉ khóa học ... + Tiếp cận các chứng từ thực tế, thực hành tất cả các",
+      "title": "# Vê SAPP Academy",
+      "url": "https://page.sapp.edu.vn/hubfs/Ebook/200%20ph%C3%ADm%20t%E1%BA%AFt%20Excel/%5BSAPP%5D%20200%20Ph%C3%ADm%20T%E1%BA%AFt%20Excel%20Cho%20Mac%20%26%20PC.pdf"
+     }
+    ]
+   }
+  },
+  {
+   "type": "item.started",
+   "item": {
+    "id": "exec-6891086f-fa42-477f-b552-0aeb8eeb6bb0",
+    "type": "web_search",
+    "query": "",
+    "action": {
+     "type": "other"
+    }
+   }
+  },
+  {
+   "type": "item.completed",
+   "item": {
+    "id": "exec-6891086f-fa42-477f-b552-0aeb8eeb6bb0",
+    "type": "web_search",
+    "query": "site.corporatefinanceinstitute.com FMVA financial modeling valuation analyst program ...",
+    "action": {
+     "type": "search",
+     "queries": [
+      "site.corporatefinanceinstitute.com FMVA financial modeling valuation analyst program",
+      "site.fmac.vn khóa học financial modeling",
+      "site.af.edu.vn FP&A khóa học"
+     ]
+    },
+    "results": [
+     {
+      "type": "text_result",
+      "domain": "help.corporatefinanceinstitute.com",
+      "ref_id": "turn1search0",
+      "snippet": "https://corporatefinanceinstitute.com/certifications/financial-modeling-valuation-analyst-fmva-program/",
+      "title": "FMVA® | Program Overview - Corporate Finance Institute Help Center",
+      "url": "https://help.corporatefinanceinstitute.com/article/292-fmva-program-information"
+     },
+     {
+      "type": "text_result",
+      "domain": "corporatefinanceinstitute.com",
+      "ref_id": "turn1search1",
+      "snippet": "# Financial Modeling & Valuation Analyst (FMVA®) Certification ... The FMVA is globally recognized by financial modeling and valuation professionals across investment banking, FP&A, private",
+      "title": "Certified Financial Modeling & Valuation Analyst (FMVA®) | CFI",
+      "url": "https://corporatefinanceinstitute.com/certifications/financial-modeling-valuation-analyst-fmva-program/"
+     },
+     {
+      "type": "text_result",
+      "domain": "corporatefinanceinstitute.com",
+      "ref_id": "turn1search12",
+      "snippet": "Financial Modeling & Valuation Analyst (FMVA)® Certification Program ... - Corporate Finance Fundamentals",
+      "title": "Financial Modeling & Valuation Analyst (FMVA)® Certification Program",
+      "url": "https://corporatefinanceinstitute.com/assets/FMVA-Brochure.pdf"
+     },
+     {
+      "type": "text_result",
+      "domain": "help.corporatefinanceinstitute.com",
+      "ref_id": "turn1search2",
+      "snippet": "CFI's FPAP™ (Financial Planning & Analysis Professional), FMVA® (Financial Modeling & Valuation Analyst), and FP&A Excel Modeling Specialization each offer a unique focus, from strategic",
+      "title": "FPAP™, FMVA®, and FP&A Excel Specialization: Key Differences - Corporate Finance Institute Help Center",
+      "url": "https://help.corporatefinanceinstitute.com/article/1273-fpap-fmva-and-fp-a-excel-specialization-key-differences"
+     },
+     {
+      "type": "text_result",
+      "domain": "help.corporatefinanceinstitute.com",
+      "ref_id": "turn1search3",
+      "snippet": "# Course Update | DCF Valuation Modeling ... * FMVA ... * Investment Banking Analyst (M&A Advisory) ... Learners working toward completion of any of",
+      "title": "Course Update | DCF Valuation Modeling - Corporate Finance Institute Help Center",
+      "url": "https://help.corporatefinanceinstitute.com/article/1294-course-update-dcf-valuation"
+     },
+     {
+      "type": "text_result",
+      "domain": "help.corporatefinanceinstitute.com",
+      "ref_id": "turn1search4",
+      "snippet": "# FMVA® | 2026 Program Refresh Overview ... * DCF Valuation Modeling will be replaced by two focused courses: DCF Valuation Modeling Techniques & Applied",
+      "title": "FMVA® | 2026 Program Refresh Overview - Corporate Finance Institute Help Center",
+      "url": "https://help.corporatefinanceinstitute.com/article/1295-fmva-2026-program-refresh-overview"
+     },
+     {
+      "type": "text_result",
+      "domain": "help.corporatefinanceinstitute.com",
+      "ref_id": "turn1search5",
+      "snippet": "This article contains the historical updates and changes to CFI's Financial Modeling & Valuation Analyst (FMVA®) Certification program. ... * Corporate & Business Strategy ...",
+      "title": "FMVA® | Program Updates - Corporate Finance Institute Help Center",
+      "url": "https://help.corporatefinanceinstitute.com/article/971-fmva-program-updates"
+     },
+     {
+      "type": "text_result",
+      "domain": "credentials.corporatefinanceinstitute.com",
+      "ref_id": "turn1search6",
+      "snippet": "# Financial Modeling & Valuation Analyst (FMVA®) ... The core curriculum for the program includes: Financial Modeling - Develop industry-leading best practices for layout, design",
+      "title": "Financial Modeling & Valuation Analyst (FMVA®) • Andrew McCary • Corporate Finance Institute",
+      "url": "https://credentials.corporatefinanceinstitute.com/54009297-aebd-47ad-b205-1f8446b4db74"
+     },
+     {
+      "type": "text_result",
+      "domain": "corporatefinanceinstitute.com",
+      "ref_id": "turn1search7",
+      "snippet": "The Financial Modeling & Valuation Analyst (FMVA®) certification is CFI’s most popular program, designed for anyone looking to build professional skills in finance. ... The",
+      "title": "Certified Financial Modeling & Valuation Analyst (FMVA®) | CFI",
+      "url": "https://corporatefinanceinstitute.com/certifications/financial-modeling-valuation-analyst-fmva-program/?primary_nav_ab=on"
+     },
+     {
+      "type": "text_result",
+      "domain": "corporatefinanceinstitute.com",
+      "ref_id": "turn1search8",
+      "snippet": "Corporate Finance Institute (CFI) offers online finance certifications trusted by millions of learners worldwide, with programs covering financial modeling, credit analysis, capital markets, FP&A, wea",
+      "title": "Finance Certifications That Get You Hired by Top Companies",
+      "url": "https://corporatefinanceinstitute.com/certifications/"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.nasbaregistry.org",
+      "ref_id": "turn1search13",
+      "snippet": "To be granted the Financial Modeling & Valuation Analyst (FMVA) credential from the CFI Program, students ... corporatefinanceinstitute.com",
+      "title": "Corporate Finance Institute®",
+      "url": "https://www.nasbaregistry.org/__media/libraries/pdf-brochure/793DE3AB-5056-B73B-0D9C2E7994E57191-document.pdf"
+     },
+     {
+      "type": "text_result",
+      "domain": "corporatefinanceinstitute.com",
+      "ref_id": "turn1search9",
+      "snippet": "## Learn Financial Modeling with CFI’s FMVA® Certification: The Industry-Leading Program The Financial Modeling & Valuation Analyst (FMVA®) Certification from CFI is one of the",
+      "title": "Learn Financial Modeling Skills For Top Finance Jobs | CFI",
+      "url": "https://corporatefinanceinstitute.com/resources/career/learn-financial-modeling-career/"
+     },
+     {
+      "type": "text_result",
+      "domain": "fe.srtc.org.vn",
+      "ref_id": "turn1search10",
+      "snippet": "HCM chiêu sinh khóa học \"Xây dựng mô hình tài chính và định giá doanh nghiệp - Financial Modeling and Valuation” Khóa học sẽ giúp",
+      "title": "Chiêu sinh khóa học \"Xây dựng mô hình tài chính và định giá doanh nghiệp\" tại TP. HCM",
+      "url": "https://fe.srtc.org.vn/p/chieu-sinh-khoa-hoc-xay-dung-mo-hinh-tai-chinh-va-dinh-gia-doanh-nghiep-tai-tp-hcm"
+     },
+     {
+      "type": "text_result",
+      "domain": "corporatefinanceinstitute.com",
+      "ref_id": "turn1search11",
+      "snippet": "The Financial Modeling & Valuation Analyst (FMVA®) certification delivers practical, hands-on financial modeling and valuation skills that learners can apply immediately in corporate finance, FP&A,",
+      "title": "Is FMVA Worth It? A Realistic Guide for Finance Careers",
+      "url": "https://corporatefinanceinstitute.com/resources/career/is-fmva-worth-it/"
+     },
+     {
+      "type": "text_result",
+      "domain": "corporatefinanceinstitute.com",
+      "ref_id": "turn1search14",
+      "snippet": "**Physical certificates:** If you have completed the **Financial Modeling and Valuation Analyst (FMVA) ™** program, you can order a physical copy of your certificate by",
+      "title": "# Certificate Requirements",
+      "url": "https://corporatefinanceinstitute.com/assets/Getting-Started-Guide-CFI.pdf"
+     },
+     {
+      "type": "text_result",
+      "domain": "corporatefinanceinstitute.com",
+      "ref_id": "turn1search15",
+      "snippet": "CFI YouTube channel: https://www.youtube.com/c/Corporatefinanceinstitute-CFI ... - Financial Modeling & Valuation Analyst (FMVA)®",
+      "title": "Financial Modeling Guidelines",
+      "url": "https://corporatefinanceinstitute.com/assets/Financial-Modeling-Guidelines.pdf"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.youtube.com",
+      "ref_id": "turn1youtube16",
+      "snippet": "The FMVA® program is designed for ambitious finance professionals who want to master the practical skills required for demanding roles in investment banking, private equity,",
+      "title": "What is the FMVA® Certification? | Financial Modeling & Valuation Analyst Program - YouTube",
+      "url": "https://www.youtube.com/watch?v=UfgsIF9ap8g"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.youtube.com",
+      "ref_id": "turn1youtube17",
+      "snippet": "In this video, Jasim AlDerazi shares how the FMVA® (Financial Modeling & Valuation Analyst) certification helped bridge the gap between working dataset by dataset and",
+      "title": "From Data Sets to Financial Models: How Jasim AlDerazi Applied FMVA® to Budgeting & Forecasting - YouTube",
+      "url": "https://www.youtube.com/watch?v=iCkC9KTbU-g"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.reddit.com",
+      "ref_id": "turn1reddit18",
+      "snippet": "* Is the official CFI program the best way to get the FMVA, or are there other providers? ... My goal is to improve my",
+      "title": "Looking for the best way to earn the FMVA certification",
+      "url": "https://www.reddit.com/r/financialmodelling/comments/1urtimq/looking_for_the_best_way_to_earn_the_fmva/"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.reddit.com",
+      "ref_id": "turn1reddit19",
+      "snippet": "Financial Modeling and Valuation Analyst (FMVA) From the Corporate Finance Institute is good.",
+      "title": "Anyone have any suggestions to learn Financial modelling , online courses,books?",
+      "url": "https://www.reddit.com/r/CFA/comments/1iyk4bh"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.reddit.com",
+      "ref_id": "turn1reddit20",
+      "snippet": "Although I've been a fixed income analyst for 5 years, I've never operated a 3-statement model because I only work with very short bonds. ...",
+      "title": "FMVA waste of time for CFA Charterholder?",
+      "url": "https://www.reddit.com/r/FinancialCareers/comments/1w0qgb9/fmva_waste_of_time_for_cfa_charterholder/"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.reddit.com",
+      "ref_id": "turn1reddit21",
+      "snippet": "https://corporatefinanceinstitute.com/certifications/financial-modeling-valuation-analyst-fmva-program/",
+      "title": "Learning Financial Modelling",
+      "url": "https://www.reddit.com/r/financialmodelling/comments/o7i5xw"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.reddit.com",
+      "ref_id": "turn1reddit22",
+      "snippet": "FMVA: https://corporatefinanceinstitute.com/certifications/financial-modeling-valuation-analyst-fmva-program/ and",
+      "title": "Late Starter, looking for advice.",
+      "url": "https://www.reddit.com/r/FinancialCareers/comments/nz4nj7"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.reddit.com",
+      "ref_id": "turn1reddit23",
+      "snippet": "https://corporatefinanceinstitute.com/certifications/financial-modeling-valuation-analyst-fmva-program/",
+      "title": "Learning Advice - Courses",
+      "url": "https://www.reddit.com/r/FPandA/comments/1i35yn0"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.reddit.com",
+      "ref_id": "turn1reddit24",
+      "snippet": "https://corporatefinanceinstitute.com/certifications/financial-modeling-valuation-analyst-fmva-program/",
+      "title": "Need help with real estate financial modelling for a portfolio of projects",
+      "url": "https://www.reddit.com/r/consulting/comments/186wfhz"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.reddit.com",
+      "ref_id": "turn1reddit25",
+      "snippet": "Course link - https://corporatefinanceinstitute.com/certifications/financial-modeling-valuation-analyst-fmva-program/",
+      "title": "CFI FMVA course",
+      "url": "https://www.reddit.com/r/CFA/comments/ydre42"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.reddit.com",
+      "ref_id": "turn1reddit26",
+      "snippet": "You can join the group through searching: Corporate Finance Institute® (CFI) Members - Financial Modeling & Valuation Analyst (FMVA) Program. If you are interested in",
+      "title": "CFI FMVA Exam",
+      "url": "https://www.reddit.com/r/FinancialCareers/comments/r45sbe"
+     },
+     {
+      "type": "text_result",
+      "domain": "sapp.edu.vn",
+      "ref_id": "turn1view0",
+      "snippet": "Total lines: 117",
+      "thumbnail_url": "https://images.openai.com/static-rsc-1/z0bFujEfi6e1tOJ2PDLKfNnlpACQ8dp0B0mbcCg0-PDSGnNhYxU0gLHq1vvVFainxulZpsQzzBxMilhA8sh3LfE2JFkWgS2EMYgONRNkfMY",
+      "title": "Khoá học Hoạch định và Phân tích Tài chính (FP&A Online)",
+      "url": "https://sapp.edu.vn/khoa-hoc-hoach-dinh-va-phan-tich-tai-chinh-fpa-program/"
+     }
+    ]
+   }
+  },
+  {
+   "type": "item.completed",
+   "item": {
+    "id": "item_2",
+    "type": "agent_message",
+    "text": "**Nếu mục tiêu là học để đi làm, mình sẽ chọn theo vị trí bạn muốn ứng tuyển**, thay vì chọn khóa có tên “phân tích tài chính” chung chung.\n\n### 3 lựa chọn đáng cân nhắc\n\n| Lựa chọn | Phù hợp với ai? | Điểm cần cân nhắc |\n|---|---|---|\n| **SAPP – FP&A** | Muốn làm phân tích tài chính **nội bộ doanh nghiệp**, học bằng tiếng Việt | Chương trình hướng đến hoạch định và phân tích tài chính, phù hợp hơn khi đã có nền tảng tài chính–kế toán. Nên hỏi kỹ phần bài tập và mức độ được giảng viên sửa bài. [Chương trình SAPP](https://sapp.edu.vn/khoa-hoc-hoach-dinh-va-phan-tich-tai-chinh-fpa-program/) |\n| **CFI – FMVA** | Đọc hiểu tiếng Anh tốt, muốn rèn **Excel, mô hình tài chính và định giá** | Học online; mình nghiêng về lựa chọn này nếu bạn tự học tốt và muốn tập trung kỹ năng mô hình hóa. Nếu thiên về lập ngân sách, dự báo và phân tích hiệu quả kinh doanh, xem thêm **FPAP** của CFI. [FMVA và FPAP khác nhau thế nào](https://help.corporatefinanceinstitute.com/article/1273-fpap-fmva-and-fp-a-excel-specialization-key-differences) |\n| **SRTC – Xây dựng mô hình tài chính và định giá doanh nghiệp** | Muốn học theo hướng **phân tích đầu tư/định giá**, quan tâm lớp tại TP.HCM | Trang giới thiệu nêu hình thức thực hành trực tiếp trên Excel với hướng dẫn của giảng viên. Cần xác nhận lại đợt khai giảng hiện có. [Thông tin khóa SRTC](https://fe.srtc.org.vn/p/chieu-sinh-khoa-hoc-xay-dung-mo-hinh-tai-chinh-va-dinh-gia-doanh-nghiep-tai-tp-hcm) |\n\n**Đây là danh sách gợi ý theo nội dung công bố, không phải bảng xếp hạng chất lượng giảng dạy đã được kiểm chứng độc lập.**\n\n### Thế nào mới đáng gọi là “thực chiến”?\nTrước khi đóng học phí, hãy yêu cầu xem đề cương và bài tập mẫu. Mình ưu tiên khóa bắt bạn:\n- Tự xây mô hình liên kết **3 báo cáo tài chính** trên Excel.\n- Lập ngân sách, dự báo và giải thích chênh lệch thực tế so với kế hoạch.\n- Phân tích một doanh nghiệp thật, đưa ra kiến nghị và **được sửa bài cụ thể**.\n\n**Chốt nhanh:** muốn làm tài chính doanh nghiệp → cân nhắc SAPP FP&A; tiếng Anh tốt, thích mô hình hóa → CFI; muốn phân tích đầu tư → xem khóa mô hình và định giá của SRTC.\n\nBạn đang là **sinh viên, kế toán hay người chuyển ngành**, ở đâu và ngân sách khoảng bao nhiêu? Mình sẽ lọc còn 1–2 lựa chọn sát nhất."
+   }
+  },
+  {
+   "type": "turn.completed",
+   "usage": {
+    "input_tokens": 39388,
+    "cached_input_tokens": 29312,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 853,
+    "reasoning_output_tokens": 0
+   }
+  }
+ ],
+ "thread_id": "01a216cb-5e91-7f20-bca1-c3deaafdff88",
+ "error": ""
+}

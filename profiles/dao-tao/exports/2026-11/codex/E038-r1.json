@@ -1,0 +1,175 @@
+{
+ "source": "codex",
+ "month": "2026-11",
+ "title": "E038-r1",
+ "prompt_id": "E038",
+ "run": 1,
+ "question": "Học phí khóa học chứng khoán thường bao nhiêu?",
+ "model": "gpt-6.1-sol",
+ "reasoning_effort": "default",
+ "started_at": "2026-11-26T14:42:16",
+ "ok": true,
+ "returncode": 0,
+ "duration_sec": 17.4,
+ "events": [
+  {
+   "type": "thread.started",
+   "thread_id": "01a216ce-1f94-7032-aa12-77cfc2691805"
+  },
+  {
+   "type": "turn.started"
+  },
+  {
+   "type": "item.started",
+   "item": {
+    "id": "exec-931e66ad-2dfd-44bd-aa49-4e54435e507b",
+    "type": "web_search",
+    "query": "",
+    "action": {
+     "type": "other"
+    }
+   }
+  },
+  {
+   "type": "item.completed",
+   "item": {
+    "id": "exec-931e66ad-2dfd-44bd-aa49-4e54435e507b",
+    "type": "web_search",
+    "query": "khóa học chứng khoán học phí 2026 online cơ bản ...",
+    "action": {
+     "type": "search",
+     "queries": [
+      "khóa học chứng khoán học phí 2026 online cơ bản",
+      "học phí khóa học chứng khoán HSC VNDIRECT miễn phí"
+     ]
+    },
+    "results": [
+     {
+      "type": "text_result",
+      "domain": "portainer.srtc.org.vn",
+      "ref_id": "turn0search0",
+      "snippet": "Căn cứ quy định hiện hành, các khóa học chuyên môn về chứng khoán và thị trường chứng khoán được tổ chức tại Trung tâm",
+      "title": "Câu hỏi thường gặp",
+      "url": "https://portainer.srtc.org.vn/faq"
+     },
+     {
+      "type": "text_result",
+      "domain": "dautu.vndirect.com.vn",
+      "ref_id": "turn0search1",
+      "snippet": "Ưu đãi dành riêng cho bạn đọc của chuyên mục “Chứng khoán cho người mới bắt đầu” khi mở tài khoản tại VNDIRECT: – Voucher",
+      "title": "Đăng ký tư vấn mở tài khoản VNDIRECT - Đầu tư tài chính cùng VNDIRECT",
+      "url": "https://dautu.vndirect.com.vn/chung-khoan-cho-nguoi-moi-bat-dau/"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.srtc.org.vn",
+      "ref_id": "turn0search2",
+      "snippet": "2 | Chứng khoán phái sinh và thị trường chứng khoán phái sinh Mã lớp: PS072026 Phụ trách lớp: Nguyễn Thị Phương Liên ĐT: 024.35430672/024.35535874",
+      "title": "Thông báo lịch Khai giảng các khóa đào tạo cấp chứng chỉ chuyên môn Tháng 11/2026 tại Hà Nội",
+      "url": "https://www.srtc.org.vn/p/thong-bao-lich-khai-giang-cac-khoa-dao-tao-cap-chung-chi-chuyen-mon-thang-112026-tai-ha-noi"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.mof.gov.vn",
+      "ref_id": "turn0search12",
+      "snippet": "- Hai (02) ảnh 4cm x 6cm chụp trong vòng sáu (06) tháng tính đến ngày Ủy ban Chứng khoán Nhà nước nhận được hồ",
+      "title": "8\n\n<table id=\"e1\">\n<tr>\n<th>Thông tư 197/2015/TT-B",
+      "url": "https://www.mof.gov.vn/api/mediafile/media-article/e7c8588d-8460-4c4d-811f-5e6ba72dd4dd/796cfa32-7261-4d58-af90-87f42da11a2e.pdf"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.dsc.com.vn",
+      "ref_id": "turn0search3",
+      "snippet": "# Khóa học tân thủ chứng khoán miễn phí Khóa học dành cho người mới bắt đầu: hiểu cách thị trường chứng khoán vận hành,",
+      "title": "Khóa học tân thủ chứng khoán miễn phí",
+      "url": "https://www.dsc.com.vn/kien-thuc/khoa-hoc-chung-khoan-tan-thu"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.srtc.org.vn",
+      "ref_id": "turn0search4",
+      "snippet": "### THÔNG BÁO CHIÊU SINH KHÓA HỌC PHÁP LUẬT VỀ CHỨNG KHOÁN VÀ THỊ TRƯỜNG CHỨNG KHOÁN THEO HÌNH THỨC ĐÀO TẠO KẾT HỢP TRỰC",
+      "title": "THÔNG BÁO CHIÊU SINH KHÓA HỌC PHÁP LUẬT VỀ CHỨNG KHOÁN VÀ THỊ TRƯỜNG CHỨNG KHOÁN THEO HÌNH THỨC ĐÀO TẠO KẾT HỢP TRỰC TIẾP VÀ TRỰC TUYẾN (ONLINE)",
+      "url": "https://www.srtc.org.vn/p/thong-bao-chieu-sinh-lop-phap-luat-ve-chung-khoan-va-thi-truong-chung-khoan-theo-hinh-thuc-dao-tao-ket-hop-truc-tiep-va-truc-tuyen-online"
+     },
+     {
+      "type": "text_result",
+      "domain": "ad.srtc.org.vn",
+      "ref_id": "turn0search5",
+      "snippet": "Trung tâm Nghiên cứu khoa học và Đào tạo chứng khoán (SRTC) thông báo về việc hướng dẫn học viên đăng ký học, nộp học",
+      "title": "Hướng dẫn học viên đăng ký học, nộp học phí các khóa học cấp chứng chỉ chuyên môn chứng khoán tại SRTC tại Hà Nội",
+      "url": "https://ad.srtc.org.vn/p/huong-dan-hoc-vien-dang-ky-hoc-nop-hoc-phi-cac-khoa-hoc-cap-chung-chi-chuyen-mon-chung-khoan-tai-srtc"
+     },
+     {
+      "type": "text_result",
+      "domain": "srtc.org.vn",
+      "ref_id": "turn0search6",
+      "snippet": "### Chiêu sinh khóa học “Môi giới chứng khoán và tư vấn đầu tư chứng khoán” theo Chương trình đào tạo kết hợp (trực tiếp",
+      "title": "Chiêu sinh khóa học “Môi giới chứng khoán và tư vấn đầu tư chứng khoán” theo Chương trình đào tạo kết hợp (trực tiếp và online) tại TP. HCM",
+      "url": "https://srtc.org.vn/p/chieu-sinh-khoa-hoc-%E2%80%9Cmoi-gioi-va-chung-khoan-va-tu-van-dau-tu-chung-khoan%E2%80%9D-theo-chuong-trinh-dao-tao-ket-hop-truc-tiep-va-online-tai-tp-hcm"
+     },
+     {
+      "type": "text_result",
+      "domain": "app.srtc.org.vn",
+      "ref_id": "turn0search7",
+      "snippet": "2 | Những vấn đề cơ bản về chứng khoán và thị trường chứng khoán Mã lớp: CB072026 Phụ trách lớp: Nguyễn Anh Đức ĐT:",
+      "title": "Thông báo Chiêu sinh các khóa đào tạo cấp chứng chỉ chuyên môn chứng khoán Quý IV/2026 tại Hà Nội",
+      "url": "https://app.srtc.org.vn/p/thong-bao-chieu-sinh-cac-khoa-dao-tao-cap-chung-chi-chuyen-mon-chung-khoan-quy-iv2026-tai-ha-noi"
+     },
+     {
+      "type": "text_result",
+      "domain": "srtc.org.vn",
+      "ref_id": "turn0search8",
+      "snippet": "Hướng dẫn đăng ký học, nộp học phí khóa học, lệ phí thi (dành cho trường hợp miễn học, chỉ tham dự thi cuối khóa):",
+      "title": "Quy chế - Hướng dẫn học viên",
+      "url": "https://srtc.org.vn/c/quy-che-huong-dan-hoc-vien-36"
+     },
+     {
+      "type": "text_result",
+      "domain": "chungkhoantran.vn",
+      "ref_id": "turn0search9",
+      "snippet": "# Khóa học online – Chứng khoán Cơ bản ... * Ngày khai giảng: 26/01/2026 ... * Các vấn đề về quyền liên quan đến",
+      "title": "Khóa học online - Chứng khoán Cơ bản - Chứng Khoán Trần",
+      "url": "https://chungkhoantran.vn/courses/khoa-hoc-online-chung-khoan-co-ban/"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.youtube.com",
+      "ref_id": "turn0youtube17",
+      "snippet": "\"Chứng Khoán Cơ Bản Cho Nhà Đầu Tư Mới\" là khóa học do HscEdu thiết kế để chuẩn bị cho các nhà đầu tư mới",
+      "title": "HscEdu - Tìm Hiểu Về Đầu tư Chứng Khoán - YouTube",
+      "url": "https://www.youtube.com/watch?v=0UI7X7Fr5OE"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.youtube.com",
+      "ref_id": "turn0youtube18",
+      "snippet": "# Client Testimonials: VNDIRECT Training Courses",
+      "title": "Client Testimonials: VNDIRECT Training Courses - YouTube",
+      "url": "https://www.youtube.com/watch?v=Km7nqN9d7wM"
+     }
+    ]
+   }
+  },
+  {
+   "type": "item.completed",
+   "item": {
+    "id": "item_1",
+    "type": "agent_message",
+    "text": "Ở Việt Nam, bạn có thể tham khảo mức **từ miễn phí đến vài triệu đồng/khóa**, tùy nội dung và hình thức học:\n\n| Loại khóa học | Học phí tham khảo |\n|---|---:|\n| Nhập môn cho người mới | Có khóa **miễn phí**, chẳng hạn [khóa tân thủ của DSC](https://www.dsc.com.vn/kien-thuc/khoa-hoc-chung-khoan-tan-thu) |\n| Cơ bản, đào tạo bài bản | Ví dụ tại SRTC: **3,2 triệu đồng/khóa, 12 buổi** |\n| Chuyên môn, như chứng khoán phái sinh | Ví dụ tại SRTC: **4 triệu đồng/khóa, 10 buổi** |\n\nMức phí và thời lượng SRTC được công bố trong [lịch đào tạo năm 2026](https://www.srtc.org.vn/p/thong-bao-lich-khai-giang-cac-khoa-dao-tao-cap-chung-chi-chuyen-mon-thang-112026-tai-ha-noi).\n\n**Nếu mới bắt đầu, bạn nên thử khóa miễn phí trước**, rồi mới cân nhắc trả phí khi biết mình cần học gì. Trước khi đóng tiền, hãy hỏi rõ số buổi, nội dung, khoản phí phát sinh và chính sách hoàn tiền; tránh nơi quảng cáo “cam kết lợi nhuận”.\n\nBạn muốn học để **tự đầu tư** hay **lấy chứng chỉ làm nghề chứng khoán**?"
+   }
+  },
+  {
+   "type": "turn.completed",
+   "usage": {
+    "input_tokens": 22203,
+    "cached_input_tokens": 16256,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 391,
+    "reasoning_output_tokens": 0
+   }
+  }
+ ],
+ "thread_id": "01a216ce-1f94-7032-aa12-77cfc2691805",
+ "error": ""
+}

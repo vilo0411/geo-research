@@ -1,0 +1,167 @@
+{
+ "source": "codex",
+ "month": "2026-11",
+ "title": "E029-r3",
+ "prompt_id": "E029",
+ "run": 3,
+ "question": "Muốn làm môi giới chứng khoán cần học gì?",
+ "model": "gpt-6.1-sol",
+ "reasoning_effort": "default",
+ "started_at": "2026-11-26T14:37:42",
+ "ok": true,
+ "returncode": 0,
+ "duration_sec": 27.0,
+ "events": [
+  {
+   "type": "thread.started",
+   "thread_id": "01a216c9-efe5-7e40-b089-296ac92aa686"
+  },
+  {
+   "type": "turn.started"
+  },
+  {
+   "type": "item.started",
+   "item": {
+    "id": "exec-f880ccc3-bf67-4ffe-bfb7-676aa744d5d0",
+    "type": "web_search",
+    "query": "",
+    "action": {
+     "type": "other"
+    }
+   }
+  },
+  {
+   "type": "item.completed",
+   "item": {
+    "id": "exec-f880ccc3-bf67-4ffe-bfb7-676aa744d5d0",
+    "type": "web_search",
+    "query": "site.sapp.edu.vn môi giới chứng khoán học ngành gì kỹ năng ...",
+    "action": {
+     "type": "search",
+     "queries": [
+      "site.sapp.edu.vn môi giới chứng khoán học ngành gì kỹ năng",
+      "site.ssc.gov.vn chứng chỉ hành nghề môi giới chứng khoán điều kiện bằng đại học chứng chỉ chuyên môn"
+     ]
+    },
+    "results": [
+     {
+      "type": "text_result",
+      "domain": "ssc.gov.vn",
+      "ref_id": "turn0search0",
+      "snippet": "b) Có trình độ từ đại học trở lên; ... - Ngoài ra, điều kiện cấp chứng chỉ hành nghề quản lý quỹ tại khoản",
+      "title": "Chi tiết tin - Ủy ban Chứng khoán Nhà nước",
+      "url": "https://ssc.gov.vn/webcenter/portal/ubck/pages_r/l/chitit?dDocName=APPSSCGOVVN1620163293"
+     },
+     {
+      "type": "text_result",
+      "domain": "ssc.mof.gov.vn",
+      "ref_id": "turn0search12",
+      "snippet": "Chứng chỉ hành nghề Môi giới chứng khoán được cấp cho cá nhân đáp ứng điều kiện sau đây: ... b) Có trình độ từ",
+      "title": "7. **Kinh nghiệm làm việc trong lĩnh vực tài chính, ngân hàng** là thời gian làm việc tại các bộ phận tài chính, kế toán, đầu tư trong các doanh nghiệp, đơn vị, tổ chức không hoạt động trong các lĩnh vực tài chính, ngân hàng, bảo hiểm, chứng khoán, kiểm toán hoặc tại các bộ phận nghiệp vụ kinh doanh, tài chính kế toán trong các doanh nghiệp, đơn vị, tổ chức hoạt động trong các lĩnh vực tài chính, ngân hàng, bảo hiểm, chứng khoán, kiểm toán.",
+      "url": "https://ssc.mof.gov.vn/webcenter/contentattachfile/idcplg?IdcService=GET_FILE&IsAttachment=1&Rendition=Th%C3%B4ng+t%C6%B0+197&allowInterrupt=1&dDocName=APPSSCGOVVN162099436&dID=87381&filename=QLKD+-+Thong+tu+197-2015.PDF"
+     },
+     {
+      "type": "text_result",
+      "domain": "ssc.gov.vn",
+      "ref_id": "turn0search1",
+      "snippet": "b) Có trình độ từ đại học trở lên; ... Cá nhân có chứng chỉ hành nghề chứng k hoán hợp pháp ở nước ngoài",
+      "title": "Hỏi - Đáp pháp luật || Điều kiện để được cấp chứng chỉ hành nghề môi giới chứng khoán (Nghị định 86/2016/NĐ-CP) (03/03/2017)",
+      "url": "https://ssc.gov.vn/webcenter/portal/ubck/pages_r/l/chitit?dDocName=APPSSCGOVVN162109919"
+     },
+     {
+      "type": "text_result",
+      "domain": "ssc.gov.vn",
+      "ref_id": "turn0search13",
+      "snippet": "Chính phủ quy định chi tiết việc tất toán tài sản của khách hàng quy định tại điểm b khoản 3 Điều 95 của Luật",
+      "title": "CÔNG BÁO/Số 533 + 534/Ngày 18-3-2025　　　　　　　　　　　　　　　　　69",
+      "url": "https://ssc.gov.vn/cs/idcplg?IdcService=GET_FILE&allowInterrupt=1&dDocName=APPSSCGOVVN1620154057&dID=159947&filename=VBHN+Luat+CK+54+va+56.pdf"
+     },
+     {
+      "type": "text_result",
+      "domain": "dichvucong.mof.gov.vn",
+      "ref_id": "turn0search2",
+      "snippet": "1)+ Giấy đề nghị; + Bản thông tin cá nhân của người đề nghị cấp chứng chỉ hành nghề chứng khoán; + Phiếu lý lịch",
+      "title": "THỦ TỤC HÀNH CHÍNH - Bộ Tài Chính",
+      "url": "https://dichvucong.mof.gov.vn/web/guest/dichvucong/-/dvc/thutuchanhchinh/1105406.html?_dichvucong_WAR_bytedvcportlet_cur=1&_dichvucong_WAR_bytedvcportlet_delta=75&_dichvucong_WAR_bytedvcportlet_mvcPath=%2Fhtml%2Fdvc%2Fportlet%2Fdichvucong%2Fxem_thutuc.jsp&_dichvucong_WAR_bytedvcportlet_tthcId=1113148"
+     },
+     {
+      "type": "text_result",
+      "domain": "congbaocdn.chinhphu.vn",
+      "ref_id": "turn0search14",
+      "snippet": "- Loại chứng chỉ hành nghề chứng khoán: Môi giới chứng khoán; phân tích tài ... | Loại Chứng chỉ chuyên môn | | ---",
+      "title": "Ký bởi: CÔNG BÁO NƯỚC CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM",
+      "url": "https://congbaocdn.chinhphu.vn/180507251028987904/2026/5/15/469471-1778664588_v1_1778838053_signed.pdf"
+     },
+     {
+      "type": "text_result",
+      "domain": "vanban.org",
+      "ref_id": "turn0search3",
+      "snippet": "Chứng chỉ hành nghề môi giới chứng khoán được cấp cho cá nhân đáp ứng các điều kiện sau đây: ... d) Bằng tốt nghiệp",
+      "title": "Nghị định 155/2020/NĐ-CP: Quy định chi tiết thi hành một số điều của Luật Chứng khoán (sửa đổi 2025)",
+      "url": "https://vanban.org/van-ban/nghi-dinh-155-2020-nd-cp-luat-chung-khoan"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.ssc.gov.vn",
+      "ref_id": "turn0search15",
+      "snippet": "Sau khi nhận được quyết định thu hồi giấy chứng nhận đăng ký hoạt động văn phòng đại diện do Ủy ban Chứng khoán Nhà",
+      "title": "146\n\nluật Việt Nam;\n\nb) Bản chính giấy chứng nhận",
+      "url": "https://www.ssc.gov.vn/webcenter/contentattachfile/idcplg?IdcService=GET_FILE&IsAttachment=1&Rendition=D%E1%BB%B1+th%E1%BA%A3o+Ngh%E1%BB%8B+%C4%91%E1%BB%8Bnh&allowInterrupt=1&dDocName=APPSSCGOVVN162132604&dID=99140&filename=Du+thao+Nghi+dinh+huong+dan+LCK.pdf"
+     },
+     {
+      "type": "text_result",
+      "domain": "baochinhphu.vn",
+      "ref_id": "turn0search4",
+      "snippet": "Các khóa học cấp chứng chỉ chuyên môn về chứng khoán bao gồm: a) Khóa học Những vấn đề cơ bản về chứng khoán và",
+      "title": "Quy định mới về chứng chỉ hành nghề chứng khoán",
+      "url": "https://baochinhphu.vn/quy-dinh-moi-ve-chung-chi-hanh-nghe-chung-khoan-102260108161408783.htm"
+     },
+     {
+      "type": "text_result",
+      "domain": "ssc.gov.vn",
+      "ref_id": "turn0search16",
+      "snippet": "b) Bản thông tin cá nhân của người đề nghị cấp chứng chỉ hành nghề chứng khoán (theo mẫu quy định tại Phụ lục số",
+      "title": "**Điều 5. Hồ sơ, thủ tục cấp chứng chỉ hành nghề chứng khoán**⁵",
+      "url": "https://ssc.gov.vn/webcenter/contentattachfile/idcplg?IdcService=GET_FILE&IsAttachment=1&Rendition=19%2FVBHN-BTC&dDocName=APPSSCGOVVN162088035&dID=86092&filename=So+19+VBHN-BTC.+Quy+che+hanh+nghe+chung+khoan.pdf"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.youtube.com",
+      "ref_id": "turn0youtube17",
+      "snippet": "By: SAPP Academy - Học viện đào tạo CFA (3670 followers) ... Hẳn là nó không còn quá xa lạ với các bạn sinh viên",
+      "title": "Trải Nghiệm Một Ngày Làm Broker Tại BVSC - YouTube",
+      "url": "https://www.youtube.com/watch?v=HU5UtZAGUQ4"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.youtube.com",
+      "ref_id": "turn0youtube18",
+      "snippet": "Khi thị trường chứng khoán liên tiếp đạt mốc tăng trưởng kỷ lục trong những năm gần đây, Broker - Tư vấn đầu tư cũng",
+      "title": "120 Phút Hiểu Hết Về Nghề Tư Vấn Đầu Tư Tại BVSC - YouTube",
+      "url": "https://www.youtube.com/watch?v=0gy3VOcsKWo"
+     }
+    ]
+   }
+  },
+  {
+   "type": "item.completed",
+   "item": {
+    "id": "item_1",
+    "type": "agent_message",
+    "text": "Muốn làm **môi giới chứng khoán**, bạn cần học cả **tài chính – đầu tư** lẫn **kỹ năng tìm kiếm, tư vấn và chăm sóc khách hàng**, chứ không chỉ biết chọn cổ phiếu.\n\n### 1. Nên học ngành gì?\nNhững ngành phù hợp nhất:\n- **Tài chính – ngân hàng**, ưu tiên chuyên ngành chứng khoán hoặc đầu tư.\n- **Kế toán – kiểm toán** để có nền tảng đọc báo cáo tài chính.\n- **Kinh tế, quản trị kinh doanh** cũng phù hợp nếu bổ sung kiến thức đầu tư.\n\nKhông nhất thiết phải tốt nghiệp đúng ngành chứng khoán mới theo nghề.\n\n### 2. Cần học những kiến thức nào?\n- **Thị trường và giao dịch:** cổ phiếu, trái phiếu, quỹ, cách đặt lệnh, phí giao dịch, ký quỹ và rủi ro.\n- **Phân tích doanh nghiệp:** đọc báo cáo tài chính, đánh giá lợi nhuận, dòng tiền, nợ và định giá cổ phiếu.\n- **Kinh tế vĩ mô:** lãi suất, tỷ giá, lạm phát tác động thế nào đến doanh nghiệp.\n- **Quản trị rủi ro:** phân bổ danh mục và tư vấn phù hợp với khả năng chịu lỗ của khách.\n- **Pháp luật và đạo đức nghề nghiệp:** bảo mật thông tin, tránh xung đột lợi ích, không hứa hẹn lợi nhuận.\n\n### 3. Cần chứng chỉ gì tại Việt Nam?\nĐể được cấp **chứng chỉ hành nghề môi giới chứng khoán**, các điều kiện gồm trình độ **đại học trở lên**, chuyên môn về chứng khoán và đạt kỳ thi sát hạch, cùng các điều kiện pháp lý khác. [Nguồn: Bộ Tài chính](https://dichvucong.mof.gov.vn/web/guest/dichvucong/-/dvc/thutuchanhchinh/1105406.html?_dichvucong_WAR_bytedvcportlet_tthcId=1113148)\n\nCác nội dung chuyên môn cần tìm hiểu gồm:\n1. Những vấn đề cơ bản về chứng khoán và thị trường chứng khoán.\n2. Pháp luật về chứng khoán và thị trường chứng khoán.\n3. Phân tích và đầu tư chứng khoán.\n4. Môi giới chứng khoán và tư vấn đầu tư chứng khoán.  \n[Nguồn: Ủy ban Chứng khoán Nhà nước](https://ssc.gov.vn/webcenter/portal/ubck/pages_r/l/chitit?dDocName=APPSSCGOVVN1620163293)\n\n**Chứng chỉ hoàn thành khóa học không đồng nghĩa với chứng chỉ hành nghề.**\n\n### 4. Kỹ năng rất quan trọng\n- Tìm kiếm khách hàng, giao tiếp và xây dựng lòng tin.\n- Giải thích cơ hội **và rủi ro** dễ hiểu.\n- Excel, viết báo cáo ngắn, thuyết trình; tiếng Anh là lợi thế.\n- Chịu áp lực doanh số và xử lý cảm xúc khi thị trường giảm.\n\n**Cách bắt đầu thực tế:** học nền tảng → tập đọc báo cáo tài chính và viết nhận định → tìm vị trí thực tập tại công ty chứng khoán → học, thi các chứng chỉ phù hợp. Không cần bỏ tiền giao dịch thật để bắt đầu học.\n\nBạn đang học cấp 3, đại học hay đã đi làm rồi? Mình có thể gợi ý lộ trình sát với bạn hơn."
+   }
+  },
+  {
+   "type": "turn.completed",
+   "usage": {
+    "input_tokens": 22094,
+    "cached_input_tokens": 16256,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 858,
+    "reasoning_output_tokens": 21
+   }
+  }
+ ],
+ "thread_id": "01a216c9-efe5-7e40-b089-296ac92aa686",
+ "error": ""
+}

@@ -1,0 +1,426 @@
+{
+ "source": "codex",
+ "month": "2026-11",
+ "title": "E021-r2",
+ "prompt_id": "E021",
+ "run": 2,
+ "question": "Có khóa học định giá cổ phiếu nào cho nhà đầu tư cá nhân không?",
+ "model": "gpt-6.1-sol",
+ "reasoning_effort": "default",
+ "started_at": "2026-11-26T14:34:12",
+ "ok": true,
+ "returncode": 0,
+ "duration_sec": 28.2,
+ "events": [
+  {
+   "type": "thread.started",
+   "thread_id": "01a216c6-bb2d-7441-b90a-9407ee2adfbb"
+  },
+  {
+   "type": "turn.started"
+  },
+  {
+   "type": "item.started",
+   "item": {
+    "id": "exec-718d74c9-9dcd-4519-a905-d3aef8fab501",
+    "type": "web_search",
+    "query": "",
+    "action": {
+     "type": "other"
+    }
+   }
+  },
+  {
+   "type": "item.completed",
+   "item": {
+    "id": "exec-718d74c9-9dcd-4519-a905-d3aef8fab501",
+    "type": "web_search",
+    "query": "khóa học định giá cổ phiếu nhà đầu tư cá nhân CFA SAPP FTMS online ...",
+    "action": {
+     "type": "search",
+     "queries": [
+      "khóa học định giá cổ phiếu nhà đầu tư cá nhân CFA SAPP FTMS online",
+      "site.takeprofit.vn khóa học định giá cổ phiếu",
+      "site.ssi.com.vn đào tạo định giá cổ phiếu khóa học"
+     ]
+    },
+    "results": [
+     {
+      "type": "text_result",
+      "domain": "sapp.edu.vn",
+      "ref_id": "turn0search0",
+      "snippet": "Đào tạo và định hình ngành Phân tích – Tài chính – Đầu tư ... * Tham gia bài kiểm tra đánh giá năng lực",
+      "title": "Khoá học CFA Online",
+      "url": "https://sapp.edu.vn/khoa-hoc-cfa-online/"
+     },
+     {
+      "type": "text_result",
+      "domain": "page.sapp.edu.vn",
+      "ref_id": "turn0search12",
+      "snippet": "7 KHÓA HỌC CFA ... Tại SAPP, mỗi học viên sẽ có lộ trình học tập chuyên biệt, cá nhân hoá dựa trên khung năng",
+      "title": "Brochure CFA-superfinal",
+      "url": "https://page.sapp.edu.vn/hubfs/%5BSAPP%20Academy%5D%20Brochure%20CFA%20.pdf"
+     },
+     {
+      "type": "text_result",
+      "domain": "new.ftmsglobal.edu.vn",
+      "ref_id": "turn0search1",
+      "snippet": "* Khóa học trực tuyến: Đối với những học viên bận rộn, FTMS cung cấp các khóa học trực tuyến, cho phép bạn học mọi",
+      "title": "Tổng Quan Về CFA",
+      "url": "https://new.ftmsglobal.edu.vn/khoa-hoc-cfa"
+     },
+     {
+      "type": "text_result",
+      "domain": "learning.dhe.edu.vn",
+      "ref_id": "turn0search2",
+      "snippet": "## Giới thiệu khóa học ... 4 Phương pháp \"ĐỊNH GIÁ\" chuẩn quốc tế CFA. ... Công thức đầu tư dành riêng cho các nhà",
+      "title": "ĐỊNH GIÁ CỔ PHIẾU CHUYÊN SÂU",
+      "url": "https://learning.dhe.edu.vn/dinh-gia-co-phieu-chuyen-sau"
+     },
+     {
+      "type": "text_result",
+      "domain": "sapp.edu.vn",
+      "ref_id": "turn0search3",
+      "snippet": "### Áp dụng khi đăng ký bất kỳ khóa học CFA online/offline/ hybrid tại SAPP ... Là bước cuối cùng nhưng cũng là bước quan",
+      "title": "Workshop Tư duy đầu tư thực tế: Từ phân tích đến quyết định đúng",
+      "url": "https://sapp.edu.vn/su-kien-cfa/workshop-tu-duy-dau-tu-thuc-te-tu-phan-tich-den-quyet-dinh-dung/"
+     },
+     {
+      "type": "text_result",
+      "domain": "cse.ctu.edu.vn",
+      "ref_id": "turn0search13",
+      "snippet": "Nhằm đáp ứng nhu cầu kinh doanh chứng khoán của quí đơn vị, cá nhân mới gia nhập thị trường chứng khoán và chưa hiểu",
+      "title": "TRƯỜNG ĐẠI HỌC CẦN THƠ",
+      "url": "https://cse.ctu.edu.vn/images/upload/tttv/2025/MoTaCacKhoa/CN/CN_III2_PTDTCK.pdf"
+     },
+     {
+      "type": "text_result",
+      "domain": "frontend.wildlifeatrisk.org",
+      "ref_id": "turn0search4",
+      "snippet": "Dưới đây là lý do mà bạn nên học CFA Online tại FTMS ... Các khóa học CFA online thường đi kèm với tài liệu",
+      "title": "Học CFA Online",
+      "url": "https://frontend.wildlifeatrisk.org/hoc-cfa-online"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.ssi.com.vn",
+      "ref_id": "turn0search14",
+      "snippet": "SSI cung cấp những khóa đào tạo cho nhân viên kể từ khi mới gia nhập, bởi SSI hiểu rằng thời điểm khởi đầu hành",
+      "title": "SSI cung cấp những khóa đào tạo cho nhân viên kể từ khi mới gia nhập, bởi SSI hiểu rằng thời điểm khởi đầu hành trình tại SSI chính là thời điểm nhân viên cần sự đào tạo, hướng dẫn sát sao nhất cả về chuyên môn lẫn những hiểu biết về Công ty. Công ty cũng tổ chức những khóa đào tạo cho nhiều phân khúc đối tượng riêng rẽ, không chỉ nhằm trang bị những kiến thức, kinh nghiệm cần thiết mà còn truyền cảm hứng để nhân viên tiếp thêm động lực nâng cao hiệu quả công việc. Các chứng chỉ hành nghề bắt buộc theo quy định của UBCKNN, hoặc các chứng chỉ chuyên môn như CFA, ACCA cũng được công ty tạo điều kiện để nhân viên đạt được.",
+      "url": "https://www.ssi.com.vn/upload/file/52ab3e4d-d18f-49bf-81c9-634fd0e5aece.pdf"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.ssi.com.vn",
+      "ref_id": "turn0search5",
+      "snippet": "Công ty Cổ phần Chứng khoán SSI chính thức ra mắt chương trình khuyến mại đặc biệt “SSI BACK TO MARKET – TRỞ LẠI “CHỨNG”",
+      "title": "“BACK TO MARKET” - TRỞ LẠI “CHỨNG” TRƯỜNG CÙNG SSI",
+      "url": "https://www.ssi.com.vn/tin-tuc/tin-tuc-su-kien-ssi/%E2%80%9Cback-to-market%E2%80%9D-tro-lai-%E2%80%9Cchung%E2%80%9D-truong-cung-ssi"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.ssi.com.vn",
+      "ref_id": "turn0search6",
+      "snippet": "Giới thiệu về sản phẩm của SSI: Cổ phiếu Mô tả khóa học ... Đối với hoạt động đầu tư chứng khoán, nguồn thông tin",
+      "title": "KIẾN THỨC TỔNG QUAN",
+      "url": "https://www.ssi.com.vn/khach-hang-ca-nhan/trung-tam-kien-thuc/kien-thuc-tong-quan"
+     },
+     {
+      "type": "text_result",
+      "domain": "page.sapp.edu.vn",
+      "ref_id": "turn0search15",
+      "snippet": "SAPP Academy - Đối tác đào tạo chính thức cấp độ Vàng của ACCA, là Học viện dẫn đầu trong lĩnh vực đào tạo kế",
+      "title": "GIỚI THIỆU  \nVỀ SAPP ACADEMY\n\nSAPP Academy - Đối t",
+      "url": "https://page.sapp.edu.vn/hubfs/T%C3%A0i%20li%E1%BB%87u%20CFA%20Level%201/B%E1%BB%99%20t%E1%BB%AB%20%C4%91i%E1%BB%83n%20CFA%202019/T%E1%BB%AB%20%C4%91i%E1%BB%83n%20Economics%20CFA.pdf"
+     },
+     {
+      "type": "text_result",
+      "domain": "fidt.vn",
+      "ref_id": "turn0search7",
+      "snippet": "*Học phí chưa bao gồm lệ phí Kỳ thi Đánh Giá Năng Lực Nhà Hoạch Định Tài Chính Cá Nhân của VFCA ... * Đầu",
+      "title": "FIDT Wealth Learning - Khoá học Hoạch định Tài chính Cá nhân",
+      "url": "https://fidt.vn/wealth-learning/?role=customer"
+     },
+     {
+      "type": "text_result",
+      "domain": "sapp.edu.vn",
+      "ref_id": "turn0search8",
+      "snippet": "Cụ thể bạn áp dụng các kỹ năng đã học được để xây dựng danh mục đầu tư ảo bao gồm cổ phiếu và ETF",
+      "title": "Điểm danh Top 5 khóa học Chứng khoán bằng tiếng Anh",
+      "url": "https://sapp.edu.vn/bai-viet-cfa/top-5-khoa-hoc-chung-khoan-dieu-kien-cap-chung-chi-hanh-nghe-chung-khoan/"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.techprofit.vn",
+      "ref_id": "turn0search9",
+      "snippet": "dịch vụ techprofit ... Phân tích cổ phiếu ... Đây là khóa học về phân tích kỹ thuật đúng không?",
+      "title": "F.A.Q: Hỏi đáp về sản phẩm - Takeprofit",
+      "url": "https://www.techprofit.vn/faq"
+     },
+     {
+      "type": "text_result",
+      "domain": "sapp.edu.vn",
+      "ref_id": "turn0search10",
+      "snippet": "Qua đó, học viên sẽ hiểu chi tiết về cách thức nhà đầu tư phân tích, đưa ra định giá khi xác định cổ phiếu",
+      "title": "Equity Investment CFA - Học cách đầu tư cổ phiếu hiệu quả",
+      "url": "https://sapp.edu.vn/bai-viet-cfa/equity-investment-cfa/"
+     },
+     {
+      "type": "text_result",
+      "domain": "takeprofit.com",
+      "ref_id": "turn0search11",
+      "snippet": "Hướng dẫn từng bước và bài hướng dẫn giúp bạn tận dụng tối đa mọi công cụ của TakeProfit. ... Độ trễ đầu cuối của",
+      "title": "Trung tâm hỗ trợ giao dịch — Biểu đồ, cảnh báo & chỉ báo | TakeProfit",
+      "url": "https://takeprofit.com/vi/support"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.ssi.com.vn",
+      "ref_id": "turn0search16",
+      "snippet": "PHẦN 4 - ĐÁNH GIÁ TÁC ĐỘNG CỦA SSI LIÊN QUAN TỚI PHÁT TRIỂN BỀN VỮNG ... Triết lý đào tạo mà SSI luôn theo",
+      "title": "PHẦN 4 - ĐÁNH GIÁ TÁC ĐỘNG CỦA SSI LIÊN QUAN TỚI PHÁT TRIỂN BỀN VỮNG",
+      "url": "https://www.ssi.com.vn/upload/files/IR/Reports/SSI_BCPTBV2024_VN.pdf"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.fpts.com.vn",
+      "ref_id": "turn0search17",
+      "snippet": "Chuỗi chương trình đã nhận được những phản hồi tích cực và đánh giá cao của đông đảo nhà đầu tư khi cung cấp những",
+      "title": "TIỀM NĂNG NỘI TẠI NHÂN SỰ (tiếp theo)",
+      "url": "https://www.fpts.com.vn/FileStore2/File/2023/03/31/20230330_20230330_-_VCI_-_BCTN_Nam_2022.pdf"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.youtube.com",
+      "ref_id": "turn0youtube18",
+      "snippet": "✔️ Các khóa học phân tích kỹ thuật, phân tích cơ bản chuyên sâu: Trading Mastery và Let Profit Run ... ✔️ Các kênh tin",
+      "title": "Đầu tư chứng khoán cùng Take Profit | Chia sẻ giá trị - Kiến tạo thành công - YouTube",
+      "url": "https://www.youtube.com/watch?v=LrWy86b7o3Q"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.youtube.com",
+      "ref_id": "turn0youtube19",
+      "snippet": "By: SAPP Academy - Học viện đào tạo CFA (3470 followers) ... 👉 Workshop: Tư duy đầu tư thực tế - Từ phân tích đến",
+      "title": "Workshop Tư duy đầu tư thực tế: Từ phân tích đến quyết định đúng - YouTube",
+      "url": "https://www.youtube.com/watch?v=j5Gj1mhqo8I"
+     }
+    ]
+   }
+  },
+  {
+   "type": "item.started",
+   "item": {
+    "id": "exec-14dd0661-b976-4df3-91f7-24bb18556ff4",
+    "type": "web_search",
+    "query": "",
+    "action": {
+     "type": "other"
+    }
+   }
+  },
+  {
+   "type": "item.completed",
+   "item": {
+    "id": "exec-14dd0661-b976-4df3-91f7-24bb18556ff4",
+    "type": "web_search",
+    "query": "site.damodaran.com online valuation class free ...",
+    "action": {
+     "type": "search",
+     "queries": [
+      "site.damodaran.com online valuation class free",
+      "site.cfa.edu.vn định giá cổ phiếu khóa học nhà đầu tư",
+      "site.govalue.vn khóa học đầu tư định giá"
+     ]
+    },
+    "results": [
+     {
+      "type": "text_result",
+      "domain": "wallstreetreadinglist.com",
+      "ref_id": "turn1search0",
+      "snippet": "# Damodaran's Free Online Valuation and Corporate Finance Classes ... Short-format video versions of Damodaran's NYU MBA classes in valuation and corporate finance, with slides",
+      "title": "Damodaran's Free Online Valuation and Corporate Finance Classes | Damodaran | Wall Street Reading List",
+      "url": "https://wallstreetreadinglist.com/research/damodarans-free-online-valuation-and-corporate-finance-classes"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.firstprinciplesschool.com",
+      "ref_id": "turn1search1",
+      "snippet": "Wall Street calls Damodaran the Dean of Valuation; he posts his entire NYU course, spreadsheets and data free every single year. ... * Course site",
+      "title": "Valuation — Aswath Damodaran · First Principles School",
+      "url": "https://www.firstprinciplesschool.com/title/valuation"
+     },
+     {
+      "type": "text_result",
+      "domain": "pages.stern.nyu.edu",
+      "ref_id": "turn1search2",
+      "snippet": "It is about valuation in all its many forms and I hope that by the end of this class, you can value just about anything",
+      "title": "Valuation Class: Home Page",
+      "url": "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/equity.html"
+     },
+     {
+      "type": "text_result",
+      "domain": "govalue.vn",
+      "ref_id": "turn1search3",
+      "snippet": "“Mình hài lòng về khóa học đầu tư giá trị của GV, cảm thấy xứng đáng với số tiền và thời gian dành ra để",
+      "title": "GoValue - Cộng đồng Đầu tư giá trị",
+      "url": "https://govalue.vn/"
+     },
+     {
+      "type": "text_result",
+      "domain": "pages.stern.nyu.edu",
+      "ref_id": "turn1search4",
+      "snippet": "Class | Description | Online resources Valuation (Full Semester MBA class: Spring 2027) | This is a class about the valuation of businesses - publicly",
+      "title": "Regular Class List",
+      "url": "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/regularclass.htm"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.accountra.eu",
+      "ref_id": "turn1search5",
+      "snippet": "# Aswath Damodaran: Corporate Finance & Valuation (NYU Stern) Free NYU Stern classes by Aswath Damodaran: recorded lectures in corporate finance and valuation, with slides,",
+      "title": "Aswath Damodaran: Corporate Finance & Valuation (NYU Stern)",
+      "url": "https://www.accountra.eu/courses/nyu-stern-damodaran-online"
+     },
+     {
+      "type": "text_result",
+      "domain": "pages.stern.nyu.edu",
+      "ref_id": "turn1search12",
+      "snippet": "<td>Valuation (Online Free)</td> ... <td>https://execed.stern.nyu.edu/products/advanced-valuation-with-aswath-damodaran</td>",
+      "title": "Teaching2024",
+      "url": "https://pages.stern.nyu.edu/~adamodar/pdfiles/blog/Teaching2024.pdf"
+     },
+     {
+      "type": "text_result",
+      "domain": "becomeaninvestor.org",
+      "ref_id": "turn1search6",
+      "snippet": "NYU Stern Professor Aswath Damodaran has open-sourced a huge amount of material from the classes he teaches on introductory investing, finance, and valuation. ... *",
+      "title": "Foundational Resources",
+      "url": "https://becomeaninvestor.org/foundational-resources"
+     },
+     {
+      "type": "text_result",
+      "domain": "pages.stern.nyu.edu",
+      "ref_id": "turn1search7",
+      "snippet": "Accounting | This is my version of an accounting class, designed to take the minimal amounts I know about acccounting and use that to create",
+      "title": "Online Classes",
+      "url": "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/onlineclass.htm"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.youtube.com",
+      "ref_id": "turn1youtube13",
+      "snippet": "By: Aswath Damodaran (1010000 followers) ... This is a short introduction to the valuation class that I teach at Stern and it lays out the",
+      "title": "Valuation: A Preview - YouTube",
+      "url": "https://www.youtube.com/watch?v=LYGYvN5LUbA"
+     },
+     {
+      "type": "text_result",
+      "domain": "coursya.com",
+      "ref_id": "turn1search8",
+      "snippet": "This free online valuation course with Aswath Damodaran breaks business valuation into a sequence of manageable topics.",
+      "title": "Business Valuation: Free Online Course – Coursya",
+      "url": "https://coursya.com/courses/free-aswath-damodaran-business-valuation-online/"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.meridiancapmarkets.com",
+      "ref_id": "turn1search9",
+      "snippet": "Site Free Damodaran Online NYU Stern A treasure chest: free valuation spreadsheets, current industry datasets and the full valuation class, all downloadable.",
+      "title": "Meridian Learn -- The best books, resources & podcasts to master M&A, capital markets & investing",
+      "url": "https://www.meridiancapmarkets.com/learn"
+     },
+     {
+      "type": "text_result",
+      "domain": "aswathdamodaran.blogspot.com",
+      "ref_id": "turn1search10",
+      "snippet": "Rather than use case studies and abstractions, this class is built around valuing businesses in real time, and the companies that hit the news during",
+      "title": "Musings on Markets: The School Bell Rings: Time for Class!",
+      "url": "https://aswathdamodaran.blogspot.com/2024/01/the-school-bell-rings-time-for-class.html"
+     },
+     {
+      "type": "text_result",
+      "domain": "sikhami.com",
+      "ref_id": "turn1search11",
+      "snippet": "The full Spring 2025 undergraduate valuation class of Aswath Damodaran, the \"dean of valuation\", recorded at NYU Stern. ... These are the free, official videos",
+      "title": "Valuation (Aswath Damodaran, NYU Stern, Spring 2025) | Online course on Sikhami",
+      "url": "https://sikhami.com/course/UQ9AN63shhqqEaGd1O3S"
+     },
+     {
+      "type": "text_result",
+      "domain": "pages.stern.nyu.edu",
+      "ref_id": "turn1search14",
+      "snippet": "As with corporate finance, you can take an online version of the valuation class, with twenty six shorter (15-minute) sessions, for free, with no certification,",
+      "title": "TeachingSpr22",
+      "url": "https://pages.stern.nyu.edu/~adamodar/pdfiles/blog/TeachingSpr22.pdf"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.youtube.com",
+      "ref_id": "turn1youtube15",
+      "snippet": "By: Aswath Damodaran (1010000 followers) ... In the last part of the session, we look at relative valuation, where we value an asset by looking",
+      "title": "Session 5 (of 42): Valuation - The Basics - YouTube",
+      "url": "https://www.youtube.com/watch?v=coS6TXtKfV0"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.borsaitaliana.it",
+      "ref_id": "turn1search16",
+      "snippet": "Damodaran ... 3 months free access to IMAA e-library ... Online virtual classroom access provided by IMAA. Valuation with Prof.",
+      "title": "Valuation with Prof.",
+      "url": "https://www.borsaitaliana.it/borsaitaliana/academy/corsi-open/brochure-valuation-2022.en.pdf"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.psc.state.fl.us",
+      "ref_id": "turn1search17",
+      "snippet": "Homepage header with the Damodaran Online logo (blue rising chart over an open book) and the wordmark “Damodaran ONLINE.” ... My name is Aswath Damodaran,",
+      "title": "Damodaran Online: Home Page for Aswath Damodaran",
+      "url": "https://www.psc.state.fl.us/library/filings/2023/05288-2023/Support/Exhibit%20156/Staff%20156%20Attachment%204%20-%20PGS%20POD%20No.%201%20-%20OPCRESP-POD1d-000004-000539%20Garrett%20Workpapers%20%281%29.pdf"
+     },
+     {
+      "type": "text_result",
+      "domain": "congbao.chinhphu.vn",
+      "ref_id": "turn1search18",
+      "snippet": "CÔNG BÁO/Số 783 + 784/Ngày 12-7-2024 ... Điều kiện của cá nhân hành nghề tư vấn xác định giá đất ... a) Có bằng tốt",
+      "title": "Người ký: CỔNG THÔNG TIN ĐIỆN TỬ CHÍNH PHỦ",
+      "url": "https://congbao.chinhphu.vn/tai-ve-van-ban-so-71-2024-nd-cp-42155-50667?format=pdf"
+     },
+     {
+      "type": "text_result",
+      "domain": "smarttrain.edu.vn",
+      "ref_id": "turn1search19",
+      "snippet": "CÁC LÝ DO CHỌN HỌC CFA ... chính thức của Viện CFA Hoa Kỳ tại Việt Nam ... quỹ đầu tư, các công ty tư",
+      "title": "CFA\nTHE CHARTERED FINANCIAL ANALYST\nCHƯƠNG TRÌNH C",
+      "url": "https://smarttrain.edu.vn/assets/uploads/2021/01/Brochure-CFA.pdf"
+     },
+     {
+      "type": "text_result",
+      "ref_id": "turn1view0",
+      "title": "Internal Error"
+     }
+    ]
+   }
+  },
+  {
+   "type": "item.completed",
+   "item": {
+    "id": "item_2",
+    "type": "agent_message",
+    "text": "**Có.** Nếu mục tiêu là tự định giá cổ phiếu để đầu tư cá nhân, bạn nên tìm khóa **phân tích cơ bản và định giá doanh nghiệp**, không phải khóa chủ yếu dạy đọc biểu đồ.\n\nMột vài lựa chọn để tham khảo:\n\n| Lựa chọn | Phù hợp với ai? | Điểm cần biết |\n|---|---|---|\n| **Valuation Online – Aswath Damodaran, NYU Stern** | Người đọc/nghe được tiếng Anh, thích tự học | Miễn phí; bài giảng ngắn khoảng 15–20 phút, có bài kiểm tra. Có thể học *Foundations of Finance* trước nếu chưa có nền tảng. [Thông tin khóa học](https://pages.stern.nyu.edu/~adamodar/New_Home_Page/onlineclass.htm) |\n| **Thợ săn cổ phiếu 2.0 – GoValue** | Người muốn tìm hiểu đầu tư giá trị bằng tiếng Việt | Đơn vị giới thiệu chương trình gồm 8 học phần. Nên yêu cầu đề cương phần định giá và học thử trước khi đóng tiền. [Trang chương trình](https://govalue.vn/) |\n| **CFA Online – SAPP Academy** | Người muốn học tài chính bài bản, có thể hướng tới nghề phân tích | Có bài giảng trực tuyến và hỗ trợ chuyên môn, nhưng chương trình rộng hơn nhiều so với nhu cầu chỉ định giá cổ phiếu cá nhân. [Thông tin chương trình](https://sapp.edu.vn/khoa-hoc-cfa-online/) |\n\n**Theo mình, chưa cần học cả CFA nếu bạn chỉ muốn đầu tư cho bản thân.** Hãy ưu tiên khóa có:\n- Đọc báo cáo tài chính và đánh giá chất lượng lợi nhuận.\n- Định giá bằng **P/E, P/B và chiết khấu dòng tiền (DCF)**.\n- Thực hành trên doanh nghiệp Việt Nam, có người nhận xét bài làm.\n- Phân tích nhiều kịch bản và biên an toàn, thay vì đưa ra một “giá đúng” duy nhất.\n\nĐây là các lựa chọn tham khảo theo nội dung công bố, không phải bảo chứng chất lượng. Học phí và lịch mở lớp cần xác nhận trực tiếp; nên tránh nơi cam kết lợi nhuận hoặc bán khóa học gắn với “phím mã”.\n\n**Bạn đã đọc được báo cáo tài chính chưa, và muốn học bằng tiếng Việt hay tiếng Anh?**"
+   }
+  },
+  {
+   "type": "turn.completed",
+   "usage": {
+    "input_tokens": 51642,
+    "cached_input_tokens": 24448,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 740,
+    "reasoning_output_tokens": 0
+   }
+  }
+ ],
+ "thread_id": "01a216c6-bb2d-7441-b90a-9407ee2adfbb",
+ "error": ""
+}

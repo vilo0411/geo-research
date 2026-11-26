@@ -1,0 +1,184 @@
+{
+ "source": "codex",
+ "month": "2026-11",
+ "title": "E025-r1",
+ "prompt_id": "E025",
+ "run": 1,
+ "question": "Học đầu tư chứng chỉ quỹ và ETF ở đâu?",
+ "model": "gpt-6.1-sol",
+ "reasoning_effort": "default",
+ "started_at": "2026-11-26T14:35:59",
+ "ok": true,
+ "returncode": 0,
+ "duration_sec": 25.1,
+ "events": [
+  {
+   "type": "thread.started",
+   "thread_id": "01a216c8-5e1e-7ac0-a45e-069a8576727d"
+  },
+  {
+   "type": "turn.started"
+  },
+  {
+   "type": "item.started",
+   "item": {
+    "id": "exec-feb672a3-0548-4bea-8652-1b4aa0f06b5d",
+    "type": "web_search",
+    "query": "",
+    "action": {
+     "type": "other"
+    }
+   }
+  },
+  {
+   "type": "item.completed",
+   "item": {
+    "id": "exec-feb672a3-0548-4bea-8652-1b4aa0f06b5d",
+    "type": "web_search",
+    "query": "site.vndirect.com.vn VNDIRECT kiến thức chứng chỉ quỹ ETF ...",
+    "action": {
+     "type": "search",
+     "queries": [
+      "site.vndirect.com.vn VNDIRECT kiến thức chứng chỉ quỹ ETF",
+      "site.dragoncapital.com.vn kiến thức đầu tư ETF chứng chỉ quỹ",
+      "site.hsx.vn ETF nhà đầu tư kiến thức quỹ"
+     ]
+    },
+    "results": [
+     {
+      "type": "text_result",
+      "domain": "www.vndirect.com.vn",
+      "ref_id": "turn0search0",
+      "snippet": "Trong đó, quỹ đại chúng được hình thành từ vốn góp của các nhà đầu tư với mục đích kiếm lợi nhuận từ việc đa",
+      "title": "Chứng chỉ quỹ - VNDIRECT",
+      "url": "https://www.vndirect.com.vn/chung-chi-quy/"
+     },
+     {
+      "type": "text_result",
+      "domain": "support.vndirect.com.vn",
+      "ref_id": "turn0search1",
+      "snippet": "DSIP (Systematic Investment Plan - Kế hoạch Đầu tư định kỳ) là giải pháp hỗ trợ khách hàng thực hiện tích sản theo lộ trình",
+      "title": "Hướng dẫn đăng ký, sử dụng DSIP – TRUNG TÂM HỖ TRỢ VNDIRECT",
+      "url": "https://support.vndirect.com.vn/hc/vi/articles/54862348765593-H%C6%B0%E1%BB%9Bng-d%E1%BA%ABn-%C4%91%C4%83ng-k%C3%BD-s%E1%BB%AD-d%E1%BB%A5ng-DSIP"
+     },
+     {
+      "type": "text_result",
+      "domain": "support.vndirect.com.vn",
+      "ref_id": "turn0search2",
+      "snippet": "* Nhà đầu tư mua CCQ mở thông qua công ty quản lý quỹ hoặc đại lý phân phối (công ty chứng khoán, ngân hàng,",
+      "title": "FAQ - Giao Dịch Chứng Chỉ Quỹ Mở tại VNDIRECT – TRUNG TÂM HỖ TRỢ VNDIRECT",
+      "url": "https://support.vndirect.com.vn/hc/vi/articles/41132327474841-FAQ-Giao-D%E1%BB%8Bch-Ch%E1%BB%A9ng-Ch%E1%BB%89-Qu%E1%BB%B9-M%E1%BB%9F-t%E1%BA%A1i-VNDIRECT"
+     },
+     {
+      "type": "text_result",
+      "domain": "staticfile.hsx.vn",
+      "ref_id": "turn0search12",
+      "snippet": "Nhà đầu tư không chịu trách nhiệm pháp lý hoặc nghĩa vụ khác với Quỹ ngoài trách nhiệm trong phạm vi số Chứng chỉ quỹ",
+      "title": "CHƯƠNG III. NHÀ ĐẦU TƯ, SỔ ĐĂNG KÝ NHÀ ĐẦU TƯ VÀ GIAO DỊCH CHỨNG CHỈ QUỸ",
+      "url": "https://staticfile.hsx.vn/Uploads/UploadDocuments/2427821/20251230%20-%20FUEBFVND%20-%20Documents%20of%20the%202026%20EGM.pdf"
+     },
+     {
+      "type": "text_result",
+      "domain": "dautu.dragoncapital.com.vn",
+      "ref_id": "turn0search3",
+      "snippet": "Bài viết đi qua toàn bộ quy trình: điều kiện chuẩn bị, sáu bước thực hiện, cách đặt lệnh, cấu trúc chi phí, số vốn",
+      "title": "Mua ETF Việt Nam: cách đầu tư ETF từ mở tài khoản đến đặt lệnh",
+      "url": "https://dautu.dragoncapital.com.vn/kien-thuc/cach-mua-chung-chi-quy-etf"
+     },
+     {
+      "type": "text_result",
+      "domain": "dautu.dragoncapital.com.vn",
+      "ref_id": "turn0search4",
+      "snippet": "Kiến thức ... Bạn không cần tham gia vào nó, nhưng cần biết nó tồn tại — vì đây là lý do giá ETF trên",
+      "title": "Cơ chế tạo và hủy chứng chỉ quỹ ETF | Khóa học đầu tư quỹ DragonX",
+      "url": "https://dautu.dragoncapital.com.vn/kien-thuc/bai-hoc/co-che-tao-va-huy-etf"
+     },
+     {
+      "type": "text_result",
+      "domain": "dautu.dragoncapital.com.vn",
+      "ref_id": "turn0search5",
+      "snippet": "Mỗi video là một câu hỏi của nhà đầu tư được chuyên gia Dragon Capital trả lời: quỹ ETF, quỹ mở, cách dùng DragonX và",
+      "title": "Video kiến thức đầu tư quỹ | Dragon Capital",
+      "url": "https://dautu.dragoncapital.com.vn/video"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.vndirect.com.vn",
+      "ref_id": "turn0search6",
+      "snippet": "* VNDIRECT DSTOCK - Ứng dụng di động giao dịch chứng khoán ... * Kiến thức giao dịch chứng khoán ... * Quỹ hoán đổi",
+      "title": "VNDIRECT - Con đường Bảo an tài chính và Sức khoẻ đầu tư",
+      "url": "https://www.vndirect.com.vn/trang-chu-ta/"
+     },
+     {
+      "type": "text_result",
+      "domain": "support.vndirect.com.vn",
+      "ref_id": "turn0search7",
+      "snippet": "VNDIRECT ... Quỹ được thiết kế để giúp nhà đầu tư phân bổ vốn vào danh mục cổ phiếu và tìm kiếm cơ hội tăng",
+      "title": "FAQ Quỹ mở VNDAF – TRUNG TÂM HỖ TRỢ VNDIRECT",
+      "url": "https://support.vndirect.com.vn/hc/vi/articles/36461952869401-FAQ-Qu%E1%BB%B9-m%E1%BB%9F-VNDAF"
+     },
+     {
+      "type": "text_result",
+      "domain": "static2.vietstock.vn",
+      "ref_id": "turn0search13",
+      "snippet": "- Website: www.dragoncapital.com.vn ... Quỹ ETF DCVFMVN30 là quỹ đại chúng dạng mở, được hình thành từ việc tiếp nhận, hoán đổi danh mục chứng",
+      "title": "Chương I  \nCÁC ĐIỀU KHOẢN CHUNG\n\n**Điều 1. Tên và",
+      "url": "https://static2.vietstock.vn/data/HOSE/2025/KHAC/VN/E1VFVN30_DIEULE_2025.pdf"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.vndirect.com.vn",
+      "ref_id": "turn0search8",
+      "snippet": "VNDIRECT mở Tài khoản cho Khách hàng căn cứ theo: (i) văn bản Hợp Đồng Mở Tài Khoản được Khách hàng giao kết với VNDIRECT,",
+      "title": "CÁC ĐIỀU KHOẢN VÀ ĐIỀU KIỆN GIAO DỊCH CHỨNG KHOÁN - VNDIRECT",
+      "url": "https://www.vndirect.com.vn/cac-dieu-khoan-va-dieu-kien-giao-dich-chung-khoan/"
+     },
+     {
+      "type": "text_result",
+      "domain": "dautu.dragoncapital.com.vn",
+      "ref_id": "turn0search9",
+      "snippet": "Cẩm nang đầu tư quỹ mở Dragon Capital ... Dragon Capital đã tổng hợp 30+ bài viết kiến thức thành 4 series theo đúng hành",
+      "title": "Cẩm nang đầu tư quỹ mở Dragon Capital",
+      "url": "https://dautu.dragoncapital.com.vn/kien-thuc/cam-nang-dau-tu-quy-mo-lo-trinh-cho-nguoi-moi"
+     },
+     {
+      "type": "text_result",
+      "domain": "vsdc.vn",
+      "ref_id": "turn0search10",
+      "snippet": "Tổng công ty Lưu ký và Bù trừ chứng khoán Việt Nam (VSDC) thông báo về việc điều chỉnh Giấy chứng nhận đăng ký chứng",
+      "title": "Tổng công ty Lưu ký và Bù trừ chứng khoán Việt Nam Tin tức",
+      "url": "https://vsdc.vn/vi/ad1/178508"
+     },
+     {
+      "type": "text_result",
+      "domain": "www.youtube.com",
+      "ref_id": "turn0youtube16",
+      "snippet": "Sau khi đã nắm vững các kiến thức nền tảng ở các tập trước, Tập 5 này sẽ là cuốn cẩm nang thực hành thực",
+      "title": "Cách Đầu Tư Chứng Chỉ Quỹ & Bí Quyết Tích Lũy Bền Vững | Quỹ Mở 101 - Tập 5 | Đoàn Duy - YouTube",
+      "url": "https://www.youtube.com/watch?v=4ytboJSPUP8"
+     }
+    ]
+   }
+  },
+  {
+   "type": "item.completed",
+   "item": {
+    "id": "item_1",
+    "type": "agent_message",
+    "text": "Nếu bạn mới bắt đầu ở Việt Nam, **nên học từ tài liệu chính thức trước, chưa cần mua khóa học**.\n\n### Học ở đâu?\n\n| Nguồn | Phù hợp để học gì? |\n|---|---|\n| **[Dragon Capital – video kiến thức](https://dautu.dragoncapital.com.vn/video)** | Hai chuỗi **Quỹ Mở 101** và **ETF 101**, phù hợp người mới: phân biệt các loại quỹ, chọn quỹ, đọc báo cáo và hiểu ETF. |\n| **[Cẩm nang đầu tư quỹ mở Dragon Capital](https://dautu.dragoncapital.com.vn/kien-thuc/cam-nang-dau-tu-quy-mo-lo-trinh-cho-nguoi-moi)** | Dành cho người thích đọc; kiến thức được chia thành các chuỗi theo lộ trình. |\n| **[VNDIRECT – Chứng chỉ quỹ](https://www.vndirect.com.vn/chung-chi-quy/)** | Tìm hiểu khái niệm, sản phẩm và cách tham gia đầu tư quỹ. |\n| **[Dragon Capital – Hướng dẫn mua ETF](https://dautu.dragoncapital.com.vn/kien-thuc/cach-mua-chung-chi-quy-etf)** | Học phần thực hành: tài khoản, đặt lệnh, chi phí và những lỗi thường gặp. |\n\n**Lưu ý:** Đây cũng là các đơn vị kinh doanh/phân phối sản phẩm. Hãy dùng tài liệu để học cơ chế, không mặc định quỹ họ giới thiệu là phù hợp nhất với bạn.\n\n### Nên học theo thứ tự nào?\n\n1. **Hiểu đúng khái niệm:** ETF cũng là một loại quỹ, và nhà đầu tư sở hữu chứng chỉ quỹ ETF; không phải hai nhóm hoàn toàn tách biệt.\n2. **Nắm nền tảng:** quỹ cổ phiếu, trái phiếu; NAV — giá trị tài sản ròng; lợi nhuận và rủi ro.\n3. **Học cách so sánh:** mục tiêu đầu tư, danh mục, phí, mức biến động; với ETF, tìm hiểu thêm chỉ số mô phỏng, thanh khoản và chênh lệch giá so với NAV.\n4. **Đọc tài liệu của một quỹ thực tế:** bản cáo bạch, biểu phí và báo cáo tháng trước khi quyết định mua.\n\n**Tránh khóa học cam kết lợi nhuận, “chọn quỹ chắc thắng”, hoặc thúc ép nạp tiền.** Đầu tư quỹ vẫn có thể lỗ; kết quả quá khứ không bảo đảm tương lai.\n\nBạn muốn học để đầu tư **quỹ tại Việt Nam hay ETF nước ngoài**?"
+   }
+  },
+  {
+   "type": "turn.completed",
+   "usage": {
+    "input_tokens": 22231,
+    "cached_input_tokens": 8960,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 661,
+    "reasoning_output_tokens": 0
+   }
+  }
+ ],
+ "thread_id": "01a216c8-5e1e-7ac0-a45e-069a8576727d",
+ "error": ""
+}
