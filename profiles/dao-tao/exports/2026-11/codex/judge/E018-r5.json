@@ -1,0 +1,46 @@
+{
+ "prompt_id": "E018",
+ "run": "5",
+ "judge_version": 3,
+ "input_sha": "4038aceaca6b767829de6f830335560d8bf0dd54",
+ "model": "gpt-6.1-sol",
+ "started_at": "2026-11-26T15:04:07",
+ "ok": true,
+ "duration_sec": 10.8,
+ "usage": {
+  "input_tokens": 9477,
+  "cached_input_tokens": 0,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 264,
+  "reasoning_output_tokens": 48
+ },
+ "warnings": [],
+ "verdict": {
+  "answer_type": "kien_thuc",
+  "top_pick": null,
+  "entities": [
+   {
+    "entity": "SRTC",
+    "sentiment": 0,
+    "evidence": "SRTC có các khóa dành cho cả công chúng quan tâm đến chứng khoán",
+    "recommendation": "nhac_qua",
+    "list_position": null,
+    "attributes": [
+     "noi_dung"
+    ],
+    "positioning": "Có khóa học cho công chúng quan tâm đến chứng khoán",
+    "best_for": "Công chúng quan tâm đến chứng khoán",
+    "drawback": "",
+    "products": [],
+    "claims": [
+     {
+      "attribute": "noi_dung",
+      "claim": "Có các khóa học dành cho công chúng quan tâm đến chứng khoán.",
+      "quote": "SRTC có các khóa dành cho cả công chúng quan tâm đến chứng khoán"
+     }
+    ]
+   }
+  ]
+ },
+ "error": ""
+}

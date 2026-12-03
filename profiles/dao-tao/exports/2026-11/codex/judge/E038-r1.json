@@ -1,0 +1,71 @@
+{
+ "prompt_id": "E038",
+ "run": "1",
+ "judge_version": 3,
+ "input_sha": "5584a1acf1831ad46fc1de59e27d9b61015f3ce1",
+ "model": "gpt-6.1-sol",
+ "started_at": "2026-11-26T15:07:48",
+ "ok": true,
+ "duration_sec": 15.6,
+ "usage": {
+  "input_tokens": 9217,
+  "cached_input_tokens": 0,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 546,
+  "reasoning_output_tokens": 100
+ },
+ "warnings": [],
+ "verdict": {
+  "answer_type": "kien_thuc",
+  "top_pick": null,
+  "entities": [
+   {
+    "entity": "Chứng khoán DSC",
+    "sentiment": 1,
+    "evidence": "Có khóa **miễn phí**, chẳng hạn [khóa tân thủ của DSC]",
+    "recommendation": "nam_trong_de_xuat",
+    "list_position": 1,
+    "attributes": [
+     "mien_phi",
+     "noi_dung"
+    ],
+    "positioning": "Có khóa nhập môn miễn phí cho người mới",
+    "best_for": "Người mới bắt đầu",
+    "drawback": "",
+    "products": [
+     "khóa tân thủ của DSC"
+    ],
+    "claims": [
+     {
+      "attribute": "mien_phi",
+      "claim": "DSC có khóa tân thủ miễn phí.",
+      "quote": "Có khóa **miễn phí**, chẳng hạn [khóa tân thủ của DSC]"
+     },
+     {
+      "attribute": "noi_dung",
+      "claim": "Khóa tân thủ DSC được nêu là khóa nhập môn cho người mới.",
+      "quote": "| Nhập môn cho người mới | Có khóa **miễn phí**, chẳng hạn [khóa tân thủ của DSC](https://www.dsc.com.vn/kien-thuc/khoa-hoc-chung-khoan-tan-thu) |"
+     }
+    ]
+   },
+   {
+    "entity": "SRTC",
+    "sentiment": 0,
+    "evidence": "Ví dụ tại SRTC: **3,2 triệu đồng/khóa, 12 buổi**",
+    "recommendation": "chi_liet_ke",
+    "list_position": 2,
+    "attributes": [
+     "hoc_phi",
+     "noi_dung",
+     "hinh_thuc"
+    ],
+    "positioning": "Đào tạo cơ bản và chuyên môn với học phí, thời lượng cụ thể",
+    "best_for": "",
+    "drawback": "",
+    "products": [],
+    "claims": []
+   }
+  ]
+ },
+ "error": ""
+}

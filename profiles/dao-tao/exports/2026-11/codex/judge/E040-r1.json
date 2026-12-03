@@ -1,0 +1,58 @@
+{
+ "prompt_id": "E040",
+ "run": "1",
+ "judge_version": 3,
+ "input_sha": "71dd1a16a20f75db82bcda3a82a2317fa585d5e0",
+ "model": "gpt-6.1-sol",
+ "started_at": "2026-11-26T15:08:09",
+ "ok": true,
+ "duration_sec": 15.5,
+ "usage": {
+  "input_tokens": 9256,
+  "cached_input_tokens": 0,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 481,
+  "reasoning_output_tokens": 82
+ },
+ "warnings": [],
+ "verdict": {
+  "answer_type": "kien_thuc",
+  "top_pick": null,
+  "entities": [
+   {
+    "entity": "SRTC",
+    "sentiment": 0,
+    "evidence": "Do Trung tâm Nghiên cứu khoa học và Đào tạo chứng khoán thuộc UBCKNN cấp sau khi đạt kiểm tra",
+    "recommendation": "nhac_qua",
+    "list_position": null,
+    "attributes": [
+     "chung_nhan",
+     "nghe_nghiep",
+     "uy_tin_quy_mo"
+    ],
+    "positioning": "Đơn vị thuộc UBCKNN cấp chứng chỉ chuyên môn chứng khoán",
+    "best_for": "người theo lộ trình hành nghề chứng khoán",
+    "drawback": "",
+    "products": [],
+    "claims": [
+     {
+      "attribute": "uy_tin_quy_mo",
+      "claim": "Trung tâm Nghiên cứu khoa học và Đào tạo chứng khoán thuộc UBCKNN.",
+      "quote": "Trung tâm Nghiên cứu khoa học và Đào tạo chứng khoán thuộc UBCKNN"
+     },
+     {
+      "attribute": "chung_nhan",
+      "claim": "Cấp chứng chỉ chuyên môn về chứng khoán sau khi đạt kiểm tra.",
+      "quote": "Do Trung tâm Nghiên cứu khoa học và Đào tạo chứng khoán thuộc UBCKNN cấp sau khi đạt kiểm tra"
+     },
+     {
+      "attribute": "chung_nhan",
+      "claim": "Chứng chỉ có giá trị chứng minh chuyên môn trong lộ trình đáp ứng điều kiện hành nghề.",
+      "quote": "có giá trị chứng minh chuyên môn trong lộ trình đáp ứng điều kiện hành nghề."
+     }
+    ]
+   }
+  ]
+ },
+ "error": ""
+}

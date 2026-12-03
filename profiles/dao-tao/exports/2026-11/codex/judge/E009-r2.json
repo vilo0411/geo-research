@@ -1,0 +1,62 @@
+{
+ "prompt_id": "E009",
+ "run": "2",
+ "judge_version": 3,
+ "input_sha": "dd372f2e5d62e44f66f7f1aa7b05ef64b048d33a",
+ "model": "gpt-6.1-sol",
+ "started_at": "2026-11-26T14:59:45",
+ "ok": true,
+ "duration_sec": 14.5,
+ "usage": {
+  "input_tokens": 9413,
+  "cached_input_tokens": 0,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 458,
+  "reasoning_output_tokens": 69
+ },
+ "warnings": [],
+ "verdict": {
+  "answer_type": "danh_sach",
+  "top_pick": "SRTC",
+  "entities": [
+   {
+    "entity": "SRTC",
+    "sentiment": 2,
+    "evidence": "SRTC — lựa chọn ưu tiên nếu muốn học có hệ thống",
+    "recommendation": "khuyen_chon",
+    "list_position": 1,
+    "attributes": [
+     "uy_tin_quy_mo",
+     "noi_dung",
+     "chung_nhan",
+     "hinh_thuc"
+    ],
+    "positioning": "Đào tạo chứng khoán có hệ thống, thuộc Ủy ban Chứng khoán Nhà nước",
+    "best_for": "Người muốn học bài bản",
+    "drawback": "Khóa chứng chỉ có thể thiên về kiến thức ngành",
+    "products": [
+     "SRTC Đào tạo nhà đầu tư"
+    ],
+    "claims": []
+   },
+   {
+    "entity": "Góc nhà đầu tư HNX",
+    "sentiment": 1,
+    "evidence": "Phù hợp để tìm hiểu cơ chế giao dịch, sản phẩm và cập nhật kiến thức",
+    "recommendation": "nam_trong_de_xuat",
+    "list_position": 2,
+    "attributes": [
+     "uy_tin_quy_mo",
+     "noi_dung",
+     "hinh_thuc"
+    ],
+    "positioning": "Bổ sung kiến thức thị trường qua đào tạo, tọa đàm và hội thảo",
+    "best_for": "Người cần bổ sung, cập nhật kiến thức",
+    "drawback": "Không nên mặc định là khóa học liên tục",
+    "products": [],
+    "claims": []
+   }
+  ]
+ },
+ "error": ""
+}

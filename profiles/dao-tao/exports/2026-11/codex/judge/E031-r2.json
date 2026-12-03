@@ -1,0 +1,83 @@
+{
+ "prompt_id": "E031",
+ "run": "2",
+ "judge_version": 3,
+ "input_sha": "f0e64ccdf64c1e2c34c0a33a3e01cfcb40ab6192",
+ "model": "gpt-6.1-sol",
+ "started_at": "2026-11-26T15:06:30",
+ "ok": true,
+ "duration_sec": 17.5,
+ "usage": {
+  "input_tokens": 9509,
+  "cached_input_tokens": 0,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 602,
+  "reasoning_output_tokens": 64
+ },
+ "warnings": [],
+ "verdict": {
+  "answer_type": "danh_sach",
+  "top_pick": "CFI",
+  "entities": [
+   {
+    "entity": "SAPP Academy",
+    "sentiment": 1,
+    "evidence": "Đáng xem nếu bạn muốn theo hướng lập ngân sách, dự báo và phân tích kết quả kinh doanh.",
+    "recommendation": "nam_trong_de_xuat",
+    "list_position": 1,
+    "attributes": [
+     "noi_dung",
+     "hinh_thuc",
+     "nghe_nghiep"
+    ],
+    "positioning": "Đào tạo FP&A hướng tài chính nội bộ doanh nghiệp",
+    "best_for": "Người muốn làm tài chính nội bộ doanh nghiệp",
+    "drawback": "Cần kiểm tra yêu cầu nền tảng trước khi đăng ký",
+    "products": [
+     "Hoạch định & Phân tích tài chính (FP&A)"
+    ],
+    "claims": []
+   },
+   {
+    "entity": "CFI",
+    "sentiment": 2,
+    "evidence": "Mình nghiêng về lựa chọn này nếu ưu tiên kỹ năng Excel và financial modeling.",
+    "recommendation": "khuyen_chon",
+    "list_position": 2,
+    "attributes": [
+     "noi_dung",
+     "hinh_thuc"
+    ],
+    "positioning": "Mạnh về Excel, mô hình tài chính và định giá doanh nghiệp",
+    "best_for": "Người tiếng Anh khá, tự học mô hình–định giá",
+    "drawback": "Cần đọc hiểu tiếng Anh khá và tự học được",
+    "products": [
+     "FMVA"
+    ],
+    "claims": []
+   },
+   {
+    "entity": "SRTC",
+    "sentiment": 1,
+    "evidence": "3 lựa chọn đáng cân nhắc",
+    "recommendation": "nam_trong_de_xuat",
+    "list_position": 3,
+    "attributes": [
+     "noi_dung",
+     "hinh_thuc",
+     "giang_vien",
+     "thuc_hanh",
+     "nghe_nghiep"
+    ],
+    "positioning": "Đào tạo mô hình tài chính và định giá tại TP.HCM",
+    "best_for": "Người theo phân tích đầu tư, định giá",
+    "drawback": "Cần hỏi đợt mở lớp, giảng viên và bài tập đầu ra",
+    "products": [
+     "Xây dựng mô hình tài chính và định giá doanh nghiệp"
+    ],
+    "claims": []
+   }
+  ]
+ },
+ "error": ""
+}

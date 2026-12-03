@@ -1,0 +1,81 @@
+{
+ "prompt_id": "E031",
+ "run": "5",
+ "judge_version": 3,
+ "input_sha": "7d4706ae8143a64711af06739d9517f5dfd1d318",
+ "model": "gpt-6.1-sol",
+ "started_at": "2026-11-26T15:06:47",
+ "ok": true,
+ "duration_sec": 16.7,
+ "usage": {
+  "input_tokens": 9572,
+  "cached_input_tokens": 0,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 566,
+  "reasoning_output_tokens": 60
+ },
+ "warnings": [],
+ "verdict": {
+  "answer_type": "danh_sach",
+  "top_pick": null,
+  "entities": [
+   {
+    "entity": "UniTrain",
+    "sentiment": 1,
+    "evidence": "Nội dung hướng tới xây dựng mô hình phục vụ ngân sách, đánh giá dự án, huy động vốn.",
+    "recommendation": "nam_trong_de_xuat",
+    "list_position": 1,
+    "attributes": [
+     "noi_dung",
+     "nghe_nghiep"
+    ],
+    "positioning": "Đào tạo mô hình tài chính phục vụ công việc tài chính doanh nghiệp",
+    "best_for": "Người có nền tảng, muốn làm tài chính doanh nghiệp",
+    "drawback": "",
+    "products": [
+     "Financial Modeling"
+    ],
+    "claims": []
+   },
+   {
+    "entity": "SAPP Academy",
+    "sentiment": 1,
+    "evidence": "Làm tài chính doanh nghiệp/FP&A:** so sánh **UniTrain và SAPP FP&A** trước.",
+    "recommendation": "nam_trong_de_xuat",
+    "list_position": 2,
+    "attributes": [
+     "noi_dung",
+     "hinh_thuc",
+     "nghe_nghiep"
+    ],
+    "positioning": "Đào tạo hoạch định, dự báo và hỗ trợ quyết định tài chính",
+    "best_for": "Người có nền tảng, muốn làm FP&A",
+    "drawback": "Không phải lựa chọn nhập môn cho người mất gốc",
+    "products": [
+     "FP&A Online"
+    ],
+    "claims": []
+   },
+   {
+    "entity": "CFI",
+    "sentiment": 2,
+    "evidence": "Mình nghiêng về lựa chọn này nếu ưu tiên kỹ năng mô hình hóa.",
+    "recommendation": "khuyen_chon",
+    "list_position": 3,
+    "attributes": [
+     "noi_dung",
+     "thuc_hanh",
+     "hinh_thuc"
+    ],
+    "positioning": "Thực hành Excel, mô hình tài chính và định giá",
+    "best_for": "Người tiếng Anh tốt, tự học mô hình và định giá",
+    "drawback": "Cần đọc hiểu tiếng Anh tốt và tự học online được",
+    "products": [
+     "FMVA"
+    ],
+    "claims": []
+   }
+  ]
+ },
+ "error": ""
+}

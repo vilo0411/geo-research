@@ -1,0 +1,62 @@
+{
+ "prompt_id": "E022",
+ "run": "1",
+ "judge_version": 3,
+ "input_sha": "6a90fb4e5c4d41dabf2198ab2c550b13561c182f",
+ "model": "gpt-6.1-sol",
+ "started_at": "2026-11-26T15:04:52",
+ "ok": true,
+ "duration_sec": 13.1,
+ "usage": {
+  "input_tokens": 9322,
+  "cached_input_tokens": 0,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 404,
+  "reasoning_output_tokens": 68
+ },
+ "warnings": [],
+ "verdict": {
+  "answer_type": "danh_sach",
+  "top_pick": null,
+  "entities": [
+   {
+    "entity": "SSI",
+    "sentiment": 1,
+    "evidence": "Người mới muốn tự đọc về hợp đồng tương lai và cách thị trường vận hành trước khi trả tiền học.",
+    "recommendation": "nam_trong_de_xuat",
+    "list_position": 1,
+    "attributes": [
+     "noi_dung",
+     "hinh_thuc"
+    ],
+    "positioning": "Kho kiến thức phái sinh để người mới tự đọc",
+    "best_for": "Người mới muốn tự học",
+    "drawback": "",
+    "products": [
+     "Kho kiến thức phái sinh của SSI"
+    ],
+    "claims": []
+   },
+   {
+    "entity": "SRTC",
+    "sentiment": 1,
+    "evidence": "Người muốn học bài bản, có giảng viên.",
+    "recommendation": "nam_trong_de_xuat",
+    "list_position": 3,
+    "attributes": [
+     "hoc_phi",
+     "giang_vien",
+     "noi_dung"
+    ],
+    "positioning": "Đào tạo phái sinh bài bản, có giảng viên",
+    "best_for": "Người muốn học bài bản",
+    "drawback": "Cần kiểm tra lịch tuyển sinh mới trước khi đăng ký",
+    "products": [
+     "Chứng khoán phái sinh và thị trường chứng khoán phái sinh"
+    ],
+    "claims": []
+   }
+  ]
+ },
+ "error": ""
+}

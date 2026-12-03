@@ -1,0 +1,46 @@
+{
+ "prompt_id": "E018",
+ "run": "4",
+ "judge_version": 3,
+ "input_sha": "7de5bf6dc816e75f6c2b1958fe803323b4e4a8a2",
+ "model": "gpt-6.1-sol",
+ "started_at": "2026-11-26T15:04:07",
+ "ok": true,
+ "duration_sec": 9.4,
+ "usage": {
+  "input_tokens": 9399,
+  "cached_input_tokens": 0,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 169,
+  "reasoning_output_tokens": 0
+ },
+ "warnings": [],
+ "verdict": {
+  "answer_type": "kien_thuc",
+  "top_pick": null,
+  "entities": [
+   {
+    "entity": "SRTC",
+    "sentiment": 1,
+    "evidence": "bạn có thể tham khảo chương trình của **SRTC – Trung tâm Nghiên cứu khoa học và Đào tạo chứng khoán**",
+    "recommendation": "nam_trong_de_xuat",
+    "list_position": null,
+    "attributes": [
+     "noi_dung"
+    ],
+    "positioning": "Có khóa học dành cho công chúng quan tâm thị trường",
+    "best_for": "Công chúng quan tâm đến thị trường",
+    "drawback": "",
+    "products": [],
+    "claims": [
+     {
+      "attribute": "noi_dung",
+      "claim": "Có các khóa dành cho công chúng quan tâm đến thị trường.",
+      "quote": "nơi có các khóa dành cho cả công chúng quan tâm đến thị trường."
+     }
+    ]
+   }
+  ]
+ },
+ "error": ""
+}

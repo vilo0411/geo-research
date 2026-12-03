@@ -1,0 +1,70 @@
+{
+ "prompt_id": "E018",
+ "run": "1",
+ "judge_version": 3,
+ "input_sha": "55377a4123ac08852447906b4ad87fd929de11ea",
+ "model": "gpt-6.1-sol",
+ "started_at": "2026-11-26T15:03:44",
+ "ok": true,
+ "duration_sec": 14.5,
+ "usage": {
+  "input_tokens": 9476,
+  "cached_input_tokens": 0,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 459,
+  "reasoning_output_tokens": 81
+ },
+ "warnings": [],
+ "verdict": {
+  "answer_type": "kien_thuc",
+  "top_pick": null,
+  "entities": [
+   {
+    "entity": "SSI",
+    "sentiment": 0,
+    "evidence": "SSI có nội dung đào tạo về quản trị rủi ro margin",
+    "recommendation": "nhac_qua",
+    "list_position": null,
+    "attributes": [
+     "noi_dung"
+    ],
+    "positioning": "Có đào tạo về quản trị rủi ro margin",
+    "best_for": "",
+    "drawback": "",
+    "products": [],
+    "claims": []
+   },
+   {
+    "entity": "HSC",
+    "sentiment": 0,
+    "evidence": "HSC giới thiệu chương trình theo nhiều cấp độ",
+    "recommendation": "nhac_qua",
+    "list_position": null,
+    "attributes": [
+     "noi_dung"
+    ],
+    "positioning": "Có chương trình đào tạo theo nhiều cấp độ",
+    "best_for": "",
+    "drawback": "",
+    "products": [],
+    "claims": []
+   },
+   {
+    "entity": "SRTC",
+    "sentiment": 1,
+    "evidence": "bạn có thể tham khảo **SRTC – Trung tâm Nghiên cứu khoa học và Đào tạo chứng khoán**",
+    "recommendation": "nam_trong_de_xuat",
+    "list_position": null,
+    "attributes": [
+     "noi_dung"
+    ],
+    "positioning": "Có khóa chuyên môn cho công chúng quan tâm thị trường",
+    "best_for": "Công chúng quan tâm đến thị trường",
+    "drawback": "",
+    "products": [],
+    "claims": []
+   }
+  ]
+ },
+ "error": ""
+}

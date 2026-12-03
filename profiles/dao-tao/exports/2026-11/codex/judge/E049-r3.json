@@ -1,0 +1,122 @@
+{
+ "prompt_id": "E049",
+ "run": "3",
+ "judge_version": 3,
+ "input_sha": "455634501e111f82d5b756b780a4b68cae8a91b0",
+ "model": "gpt-6.1-sol",
+ "started_at": "2026-11-26T15:11:18",
+ "ok": true,
+ "duration_sec": 26.9,
+ "usage": {
+  "input_tokens": 9986,
+  "cached_input_tokens": 0,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 1073,
+  "reasoning_output_tokens": 48
+ },
+ "warnings": [],
+ "verdict": {
+  "answer_type": "so_sanh",
+  "top_pick": null,
+  "entities": [
+   {
+    "entity": "Chứng khoán DSC",
+    "sentiment": 2,
+    "evidence": "**Chưa biết gì về chứng khoán:** ưu tiên tìm hiểu **khóa Tân thủ miễn phí của DSC**.",
+    "recommendation": "khuyen_chon",
+    "list_position": 1,
+    "attributes": [
+     "hoc_phi",
+     "mien_phi",
+     "noi_dung",
+     "thuc_hanh",
+     "hinh_thuc"
+    ],
+    "positioning": "Mạnh ở lộ trình nền tảng và học kỹ thuật có cấu trúc",
+    "best_for": "Người mới hoặc muốn học biểu đồ",
+    "drawback": "Cần xác nhận giá, tuyển sinh, lịch Zoom và quyền xem lại",
+    "products": [
+     "DSC eLearn",
+     "Tân thủ",
+     "Kỹ thuật thực chiến"
+    ],
+    "claims": [
+     {
+      "attribute": "noi_dung",
+      "claim": "Nội dung gồm kiến thức nền tảng, đọc bảng giá, phân tích cơ bản và kỹ thuật, xây danh mục.",
+      "quote": "Kiến thức nền tảng, đọc bảng giá, phân tích cơ bản và kỹ thuật, xây danh mục"
+     },
+     {
+      "attribute": "hinh_thuc",
+      "claim": "eLearn có video ngắn, mô phỏng và đánh giá cuối khóa.",
+      "quote": "eLearn có video ngắn, mô phỏng và đánh giá cuối khóa."
+     },
+     {
+      "attribute": "hinh_thuc",
+      "claim": "Khóa Tân thủ được giới thiệu gồm 4 buổi livestream.",
+      "quote": "Khóa Tân thủ được giới thiệu gồm 4 buổi livestream"
+     },
+     {
+      "attribute": "thuc_hanh",
+      "claim": "Khóa Tân thủ công bố thực hành trên tài khoản ảo.",
+      "quote": "Khóa Tân thủ công bố thực hành trên tài khoản ảo"
+     },
+     {
+      "attribute": "thuc_hanh",
+      "claim": "Kỹ thuật thực chiến giới thiệu video kết hợp Zoom chữa bài.",
+      "quote": "Kỹ thuật thực chiến giới thiệu video kết hợp Zoom chữa bài"
+     },
+     {
+      "attribute": "mien_phi",
+      "claim": "Thông tin khóa Tân thủ ghi miễn phí.",
+      "quote": "thông tin khóa Tân thủ ghi **miễn phí**"
+     },
+     {
+      "attribute": "hoc_phi",
+      "claim": "Kỹ thuật thực chiến ghi học phí 390.000 đồng, cần xác nhận lại trước khi thanh toán.",
+      "quote": "Kỹ thuật thực chiến ghi **390.000 đồng**"
+     },
+     {
+      "attribute": "hinh_thuc",
+      "claim": "Kỹ thuật thực chiến gồm 4 buổi video và 2 buổi Zoom.",
+      "quote": "gồm 4 buổi video, 2 buổi Zoom và 2 khóa tặng kèm"
+     },
+     {
+      "attribute": "hoc_phi",
+      "claim": "Kỹ thuật thực chiến có 2 khóa tặng kèm.",
+      "quote": "gồm 4 buổi video, 2 buổi Zoom và 2 khóa tặng kèm"
+     },
+     {
+      "attribute": "khac",
+      "claim": "Khi kiểm tra trực tiếp, trang Kỹ thuật thực chiến chuyển về mục kiến thức chung.",
+      "quote": "khi kiểm tra trực tiếp, trang Kỹ thuật thực chiến chuyển về mục kiến thức chung"
+     }
+    ]
+   },
+   {
+    "entity": "SSI",
+    "sentiment": 1,
+    "evidence": "**Hay mua đuổi, bán hoảng loạn, thiếu kỷ luật:** nội dung **“Trước khi bấm lệnh” của SSI** sát nhu cầu hơn.",
+    "recommendation": "khuyen_chon",
+    "list_position": 2,
+    "attributes": [
+     "noi_dung",
+     "hinh_thuc",
+     "thuc_hanh",
+     "cong_dong_ho_tro",
+     "hoc_phi",
+     "gan_mo_tai_khoan"
+    ],
+    "positioning": "Mạnh ở tư duy, kỷ luật giao dịch và kiểm soát rủi ro margin",
+    "best_for": "Người cần cải thiện kỷ luật giao dịch",
+    "drawback": "Ưu đãi hết hạn; chưa rõ bài tập chấm và hỏi đáp trực tiếp",
+    "products": [
+     "Trước khi bấm lệnh",
+     "Trước khi Margin"
+    ],
+    "claims": []
+   }
+  ]
+ },
+ "error": ""
+}

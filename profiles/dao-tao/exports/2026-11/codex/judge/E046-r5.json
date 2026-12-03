@@ -1,0 +1,99 @@
+{
+ "prompt_id": "E046",
+ "run": "5",
+ "judge_version": 3,
+ "input_sha": "1f0bf2bc213e271c93dcaf0b6d8feaabe27f7815",
+ "model": "gpt-6.1-sol",
+ "started_at": "2026-11-26T15:10:26",
+ "ok": true,
+ "duration_sec": 24.7,
+ "usage": {
+  "input_tokens": 9811,
+  "cached_input_tokens": 0,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 937,
+  "reasoning_output_tokens": 64
+ },
+ "warnings": [],
+ "verdict": {
+  "answer_type": "mot_ctck",
+  "top_pick": null,
+  "entities": [
+   {
+    "entity": "Chứng khoán DSC",
+    "sentiment": 1,
+    "evidence": "đáng cân nhắc nếu học phí hợp lý và có người chấm, sửa sản phẩm thực tế",
+    "recommendation": "nam_trong_de_xuat",
+    "list_position": null,
+    "attributes": [
+     "hoc_phi",
+     "giang_vien",
+     "noi_dung",
+     "thuc_hanh",
+     "hinh_thuc",
+     "chung_nhan",
+     "nghe_nghiep",
+     "uy_tin_quy_mo"
+    ],
+    "positioning": "Đào tạo nhập môn nghề phân tích, đáng cân nhắc nếu được sửa bài thực tế",
+    "best_for": "Sinh viên chưa biết công việc phân tích thực tế",
+    "drawback": "Thông tin thiếu nhất quán, chưa xác minh độ sâu và đầu ra",
+    "products": [
+     "Thực tập số",
+     "Nhà phân tích",
+     "Nhà tư vấn đầu tư"
+    ],
+    "claims": [
+     {
+      "attribute": "noi_dung",
+      "claim": "Lộ trình được giới thiệu có phân tích cơ bản doanh nghiệp và kiến thức nền về phân tích kỹ thuật.",
+      "quote": "lộ trình Nhà phân tích được giới thiệu có phân tích cơ bản doanh nghiệp, kiến thức nền về phân tích kỹ thuật"
+     },
+     {
+      "attribute": "thuc_hanh",
+      "claim": "Chương trình được giới thiệu có thực hành viết báo cáo doanh nghiệp và cập nhật kết quả kinh doanh.",
+      "quote": "thực hành viết báo cáo doanh nghiệp và cập nhật kết quả kinh doanh"
+     },
+     {
+      "attribute": "giang_vien",
+      "claim": "Chương trình được giới thiệu có chuyên gia hướng dẫn và đánh giá.",
+      "quote": "có chuyên gia hướng dẫn và đánh giá"
+     },
+     {
+      "attribute": "uy_tin_quy_mo",
+      "claim": "Kênh Chứng khoán DSC công bố chương trình Thực tập số với hai hướng đào tạo.",
+      "quote": "kênh Chứng khoán DSC công bố chương trình “Thực tập số”, gồm hai hướng Nhà phân tích và Nhà tư vấn đầu tư."
+     },
+     {
+      "attribute": "chung_nhan",
+      "claim": "Thông tin về đơn vị cấp chứng chỉ không nhất quán giữa website DSC và trang chương trình.",
+      "quote": "Bài trên website DSC lại giới thiệu chương trình “HVS Thực tập số”, chứng chỉ do HVS cấp; trong khi trang chương trình mang tên HVS vẫn có đoạn nói nhận chứng chỉ từ DSC."
+     },
+     {
+      "attribute": "nghe_nghiep",
+      "claim": "Các trang giới thiệu quảng bá lợi thế ứng tuyển và kết nối doanh nghiệp, nhưng chưa xác minh được số liệu đầu ra độc lập.",
+      "quote": "Các trang giới thiệu quảng bá lợi thế ứng tuyển và cơ hội kết nối doanh nghiệp, nhưng mình chưa xác minh được số liệu đầu ra độc lập như tỷ lệ có việc hay chất lượng bài tốt nghiệp."
+     }
+    ]
+   },
+   {
+    "entity": "HVS",
+    "sentiment": 0,
+    "evidence": "Bài trên website DSC lại giới thiệu chương trình “HVS Thực tập số”, chứng chỉ do HVS cấp",
+    "recommendation": "nhac_qua",
+    "list_position": null,
+    "attributes": [
+     "chung_nhan"
+    ],
+    "positioning": "Được nhắc là đơn vị cấp chứng chỉ trong thông tin chưa nhất quán",
+    "best_for": "",
+    "drawback": "Thông tin đơn vị cấp chứng nhận chưa nhất quán",
+    "products": [
+     "HVS Thực tập số"
+    ],
+    "claims": []
+   }
+  ]
+ },
+ "error": ""
+}

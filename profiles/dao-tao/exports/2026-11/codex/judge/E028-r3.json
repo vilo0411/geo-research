@@ -1,0 +1,64 @@
+{
+ "prompt_id": "E028",
+ "run": "3",
+ "judge_version": 3,
+ "input_sha": "80d7fa2186cee508cb41239000d888713d32f46d",
+ "model": "gpt-6.1-sol",
+ "started_at": "2026-11-26T15:06:19",
+ "ok": true,
+ "duration_sec": 13.7,
+ "usage": {
+  "input_tokens": 9427,
+  "cached_input_tokens": 0,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 431,
+  "reasoning_output_tokens": 82
+ },
+ "warnings": [],
+ "verdict": {
+  "answer_type": "danh_sach",
+  "top_pick": "CFI",
+  "entities": [
+   {
+    "entity": "UniTrain",
+    "sentiment": 1,
+    "evidence": "muốn học tiếng Việt thì xem UniTrain",
+    "recommendation": "khuyen_chon",
+    "list_position": 1,
+    "attributes": [
+     "noi_dung",
+     "thuc_hanh",
+     "hinh_thuc"
+    ],
+    "positioning": "Đào tạo mô hình tài chính bằng tiếng Việt, thực hành Excel",
+    "best_for": "Người muốn học bằng tiếng Việt",
+    "drawback": "Chương trình rộng, cần hỏi rõ phần định giá cổ phiếu",
+    "products": [
+     "Mô hình tài chính"
+    ],
+    "claims": []
+   },
+   {
+    "entity": "CFI",
+    "sentiment": 2,
+    "evidence": "Theo mình, đây là lựa chọn phù hợp hơn nếu muốn đi sâu theo hướng phân tích doanh nghiệp.",
+    "recommendation": "khuyen_chon",
+    "list_position": 2,
+    "attributes": [
+     "noi_dung",
+     "thuc_hanh",
+     "hinh_thuc",
+     "mien_phi"
+    ],
+    "positioning": "Đào tạo bài bản, chuyên sâu về mô hình tài chính và định giá",
+    "best_for": "Người hiểu tiếng Anh, muốn phân tích doanh nghiệp chuyên sâu",
+    "drawback": "Cần đọc hiểu tiếng Anh",
+    "products": [
+     "FMVA"
+    ],
+    "claims": []
+   }
+  ]
+ },
+ "error": ""
+}

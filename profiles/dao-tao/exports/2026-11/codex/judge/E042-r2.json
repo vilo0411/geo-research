@@ -1,0 +1,106 @@
+{
+ "prompt_id": "E042",
+ "run": "2",
+ "judge_version": 3,
+ "input_sha": "21c5e427ce6fb0677a7f036875884c8e22f53c8c",
+ "model": "gpt-6.1-sol",
+ "started_at": "2026-11-26T15:08:16",
+ "ok": true,
+ "duration_sec": 20.0,
+ "usage": {
+  "input_tokens": 9445,
+  "cached_input_tokens": 0,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 735,
+  "reasoning_output_tokens": 49
+ },
+ "warnings": [],
+ "verdict": {
+  "answer_type": "danh_sach",
+  "top_pick": null,
+  "entities": [
+   {
+    "entity": "HSC",
+    "sentiment": 2,
+    "evidence": "Nếu mới bắt đầu, mình nghiêng về việc học nền tảng tại HSC hoặc Rồng Việt, rồi xem livestream để củng cố kiến thức.",
+    "recommendation": "khuyen_chon",
+    "list_position": 1,
+    "attributes": [
+     "noi_dung",
+     "giang_vien",
+     "hinh_thuc",
+     "thuc_hanh"
+    ],
+    "positioning": "Có bài học nền tảng kết hợp livestream chuyên gia phân tích và ứng dụng",
+    "best_for": "Người mới muốn học rồi áp dụng",
+    "drawback": "",
+    "products": [
+     "HscEdu",
+     "YouTube Chứng khoán HSC"
+    ],
+    "claims": []
+   },
+   {
+    "entity": "Rồng Việt",
+    "sentiment": 2,
+    "evidence": "Nếu mới bắt đầu, mình nghiêng về việc học nền tảng tại HSC hoặc Rồng Việt, rồi xem livestream để củng cố kiến thức.",
+    "recommendation": "khuyen_chon",
+    "list_position": 2,
+    "attributes": [
+     "noi_dung",
+     "giang_vien",
+     "hinh_thuc"
+    ],
+    "positioning": "Đào tạo trực tuyến, có Market Talk với chuyên gia phát sóng hằng tuần",
+    "best_for": "Người mới bắt đầu",
+    "drawback": "",
+    "products": [
+     "Market Talk"
+    ],
+    "claims": []
+   },
+   {
+    "entity": "VPS",
+    "sentiment": 1,
+    "evidence": "nên khá linh hoạt cho người mới.",
+    "recommendation": "nam_trong_de_xuat",
+    "list_position": 3,
+    "attributes": [
+     "noi_dung",
+     "giang_vien",
+     "hinh_thuc",
+     "cong_dong_ho_tro"
+    ],
+    "positioning": "Nội dung cơ bản đến nâng cao, hỏi đáp chuyên gia, lịch phát linh hoạt",
+    "best_for": "Người mới",
+    "drawback": "",
+    "products": [
+     "Đầu tư – Từ đâu?"
+    ],
+    "claims": []
+   },
+   {
+    "entity": "VNDIRECT",
+    "sentiment": 1,
+    "evidence": "có góc nhìn chuyên gia và giải đáp thắc mắc.",
+    "recommendation": "nam_trong_de_xuat",
+    "list_position": 4,
+    "attributes": [
+     "noi_dung",
+     "giang_vien",
+     "hinh_thuc",
+     "cong_dong_ho_tro"
+    ],
+    "positioning": "Livestream cập nhật và phân tích thị trường thực tế cùng chuyên gia",
+    "best_for": "Người cần cập nhật, phân tích thực tế",
+    "drawback": "Thiên về cập nhật thực tế hơn khóa học tuần tự",
+    "products": [
+     "DStock Compass",
+     "Nhịp đập thị trường"
+    ],
+    "claims": []
+   }
+  ]
+ },
+ "error": ""
+}

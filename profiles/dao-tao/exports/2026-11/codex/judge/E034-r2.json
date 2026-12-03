@@ -1,0 +1,56 @@
+{
+ "prompt_id": "E034",
+ "run": "2",
+ "judge_version": 3,
+ "input_sha": "4dcbcd67adc918f464f3bfe02bf065cf6ff5c3ec",
+ "model": "gpt-6.1-sol",
+ "started_at": "2026-11-26T15:07:24",
+ "ok": true,
+ "duration_sec": 12.1,
+ "usage": {
+  "input_tokens": 9612,
+  "cached_input_tokens": 0,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 346,
+  "reasoning_output_tokens": 52
+ },
+ "warnings": [],
+ "verdict": {
+  "answer_type": "kien_thuc",
+  "top_pick": null,
+  "entities": [
+   {
+    "entity": "HSC",
+    "sentiment": 0,
+    "evidence": "HSC từng nêu yêu cầu có chứng chỉ hành nghề hoặc các chứng chỉ chuyên môn trong tin tuyển tư vấn chứng khoán.",
+    "recommendation": "nhac_qua",
+    "list_position": null,
+    "attributes": [
+     "chung_nhan",
+     "nghe_nghiep"
+    ],
+    "positioning": "Tuyển tư vấn chứng khoán có yêu cầu chứng chỉ",
+    "best_for": "Ứng viên tư vấn chứng khoán",
+    "drawback": "",
+    "products": [],
+    "claims": []
+   },
+   {
+    "entity": "SSI",
+    "sentiment": 0,
+    "evidence": "bạn có thể theo dõi [trang thực tập sinh SSI]",
+    "recommendation": "nhac_qua",
+    "list_position": null,
+    "attributes": [
+     "nghe_nghiep"
+    ],
+    "positioning": "Có trang thực tập sinh để theo dõi cơ hội",
+    "best_for": "Sinh viên tìm cơ hội thực tập",
+    "drawback": "",
+    "products": [],
+    "claims": []
+   }
+  ]
+ },
+ "error": ""
+}

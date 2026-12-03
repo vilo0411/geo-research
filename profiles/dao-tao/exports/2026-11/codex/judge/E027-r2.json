@@ -1,0 +1,62 @@
+{
+ "prompt_id": "E027",
+ "run": "2",
+ "judge_version": 3,
+ "input_sha": "18a34a5a9d3f38bd50d57ed60067d73d42e43c63",
+ "model": "gpt-6.1-sol",
+ "started_at": "2026-11-26T15:05:59",
+ "ok": true,
+ "duration_sec": 14.1,
+ "usage": {
+  "input_tokens": 9458,
+  "cached_input_tokens": 0,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 433,
+  "reasoning_output_tokens": 0
+ },
+ "warnings": [],
+ "verdict": {
+  "answer_type": "danh_sach",
+  "top_pick": null,
+  "entities": [
+   {
+    "entity": "SSI",
+    "sentiment": 1,
+    "evidence": "Khái niệm, cách hoạt động, các yếu tố ảnh hưởng đến giá và rủi ro. Phù hợp để bắt đầu.",
+    "recommendation": "nam_trong_de_xuat",
+    "list_position": 1,
+    "attributes": [
+     "mien_phi",
+     "noi_dung",
+     "thuc_hanh",
+     "uy_tin_quy_mo"
+    ],
+    "positioning": "Nguồn chính thống miễn phí để học và thực hành tìm hiểu chứng quyền",
+    "best_for": "Người mới bắt đầu học chứng quyền",
+    "drawback": "",
+    "products": [
+     "SSI – Kiến thức chứng quyền",
+     "SSI – So sánh chứng quyền"
+    ],
+    "claims": [
+     {
+      "attribute": "mien_phi",
+      "claim": "SSI được đề xuất trong các nguồn học chứng quyền miễn phí.",
+      "quote": "Bạn có thể bắt đầu học **chứng quyền có bảo đảm (CW) miễn phí từ nguồn chính thống**, chưa cần mua khóa học:"
+     },
+     {
+      "attribute": "noi_dung",
+      "claim": "Nguồn kiến thức SSI bao gồm khái niệm, cách hoạt động, yếu tố ảnh hưởng đến giá và rủi ro.",
+      "quote": "Khái niệm, cách hoạt động, các yếu tố ảnh hưởng đến giá và rủi ro."
+     },
+     {
+      "attribute": "thuc_hanh",
+      "claim": "Nguồn so sánh chứng quyền SSI được đề xuất để thực hành đọc thông số và so sánh các mã.",
+      "quote": "Thực hành đọc giá thực hiện, tỷ lệ chuyển đổi, ngày đáo hạn và so sánh các mã."
+     }
+    ]
+   }
+  ]
+ },
+ "error": ""
+}

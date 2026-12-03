@@ -1,0 +1,55 @@
+{
+ "prompt_id": "E035",
+ "run": "2",
+ "judge_version": 3,
+ "input_sha": "4abbcb090b402af4b9581bbf9b931f89025ce977",
+ "model": "gpt-6.1-sol",
+ "started_at": "2026-11-26T15:07:34",
+ "ok": true,
+ "duration_sec": 9.4,
+ "usage": {
+  "input_tokens": 9723,
+  "cached_input_tokens": 0,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 219,
+  "reasoning_output_tokens": 0
+ },
+ "warnings": [],
+ "verdict": {
+  "answer_type": "kien_thuc",
+  "top_pick": null,
+  "entities": [
+   {
+    "entity": "VNDIRECT",
+    "sentiment": 0,
+    "evidence": "vị trí thực tập kinh doanh của VNDIRECT có cả nội dung tư vấn khách hàng và cập nhật, phân tích thông tin thị trường.",
+    "recommendation": "nhac_qua",
+    "list_position": null,
+    "attributes": [
+     "nghe_nghiep"
+    ],
+    "positioning": "Có vị trí thực tập kinh doanh, tư vấn và phân tích thông tin thị trường",
+    "best_for": "Người tìm thực tập kinh doanh",
+    "drawback": "",
+    "products": [],
+    "claims": []
+   },
+   {
+    "entity": "SSI",
+    "sentiment": 0,
+    "evidence": "Theo dõi kênh chính thức như [SSI]",
+    "recommendation": "nhac_qua",
+    "list_position": null,
+    "attributes": [
+     "nghe_nghiep"
+    ],
+    "positioning": "Có kênh tuyển dụng để theo dõi yêu cầu thực tập",
+    "best_for": "Người tìm cơ hội thực tập",
+    "drawback": "",
+    "products": [],
+    "claims": []
+   }
+  ]
+ },
+ "error": ""
+}

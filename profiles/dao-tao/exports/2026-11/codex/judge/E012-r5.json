@@ -1,0 +1,67 @@
+{
+ "prompt_id": "E012",
+ "run": "5",
+ "judge_version": 3,
+ "input_sha": "e9572ae1087c5aa65cc3907184ba2c9dbe778a0c",
+ "model": "gpt-6.1-sol",
+ "started_at": "2026-11-26T15:01:25",
+ "ok": true,
+ "duration_sec": 14.9,
+ "usage": {
+  "input_tokens": 9515,
+  "cached_input_tokens": 0,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 476,
+  "reasoning_output_tokens": 43
+ },
+ "warnings": [],
+ "verdict": {
+  "answer_type": "danh_sach",
+  "top_pick": "HSC",
+  "entities": [
+   {
+    "entity": "HSC",
+    "sentiment": 2,
+    "evidence": "HSCEdu — phù hợp nhất để bắt đầu",
+    "recommendation": "khuyen_chon",
+    "list_position": 1,
+    "attributes": [
+     "mien_phi",
+     "noi_dung",
+     "hinh_thuc",
+     "gan_mo_tai_khoan"
+    ],
+    "positioning": "Học online miễn phí, có hệ thống cho người mới bắt đầu",
+    "best_for": "Người mới bắt đầu",
+    "drawback": "Cần tài khoản HSC; cần tách kiến thức nền khỏi giới thiệu dịch vụ",
+    "products": [
+     "HSCEdu",
+     "Chứng khoán cơ bản nhà đầu tư mới cần biết"
+    ],
+    "claims": []
+   },
+   {
+    "entity": "SRTC",
+    "sentiment": 1,
+    "evidence": "đáng cân nhắc nếu bạn thích chương trình chuyên môn có cấu trúc",
+    "recommendation": "nam_trong_de_xuat",
+    "list_position": 2,
+    "attributes": [
+     "hoc_phi",
+     "noi_dung",
+     "hinh_thuc"
+    ],
+    "positioning": "Chương trình chuyên môn có cấu trúc, học bài bản theo lịch lớp",
+    "best_for": "Người có nền tảng, muốn đọc hiểu doanh nghiệp",
+    "drawback": "Cần xác nhận hình thức học, lịch học và yêu cầu thi trực tiếp",
+    "products": [
+     "Những vấn đề cơ bản về chứng khoán và thị trường chứng khoán",
+     "Phân tích báo cáo tài chính doanh nghiệp",
+     "Phân tích và đầu tư chứng khoán"
+    ],
+    "claims": []
+   }
+  ]
+ },
+ "error": ""
+}

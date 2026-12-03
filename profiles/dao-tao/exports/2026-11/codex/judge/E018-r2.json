@@ -1,0 +1,55 @@
+{
+ "prompt_id": "E018",
+ "run": "2",
+ "judge_version": 3,
+ "input_sha": "a55da4c94ffcab8fdb0febdd7e137023941f3c01",
+ "model": "gpt-6.1-sol",
+ "started_at": "2026-11-26T15:03:56",
+ "ok": true,
+ "duration_sec": 11.8,
+ "usage": {
+  "input_tokens": 9548,
+  "cached_input_tokens": 0,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 329,
+  "reasoning_output_tokens": 77
+ },
+ "warnings": [],
+ "verdict": {
+  "answer_type": "kien_thuc",
+  "top_pick": null,
+  "entities": [
+   {
+    "entity": "SSI",
+    "sentiment": 0,
+    "evidence": "SSI có [trung tâm kiến thức cho nhà đầu tư]",
+    "recommendation": "nhac_qua",
+    "list_position": null,
+    "attributes": [
+     "noi_dung"
+    ],
+    "positioning": "Có trung tâm kiến thức cho nhà đầu tư",
+    "best_for": "",
+    "drawback": "",
+    "products": [],
+    "claims": []
+   },
+   {
+    "entity": "Góc nhà đầu tư HNX",
+    "sentiment": 0,
+    "evidence": "được xây dựng để hỗ trợ phổ biến kiến thức thị trường.",
+    "recommendation": "nhac_qua",
+    "list_position": null,
+    "attributes": [
+     "noi_dung"
+    ],
+    "positioning": "Nguồn hỗ trợ phổ biến kiến thức thị trường",
+    "best_for": "",
+    "drawback": "",
+    "products": [],
+    "claims": []
+   }
+  ]
+ },
+ "error": ""
+}

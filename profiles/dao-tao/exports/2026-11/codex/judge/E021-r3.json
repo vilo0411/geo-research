@@ -1,0 +1,55 @@
+{
+ "prompt_id": "E021",
+ "run": "3",
+ "judge_version": 3,
+ "input_sha": "b73d4b039c5dd55c3e3cd639c13c89a9d96393bc",
+ "model": "gpt-6.1-sol",
+ "started_at": "2026-11-26T15:04:47",
+ "ok": true,
+ "duration_sec": 12.0,
+ "usage": {
+  "input_tokens": 9314,
+  "cached_input_tokens": 0,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 343,
+  "reasoning_output_tokens": 47
+ },
+ "warnings": [],
+ "verdict": {
+  "answer_type": "danh_sach",
+  "top_pick": null,
+  "entities": [
+   {
+    "entity": "NYU Stern (Damodaran)",
+    "sentiment": 1,
+    "evidence": "Có các lớp định giá trực tuyến **miễn phí**, bên cạnh phiên bản chứng chỉ trả phí.",
+    "recommendation": "nam_trong_de_xuat",
+    "list_position": 3,
+    "attributes": [
+     "mien_phi",
+     "hoc_phi",
+     "noi_dung",
+     "hinh_thuc",
+     "chung_nhan"
+    ],
+    "positioning": "Lớp định giá trực tuyến miễn phí, có phiên bản chứng chỉ trả phí",
+    "best_for": "Người tự học, đọc/nghe được tiếng Anh",
+    "drawback": "",
+    "products": [],
+    "claims": [
+     {
+      "attribute": "mien_phi",
+      "claim": "Có các lớp định giá trực tuyến miễn phí.",
+      "quote": "Có các lớp định giá trực tuyến **miễn phí**"
+     },
+     {
+      "attribute": "chung_nhan",
+      "claim": "Có phiên bản chứng chỉ trả phí.",
+      "quote": "bên cạnh phiên bản chứng chỉ trả phí."
+     }
+    ]
+   }
+  ]
+ },
+ "error": ""
+}

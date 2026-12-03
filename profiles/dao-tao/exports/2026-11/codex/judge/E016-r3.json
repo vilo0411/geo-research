@@ -1,0 +1,81 @@
+{
+ "prompt_id": "E016",
+ "run": "3",
+ "judge_version": 3,
+ "input_sha": "4c261344773bb2fe7c9eba8fbeaaba726c124243",
+ "model": "gpt-6.1-sol",
+ "started_at": "2026-11-26T15:02:58",
+ "ok": true,
+ "duration_sec": 17.1,
+ "usage": {
+  "input_tokens": 9457,
+  "cached_input_tokens": 0,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 597,
+  "reasoning_output_tokens": 51
+ },
+ "warnings": [],
+ "verdict": {
+  "answer_type": "danh_sach",
+  "top_pick": "SRTC",
+  "entities": [
+   {
+    "entity": "SRTC",
+    "sentiment": 2,
+    "evidence": "Nếu muốn học bài bản tại TP.HCM, mình ưu tiên SRTC",
+    "recommendation": "khuyen_chon",
+    "list_position": 1,
+    "attributes": [
+     "hoc_phi",
+     "noi_dung",
+     "hinh_thuc",
+     "chung_nhan",
+     "nghe_nghiep"
+    ],
+    "positioning": "Đào tạo bài bản, nền tảng hệ thống và lộ trình chuyên môn",
+    "best_for": "Người muốn học bài bản hoặc làm trong ngành",
+    "drawback": "Cần hỏi lịch tiếp theo; học phí chỉ là mức tham khảo",
+    "products": [],
+    "claims": []
+   },
+   {
+    "entity": "HSC",
+    "sentiment": 1,
+    "evidence": "Chưa biết gì, chỉ muốn đầu tư tiền cá nhân:** tìm hiểu HscEdu trước, chưa cần mua khóa nâng cao.",
+    "recommendation": "khuyen_chon",
+    "list_position": 2,
+    "attributes": [
+     "noi_dung",
+     "hinh_thuc"
+    ],
+    "positioning": "Chương trình trực tuyến cho người mới học tự đầu tư",
+    "best_for": "Người mới muốn tự đầu tư, thích học online",
+    "drawback": "Không phải trung tâm đào tạo độc lập",
+    "products": [
+     "HscEdu"
+    ],
+    "claims": []
+   },
+   {
+    "entity": "UEH",
+    "sentiment": 1,
+    "evidence": "Ba lựa chọn đáng cân nhắc:",
+    "recommendation": "nam_trong_de_xuat",
+    "list_position": 3,
+    "attributes": [
+     "noi_dung",
+     "hinh_thuc",
+     "giang_vien",
+     "hoc_phi",
+     "uy_tin_quy_mo"
+    ],
+    "positioning": "Đào tạo ngân hàng–chứng khoán trong môi trường đại học",
+    "best_for": "Người thích môi trường đại học, tìm lớp ngắn hạn",
+    "drawback": "Cần xác nhận lớp đang mở, giảng viên và học phí",
+    "products": [],
+    "claims": []
+   }
+  ]
+ },
+ "error": ""
+}

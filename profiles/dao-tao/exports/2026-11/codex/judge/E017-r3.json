@@ -1,0 +1,102 @@
+{
+ "prompt_id": "E017",
+ "run": "3",
+ "judge_version": 3,
+ "input_sha": "f2cda8a5b064fbe3f5fea582e328cae99e51125f",
+ "model": "gpt-6.1-sol",
+ "started_at": "2026-11-26T15:03:23",
+ "ok": true,
+ "duration_sec": 19.8,
+ "usage": {
+  "input_tokens": 9504,
+  "cached_input_tokens": 0,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 711,
+  "reasoning_output_tokens": 46
+ },
+ "warnings": [],
+ "verdict": {
+  "answer_type": "danh_sach",
+  "top_pick": "HSC",
+  "entities": [
+   {
+    "entity": "SAPP Academy",
+    "sentiment": 1,
+    "evidence": "Có chương trình CFA Online trên hệ thống LMS, phù hợp người cần lộ trình có cấu trúc.",
+    "recommendation": "nam_trong_de_xuat",
+    "list_position": 2,
+    "attributes": [
+     "noi_dung",
+     "hinh_thuc",
+     "nghe_nghiep"
+    ],
+    "positioning": "Đào tạo CFA online bài bản, hướng tới nghề phân tích đầu tư",
+    "best_for": "Người hướng tới CFA và nghề phân tích đầu tư",
+    "drawback": "CFA chuyên sâu, không nhất thiết cần cho đầu tư cá nhân",
+    "products": [
+     "CFA Online",
+     "LMS"
+    ],
+    "claims": []
+   },
+   {
+    "entity": "FTMS",
+    "sentiment": 1,
+    "evidence": "Nếu muốn theo nghề tài chính, hãy xem SAPP hoặc FTMS.",
+    "recommendation": "nam_trong_de_xuat",
+    "list_position": 3,
+    "attributes": [
+     "noi_dung",
+     "hinh_thuc",
+     "nghe_nghiep"
+    ],
+    "positioning": "Có chương trình luyện CFA trực tuyến cho định hướng nghề tài chính",
+    "best_for": "Người so sánh chương trình luyện CFA online",
+    "drawback": "",
+    "products": [
+     "CFA Online"
+    ],
+    "claims": []
+   },
+   {
+    "entity": "HSC",
+    "sentiment": 2,
+    "evidence": "Nếu bạn mới bắt đầu và muốn học để tự đầu tư tại Việt Nam, mình ưu tiên HSCEdu.",
+    "recommendation": "khuyen_chon",
+    "list_position": 1,
+    "attributes": [
+     "mien_phi",
+     "hinh_thuc",
+     "noi_dung"
+    ],
+    "positioning": "Nền tảng học chứng khoán online miễn phí, từ cơ bản đến chuyên sâu",
+    "best_for": "Người mới học chứng khoán Việt Nam, ngân sách thấp",
+    "drawback": "",
+    "products": [
+     "HSCEdu"
+    ],
+    "claims": []
+   },
+   {
+    "entity": "Coursera",
+    "sentiment": 1,
+    "evidence": "Khóa học của Robert Shiller phù hợp để mở rộng kiến thức tài chính",
+    "recommendation": "khuyen_chon",
+    "list_position": 4,
+    "attributes": [
+     "giang_vien",
+     "noi_dung",
+     "hinh_thuc"
+    ],
+    "positioning": "Lựa chọn quốc tế để mở rộng kiến thức nền tảng thị trường tài chính",
+    "best_for": "Người biết tiếng Anh, muốn hiểu nền tảng thị trường",
+    "drawback": "Không tập trung thao tác giao dịch hay quy định tại Việt Nam",
+    "products": [
+     "Financial Markets"
+    ],
+    "claims": []
+   }
+  ]
+ },
+ "error": ""
+}

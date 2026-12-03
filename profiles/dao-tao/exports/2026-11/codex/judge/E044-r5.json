@@ -1,0 +1,90 @@
+{
+ "prompt_id": "E044",
+ "run": "5",
+ "judge_version": 3,
+ "input_sha": "461f8b6422c0d353b671efc241599fc328a2e4cf",
+ "model": "gpt-6.1-sol",
+ "started_at": "2026-11-26T15:09:19",
+ "ok": true,
+ "duration_sec": 21.4,
+ "usage": {
+  "input_tokens": 9172,
+  "cached_input_tokens": 0,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 698,
+  "reasoning_output_tokens": 0
+ },
+ "warnings": [],
+ "verdict": {
+  "answer_type": "mot_ctck",
+  "top_pick": null,
+  "entities": [
+   {
+    "entity": "Chứng khoán DSC",
+    "sentiment": 1,
+    "evidence": "với các khóa từ cơ bản đến nâng cao.",
+    "recommendation": "nam_trong_de_xuat",
+    "list_position": null,
+    "attributes": [
+     "hoc_phi",
+     "mien_phi",
+     "noi_dung",
+     "thuc_hanh",
+     "hinh_thuc",
+     "cong_dong_ho_tro"
+    ],
+    "positioning": "Đào tạo trực tuyến từ cơ bản đến nâng cao, có thực hành",
+    "best_for": "Người mới và người học phân tích kỹ thuật",
+    "drawback": "Một số khóa có phí, cần kiểm tra trước khi đăng ký",
+    "products": [
+     "DSC eLearn",
+     "Khóa học chứng khoán Tân thủ",
+     "Khóa học Kỹ thuật thực chiến"
+    ],
+    "claims": [
+     {
+      "attribute": "hinh_thuc",
+      "claim": "Có đào tạo nhà đầu tư qua nền tảng trực tuyến DSC eLearn.",
+      "quote": "Chứng khoán DSC có đào tạo nhà đầu tư qua nền tảng trực tuyến [DSC eLearn](https://elearn.dsc.com.vn/)"
+     },
+     {
+      "attribute": "noi_dung",
+      "claim": "Có các khóa từ cơ bản đến nâng cao.",
+      "quote": "với các khóa từ cơ bản đến nâng cao."
+     },
+     {
+      "attribute": "mien_phi",
+      "claim": "Khóa học chứng khoán Tân thủ miễn phí, dành cho người mới.",
+      "quote": "**Khóa học chứng khoán Tân thủ — miễn phí:** dành cho người mới"
+     },
+     {
+      "attribute": "noi_dung",
+      "claim": "Khóa Tân thủ hướng dẫn lập kế hoạch đầu tư và xây dựng danh mục.",
+      "quote": "hướng dẫn lập kế hoạch đầu tư, xây dựng danh mục"
+     },
+     {
+      "attribute": "thuc_hanh",
+      "claim": "Khóa Tân thủ có thực hành giao dịch trên tài khoản ảo.",
+      "quote": "thực hành giao dịch trên tài khoản ảo."
+     },
+     {
+      "attribute": "hinh_thuc",
+      "claim": "Khóa Kỹ thuật thực chiến gồm 4 buổi video và 2 buổi Zoom hỏi đáp.",
+      "quote": "**Khóa học Kỹ thuật thực chiến:** gồm 4 buổi video và 2 buổi Zoom hỏi đáp"
+     },
+     {
+      "attribute": "noi_dung",
+      "claim": "Khóa Kỹ thuật thực chiến đào sâu phân tích kỹ thuật và quản lý vốn.",
+      "quote": "đào sâu phân tích kỹ thuật và quản lý vốn."
+     },
+     {
+      "attribute": "hoc_phi",
+      "claim": "DSC eLearn có cả khóa miễn phí và có phí.",
+      "quote": "Nền tảng có cả khóa miễn phí và có phí"
+     }
+    ]
+   }
+  ]
+ },
+ "error": ""
+}

@@ -1,0 +1,86 @@
+{
+ "prompt_id": "E010",
+ "run": "4",
+ "judge_version": 3,
+ "input_sha": "b003603412c9e37340cb5c57c369f878e72d9c8f",
+ "model": "gpt-6.1-sol",
+ "started_at": "2026-11-26T15:00:31",
+ "ok": true,
+ "duration_sec": 18.6,
+ "usage": {
+  "input_tokens": 9683,
+  "cached_input_tokens": 0,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 632,
+  "reasoning_output_tokens": 47
+ },
+ "warnings": [],
+ "verdict": {
+  "answer_type": "danh_sach",
+  "top_pick": "HSC",
+  "entities": [
+   {
+    "entity": "HSC",
+    "sentiment": 2,
+    "evidence": "**Chưa biết gì:** mình ưu tiên **HscEdu trước**, chưa cần mua khóa đắt tiền.",
+    "recommendation": "khuyen_chon",
+    "list_position": 1,
+    "attributes": [
+     "mien_phi",
+     "noi_dung",
+     "hinh_thuc",
+     "gan_mo_tai_khoan"
+    ],
+    "positioning": "Khóa cơ bản online miễn phí, ưu tiên cho người mới",
+    "best_for": "Người mới bắt đầu muốn học online",
+    "drawback": "Cấp tài khoản học sau khi mở tài khoản chứng khoán",
+    "products": [
+     "HscEdu",
+     "Chứng khoán cơ bản nhà đầu tư mới cần biết"
+    ],
+    "claims": []
+   },
+   {
+    "entity": "SRTC",
+    "sentiment": 1,
+    "evidence": "**Muốn học bài bản, có ngân sách:** cân nhắc **khóa cơ bản SRTC**.",
+    "recommendation": "nam_trong_de_xuat",
+    "list_position": 2,
+    "attributes": [
+     "hoc_phi",
+     "noi_dung"
+    ],
+    "positioning": "Học nền tảng có hệ thống, tiếp nối bằng phân tích chuyên sâu",
+    "best_for": "Người muốn học bài bản, phân tích đầu tư dài hạn",
+    "drawback": "",
+    "products": [
+     "Những vấn đề cơ bản về chứng khoán và thị trường chứng khoán",
+     "Phân tích báo cáo tài chính doanh nghiệp",
+     "Phân tích và đầu tư chứng khoán"
+    ],
+    "claims": []
+   },
+   {
+    "entity": "VNDIRECT",
+    "sentiment": 1,
+    "evidence": "**Quan tâm cả tích sản và quản lý danh mục:** tìm hiểu **DGO Academy**, nhưng hỏi rõ điều kiện dịch vụ đi kèm.",
+    "recommendation": "nam_trong_de_xuat",
+    "list_position": 5,
+    "attributes": [
+     "noi_dung",
+     "hoc_phi",
+     "khac"
+    ],
+    "positioning": "Kết hợp đầu tư với tích sản và quản lý tài chính cá nhân",
+    "best_for": "Người quan tâm tích sản và quản lý danh mục",
+    "drawback": "Chuyên sâu dành cho khách đăng ký DWEALTH; cần xác nhận phí và điều kiện",
+    "products": [
+     "DGO Academy",
+     "DWEALTH"
+    ],
+    "claims": []
+   }
+  ]
+ },
+ "error": ""
+}

@@ -1,0 +1,100 @@
+{
+ "prompt_id": "E011",
+ "run": "2",
+ "judge_version": 3,
+ "input_sha": "8b04a3dc1b08137202757420c550a9835e16391f",
+ "model": "gpt-6.1-sol",
+ "started_at": "2026-11-26T15:00:49",
+ "ok": true,
+ "duration_sec": 17.0,
+ "usage": {
+  "input_tokens": 9432,
+  "cached_input_tokens": 0,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 586,
+  "reasoning_output_tokens": 0
+ },
+ "warnings": [],
+ "verdict": {
+  "answer_type": "danh_sach",
+  "top_pick": "HSC",
+  "entities": [
+   {
+    "entity": "HSC",
+    "sentiment": 2,
+    "evidence": "Đây là lựa chọn mình nghiêng về nếu bạn muốn tự học trước.",
+    "recommendation": "khuyen_chon",
+    "list_position": 1,
+    "attributes": [
+     "mien_phi",
+     "noi_dung",
+     "hinh_thuc",
+     "gan_mo_tai_khoan"
+    ],
+    "positioning": "Học online linh hoạt, từ căn bản đến nâng cao, miễn phí cho khách hàng",
+    "best_for": "Người mới muốn tự học online",
+    "drawback": "Miễn phí cho khách hàng có tài khoản tại HSC",
+    "products": [
+     "HSC Edu"
+    ],
+    "claims": []
+   },
+   {
+    "entity": "Chứng khoán DSC",
+    "sentiment": 1,
+    "evidence": "Được giới thiệu là khóa miễn phí, dành cho người chưa có kiến thức hoặc vừa mở tài khoản.",
+    "recommendation": "nam_trong_de_xuat",
+    "list_position": 2,
+    "attributes": [
+     "mien_phi",
+     "noi_dung",
+     "gan_mo_tai_khoan"
+    ],
+    "positioning": "Khóa miễn phí nhập môn thị trường, cổ phiếu và lập kế hoạch giao dịch",
+    "best_for": "Người chưa có kiến thức hoặc vừa mở tài khoản",
+    "drawback": "Cần kiểm tra điều kiện đăng ký trước khi tham gia",
+    "products": [
+     "Tân thủ chứng khoán"
+    ],
+    "claims": [
+     {
+      "attribute": "mien_phi",
+      "claim": "Khóa Tân thủ chứng khoán được giới thiệu là miễn phí.",
+      "quote": "Được giới thiệu là khóa miễn phí, dành cho người chưa có kiến thức hoặc vừa mở tài khoản."
+     },
+     {
+      "attribute": "noi_dung",
+      "claim": "Khóa học hướng tới người mới, bao gồm cách thị trường vận hành, cổ phiếu và lập kế hoạch giao dịch.",
+      "quote": "Muốn bắt đầu với cách thị trường vận hành, tìm hiểu cổ phiếu và lập kế hoạch giao dịch"
+     },
+     {
+      "attribute": "gan_mo_tai_khoan",
+      "claim": "Khóa học được giới thiệu dành cho cả người vừa mở tài khoản.",
+      "quote": "Được giới thiệu là khóa miễn phí, dành cho người chưa có kiến thức hoặc vừa mở tài khoản."
+     }
+    ]
+   },
+   {
+    "entity": "SRTC",
+    "sentiment": 1,
+    "evidence": "Theo mình, phù hợp hơn nếu bạn muốn nền tảng có hệ thống hoặc định hướng làm trong ngành.",
+    "recommendation": "nam_trong_de_xuat",
+    "list_position": 3,
+    "attributes": [
+     "hoc_phi",
+     "noi_dung",
+     "chung_nhan",
+     "nghe_nghiep"
+    ],
+    "positioning": "Chương trình chính quy, nền tảng hệ thống và thi chứng chỉ chuyên môn",
+    "best_for": "Người muốn nền tảng hệ thống hoặc làm trong ngành",
+    "drawback": "",
+    "products": [
+     "Những vấn đề cơ bản về chứng khoán và thị trường chứng khoán"
+    ],
+    "claims": []
+   }
+  ]
+ },
+ "error": ""
+}

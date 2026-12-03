@@ -1,0 +1,96 @@
+{
+ "prompt_id": "E022",
+ "run": "2",
+ "judge_version": 3,
+ "input_sha": "332cbf173af2670b9ab64bcf0800e0ab509b0d06",
+ "model": "gpt-6.1-sol",
+ "started_at": "2026-11-26T15:04:59",
+ "ok": true,
+ "duration_sec": 20.2,
+ "usage": {
+  "input_tokens": 9419,
+  "cached_input_tokens": 0,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 687,
+  "reasoning_output_tokens": 60
+ },
+ "warnings": [],
+ "verdict": {
+  "answer_type": "danh_sach",
+  "top_pick": null,
+  "entities": [
+   {
+    "entity": "SSI",
+    "sentiment": 1,
+    "evidence": "Người mới muốn tự học khái niệm, sản phẩm và cách vận hành hợp đồng tương lai.",
+    "recommendation": "nam_trong_de_xuat",
+    "list_position": 1,
+    "attributes": [
+     "mien_phi",
+     "noi_dung",
+     "hinh_thuc"
+    ],
+    "positioning": "Tài liệu tự học nhập môn chứng khoán phái sinh",
+    "best_for": "Người mới muốn tự học",
+    "drawback": "",
+    "products": [
+     "Kiến thức chứng khoán phái sinh"
+    ],
+    "claims": []
+   },
+   {
+    "entity": "HSC",
+    "sentiment": 1,
+    "evidence": "Muốn học online có hệ thống. HSC cho biết nền tảng miễn phí dành cho khách hàng có tài khoản tại HSC.",
+    "recommendation": "nam_trong_de_xuat",
+    "list_position": 3,
+    "attributes": [
+     "hinh_thuc",
+     "noi_dung",
+     "mien_phi",
+     "gan_mo_tai_khoan"
+    ],
+    "positioning": "Học online có hệ thống, miễn phí cho khách hàng có tài khoản",
+    "best_for": "Người muốn học online có hệ thống",
+    "drawback": "Miễn phí dành cho khách hàng có tài khoản tại HSC",
+    "products": [
+     "HSCEdu"
+    ],
+    "claims": []
+   },
+   {
+    "entity": "SRTC",
+    "sentiment": 1,
+    "evidence": "Muốn học theo lớp, bài bản hơn.",
+    "recommendation": "nam_trong_de_xuat",
+    "list_position": 4,
+    "attributes": [
+     "hinh_thuc",
+     "noi_dung",
+     "hoc_phi"
+    ],
+    "positioning": "Đào tạo theo lớp bài bản, học phí gồm học và thi",
+    "best_for": "Người muốn học theo lớp bài bản",
+    "drawback": "Cần kiểm tra lịch khai giảng trước khi đăng ký",
+    "products": [
+     "Chứng khoán phái sinh và thị trường chứng khoán phái sinh"
+    ],
+    "claims": []
+   },
+   {
+    "entity": "Shinhan",
+    "sentiment": 0,
+    "evidence": "Thông tin rủi ro từ công ty chứng khoán Shinhan",
+    "recommendation": "nhac_qua",
+    "list_position": null,
+    "attributes": [],
+    "positioning": "Nguồn tham khảo thông tin rủi ro giao dịch phái sinh",
+    "best_for": "",
+    "drawback": "",
+    "products": [],
+    "claims": []
+   }
+  ]
+ },
+ "error": ""
+}

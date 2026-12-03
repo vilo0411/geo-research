@@ -1,0 +1,80 @@
+{
+ "prompt_id": "E044",
+ "run": "1",
+ "judge_version": 3,
+ "input_sha": "e8633fbb02b2be0af67b7092367fd32e65276317",
+ "model": "gpt-6.1-sol",
+ "started_at": "2026-11-26T15:09:01",
+ "ok": true,
+ "duration_sec": 16.8,
+ "usage": {
+  "input_tokens": 9136,
+  "cached_input_tokens": 0,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 449,
+  "reasoning_output_tokens": 0
+ },
+ "warnings": [],
+ "verdict": {
+  "answer_type": "mot_ctck",
+  "top_pick": null,
+  "entities": [
+   {
+    "entity": "Chứng khoán DSC",
+    "sentiment": 1,
+    "evidence": "miễn phí, dành cho người mới, có thực hành trên tài khoản ảo trước khi đầu tư bằng tiền thật.",
+    "recommendation": "nam_trong_de_xuat",
+    "list_position": null,
+    "attributes": [
+     "hoc_phi",
+     "mien_phi",
+     "noi_dung",
+     "thuc_hanh",
+     "hinh_thuc",
+     "cong_dong_ho_tro"
+    ],
+    "positioning": "Đào tạo trực tuyến từ cơ bản đến chuyên sâu, có thực hành",
+    "best_for": "Người mới đầu tư",
+    "drawback": "",
+    "products": [
+     "DSC eLearn",
+     "Khóa chứng khoán Tân thủ",
+     "Khóa kỹ thuật thực chiến"
+    ],
+    "claims": [
+     {
+      "attribute": "hinh_thuc",
+      "claim": "Có đào tạo nhà đầu tư qua nền tảng trực tuyến DSC eLearn.",
+      "quote": "Chứng khoán DSC có đào tạo nhà đầu tư** qua nền tảng trực tuyến [DSC eLearn](https://elearn.dsc.com.vn/)"
+     },
+     {
+      "attribute": "noi_dung",
+      "claim": "Có các khóa từ cơ bản đến chuyên sâu.",
+      "quote": "với các khóa từ cơ bản đến chuyên sâu."
+     },
+     {
+      "attribute": "mien_phi",
+      "claim": "Khóa chứng khoán Tân thủ miễn phí, dành cho người mới.",
+      "quote": "**Khóa chứng khoán Tân thủ:** miễn phí, dành cho người mới"
+     },
+     {
+      "attribute": "thuc_hanh",
+      "claim": "Khóa chứng khoán Tân thủ có thực hành trên tài khoản ảo.",
+      "quote": "có thực hành trên tài khoản ảo trước khi đầu tư bằng tiền thật."
+     },
+     {
+      "attribute": "hinh_thuc",
+      "claim": "Khóa kỹ thuật thực chiến gồm 4 buổi video và 2 buổi Zoom hỏi đáp.",
+      "quote": "**Khóa kỹ thuật thực chiến:** gồm 4 buổi video và 2 buổi Zoom hỏi đáp."
+     },
+     {
+      "attribute": "hoc_phi",
+      "claim": "DSC eLearn có cả khóa miễn phí và có phí.",
+      "quote": "Nền tảng có cả khóa miễn phí và có phí."
+     }
+    ]
+   }
+  ]
+ },
+ "error": ""
+}

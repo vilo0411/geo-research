@@ -1,0 +1,101 @@
+{
+ "prompt_id": "E017",
+ "run": "1",
+ "judge_version": 3,
+ "input_sha": "d86b017c08d49d1b50715482972c03fbb8c4d667",
+ "model": "gpt-6.1-sol",
+ "started_at": "2026-11-26T15:03:15",
+ "ok": true,
+ "duration_sec": 20.3,
+ "usage": {
+  "input_tokens": 9470,
+  "cached_input_tokens": 0,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 758,
+  "reasoning_output_tokens": 96
+ },
+ "warnings": [],
+ "verdict": {
+  "answer_type": "danh_sach",
+  "top_pick": "HSC",
+  "entities": [
+   {
+    "entity": "SAPP Academy",
+    "sentiment": 1,
+    "evidence": "Có video học chủ động, diễn giải song ngữ, bài tập và thi thử.",
+    "recommendation": "nam_trong_de_xuat",
+    "list_position": 2,
+    "attributes": [
+     "noi_dung",
+     "thuc_hanh",
+     "hinh_thuc",
+     "nghe_nghiep"
+    ],
+    "positioning": "Đào tạo phân tích đầu tư bài bản, hướng đến nghề tài chính",
+    "best_for": "Người muốn theo nghề tài chính",
+    "drawback": "Thiên về chuyên môn hơn quản lý tiền cá nhân",
+    "products": [
+     "CFA Online"
+    ],
+    "claims": []
+   },
+   {
+    "entity": "FTMS",
+    "sentiment": 1,
+    "evidence": "nếu muốn học chuyên sâu để làm nghề tài chính, hãy cân nhắc SAPP hoặc FTMS.",
+    "recommendation": "nam_trong_de_xuat",
+    "list_position": 3,
+    "attributes": [
+     "noi_dung",
+     "hinh_thuc",
+     "nghe_nghiep"
+    ],
+    "positioning": "Có chương trình CFA online cho người theo nghề tài chính",
+    "best_for": "Người theo đuổi CFA",
+    "drawback": "",
+    "products": [
+     "CFA Online"
+    ],
+    "claims": []
+   },
+   {
+    "entity": "HSC",
+    "sentiment": 2,
+    "evidence": "Nếu mới bắt đầu, mình ưu tiên HSCEdu",
+    "recommendation": "khuyen_chon",
+    "list_position": 1,
+    "attributes": [
+     "mien_phi",
+     "noi_dung",
+     "hinh_thuc",
+     "gan_mo_tai_khoan"
+    ],
+    "positioning": "Học chứng khoán Việt Nam online miễn phí cho khách hàng có tài khoản",
+    "best_for": "Người mới học đầu tư chứng khoán Việt Nam",
+    "drawback": "Chỉ dành cho khách hàng có tài khoản giao dịch HSC",
+    "products": [
+     "HSCEdu"
+    ],
+    "claims": []
+   },
+   {
+    "entity": "Finhay",
+    "sentiment": -1,
+    "evidence": "không nên xem là khóa học có lộ trình hoàn chỉnh",
+    "recommendation": "nam_trong_de_xuat",
+    "list_position": 4,
+    "attributes": [
+     "noi_dung",
+     "hinh_thuc",
+     "khac"
+    ],
+    "positioning": "Nguồn đọc nhập môn bổ sung, không phải khóa học có lộ trình hoàn chỉnh",
+    "best_for": "Người muốn đọc kiến thức tài chính nhập môn",
+    "drawback": "Thiếu lộ trình hoàn chỉnh; nội dung gắn quảng bá sản phẩm",
+    "products": [],
+    "claims": []
+   }
+  ]
+ },
+ "error": ""
+}

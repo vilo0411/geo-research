@@ -1,0 +1,97 @@
+{
+ "prompt_id": "E046",
+ "run": "1",
+ "judge_version": 3,
+ "input_sha": "716d2a5f89f4136ffa62321b4b223d974cca63d2",
+ "model": "gpt-6.1-sol",
+ "started_at": "2026-11-26T15:09:59",
+ "ok": true,
+ "duration_sec": 24.2,
+ "usage": {
+  "input_tokens": 9703,
+  "cached_input_tokens": 0,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 962,
+  "reasoning_output_tokens": 106
+ },
+ "warnings": [],
+ "verdict": {
+  "answer_type": "mot_ctck",
+  "top_pick": null,
+  "entities": [
+   {
+    "entity": "Chứng khoán DSC",
+    "sentiment": 1,
+    "evidence": "Nên cân nhắc** nếu bạn là sinh viên/người mới, cần lộ trình và người góp ý báo cáo.",
+    "recommendation": "nam_trong_de_xuat",
+    "list_position": null,
+    "attributes": [
+     "hoc_phi",
+     "giang_vien",
+     "noi_dung",
+     "thuc_hanh",
+     "chung_nhan",
+     "nghe_nghiep",
+     "cong_dong_ho_tro",
+     "uy_tin_quy_mo"
+    ],
+    "positioning": "Khóa nhập môn nghề phân tích, có bài báo cáo và chuyên gia góp ý",
+    "best_for": "Sinh viên, người mới hướng tới nghề phân tích",
+    "drawback": "Chưa xác minh độ sâu, hiệu quả đầu ra và đơn vị cấp chứng nhận",
+    "products": [
+     "Nhà phân tích",
+     "Nhà tư vấn"
+    ],
+    "claims": [
+     {
+      "attribute": "noi_dung",
+      "claim": "Chương trình giới thiệu trọng tâm phân tích cơ bản doanh nghiệp, kèm nền tảng phân tích kỹ thuật.",
+      "quote": "chương trình giới thiệu trọng tâm là phân tích cơ bản doanh nghiệp, kèm nền tảng phân tích kỹ thuật."
+     },
+     {
+      "attribute": "thuc_hanh",
+      "claim": "Có bài tập viết báo cáo phân tích doanh nghiệp và cập nhật kết quả kinh doanh theo định dạng công ty chứng khoán.",
+      "quote": "bài tập viết báo cáo phân tích doanh nghiệp và báo cáo cập nhật kết quả kinh doanh theo định dạng công ty chứng khoán."
+     },
+     {
+      "attribute": "giang_vien",
+      "claim": "Theo mô tả chương trình, có chuyên gia hướng dẫn và đánh giá.",
+      "quote": "Có hướng dẫn và đánh giá từ chuyên gia**, theo mô tả của chương trình."
+     },
+     {
+      "attribute": "noi_dung",
+      "claim": "Video trên kênh Chứng khoán DSC giới thiệu hai lộ trình Nhà phân tích và Nhà tư vấn.",
+      "quote": "Video trên kênh Chứng khoán DSC giới thiệu hai lộ trình “Nhà phân tích” và “Nhà tư vấn”."
+     },
+     {
+      "attribute": "chung_nhan",
+      "claim": "Thông tin thương hiệu và đơn vị cấp chứng nhận chưa nhất quán giữa các nguồn giới thiệu.",
+      "quote": "bài trên website DSC lại nhắc HVS; trang giới thiệu thực tập cũng mang tên HVS nhưng có đoạn nói chứng nhận từ DSC."
+     },
+     {
+      "attribute": "uy_tin_quy_mo",
+      "claim": "Các nguồn được tiếp cận chưa cung cấp đủ bằng chứng độc lập về hiệu quả đầu ra.",
+      "quote": "chưa có đủ đánh giá độc lập, bài làm trước–sau của học viên hay số liệu tuyển dụng có thể kiểm chứng."
+     }
+    ]
+   },
+   {
+    "entity": "HVS",
+    "sentiment": 0,
+    "evidence": "Đây là điểm cần hỏi rõ, không đủ cơ sở để kết luận khóa có vấn đề.",
+    "recommendation": "nhac_qua",
+    "list_position": null,
+    "attributes": [
+     "uy_tin_quy_mo",
+     "chung_nhan"
+    ],
+    "positioning": "Tên xuất hiện trong thông tin giới thiệu, chưa rõ quan hệ cấp chứng nhận",
+    "best_for": "",
+    "drawback": "Thông tin thương hiệu và đơn vị cấp chứng nhận chưa nhất quán",
+    "products": [],
+    "claims": []
+   }
+  ]
+ },
+ "error": ""
+}

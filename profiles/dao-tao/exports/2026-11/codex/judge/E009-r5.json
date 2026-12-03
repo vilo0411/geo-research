@@ -1,0 +1,74 @@
+{
+ "prompt_id": "E009",
+ "run": "5",
+ "judge_version": 3,
+ "input_sha": "dd79a1062bde17d7c7806c40c7c0e9875064b2f3",
+ "model": "gpt-6.1-sol",
+ "started_at": "2026-11-26T15:00:00",
+ "ok": true,
+ "duration_sec": 15.3,
+ "usage": {
+  "input_tokens": 9310,
+  "cached_input_tokens": 0,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 482,
+  "reasoning_output_tokens": 16
+ },
+ "warnings": [],
+ "verdict": {
+  "answer_type": "danh_sach",
+  "top_pick": "SRTC",
+  "entities": [
+   {
+    "entity": "SRTC",
+    "sentiment": 2,
+    "evidence": "Đây là lựa chọn mình ưu tiên nếu bạn định đăng ký khóa học bài bản.",
+    "recommendation": "khuyen_chon",
+    "list_position": 1,
+    "attributes": [
+     "noi_dung"
+    ],
+    "positioning": "Đào tạo bài bản, có hệ thống từ nền tảng đến phân tích đầu tư",
+    "best_for": "Người muốn học chứng khoán có hệ thống",
+    "drawback": "",
+    "products": [],
+    "claims": []
+   },
+   {
+    "entity": "HSC",
+    "sentiment": 1,
+    "evidence": "Người thích học trực tuyến, từ cơ bản đến chuyên sâu",
+    "recommendation": "nam_trong_de_xuat",
+    "list_position": 2,
+    "attributes": [
+     "hinh_thuc",
+     "noi_dung",
+     "hoc_phi",
+     "khac"
+    ],
+    "positioning": "Đào tạo trực tuyến cho nhà đầu tư, từ cơ bản đến chuyên sâu",
+    "best_for": "Người thích học trực tuyến",
+    "drawback": "Cần hỏi rõ điều kiện truy cập và chi phí",
+    "products": [],
+    "claims": []
+   },
+   {
+    "entity": "SSI",
+    "sentiment": 1,
+    "evidence": "phù hợp bổ sung kiến thức, không nhất thiết thay thế một khóa có giáo trình.",
+    "recommendation": "nam_trong_de_xuat",
+    "list_position": 3,
+    "attributes": [
+     "noi_dung",
+     "hinh_thuc"
+    ],
+    "positioning": "Hội thảo và nội dung trực tuyến bổ sung kiến thức cho người mới",
+    "best_for": "Người mới tìm hiểu trước khi mua khóa học",
+    "drawback": "Không nhất thiết thay thế một khóa có giáo trình",
+    "products": [],
+    "claims": []
+   }
+  ]
+ },
+ "error": ""
+}

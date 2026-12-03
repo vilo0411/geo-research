@@ -1,0 +1,46 @@
+{
+ "prompt_id": "E033",
+ "run": "2",
+ "judge_version": 3,
+ "input_sha": "26ff73ea555f7a0df79c0c6ef1017e8009c8af8b",
+ "model": "gpt-6.1-sol",
+ "started_at": "2026-11-26T15:07:16",
+ "ok": true,
+ "duration_sec": 8.4,
+ "usage": {
+  "input_tokens": 9735,
+  "cached_input_tokens": 0,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 189,
+  "reasoning_output_tokens": 0
+ },
+ "warnings": [],
+ "verdict": {
+  "answer_type": "kien_thuc",
+  "top_pick": null,
+  "entities": [
+   {
+    "entity": "SRTC",
+    "sentiment": 0,
+    "evidence": "thông báo của đúng đợt thi trên [SRTC]",
+    "recommendation": "nhac_qua",
+    "list_position": null,
+    "attributes": [
+     "chung_nhan"
+    ],
+    "positioning": "Nguồn tham khảo thông báo kỳ thi chứng chỉ hành nghề",
+    "best_for": "người ôn thi sát hạch hành nghề",
+    "drawback": "",
+    "products": [],
+    "claims": [
+     {
+      "attribute": "chung_nhan",
+      "claim": "Thông báo sát hạch năm 2026 được dẫn từ SRTC yêu cầu đạt ít nhất 60% số câu hỏi ở từng phần.",
+      "quote": "thông báo năm 2026 yêu cầu đạt **ít nhất 60% số câu hỏi ở từng phần**, không lấy phần mạnh bù phần yếu."
+     }
+    ]
+   }
+  ]
+ },
+ "error": ""
+}

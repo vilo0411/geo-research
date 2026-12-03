@@ -1,0 +1,81 @@
+{
+ "prompt_id": "E028",
+ "run": "1",
+ "judge_version": 3,
+ "input_sha": "b5b38262808dd9aefb59a2ee1201e333a58cb9b7",
+ "model": "gpt-6.1-sol",
+ "started_at": "2026-11-26T15:06:10",
+ "ok": true,
+ "duration_sec": 17.8,
+ "usage": {
+  "input_tokens": 9385,
+  "cached_input_tokens": 0,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 529,
+  "reasoning_output_tokens": 16
+ },
+ "warnings": [],
+ "verdict": {
+  "answer_type": "danh_sach",
+  "top_pick": "CFI",
+  "entities": [
+   {
+    "entity": "CFI",
+    "sentiment": 2,
+    "evidence": "Đây là lựa chọn mình ưu tiên nếu bạn học được tiếng Anh.",
+    "recommendation": "khuyen_chon",
+    "list_position": 1,
+    "attributes": [
+     "noi_dung",
+     "nghe_nghiep",
+     "hinh_thuc"
+    ],
+    "positioning": "Học bài bản mô hình tài chính và định giá doanh nghiệp bằng Excel",
+    "best_for": "Người đọc tiếng Anh, đầu tư hoặc làm phân tích",
+    "drawback": "Cần học được tiếng Anh",
+    "products": [
+     "FMVA"
+    ],
+    "claims": []
+   },
+   {
+    "entity": "SRTC",
+    "sentiment": 1,
+    "evidence": "Có chương trình thực hành trực tiếp trên Excel tại TP.HCM.",
+    "recommendation": "nam_trong_de_xuat",
+    "list_position": 2,
+    "attributes": [
+     "noi_dung",
+     "giang_vien",
+     "thuc_hanh",
+     "hinh_thuc"
+    ],
+    "positioning": "Học tiếng Việt, có giảng viên hướng dẫn và thực hành Excel trực tiếp",
+    "best_for": "Người muốn học tiếng Việt, có giảng viên hướng dẫn",
+    "drawback": "Cần hỏi lịch khai giảng đợt tiếp theo",
+    "products": [
+     "Xây dựng mô hình tài chính và định giá doanh nghiệp"
+    ],
+    "claims": []
+   },
+   {
+    "entity": "Coursera",
+    "sentiment": 1,
+    "evidence": "Người mới muốn xây nền tảng mô hình hóa",
+    "recommendation": "nam_trong_de_xuat",
+    "list_position": 3,
+    "attributes": [
+     "noi_dung"
+    ],
+    "positioning": "Xây nền tảng mô hình bảng tính, dự báo và phân tích kịch bản",
+    "best_for": "Người mới muốn xây nền tảng mô hình hóa",
+    "drawback": "Thiên về nền tảng kinh doanh hơn chuyên sâu định giá cổ phiếu",
+    "products": [
+     "Business and Financial Modeling"
+    ],
+    "claims": []
+   }
+  ]
+ },
+ "error": ""
+}

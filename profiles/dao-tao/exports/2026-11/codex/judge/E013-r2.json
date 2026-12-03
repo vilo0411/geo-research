@@ -1,0 +1,76 @@
+{
+ "prompt_id": "E013",
+ "run": "2",
+ "judge_version": 3,
+ "input_sha": "0b732e3cf756f5d4ee891cbfa3c0bfc746f89cf5",
+ "model": "gpt-6.1-sol",
+ "started_at": "2026-11-26T15:01:40",
+ "ok": true,
+ "duration_sec": 15.8,
+ "usage": {
+  "input_tokens": 9303,
+  "cached_input_tokens": 0,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 465,
+  "reasoning_output_tokens": 0
+ },
+ "warnings": [],
+ "verdict": {
+  "answer_type": "danh_sach",
+  "top_pick": "HSC",
+  "entities": [
+   {
+    "entity": "HSC",
+    "sentiment": 2,
+    "evidence": "Nếu bạn mới bắt đầu với chứng khoán Việt Nam, mình ưu tiên HscEdu",
+    "recommendation": "khuyen_chon",
+    "list_position": 1,
+    "attributes": [
+     "mien_phi",
+     "noi_dung",
+     "hinh_thuc",
+     "gan_mo_tai_khoan"
+    ],
+    "positioning": "Đào tạo tiếng Việt có lộ trình từ cơ bản đến chuyên sâu",
+    "best_for": "Người mới bắt đầu với chứng khoán Việt Nam",
+    "drawback": "Miễn phí toàn khóa gắn với tài khoản; bài công khai chỉ là bài lẻ",
+    "products": [
+     "HscEdu"
+    ],
+    "claims": [
+     {
+      "attribute": "mien_phi",
+      "claim": "HscEdu được giới thiệu miễn phí cho khách hàng có tài khoản chứng khoán.",
+      "quote": "HSC giới thiệu miễn phí cho khách hàng có tài khoản chứng khoán."
+     },
+     {
+      "attribute": "gan_mo_tai_khoan",
+      "claim": "Điều kiện miễn phí được nêu là có tài khoản chứng khoán.",
+      "quote": "HSC giới thiệu miễn phí cho khách hàng có tài khoản chứng khoán."
+     },
+     {
+      "attribute": "noi_dung",
+      "claim": "HscEdu có lộ trình tiếng Việt từ cơ bản đến chuyên sâu.",
+      "quote": "Muốn học tiếng Việt có lộ trình, từ cơ bản đến chuyên sâu"
+     },
+     {
+      "attribute": "hinh_thuc",
+      "claim": "HscEdu có video học công khai trên YouTube.",
+      "quote": "Video HscEdu trên YouTube"
+     },
+     {
+      "attribute": "mien_phi",
+      "claim": "Có bài công khai về đầu tư chứng khoán và đọc bảng giá, không phải toàn bộ khóa học.",
+      "quote": "Có bài công khai như [Tìm hiểu về đầu tư chứng khoán](https://www.youtube.com/watch?v=0UI7X7Fr5OE) và [Cách đọc hiểu bảng giá](https://www.youtube.com/watch?v=3Nnr_th8t9c)."
+     },
+     {
+      "attribute": "noi_dung",
+      "claim": "Các bài công khai chỉ là bài lẻ, không phải toàn bộ khóa học.",
+      "quote": "Đây là bài lẻ, không phải toàn bộ khóa học."
+     }
+    ]
+   }
+  ]
+ },
+ "error": ""
+}

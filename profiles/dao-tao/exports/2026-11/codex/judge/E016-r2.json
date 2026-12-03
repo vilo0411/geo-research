@@ -1,0 +1,63 @@
+{
+ "prompt_id": "E016",
+ "run": "2",
+ "judge_version": 3,
+ "input_sha": "508affa240446b7ca500e8cf9780fc0c89e75b44",
+ "model": "gpt-6.1-sol",
+ "started_at": "2026-11-26T15:02:57",
+ "ok": true,
+ "duration_sec": 12.4,
+ "usage": {
+  "input_tokens": 9384,
+  "cached_input_tokens": 0,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 377,
+  "reasoning_output_tokens": 13
+ },
+ "warnings": [],
+ "verdict": {
+  "answer_type": "danh_sach",
+  "top_pick": "SRTC",
+  "entities": [
+   {
+    "entity": "SRTC",
+    "sentiment": 2,
+    "evidence": "Nếu muốn học trực tiếp, bài bản ở TP.HCM, mình nghiêng về SRTC.",
+    "recommendation": "khuyen_chon",
+    "list_position": 1,
+    "attributes": [
+     "hoc_phi",
+     "noi_dung",
+     "hinh_thuc",
+     "chung_nhan",
+     "nghe_nghiep"
+    ],
+    "positioning": "Đào tạo trực tiếp, bài bản, có hệ thống về chứng khoán",
+    "best_for": "Người học nền tảng hoặc định hướng làm trong ngành",
+    "drawback": "",
+    "products": [],
+    "claims": []
+   },
+   {
+    "entity": "HSC",
+    "sentiment": 1,
+    "evidence": "HscEdu của HSC — phù hợp người mới, thích học linh hoạt",
+    "recommendation": "nam_trong_de_xuat",
+    "list_position": 2,
+    "attributes": [
+     "noi_dung",
+     "hinh_thuc",
+     "gan_mo_tai_khoan"
+    ],
+    "positioning": "Nền tảng học trực tuyến linh hoạt, từ nền tảng đến chuyên sâu",
+    "best_for": "Người mới muốn tìm hiểu trước khi đóng học phí",
+    "drawback": "Không học trực tiếp; cần kiểm tra điều kiện tài khoản và quyền truy cập",
+    "products": [
+     "HscEdu"
+    ],
+    "claims": []
+   }
+  ]
+ },
+ "error": ""
+}

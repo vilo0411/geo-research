@@ -1,0 +1,63 @@
+{
+ "prompt_id": "E025",
+ "run": "1",
+ "judge_version": 3,
+ "input_sha": "c6b8bc2b140b5b737b2b7b98791da6eb6562828b",
+ "model": "gpt-6.1-sol",
+ "started_at": "2026-11-26T15:05:25",
+ "ok": true,
+ "duration_sec": 16.6,
+ "usage": {
+  "input_tokens": 9430,
+  "cached_input_tokens": 0,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 472,
+  "reasoning_output_tokens": 90
+ },
+ "warnings": [],
+ "verdict": {
+  "answer_type": "danh_sach",
+  "top_pick": null,
+  "entities": [
+   {
+    "entity": "Dragon Capital",
+    "sentiment": 1,
+    "evidence": "Hai chuỗi **Quỹ Mở 101** và **ETF 101**, phù hợp người mới",
+    "recommendation": "nam_trong_de_xuat",
+    "list_position": 1,
+    "attributes": [
+     "noi_dung",
+     "thuc_hanh",
+     "hinh_thuc",
+     "khac"
+    ],
+    "positioning": "Tài liệu quỹ mở và ETF có lộ trình, kết hợp hướng dẫn thực hành",
+    "best_for": "Người mới và người thích đọc",
+    "drawback": "Cũng kinh doanh/phân phối sản phẩm, cần tự đánh giá tính phù hợp",
+    "products": [
+     "Quỹ Mở 101",
+     "ETF 101",
+     "Cẩm nang đầu tư quỹ mở Dragon Capital"
+    ],
+    "claims": []
+   },
+   {
+    "entity": "VNDIRECT",
+    "sentiment": 1,
+    "evidence": "Tìm hiểu khái niệm, sản phẩm và cách tham gia đầu tư quỹ.",
+    "recommendation": "nam_trong_de_xuat",
+    "list_position": 3,
+    "attributes": [
+     "noi_dung",
+     "khac"
+    ],
+    "positioning": "Nguồn học khái niệm, sản phẩm và cách tham gia đầu tư quỹ",
+    "best_for": "Người mới bắt đầu",
+    "drawback": "Cũng kinh doanh/phân phối sản phẩm, cần tự đánh giá tính phù hợp",
+    "products": [],
+    "claims": []
+   }
+  ]
+ },
+ "error": ""
+}

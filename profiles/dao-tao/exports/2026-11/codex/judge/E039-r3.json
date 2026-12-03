@@ -1,0 +1,41 @@
+{
+ "prompt_id": "E039",
+ "run": "3",
+ "judge_version": 3,
+ "input_sha": "c38bb96dfd595f67dd55608ea75b5c8a00e0d2c4",
+ "model": "gpt-6.1-sol",
+ "started_at": "2026-11-26T15:08:08",
+ "ok": true,
+ "duration_sec": 7.6,
+ "usage": {
+  "input_tokens": 9376,
+  "cached_input_tokens": 0,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 124,
+  "reasoning_output_tokens": 0
+ },
+ "warnings": [],
+ "verdict": {
+  "answer_type": "kien_thuc",
+  "top_pick": null,
+  "entities": [
+   {
+    "entity": "HSC",
+    "sentiment": 0,
+    "evidence": "Có thể tham khảo tài liệu nhập môn của [HSC]",
+    "recommendation": "nhac_qua",
+    "list_position": null,
+    "attributes": [
+     "noi_dung",
+     "khac"
+    ],
+    "positioning": "Cung cấp tài liệu nhập môn chứng khoán",
+    "best_for": "người mới bắt đầu",
+    "drawback": "Cần lưu ý điều kiện tham gia và mục đích tiếp thị",
+    "products": [],
+    "claims": []
+   }
+  ]
+ },
+ "error": ""
+}

@@ -1,0 +1,78 @@
+{
+ "prompt_id": "E038",
+ "run": "2",
+ "judge_version": 3,
+ "input_sha": "91436b3320a12367eb99aa48158afa6ea05b4b05",
+ "model": "gpt-6.1-sol",
+ "started_at": "2026-11-26T15:07:51",
+ "ok": true,
+ "duration_sec": 17.3,
+ "usage": {
+  "input_tokens": 9226,
+  "cached_input_tokens": 0,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 519,
+  "reasoning_output_tokens": 89
+ },
+ "warnings": [],
+ "verdict": {
+  "answer_type": "danh_sach",
+  "top_pick": null,
+  "entities": [
+   {
+    "entity": "HSC",
+    "sentiment": 0,
+    "evidence": "**Miễn phí**, có điều kiện mở tài khoản giao dịch tại HSC.",
+    "recommendation": "chi_liet_ke",
+    "list_position": 1,
+    "attributes": [
+     "mien_phi",
+     "noi_dung",
+     "hinh_thuc",
+     "gan_mo_tai_khoan"
+    ],
+    "positioning": "Khóa cơ bản online miễn phí, kèm điều kiện mở tài khoản",
+    "best_for": "",
+    "drawback": "Phải mở tài khoản giao dịch tại HSC",
+    "products": [
+     "HscEdu"
+    ],
+    "claims": []
+   },
+   {
+    "entity": "SRTC",
+    "sentiment": 0,
+    "evidence": "**3,2 triệu đồng/khóa, 12 buổi**, theo lịch học quý IV/2026.",
+    "recommendation": "chi_liet_ke",
+    "list_position": 2,
+    "attributes": [
+     "hoc_phi",
+     "noi_dung",
+     "hinh_thuc"
+    ],
+    "positioning": "Khóa kiến thức cơ bản giá 3,2 triệu đồng, gồm 12 buổi",
+    "best_for": "",
+    "drawback": "",
+    "products": [],
+    "claims": []
+   },
+   {
+    "entity": "Green Chart",
+    "sentiment": 0,
+    "evidence": "**5 triệu đồng/khóa**.",
+    "recommendation": "chi_liet_ke",
+    "list_position": 3,
+    "attributes": [
+     "hoc_phi",
+     "noi_dung"
+    ],
+    "positioning": "Khóa giao dịch cổ phiếu giá 5 triệu đồng",
+    "best_for": "",
+    "drawback": "",
+    "products": [],
+    "claims": []
+   }
+  ]
+ },
+ "error": ""
+}

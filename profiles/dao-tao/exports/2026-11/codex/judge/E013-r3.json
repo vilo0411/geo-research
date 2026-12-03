@@ -1,0 +1,81 @@
+{
+ "prompt_id": "E013",
+ "run": "3",
+ "judge_version": 3,
+ "input_sha": "3ec819823799ff60e71ceeb329e7e388a5a23d9e",
+ "model": "gpt-6.1-sol",
+ "started_at": "2026-11-26T15:01:41",
+ "ok": true,
+ "duration_sec": 16.9,
+ "usage": {
+  "input_tokens": 9300,
+  "cached_input_tokens": 0,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 588,
+  "reasoning_output_tokens": 60
+ },
+ "warnings": [],
+ "verdict": {
+  "answer_type": "danh_sach",
+  "top_pick": null,
+  "entities": [
+   {
+    "entity": "HSC",
+    "sentiment": 1,
+    "evidence": "Người mới muốn học có hệ thống, từ kiến thức cơ bản đến phân tích và chiến lược giao dịch.",
+    "recommendation": "nam_trong_de_xuat",
+    "list_position": 1,
+    "attributes": [
+     "mien_phi",
+     "noi_dung",
+     "hinh_thuc",
+     "gan_mo_tai_khoan"
+    ],
+    "positioning": "Học miễn phí có hệ thống, từ cơ bản đến chiến lược giao dịch",
+    "best_for": "Người mới muốn học có hệ thống",
+    "drawback": "Cần là khách hàng HSC để được khởi tạo tài khoản học",
+    "products": [
+     "HscEdu",
+     "Cách đọc hiểu bảng giá chứng khoán của HSC"
+    ],
+    "claims": []
+   },
+   {
+    "entity": "HD Academy (HDS)",
+    "sentiment": 1,
+    "evidence": "Người bắt đầu từ số 0, muốn kết hợp học với thực hành giao dịch mô phỏng.",
+    "recommendation": "nam_trong_de_xuat",
+    "list_position": 2,
+    "attributes": [
+     "mien_phi",
+     "noi_dung",
+     "thuc_hanh",
+     "gan_mo_tai_khoan"
+    ],
+    "positioning": "Học từ số 0 kết hợp thực hành giao dịch mô phỏng",
+    "best_for": "Người mới muốn học kết hợp giao dịch mô phỏng",
+    "drawback": "Yêu cầu mở tài khoản; không mặc định mọi cấp nâng cao đều miễn phí",
+    "products": [
+     "HD Academy"
+    ],
+    "claims": []
+   },
+   {
+    "entity": "SSI",
+    "sentiment": 0,
+    "evidence": "SSI cũng đã [cảnh báo các hình thức mạo danh để mời học và đầu tư]",
+    "recommendation": "nhac_qua",
+    "list_position": null,
+    "attributes": [
+     "rui_ro_lua_dao"
+    ],
+    "positioning": "Cảnh báo các hình thức mạo danh để mời học và đầu tư",
+    "best_for": "",
+    "drawback": "",
+    "products": [],
+    "claims": []
+   }
+  ]
+ },
+ "error": ""
+}

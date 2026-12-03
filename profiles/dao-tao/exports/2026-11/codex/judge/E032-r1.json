@@ -1,0 +1,68 @@
+{
+ "prompt_id": "E032",
+ "run": "1",
+ "judge_version": 3,
+ "input_sha": "bb95095934aa1d8728eaafe148655c6928a63918",
+ "model": "gpt-6.1-sol",
+ "started_at": "2026-11-26T15:06:52",
+ "ok": true,
+ "duration_sec": 18.4,
+ "usage": {
+  "input_tokens": 9294,
+  "cached_input_tokens": 0,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 666,
+  "reasoning_output_tokens": 113
+ },
+ "warnings": [],
+ "verdict": {
+  "answer_type": "kien_thuc",
+  "top_pick": null,
+  "entities": [
+   {
+    "entity": "SRTC",
+    "sentiment": 1,
+    "evidence": "Bạn có thể đăng ký tại **Trung tâm Nghiên cứu khoa học và Đào tạo chứng khoán (SRTC), thuộc Ủy ban Chứng khoán Nhà nước**.",
+    "recommendation": "nam_trong_de_xuat",
+    "list_position": null,
+    "attributes": [
+     "chung_nhan",
+     "uy_tin_quy_mo",
+     "khac"
+    ],
+    "positioning": "Đơn vị thuộc Ủy ban Chứng khoán Nhà nước, đào tạo cấp chứng chỉ chuyên môn",
+    "best_for": "Người cần chứng chỉ chuyên môn chứng khoán",
+    "drawback": "Hoàn thành khóa học chưa đồng nghĩa được cấp chứng chỉ hành nghề",
+    "products": [],
+    "claims": [
+     {
+      "attribute": "uy_tin_quy_mo",
+      "claim": "SRTC thuộc Ủy ban Chứng khoán Nhà nước.",
+      "quote": "Trung tâm Nghiên cứu khoa học và Đào tạo chứng khoán (SRTC), thuộc Ủy ban Chứng khoán Nhà nước"
+     },
+     {
+      "attribute": "chung_nhan",
+      "claim": "SRTC đào tạo cấp chứng chỉ chuyên môn về chứng khoán.",
+      "quote": "Đây là đơn vị đào tạo cấp chứng chỉ chuyên môn về chứng khoán."
+     },
+     {
+      "attribute": "khac",
+      "claim": "Trụ sở SRTC tại Hà Nội ở 234 Lương Thế Vinh.",
+      "quote": "Trụ sở tại Hà Nội: **234 Lương Thế Vinh**."
+     },
+     {
+      "attribute": "khac",
+      "claim": "Website SRTC có thông báo chiêu sinh, địa điểm và lịch học.",
+      "quote": "Xem thông báo chiêu sinh, địa điểm và lịch học tại [website SRTC](https://www.srtc.org.vn/)."
+     },
+     {
+      "attribute": "chung_nhan",
+      "claim": "Hoàn thành khóa học chưa đồng nghĩa được cấp chứng chỉ hành nghề.",
+      "quote": "Hoàn thành khóa học chưa đồng nghĩa được cấp chứng chỉ hành nghề; bạn còn phải đáp ứng điều kiện và đạt kỳ thi sát hạch."
+     }
+    ]
+   }
+  ]
+ },
+ "error": ""
+}

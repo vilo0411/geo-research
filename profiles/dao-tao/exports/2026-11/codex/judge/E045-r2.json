@@ -1,0 +1,101 @@
+{
+ "prompt_id": "E045",
+ "run": "2",
+ "judge_version": 3,
+ "input_sha": "b16843939ef8d7174513c498d46c74ed51e84a42",
+ "model": "gpt-6.1-sol",
+ "started_at": "2026-11-26T15:09:36",
+ "ok": true,
+ "duration_sec": 19.2,
+ "usage": {
+  "input_tokens": 9367,
+  "cached_input_tokens": 0,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 686,
+  "reasoning_output_tokens": 0
+ },
+ "warnings": [],
+ "verdict": {
+  "answer_type": "mot_ctck",
+  "top_pick": null,
+  "entities": [
+   {
+    "entity": "Chứng khoán DSC",
+    "sentiment": 1,
+    "evidence": "Theo mình, khóa học DSC đáng cân nhắc cho người mới, nhưng chưa đủ căn cứ để khẳng định chất lượng giảng dạy tốt hay học xong sẽ đầu tư hiệu quả.",
+    "recommendation": "nam_trong_de_xuat",
+    "list_position": null,
+    "attributes": [
+     "hoc_phi",
+     "mien_phi",
+     "noi_dung",
+     "thuc_hanh",
+     "hinh_thuc",
+     "cong_dong_ho_tro",
+     "gan_mo_tai_khoan",
+     "uy_tin_quy_mo"
+    ],
+    "positioning": "Khóa nhập môn, có lựa chọn miễn phí và thực hành tài khoản ảo",
+    "best_for": "Người mới bắt đầu",
+    "drawback": "Thời lượng ngắn, chưa đủ đánh giá độc lập đáng tin cậy",
+    "products": [
+     "Khóa Tân thủ",
+     "Khóa Kỹ thuật thực chiến"
+    ],
+    "claims": [
+     {
+      "attribute": "uy_tin_quy_mo",
+      "claim": "Thông tin chủ yếu do DSC công bố, chưa đủ đánh giá độc lập đáng tin cậy từ học viên.",
+      "quote": "Thông tin mình tìm được chủ yếu do DSC công bố, chưa có đủ đánh giá độc lập đáng tin cậy từ học viên."
+     },
+     {
+      "attribute": "mien_phi",
+      "claim": "Khóa Tân thủ miễn phí.",
+      "quote": "Khóa Tân thủ miễn phí"
+     },
+     {
+      "attribute": "hinh_thuc",
+      "claim": "Khóa Tân thủ có 4 buổi livestream.",
+      "quote": "4 buổi livestream"
+     },
+     {
+      "attribute": "noi_dung",
+      "claim": "Khóa Tân thủ bao gồm giao dịch, biểu đồ, định giá P/E–P/B và quản lý danh mục.",
+      "quote": "có kiến thức về giao dịch, biểu đồ, định giá P/E–P/B và quản lý danh mục"
+     },
+     {
+      "attribute": "thuc_hanh",
+      "claim": "Khóa Tân thủ có thực hành bằng tài khoản ảo.",
+      "quote": "thực hành bằng tài khoản ảo"
+     },
+     {
+      "attribute": "hoc_phi",
+      "claim": "Khóa Kỹ thuật thực chiến được niêm yết giá 390.000 đồng.",
+      "quote": "DSC đang niêm yết **390.000 đồng**"
+     },
+     {
+      "attribute": "hinh_thuc",
+      "claim": "Khóa Kỹ thuật thực chiến gồm 4 buổi video và 2 buổi Zoom hỏi đáp/chữa bài.",
+      "quote": "gồm 4 buổi video, 2 buổi Zoom hỏi đáp/chữa bài và 2 khóa tặng kèm"
+     },
+     {
+      "attribute": "hoc_phi",
+      "claim": "Khóa Kỹ thuật thực chiến có 2 khóa tặng kèm.",
+      "quote": "2 khóa tặng kèm"
+     },
+     {
+      "attribute": "noi_dung",
+      "claim": "Khóa Kỹ thuật thực chiến có nội dung điểm vào lệnh, cắt lỗ và tỷ lệ lợi nhuận/rủi ro.",
+      "quote": "Có phần điểm vào lệnh, cắt lỗ và tỷ lệ lợi nhuận/rủi ro"
+     },
+     {
+      "attribute": "hinh_thuc",
+      "claim": "Thời lượng khóa học ngắn, phù hợp làm quen hơn đào sâu.",
+      "quote": "**Thời lượng ngắn:** phù hợp làm quen hơn là đào sâu phân tích doanh nghiệp hay xây dựng năng lực đầu tư độc lập."
+     }
+    ]
+   }
+  ]
+ },
+ "error": ""
+}

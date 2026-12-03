@@ -1,0 +1,47 @@
+{
+ "prompt_id": "E039",
+ "run": "1",
+ "judge_version": 3,
+ "input_sha": "960963647d1ee58bbc48527b9dfde0888a56c33d",
+ "model": "gpt-6.1-sol",
+ "started_at": "2026-11-26T15:08:04",
+ "ok": true,
+ "duration_sec": 8.8,
+ "usage": {
+  "input_tokens": 9446,
+  "cached_input_tokens": 0,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 195,
+  "reasoning_output_tokens": 0
+ },
+ "warnings": [],
+ "verdict": {
+  "answer_type": "kien_thuc",
+  "top_pick": null,
+  "entities": [
+   {
+    "entity": "Góc nhà đầu tư HNX",
+    "sentiment": 0,
+    "evidence": "HNX có “Góc nhà đầu tư” với hoạt động đào tạo, tọa đàm và hội thảo để bạn tham khảo.",
+    "recommendation": "nhac_qua",
+    "list_position": null,
+    "attributes": [
+     "noi_dung",
+     "hinh_thuc"
+    ],
+    "positioning": "Có hoạt động đào tạo, tọa đàm và hội thảo để tham khảo",
+    "best_for": "người mới bắt đầu",
+    "drawback": "",
+    "products": [],
+    "claims": [
+     {
+      "attribute": "hinh_thuc",
+      "claim": "Có hoạt động đào tạo, tọa đàm và hội thảo.",
+      "quote": "HNX có “Góc nhà đầu tư” với hoạt động đào tạo, tọa đàm và hội thảo để bạn tham khảo."
+     }
+    ]
+   }
+  ]
+ },
+ "error": ""
+}

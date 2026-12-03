@@ -1,0 +1,60 @@
+{
+ "prompt_id": "E022",
+ "run": "3",
+ "judge_version": 3,
+ "input_sha": "d86ac59ab9b224c04a1e788c8c761777f954e7a1",
+ "model": "gpt-6.1-sol",
+ "started_at": "2026-11-26T15:05:01",
+ "ok": true,
+ "duration_sec": 15.6,
+ "usage": {
+  "input_tokens": 9386,
+  "cached_input_tokens": 0,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 514,
+  "reasoning_output_tokens": 159
+ },
+ "warnings": [],
+ "verdict": {
+  "answer_type": "danh_sach",
+  "top_pick": null,
+  "entities": [
+   {
+    "entity": "SSI",
+    "sentiment": 1,
+    "evidence": "phù hợp để làm quen với quy trình và thao tác.",
+    "recommendation": "nam_trong_de_xuat",
+    "list_position": 2,
+    "attributes": [
+     "noi_dung",
+     "uy_tin_quy_mo"
+    ],
+    "positioning": "Nguồn tự học chính thống, hướng dẫn quy trình và thao tác giao dịch phái sinh",
+    "best_for": "Người mới làm quen giao dịch phái sinh",
+    "drawback": "Cần phân biệt kiến thức với nội dung quảng bá",
+    "products": [],
+    "claims": []
+   },
+   {
+    "entity": "SRTC",
+    "sentiment": 1,
+    "evidence": "Muốn học có lớp, có hệ thống: SRTC",
+    "recommendation": "nam_trong_de_xuat",
+    "list_position": 3,
+    "attributes": [
+     "hoc_phi",
+     "noi_dung",
+     "hinh_thuc"
+    ],
+    "positioning": "Đào tạo có hệ thống, thiên về nền tảng chuyên môn phái sinh",
+    "best_for": "Cá nhân muốn học phái sinh có hệ thống",
+    "drawback": "Không nên kỳ vọng học xong là giao dịch có lãi",
+    "products": [
+     "Chứng khoán phái sinh và thị trường chứng khoán phái sinh"
+    ],
+    "claims": []
+   }
+  ]
+ },
+ "error": ""
+}

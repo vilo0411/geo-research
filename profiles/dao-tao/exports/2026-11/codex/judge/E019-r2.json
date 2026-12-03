@@ -1,0 +1,83 @@
+{
+ "prompt_id": "E019",
+ "run": "2",
+ "judge_version": 3,
+ "input_sha": "95a09e6cd1c1f944570956275745891e8f5411fc",
+ "model": "gpt-6.1-sol",
+ "started_at": "2026-11-26T15:04:17",
+ "ok": true,
+ "duration_sec": 17.9,
+ "usage": {
+  "input_tokens": 9412,
+  "cached_input_tokens": 0,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 580,
+  "reasoning_output_tokens": 44
+ },
+ "warnings": [],
+ "verdict": {
+  "answer_type": "danh_sach",
+  "top_pick": "HSC",
+  "entities": [
+   {
+    "entity": "HSC",
+    "sentiment": 2,
+    "evidence": "Mình sẽ ưu tiên HSC Edu nếu bạn mới học",
+    "recommendation": "khuyen_chon",
+    "list_position": 1,
+    "attributes": [
+     "noi_dung",
+     "gan_mo_tai_khoan"
+    ],
+    "positioning": "Hướng đến hiểu bản chất phân tích kỹ thuật và xây dựng phương pháp giao dịch",
+    "best_for": "Người giao dịch chưa có phương pháp nhất quán",
+    "drawback": "Một số bài cần đăng nhập; nên hỏi điều kiện truy cập",
+    "products": [
+     "HSC Edu",
+     "Xây dựng chiến lược giao dịch ngắn hạn hiệu quả"
+    ],
+    "claims": []
+   },
+   {
+    "entity": "Vietstock",
+    "sentiment": 1,
+    "evidence": "cân nhắc Vietstock nếu muốn học theo lớp.",
+    "recommendation": "nam_trong_de_xuat",
+    "list_position": 2,
+    "attributes": [
+     "noi_dung",
+     "hinh_thuc",
+     "giang_vien",
+     "hoc_phi"
+    ],
+    "positioning": "Có chương trình online phân tích kỹ thuật ứng dụng và nâng cao",
+    "best_for": "Người muốn học theo lớp rồi lên nâng cao",
+    "drawback": "Cần hỏi đề cương, giảng viên, lịch và học phí trước",
+    "products": [
+     "Phân tích kỹ thuật ứng dụng"
+    ],
+    "claims": []
+   },
+   {
+    "entity": "SSI",
+    "sentiment": 1,
+    "evidence": "Có nội dung nhập môn phân tích kỹ thuật; phù hợp để thử xem mình có thích cách phân tích này không.",
+    "recommendation": "nam_trong_de_xuat",
+    "list_position": 3,
+    "attributes": [
+     "noi_dung",
+     "hinh_thuc",
+     "thuc_hanh"
+    ],
+    "positioning": "Tài liệu tự học nhập môn phân tích kỹ thuật",
+    "best_for": "Người mới muốn tự học trước khi trả tiền",
+    "drawback": "Không tương đương lớp có người sửa bài",
+    "products": [
+     "Trung tâm kiến thức SSI"
+    ],
+    "claims": []
+   }
+  ]
+ },
+ "error": ""
+}

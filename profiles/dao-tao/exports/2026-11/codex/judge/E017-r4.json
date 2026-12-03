@@ -1,0 +1,101 @@
+{
+ "prompt_id": "E017",
+ "run": "4",
+ "judge_version": 3,
+ "input_sha": "cf25d49c77c7ab5d54e038742fa8f4610180abdf",
+ "model": "gpt-6.1-sol",
+ "started_at": "2026-11-26T15:03:35",
+ "ok": true,
+ "duration_sec": 20.5,
+ "usage": {
+  "input_tokens": 9464,
+  "cached_input_tokens": 0,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 714,
+  "reasoning_output_tokens": 64
+ },
+ "warnings": [],
+ "verdict": {
+  "answer_type": "danh_sach",
+  "top_pick": "HSC",
+  "entities": [
+   {
+    "entity": "SAPP Academy",
+    "sentiment": 2,
+    "evidence": "nếu học để làm nghề tài chính, nên xem SAPP CFA Online.",
+    "recommendation": "khuyen_chon",
+    "list_position": 3,
+    "attributes": [
+     "noi_dung",
+     "thuc_hanh",
+     "hinh_thuc",
+     "nghe_nghiep"
+    ],
+    "positioning": "Đào tạo CFA trực tuyến, hướng chuyên môn phân tích và đầu tư",
+    "best_for": "Người hướng nghề tài chính hoặc thi CFA",
+    "drawback": "Không phải lựa chọn đầu tiên để quản lý tiền cá nhân",
+    "products": [
+     "SAPP CFA Online",
+     "LMS"
+    ],
+    "claims": []
+   },
+   {
+    "entity": "HSC",
+    "sentiment": 2,
+    "evidence": "Chưa biết gì về chứng khoán:** thử HSCedu trước",
+    "recommendation": "khuyen_chon",
+    "list_position": 1,
+    "attributes": [
+     "mien_phi",
+     "noi_dung",
+     "hinh_thuc"
+    ],
+    "positioning": "Khóa chứng khoán online miễn phí từ cơ bản đến chuyên sâu",
+    "best_for": "Người mới học đầu tư chứng khoán Việt Nam",
+    "drawback": "Cần kiểm tra điều kiện đăng ký và quyền truy cập",
+    "products": [
+     "HSCedu"
+    ],
+    "claims": []
+   },
+   {
+    "entity": "SSI",
+    "sentiment": 1,
+    "evidence": "Có nội dung từ cơ bản đến nâng cao",
+    "recommendation": "nam_trong_de_xuat",
+    "list_position": 2,
+    "attributes": [
+     "noi_dung",
+     "hinh_thuc"
+    ],
+    "positioning": "Nguồn đọc bổ trợ, tra cứu kiến thức thị trường Việt Nam",
+    "best_for": "Người thích tự học và tra cứu kiến thức",
+    "drawback": "Không thay thế hoàn toàn khóa có giảng viên",
+    "products": [
+     "Trung tâm kiến thức SSI"
+    ],
+    "claims": []
+   },
+   {
+    "entity": "Finhay",
+    "sentiment": 1,
+    "evidence": "Có nội dung về quản lý tiền và các hình thức đầu tư; phù hợp đọc nhập môn",
+    "recommendation": "nam_trong_de_xuat",
+    "list_position": 4,
+    "attributes": [
+     "noi_dung",
+     "hinh_thuc"
+    ],
+    "positioning": "Blog nhập môn quản lý tài chính cá nhân và đầu tư",
+    "best_for": "Người mới tìm hiểu tài chính cá nhân",
+    "drawback": "Không phải chương trình đào tạo có đánh giá đầu ra",
+    "products": [
+     "Blog Finhay"
+    ],
+    "claims": []
+   }
+  ]
+ },
+ "error": ""
+}

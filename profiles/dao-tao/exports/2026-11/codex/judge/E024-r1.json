@@ -1,0 +1,87 @@
+{
+ "prompt_id": "E024",
+ "run": "1",
+ "judge_version": 3,
+ "input_sha": "3b93d40e6982e948cd9942193d1f10b7c7d616a0",
+ "model": "gpt-6.1-sol",
+ "started_at": "2026-11-26T15:05:05",
+ "ok": true,
+ "duration_sec": 19.9,
+ "usage": {
+  "input_tokens": 9592,
+  "cached_input_tokens": 0,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 690,
+  "reasoning_output_tokens": 69
+ },
+ "warnings": [],
+ "verdict": {
+  "answer_type": "danh_sach",
+  "top_pick": "HSC",
+  "entities": [
+   {
+    "entity": "HSC",
+    "sentiment": 2,
+    "evidence": "Chưa rõ nhu cầu: học HSC trước.",
+    "recommendation": "khuyen_chon",
+    "list_position": 1,
+    "attributes": [
+     "mien_phi",
+     "noi_dung",
+     "thuc_hanh",
+     "gan_mo_tai_khoan",
+     "cong_dong_ho_tro"
+    ],
+    "positioning": "Phù hợp để bắt đầu, học miễn phí về quản trị cảm xúc giao dịch",
+    "best_for": "Người mới hoặc hay mua đuổi, bán hoảng loạn",
+    "drawback": "Cần mở tài khoản hoặc đăng ký thông tin để được hỗ trợ",
+    "products": [
+     "HSC Edu",
+     "Quản trị cảm xúc trong giao dịch ngắn hạn"
+    ],
+    "claims": []
+   },
+   {
+    "entity": "Green Chart",
+    "sentiment": 1,
+    "evidence": "Green Chart — sát nhất với cả hai chủ đề bạn hỏi",
+    "recommendation": "khuyen_chon",
+    "list_position": 2,
+    "attributes": [
+     "hoc_phi",
+     "noi_dung",
+     "thuc_hanh",
+     "hinh_thuc",
+     "cong_dong_ho_tro"
+    ],
+    "positioning": "Sát nhu cầu học quản trị rủi ro và tâm lý giao dịch",
+    "best_for": "Người biết giao dịch nhưng thiếu kiểm soát lỗ, kỷ luật",
+    "drawback": "Không riêng cổ phiếu; tâm lý dùng thiền, triết học; lịch công bố đã qua",
+    "products": [
+     "Quản trị rủi ro & Tâm lý giao dịch"
+    ],
+    "claims": []
+   },
+   {
+    "entity": "UEH",
+    "sentiment": 1,
+    "evidence": "Muốn xây nền tảng giao dịch cổ phiếu: cân nhắc UEH.",
+    "recommendation": "nam_trong_de_xuat",
+    "list_position": 3,
+    "attributes": [
+     "hoc_phi",
+     "noi_dung",
+     "hinh_thuc"
+    ],
+    "positioning": "Đào tạo giao dịch chứng khoán tổng thể, có nội dung quản trị rủi ro",
+    "best_for": "Người muốn xây nền tảng giao dịch cổ phiếu",
+    "drawback": "Không phải khóa chuyên sâu riêng về tâm lý",
+    "products": [
+     "Giao dịch chứng khoán thực chiến"
+    ],
+    "claims": []
+   }
+  ]
+ },
+ "error": ""
+}

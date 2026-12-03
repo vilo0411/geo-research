@@ -1,0 +1,87 @@
+{
+ "prompt_id": "E031",
+ "run": "3",
+ "judge_version": 3,
+ "input_sha": "b60bef1eda056c3898634ed2d3567a3fc30ac14a",
+ "model": "gpt-6.1-sol",
+ "started_at": "2026-11-26T15:06:33",
+ "ok": true,
+ "duration_sec": 19.4,
+ "usage": {
+  "input_tokens": 9543,
+  "cached_input_tokens": 0,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 656,
+  "reasoning_output_tokens": 57
+ },
+ "warnings": [],
+ "verdict": {
+  "answer_type": "danh_sach",
+  "top_pick": null,
+  "entities": [
+   {
+    "entity": "SAPP Academy",
+    "sentiment": 1,
+    "evidence": "muốn làm tài chính doanh nghiệp → cân nhắc SAPP FP&A",
+    "recommendation": "nam_trong_de_xuat",
+    "list_position": 1,
+    "attributes": [
+     "noi_dung",
+     "hinh_thuc",
+     "thuc_hanh",
+     "giang_vien",
+     "nghe_nghiep"
+    ],
+    "positioning": "Đào tạo hoạch định và phân tích tài chính nội bộ doanh nghiệp",
+    "best_for": "Người muốn làm tài chính doanh nghiệp",
+    "drawback": "Phù hợp hơn khi đã có nền tảng tài chính–kế toán",
+    "products": [
+     "FP&A"
+    ],
+    "claims": []
+   },
+   {
+    "entity": "CFI",
+    "sentiment": 1,
+    "evidence": "mình nghiêng về lựa chọn này nếu bạn tự học tốt và muốn tập trung kỹ năng mô hình hóa.",
+    "recommendation": "nam_trong_de_xuat",
+    "list_position": 2,
+    "attributes": [
+     "noi_dung",
+     "thuc_hanh",
+     "hinh_thuc"
+    ],
+    "positioning": "Rèn Excel, mô hình tài chính và định giá qua học online",
+    "best_for": "Người tiếng Anh tốt, tự học tốt, thích mô hình hóa",
+    "drawback": "Cần đọc hiểu tiếng Anh tốt và tự học tốt",
+    "products": [
+     "FMVA",
+     "FPAP"
+    ],
+    "claims": []
+   },
+   {
+    "entity": "SRTC",
+    "sentiment": 1,
+    "evidence": "Trang giới thiệu nêu hình thức thực hành trực tiếp trên Excel với hướng dẫn của giảng viên.",
+    "recommendation": "nam_trong_de_xuat",
+    "list_position": 3,
+    "attributes": [
+     "noi_dung",
+     "thuc_hanh",
+     "giang_vien",
+     "hinh_thuc",
+     "nghe_nghiep"
+    ],
+    "positioning": "Đào tạo mô hình tài chính và định giá, thực hành trên Excel",
+    "best_for": "Người muốn phân tích đầu tư, học tại TP.HCM",
+    "drawback": "Cần xác nhận lại đợt khai giảng hiện có",
+    "products": [
+     "Xây dựng mô hình tài chính và định giá doanh nghiệp"
+    ],
+    "claims": []
+   }
+  ]
+ },
+ "error": ""
+}

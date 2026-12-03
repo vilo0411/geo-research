@@ -1,0 +1,62 @@
+{
+ "prompt_id": "E009",
+ "run": "4",
+ "judge_version": 3,
+ "input_sha": "6fd2467416642817a6d0b918de3eaceb4409118f",
+ "model": "gpt-6.1-sol",
+ "started_at": "2026-11-26T14:59:57",
+ "ok": true,
+ "duration_sec": 14.3,
+ "usage": {
+  "input_tokens": 9386,
+  "cached_input_tokens": 0,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 452,
+  "reasoning_output_tokens": 55
+ },
+ "warnings": [],
+ "verdict": {
+  "answer_type": "danh_sach",
+  "top_pick": "SRTC",
+  "entities": [
+   {
+    "entity": "SRTC",
+    "sentiment": 2,
+    "evidence": "Đây là lựa chọn mình ưu tiên nếu bạn muốn học nền tảng nghiêm túc.",
+    "recommendation": "khuyen_chon",
+    "list_position": 1,
+    "attributes": [
+     "noi_dung",
+     "chung_nhan",
+     "nghe_nghiep",
+     "uy_tin_quy_mo"
+    ],
+    "positioning": "Đào tạo chứng khoán bài bản, có hệ thống, nền tảng nghiêm túc",
+    "best_for": "Người mới và người đã có nền tảng",
+    "drawback": "Chương trình chứng chỉ chuyên môn có thể thiên về kiến thức phục vụ nghề nghiệp",
+    "products": [
+     "Phân tích và đầu tư chứng khoán"
+    ],
+    "claims": []
+   },
+   {
+    "entity": "Góc nhà đầu tư HNX",
+    "sentiment": 1,
+    "evidence": "Góc nhà đầu tư của HNX — phù hợp để tìm hiểu trước",
+    "recommendation": "nam_trong_de_xuat",
+    "list_position": 2,
+    "attributes": [
+     "noi_dung",
+     "hinh_thuc",
+     "uy_tin_quy_mo"
+    ],
+    "positioning": "Phổ biến kiến thức thị trường và sản phẩm chứng khoán qua tọa đàm, hội thảo",
+    "best_for": "Người muốn tìm hiểu trước, bổ sung kiến thức",
+    "drawback": "",
+    "products": [],
+    "claims": []
+   }
+  ]
+ },
+ "error": ""
+}

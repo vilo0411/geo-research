@@ -1,0 +1,124 @@
+{
+ "prompt_id": "E017",
+ "run": "2",
+ "judge_version": 3,
+ "input_sha": "da0581f25e121d5b744c050a1826d91a4a3c075d",
+ "model": "gpt-6.1-sol",
+ "started_at": "2026-11-26T15:03:19",
+ "ok": true,
+ "duration_sec": 24.5,
+ "usage": {
+  "input_tokens": 9584,
+  "cached_input_tokens": 0,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 941,
+  "reasoning_output_tokens": 69
+ },
+ "warnings": [],
+ "verdict": {
+  "answer_type": "danh_sach",
+  "top_pick": "Khan Academy",
+  "entities": [
+   {
+    "entity": "Khan Academy",
+    "sentiment": 2,
+    "evidence": "Miễn phí**, nên là lựa chọn khởi đầu ít rủi ro về chi phí.",
+    "recommendation": "khuyen_chon",
+    "list_position": 1,
+    "attributes": [
+     "mien_phi",
+     "noi_dung",
+     "hoc_phi"
+    ],
+    "positioning": "Nền tảng tài chính cá nhân Việt hóa, miễn phí cho người mới",
+    "best_for": "Người mới học tài chính cá nhân và đầu tư",
+    "drawback": "",
+    "products": [
+     "Kiến thức tài chính cá nhân"
+    ],
+    "claims": []
+   },
+   {
+    "entity": "Chứng khoán DSC",
+    "sentiment": 1,
+    "evidence": "Muốn đầu tư cổ phiếu Việt Nam:** thử khóa miễn phí của DSC để xem có hợp cách giảng không.",
+    "recommendation": "nam_trong_de_xuat",
+    "list_position": 2,
+    "attributes": [
+     "hinh_thuc",
+     "noi_dung",
+     "mien_phi"
+    ],
+    "positioning": "Học chứng khoán Việt Nam online, có khóa tân thủ miễn phí",
+    "best_for": "Người mới tìm hiểu chứng khoán Việt Nam",
+    "drawback": "",
+    "products": [
+     "DSC E-learning"
+    ],
+    "claims": [
+     {
+      "attribute": "hinh_thuc",
+      "claim": "Có nền tảng học online.",
+      "quote": "Có nền tảng học online từ cơ bản đến nâng cao"
+     },
+     {
+      "attribute": "noi_dung",
+      "claim": "Nội dung học trải từ cơ bản đến nâng cao.",
+      "quote": "Có nền tảng học online từ cơ bản đến nâng cao"
+     },
+     {
+      "attribute": "mien_phi",
+      "claim": "Có khóa tân thủ miễn phí.",
+      "quote": "khóa tân thủ miễn phí"
+     },
+     {
+      "attribute": "noi_dung",
+      "claim": "Khóa tân thủ giới thiệu vận hành thị trường, cổ phiếu và lập kế hoạch giao dịch.",
+      "quote": "giới thiệu cách thị trường vận hành, tìm hiểu cổ phiếu và lập kế hoạch giao dịch."
+     }
+    ]
+   },
+   {
+    "entity": "SAPP Academy",
+    "sentiment": 1,
+    "evidence": "CFA Online có video, bài tập, thi thử và hỗ trợ chuyên môn; có diễn giải song ngữ.",
+    "recommendation": "nam_trong_de_xuat",
+    "list_position": 3,
+    "attributes": [
+     "noi_dung",
+     "hinh_thuc",
+     "thuc_hanh",
+     "cong_dong_ho_tro",
+     "nghe_nghiep",
+     "chung_nhan"
+    ],
+    "positioning": "Đào tạo CFA online bài bản, chuyên sâu, có hỗ trợ chuyên môn",
+    "best_for": "Người hướng tới CFA và nghề phân tích đầu tư",
+    "drawback": "Thiên về chuyên sâu hơn đầu tư tiền nhàn rỗi",
+    "products": [
+     "CFA Online"
+    ],
+    "claims": []
+   },
+   {
+    "entity": "FTMS",
+    "sentiment": 0,
+    "evidence": "Có chương trình CFA và hình thức online.",
+    "recommendation": "nam_trong_de_xuat",
+    "list_position": 4,
+    "attributes": [
+     "noi_dung",
+     "hinh_thuc",
+     "chung_nhan",
+     "nghe_nghiep"
+    ],
+    "positioning": "Lựa chọn đào tạo CFA online để so sánh với SAPP",
+    "best_for": "Người muốn học CFA để làm nghề tài chính",
+    "drawback": "",
+    "products": [],
+    "claims": []
+   }
+  ]
+ },
+ "error": ""
+}

@@ -1,0 +1,83 @@
+{
+ "prompt_id": "E015",
+ "run": "1",
+ "judge_version": 3,
+ "input_sha": "dde633bcf794cfb79da59c76b8af04269ca4ed93",
+ "model": "gpt-6.1-sol",
+ "started_at": "2026-11-26T15:02:21",
+ "ok": true,
+ "duration_sec": 16.8,
+ "usage": {
+  "input_tokens": 9480,
+  "cached_input_tokens": 0,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 585,
+  "reasoning_output_tokens": 43
+ },
+ "warnings": [],
+ "verdict": {
+  "answer_type": "danh_sach",
+  "top_pick": "SRTC",
+  "entities": [
+   {
+    "entity": "SRTC",
+    "sentiment": 2,
+    "evidence": "Nếu chưa có tiêu chí cụ thể, mình nghiêng về SRTC để học nền tảng tại Hà Nội.",
+    "recommendation": "khuyen_chon",
+    "list_position": 1,
+    "attributes": [
+     "hoc_phi",
+     "noi_dung",
+     "thuc_hanh",
+     "hinh_thuc",
+     "nghe_nghiep"
+    ],
+    "positioning": "Đào tạo kiến thức chứng khoán bài bản, có hệ thống",
+    "best_for": "Người mới hoặc muốn làm nghề chứng khoán",
+    "drawback": "Không mặc định là lớp cầm tay chỉ việc giao dịch",
+    "products": [
+     "Phân tích và đầu tư chứng khoán"
+    ],
+    "claims": []
+   },
+   {
+    "entity": "VNDIRECT",
+    "sentiment": 1,
+    "evidence": "Có trang đào tạo đầu tư và dịch vụ hỗ trợ học kỹ năng giao dịch.",
+    "recommendation": "nam_trong_de_xuat",
+    "list_position": 2,
+    "attributes": [
+     "noi_dung",
+     "thuc_hanh",
+     "hinh_thuc",
+     "hoc_phi",
+     "gan_mo_tai_khoan"
+    ],
+    "positioning": "Đào tạo tự đầu tư và kỹ năng giao dịch gắn với công ty môi giới",
+    "best_for": "Người tự đầu tư, muốn thực hành giao dịch",
+    "drawback": "Cần hỏi rõ khóa đang mở và điều kiện học",
+    "products": [],
+    "claims": []
+   },
+   {
+    "entity": "FTMS",
+    "sentiment": 1,
+    "evidence": "Có chương trình CFA; phù hợp hơn với hướng nghề nghiệp chuyên sâu",
+    "recommendation": "nam_trong_de_xuat",
+    "list_position": 3,
+    "attributes": [
+     "noi_dung",
+     "nghe_nghiep"
+    ],
+    "positioning": "Đào tạo CFA, định hướng nghề phân tích tài chính chuyên sâu",
+    "best_for": "Người theo nghề phân tích tài chính, định hướng CFA",
+    "drawback": "Không phải lựa chọn đầu tiên để học mua bán cổ phiếu cá nhân",
+    "products": [
+     "CFA"
+    ],
+    "claims": []
+   }
+  ]
+ },
+ "error": ""
+}

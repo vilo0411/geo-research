@@ -1,0 +1,81 @@
+{
+ "prompt_id": "E014",
+ "run": "4",
+ "judge_version": 3,
+ "input_sha": "2180d74f120576493713b6cacd6f33af85243731",
+ "model": "gpt-6.1-sol",
+ "started_at": "2026-11-26T15:02:14",
+ "ok": true,
+ "duration_sec": 16.4,
+ "usage": {
+  "input_tokens": 9366,
+  "cached_input_tokens": 0,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 548,
+  "reasoning_output_tokens": 26
+ },
+ "warnings": [],
+ "verdict": {
+  "answer_type": "danh_sach",
+  "top_pick": "HSC",
+  "entities": [
+   {
+    "entity": "HSC",
+    "sentiment": 2,
+    "evidence": "Nếu bạn mới bắt đầu và muốn học có lộ trình, mình nghiêng về HSC.",
+    "recommendation": "khuyen_chon",
+    "list_position": 1,
+    "attributes": [
+     "noi_dung",
+     "hinh_thuc",
+     "thuc_hanh",
+     "mien_phi",
+     "gan_mo_tai_khoan",
+     "cong_dong_ho_tro"
+    ],
+    "positioning": "Lộ trình cơ bản đến nâng cao, học trực tuyến và thực hành qua Zoom",
+    "best_for": "Người mới muốn học bài bản",
+    "drawback": "Miễn phí cho khách hàng có tài khoản",
+    "products": [
+     "HscEdu"
+    ],
+    "claims": []
+   },
+   {
+    "entity": "SSI",
+    "sentiment": 1,
+    "evidence": "SSI và VNDIRECT cũng đáng cân nhắc, tùy mục tiêu",
+    "recommendation": "nam_trong_de_xuat",
+    "list_position": 2,
+    "attributes": [
+     "noi_dung"
+    ],
+    "positioning": "Đào tạo theo chuyên đề, bổ sung kiến thức phục vụ giao dịch",
+    "best_for": "Người thích học theo từng chủ đề",
+    "drawback": "",
+    "products": [
+     "Trước khi Margin"
+    ],
+    "claims": []
+   },
+   {
+    "entity": "VNDIRECT",
+    "sentiment": 1,
+    "evidence": "SSI và VNDIRECT cũng đáng cân nhắc, tùy mục tiêu",
+    "recommendation": "nam_trong_de_xuat",
+    "list_position": 3,
+    "attributes": [
+     "noi_dung"
+    ],
+    "positioning": "Học đầu tư gắn với hành trình và quản lý tài chính cá nhân",
+    "best_for": "Người hướng đến mục tiêu tài chính dài hạn",
+    "drawback": "Cần hỏi thêm giáo trình và lịch lớp đang mở",
+    "products": [
+     "DGO Academy"
+    ],
+    "claims": []
+   }
+  ]
+ },
+ "error": ""
+}

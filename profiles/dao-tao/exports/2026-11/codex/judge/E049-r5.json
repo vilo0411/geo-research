@@ -1,0 +1,110 @@
+{
+ "prompt_id": "E049",
+ "run": "5",
+ "judge_version": 3,
+ "input_sha": "28e5f0c6489ac94ca5ef03bb9d1ab98a0fa4cb3c",
+ "model": "gpt-6.1-sol",
+ "started_at": "2026-11-26T15:11:43",
+ "ok": true,
+ "duration_sec": 25.5,
+ "usage": {
+  "input_tokens": 9997,
+  "cached_input_tokens": 0,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 985,
+  "reasoning_output_tokens": 38
+ },
+ "warnings": [],
+ "verdict": {
+  "answer_type": "so_sanh",
+  "top_pick": "Chứng khoán DSC",
+  "entities": [
+   {
+    "entity": "Chứng khoán DSC",
+    "sentiment": 2,
+    "evidence": "DSC có lợi thế về **lộ trình và chi phí được công bố rõ**",
+    "recommendation": "khuyen_chon",
+    "list_position": 1,
+    "attributes": [
+     "hoc_phi",
+     "mien_phi",
+     "noi_dung",
+     "thuc_hanh",
+     "hinh_thuc",
+     "cong_dong_ho_tro"
+    ],
+    "positioning": "Lộ trình rõ, chi phí thấp, có thực hành và chữa bài",
+    "best_for": "Người mới; người muốn học kỹ thuật",
+    "drawback": "Cần hỏi lịch Zoom trước khi đóng phí",
+    "products": [
+     "Tân thủ chứng khoán",
+     "Kỹ thuật thực chiến",
+     "DSC eLearn"
+    ],
+    "claims": [
+     {
+      "attribute": "noi_dung",
+      "claim": "Có khóa Tân thủ chứng khoán, Kỹ thuật thực chiến và nền tảng DSC eLearn.",
+      "quote": "Khóa **Tân thủ chứng khoán**, **Kỹ thuật thực chiến** và nền tảng DSC eLearn."
+     },
+     {
+      "attribute": "noi_dung",
+      "claim": "Khóa Tân thủ bao quát giao dịch, biểu đồ, định giá, danh mục và quản trị rủi ro.",
+      "quote": "Tân thủ bao quát thao tác giao dịch, biểu đồ, định giá P/E–P/B, xây danh mục và quản trị rủi ro."
+     },
+     {
+      "attribute": "hinh_thuc",
+      "claim": "Khóa Tân thủ gồm 4 buổi livestream, khoảng 45–60 phút mỗi buổi.",
+      "quote": "Tân thủ: 4 buổi livestream, khoảng 45–60 phút/buổi."
+     },
+     {
+      "attribute": "hinh_thuc",
+      "claim": "Khóa Kỹ thuật thực chiến gồm 4 buổi video và 2 buổi Zoom hỏi đáp, chữa bài.",
+      "quote": "Kỹ thuật thực chiến: 4 buổi video và 2 buổi Zoom hỏi đáp, chữa bài."
+     },
+     {
+      "attribute": "thuc_hanh",
+      "claim": "Khóa Tân thủ công bố thực hành trên tài khoản ảo; khóa kỹ thuật có Zoom chữa bài.",
+      "quote": "Tân thủ công bố thực hành trên tài khoản ảo; khóa kỹ thuật có Zoom chữa bài."
+     },
+     {
+      "attribute": "mien_phi",
+      "claim": "Khóa Tân thủ miễn phí.",
+      "quote": "Tân thủ **miễn phí**"
+     },
+     {
+      "attribute": "hoc_phi",
+      "claim": "Khóa Kỹ thuật thực chiến có giá 390.000 đồng, kèm 2 khóa về định giá và vĩ mô.",
+      "quote": "Kỹ thuật thực chiến **390.000 đồng**, kèm 2 khóa về định giá và vĩ mô."
+     }
+    ]
+   },
+   {
+    "entity": "SSI",
+    "sentiment": 1,
+    "evidence": "SSI đáng chú ý ở **tư duy và kỷ luật giao dịch**.",
+    "recommendation": "nam_trong_de_xuat",
+    "list_position": 2,
+    "attributes": [
+     "noi_dung",
+     "hinh_thuc",
+     "thuc_hanh",
+     "cong_dong_ho_tro",
+     "hoc_phi",
+     "gan_mo_tai_khoan"
+    ],
+    "positioning": "Nổi bật về tư duy, quản trị cảm xúc và kỷ luật giao dịch",
+    "best_for": "Người giao dịch cảm tính, hay FOMO",
+    "drawback": "Ưu đãi hết hạn; chưa rõ bài tập và hỗ trợ trực tiếp",
+    "products": [
+     "Trước khi bấm lệnh",
+     "Trung tâm kiến thức SSI",
+     "SSI iBoard Pro",
+     "Back to Market"
+    ],
+    "claims": []
+   }
+  ]
+ },
+ "error": ""
+}

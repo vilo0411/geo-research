@@ -1,0 +1,118 @@
+{
+ "prompt_id": "E049",
+ "run": "1",
+ "judge_version": 3,
+ "input_sha": "065aef38ec0b6339b2c92290f0c4fa8b83a0b267",
+ "model": "gpt-6.1-sol",
+ "started_at": "2026-11-26T15:11:14",
+ "ok": true,
+ "duration_sec": 25.8,
+ "usage": {
+  "input_tokens": 9867,
+  "cached_input_tokens": 0,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 977,
+  "reasoning_output_tokens": 0
+ },
+ "warnings": [],
+ "verdict": {
+  "answer_type": "so_sanh",
+  "top_pick": "Chứng khoán DSC",
+  "entities": [
+   {
+    "entity": "Chứng khoán DSC",
+    "sentiment": 2,
+    "evidence": "Ưu tiên **khóa Tân thủ miễn phí của DSC**, vì đề cương công bố cụ thể và bao quát các thao tác, kiến thức nhập môn.",
+    "recommendation": "khuyen_chon",
+    "list_position": 1,
+    "attributes": [
+     "hoc_phi",
+     "mien_phi",
+     "noi_dung",
+     "thuc_hanh",
+     "hinh_thuc",
+     "cong_dong_ho_tro"
+    ],
+    "positioning": "Đề cương rõ, đào tạo kiến thức nhập môn và kỹ năng phân tích thực chiến",
+    "best_for": "Người mới hoặc muốn học phân tích kỹ thuật",
+    "drawback": "Cần xác nhận tuyển sinh, lịch Zoom và học phí trước khi thanh toán",
+    "products": [
+     "Tân thủ chứng khoán",
+     "Kỹ thuật thực chiến",
+     "DSC eLearn"
+    ],
+    "claims": [
+     {
+      "attribute": "khac",
+      "claim": "Các chương trình tiêu biểu gồm Tân thủ chứng khoán, Kỹ thuật thực chiến và DSC eLearn.",
+      "quote": "“Tân thủ chứng khoán”, “Kỹ thuật thực chiến” và nền tảng DSC eLearn"
+     },
+     {
+      "attribute": "noi_dung",
+      "claim": "Nội dung bao gồm kiến thức thị trường, đọc bảng giá, phân tích cơ bản và kỹ thuật, xây danh mục.",
+      "quote": "Kiến thức thị trường, đọc bảng giá, phân tích cơ bản và kỹ thuật, xây danh mục"
+     },
+     {
+      "attribute": "hinh_thuc",
+      "claim": "Khóa Tân thủ có 4 buổi livestream.",
+      "quote": "Khóa Tân thủ: 4 buổi livestream."
+     },
+     {
+      "attribute": "hinh_thuc",
+      "claim": "Khóa kỹ thuật được giới thiệu gồm 4 buổi video và 2 buổi Zoom.",
+      "quote": "Khóa kỹ thuật: 4 buổi video và 2 buổi Zoom theo thông tin giới thiệu"
+     },
+     {
+      "attribute": "thuc_hanh",
+      "claim": "Khóa Tân thủ công bố có thực hành trên tài khoản ảo.",
+      "quote": "Khóa Tân thủ công bố thực hành trên tài khoản ảo"
+     },
+     {
+      "attribute": "cong_dong_ho_tro",
+      "claim": "Khóa kỹ thuật có hỏi đáp và chữa bài.",
+      "quote": "khóa kỹ thuật có hỏi đáp, chữa bài"
+     },
+     {
+      "attribute": "mien_phi",
+      "claim": "Khóa Tân thủ miễn phí.",
+      "quote": "Tân thủ miễn phí"
+     },
+     {
+      "attribute": "hoc_phi",
+      "claim": "Kỹ thuật thực chiến được giới thiệu có học phí 390.000 đồng.",
+      "quote": "Kỹ thuật thực chiến được giới thiệu ở mức **390.000 đồng**"
+     },
+     {
+      "attribute": "khac",
+      "claim": "Trang chi tiết khóa kỹ thuật chuyển về mục kiến thức khi được mở.",
+      "quote": "khi mở trang chi tiết lại chuyển về mục kiến thức"
+     }
+    ]
+   },
+   {
+    "entity": "SSI",
+    "sentiment": 1,
+    "evidence": "SSI nổi bật về định hướng tâm lý, kỷ luật.",
+    "recommendation": "khuyen_chon",
+    "list_position": 2,
+    "attributes": [
+     "noi_dung",
+     "hinh_thuc",
+     "thuc_hanh",
+     "hoc_phi",
+     "gan_mo_tai_khoan"
+    ],
+    "positioning": "Đào tạo tư duy, quản trị cảm xúc và kỷ luật đầu tư",
+    "best_for": "Người đã giao dịch nhưng thiếu kỷ luật",
+    "drawback": "Chưa rõ thực hành, chữa bài; đợt tặng khóa học đã kết thúc",
+    "products": [
+     "Trước khi bấm lệnh",
+     "SSI iBoard Pro",
+     "Back to Market"
+    ],
+    "claims": []
+   }
+  ]
+ },
+ "error": ""
+}

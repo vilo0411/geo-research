@@ -1,0 +1,64 @@
+{
+ "prompt_id": "E019",
+ "run": "3",
+ "judge_version": 3,
+ "input_sha": "05ca5c41df7428e7e78314679a88dacb8afe3309",
+ "model": "gpt-6.1-sol",
+ "started_at": "2026-11-26T15:04:18",
+ "ok": true,
+ "duration_sec": 14.0,
+ "usage": {
+  "input_tokens": 9360,
+  "cached_input_tokens": 0,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 449,
+  "reasoning_output_tokens": 110
+ },
+ "warnings": [],
+ "verdict": {
+  "answer_type": "so_sanh",
+  "top_pick": "Vietstock",
+  "entities": [
+   {
+    "entity": "Vietstock",
+    "sentiment": 2,
+    "evidence": "mình nghiêng về khóa “Phân tích kỹ thuật ứng dụng” của Vietstock.",
+    "recommendation": "khuyen_chon",
+    "list_position": 1,
+    "attributes": [
+     "noi_dung",
+     "hinh_thuc",
+     "giang_vien",
+     "hoc_phi"
+    ],
+    "positioning": "Đào tạo phân tích kỹ thuật theo lớp, có lộ trình cơ bản đến nâng cao",
+    "best_for": "Người đã biết giao dịch cơ bản",
+    "drawback": "",
+    "products": [
+     "Phân tích kỹ thuật ứng dụng"
+    ],
+    "claims": []
+   },
+   {
+    "entity": "DNSE",
+    "sentiment": 1,
+    "evidence": "Phù hợp để làm quen và xác định mình còn thiếu gì trước khi mua khóa chuyên sâu.",
+    "recommendation": "nam_trong_de_xuat",
+    "list_position": 2,
+    "attributes": [
+     "noi_dung",
+     "hinh_thuc",
+     "hoc_phi"
+    ],
+    "positioning": "Nội dung tự học nền tảng, nến và mẫu hình nến",
+    "best_for": "Người mới muốn tự học trước",
+    "drawback": "",
+    "products": [
+     "DNSE Academy"
+    ],
+    "claims": []
+   }
+  ]
+ },
+ "error": ""
+}

@@ -1,0 +1,85 @@
+{
+ "prompt_id": "E010",
+ "run": "5",
+ "judge_version": 3,
+ "input_sha": "3c0786f6c87a8d9c4b0ba808c305782768fc5619",
+ "model": "gpt-6.1-sol",
+ "started_at": "2026-11-26T15:00:33",
+ "ok": true,
+ "duration_sec": 19.0,
+ "usage": {
+  "input_tokens": 9722,
+  "cached_input_tokens": 0,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 650,
+  "reasoning_output_tokens": 63
+ },
+ "warnings": [],
+ "verdict": {
+  "answer_type": "danh_sach",
+  "top_pick": null,
+  "entities": [
+   {
+    "entity": "SRTC",
+    "sentiment": 2,
+    "evidence": "**Muốn học nền tảng nghiêm túc:** cân nhắc **SRTC cơ bản → Phân tích và đầu tư chứng khoán**.",
+    "recommendation": "khuyen_chon",
+    "list_position": 2,
+    "attributes": [
+     "hoc_phi",
+     "noi_dung",
+     "hinh_thuc",
+     "nghe_nghiep"
+    ],
+    "positioning": "Đào tạo nền tảng có hệ thống, thiên về chuyên môn chứng khoán",
+    "best_for": "Người muốn học bài bản, quan tâm nghề nghiệp",
+    "drawback": "",
+    "products": [
+     "Những vấn đề cơ bản về chứng khoán và thị trường chứng khoán",
+     "Phân tích và đầu tư chứng khoán"
+    ],
+    "claims": []
+   },
+   {
+    "entity": "HSC",
+    "sentiment": 2,
+    "evidence": "**Chưa biết gì:** bắt đầu bằng **HscEdu cơ bản**, chưa cần chi nhiều tiền.",
+    "recommendation": "khuyen_chon",
+    "list_position": 1,
+    "attributes": [
+     "mien_phi",
+     "noi_dung",
+     "hinh_thuc",
+     "gan_mo_tai_khoan"
+    ],
+    "positioning": "Học online cho người mới, miễn phí có điều kiện, có phân tích kỹ thuật",
+    "best_for": "Người mới và người muốn học phân tích kỹ thuật",
+    "drawback": "Miễn phí có điều kiện liên quan mở tài khoản hoặc đăng ký hỗ trợ",
+    "products": [
+     "HscEdu",
+     "Chứng khoán cơ bản, nhà đầu tư mới cần biết",
+     "Xây dựng chiến lược giao dịch chứng khoán ngắn hạn hiệu quả"
+    ],
+    "claims": []
+   },
+   {
+    "entity": "VNDIRECT",
+    "sentiment": 1,
+    "evidence": "5 lựa chọn đáng cân nhắc",
+    "recommendation": "nam_trong_de_xuat",
+    "list_position": 5,
+    "attributes": [
+     "noi_dung"
+    ],
+    "positioning": "Có DGO Academy với các khóa đầu tư từ cơ bản đến nâng cao",
+    "best_for": "Người tìm chương trình từ cơ bản đến nâng cao",
+    "drawback": "Cần kiểm tra đề cương, học phí và lịch mở từng lớp",
+    "products": [
+     "DGO Academy"
+    ],
+    "claims": []
+   }
+  ]
+ },
+ "error": ""
+}

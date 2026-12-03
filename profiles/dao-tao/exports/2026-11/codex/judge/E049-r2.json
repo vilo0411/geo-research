@@ -1,0 +1,129 @@
+{
+ "prompt_id": "E049",
+ "run": "2",
+ "judge_version": 3,
+ "input_sha": "efa8c6062536049bd1b5f1c12a00e78e1836c361",
+ "model": "gpt-6.1-sol",
+ "started_at": "2026-11-26T15:11:15",
+ "ok": true,
+ "duration_sec": 28.5,
+ "usage": {
+  "input_tokens": 9881,
+  "cached_input_tokens": 0,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 1167,
+  "reasoning_output_tokens": 33
+ },
+ "warnings": [],
+ "verdict": {
+  "answer_type": "so_sanh",
+  "top_pick": null,
+  "entities": [
+   {
+    "entity": "Chứng khoán DSC",
+    "sentiment": 2,
+    "evidence": "Chưa biết đọc bảng giá, xem biểu đồ hay định giá:** ưu tiên học thử chương trình cơ bản của **DSC**.",
+    "recommendation": "khuyen_chon",
+    "list_position": 1,
+    "attributes": [
+     "hoc_phi",
+     "mien_phi",
+     "noi_dung",
+     "thuc_hanh",
+     "hinh_thuc",
+     "cong_dong_ho_tro"
+    ],
+    "positioning": "Mạnh ở lộ trình nền tảng, phân tích và thực hành giao dịch",
+    "best_for": "Người mới hoặc muốn học thêm kỹ thuật",
+    "drawback": "Cần xác nhận lại giá và tình trạng mở lớp",
+    "products": [
+     "DSC eLearn",
+     "Tân thủ",
+     "Kỹ thuật thực chiến"
+    ],
+    "claims": [
+     {
+      "attribute": "noi_dung",
+      "claim": "Nội dung gồm đọc bảng giá, phân tích cơ bản, kỹ thuật và xây danh mục.",
+      "quote": "Kiến thức và kỹ năng: đọc bảng giá, phân tích cơ bản, kỹ thuật, xây danh mục"
+     },
+     {
+      "attribute": "hinh_thuc",
+      "claim": "eLearn có video ngắn; một số khóa có livestream và Zoom.",
+      "quote": "eLearn với video ngắn; một số khóa có livestream, Zoom"
+     },
+     {
+      "attribute": "thuc_hanh",
+      "claim": "Công bố có đầu tư mô phỏng và kiểm tra cuối khóa.",
+      "quote": "Công bố có đầu tư mô phỏng, kiểm tra cuối khóa"
+     },
+     {
+      "attribute": "cong_dong_ho_tro",
+      "claim": "Khóa Kỹ thuật thực chiến có Zoom hỏi đáp và chữa bài.",
+      "quote": "khóa Kỹ thuật thực chiến có Zoom hỏi đáp, chữa bài"
+     },
+     {
+      "attribute": "noi_dung",
+      "claim": "Có đề cương từng buổi cho các khóa cụ thể.",
+      "quote": "Có đề cương từng buổi cho các khóa cụ thể"
+     },
+     {
+      "attribute": "mien_phi",
+      "claim": "Thông tin được công cụ tìm kiếm ghi nhận nêu khóa Tân thủ miễn phí.",
+      "quote": "Thông tin được công cụ tìm kiếm ghi nhận trên trang chính thức nêu khóa **Tân thủ miễn phí**"
+     },
+     {
+      "attribute": "hinh_thuc",
+      "claim": "Khóa Tân thủ được nêu gồm 4 buổi livestream.",
+      "quote": "gồm 4 buổi livestream"
+     },
+     {
+      "attribute": "hoc_phi",
+      "claim": "Thông tin được ghi nhận nêu khóa Kỹ thuật thực chiến giá 390.000 đồng, cần xác nhận lại.",
+      "quote": "khóa **Kỹ thuật thực chiến 390.000 đồng**"
+     },
+     {
+      "attribute": "hinh_thuc",
+      "claim": "Khóa Kỹ thuật thực chiến được nêu gồm 4 buổi video và 2 buổi Zoom.",
+      "quote": "gồm 4 buổi video, 2 buổi Zoom và 2 khóa tặng kèm"
+     },
+     {
+      "attribute": "hoc_phi",
+      "claim": "Khóa Kỹ thuật thực chiến được nêu có 2 khóa tặng kèm.",
+      "quote": "2 khóa tặng kèm"
+     },
+     {
+      "attribute": "khac",
+      "claim": "Khi kiểm tra trực tiếp, đường dẫn khóa Kỹ thuật thực chiến chuyển về trang kiến thức chung.",
+      "quote": "khi kiểm tra trực tiếp, đường dẫn khóa Kỹ thuật thực chiến chuyển về trang kiến thức chung"
+     }
+    ]
+   },
+   {
+    "entity": "SSI",
+    "sentiment": 1,
+    "evidence": "Nếu bạn đã biết giao dịch nhưng muốn rèn kỷ luật và kiểm soát cảm xúc, khóa “Trước khi bấm lệnh” của SSI đáng cân nhắc hơn.",
+    "recommendation": "nam_trong_de_xuat",
+    "list_position": 2,
+    "attributes": [
+     "noi_dung",
+     "hinh_thuc",
+     "thuc_hanh",
+     "cong_dong_ho_tro",
+     "hoc_phi",
+     "gan_mo_tai_khoan"
+    ],
+    "positioning": "Tập trung tư duy đầu tư, quản trị cảm xúc và kỷ luật giao dịch",
+    "best_for": "Người đã giao dịch, cần cải thiện kỷ luật",
+    "drawback": "Chưa rõ bài tập, tương tác; ưu đãi tặng khóa đã kết thúc",
+    "products": [
+     "Trước khi bấm lệnh",
+     "SSI iBoard Pro",
+     "Back to Market"
+    ],
+    "claims": []
+   }
+  ]
+ },
+ "error": ""
+}

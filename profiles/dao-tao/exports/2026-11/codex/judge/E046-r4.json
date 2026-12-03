@@ -1,0 +1,97 @@
+{
+ "prompt_id": "E046",
+ "run": "4",
+ "judge_version": 3,
+ "input_sha": "4b44d37ce7fae4bcfe304c9a3034013d608c5464",
+ "model": "gpt-6.1-sol",
+ "started_at": "2026-11-26T15:10:23",
+ "ok": true,
+ "duration_sec": 23.3,
+ "usage": {
+  "input_tokens": 9813,
+  "cached_input_tokens": 0,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 887,
+  "reasoning_output_tokens": 88
+ },
+ "warnings": [],
+ "verdict": {
+  "answer_type": "mot_ctck",
+  "top_pick": null,
+  "entities": [
+   {
+    "entity": "Chứng khoán DSC",
+    "sentiment": 1,
+    "evidence": "phù hợp nhất với sinh viên hoặc người mới cần lộ trình và người sửa bài.",
+    "recommendation": "nam_trong_de_xuat",
+    "list_position": null,
+    "attributes": [
+     "hoc_phi",
+     "giang_vien",
+     "noi_dung",
+     "thuc_hanh",
+     "hinh_thuc",
+     "chung_nhan",
+     "nghe_nghiep",
+     "cong_dong_ho_tro",
+     "uy_tin_quy_mo"
+    ],
+    "positioning": "Khóa phân tích thiên về viết báo cáo và hướng dẫn thực hành",
+    "best_for": "Sinh viên, người mới muốn theo nghề phân tích",
+    "drawback": "Chưa kiểm chứng độ sâu chuyên môn và chất lượng chữa bài thực tế",
+    "products": [
+     "Nhà phân tích"
+    ],
+    "claims": [
+     {
+      "attribute": "uy_tin_quy_mo",
+      "claim": "Nội dung quảng bá cũ mang tên DSC nhưng các trang khóa học hiện hiển thị HVS.",
+      "quote": "nội dung quảng bá cũ mang tên DSC, trong khi các trang khóa học mình tìm thấy hiện hiển thị HVS"
+     },
+     {
+      "attribute": "thuc_hanh",
+      "claim": "Chương trình giới thiệu thực hành viết báo cáo doanh nghiệp và cập nhật kết quả kinh doanh, có chuyên gia hướng dẫn và đánh giá.",
+      "quote": "chương trình giới thiệu việc viết báo cáo doanh nghiệp và cập nhật kết quả kinh doanh, được chuyên gia hướng dẫn, đánh giá."
+     },
+     {
+      "attribute": "cong_dong_ho_tro",
+      "claim": "Chương trình quảng bá hướng dẫn 1–1 trong ba tháng.",
+      "quote": "Có quảng bá thời gian hướng dẫn 1–1 trong ba tháng"
+     },
+     {
+      "attribute": "thuc_hanh",
+      "claim": "Theo quảng bá, báo cáo cuối khóa được chấm và chỉnh sửa.",
+      "quote": "kèm báo cáo cuối khóa được chấm và chỉnh sửa."
+     },
+     {
+      "attribute": "chung_nhan",
+      "claim": "Trang giới thiệu gọi chứng nhận là chứng chỉ thực tập.",
+      "quote": "Trang giới thiệu gọi đây là “chứng chỉ thực tập”."
+     },
+     {
+      "attribute": "hoc_phi",
+      "claim": "Trang hiển thị học phí 1,5 triệu đồng bên cạnh mức 3 triệu đồng; cần xác nhận lại khi đăng ký.",
+      "quote": "Trang hiện hiển thị **1,5 triệu đồng**, bên cạnh mức 3 triệu đồng; cần xác nhận lại giá khi đăng ký."
+     }
+    ]
+   },
+   {
+    "entity": "HVS",
+    "sentiment": 0,
+    "evidence": "các trang khóa học mình tìm thấy hiện hiển thị HVS",
+    "recommendation": "nhac_qua",
+    "list_position": null,
+    "attributes": [
+     "uy_tin_quy_mo",
+     "chung_nhan"
+    ],
+    "positioning": "Tên hiện hiển thị trên các trang khóa học từng quảng bá dưới tên DSC",
+    "best_for": "",
+    "drawback": "Cần xác nhận đơn vị tổ chức và cấp chứng nhận",
+    "products": [],
+    "claims": []
+   }
+  ]
+ },
+ "error": ""
+}

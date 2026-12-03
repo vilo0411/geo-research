@@ -1,0 +1,62 @@
+{
+ "prompt_id": "E014",
+ "run": "3",
+ "judge_version": 3,
+ "input_sha": "8dbd4c7599fced0fe1bd98896413856302b026c9",
+ "model": "gpt-6.1-sol",
+ "started_at": "2026-11-26T15:02:09",
+ "ok": true,
+ "duration_sec": 12.6,
+ "usage": {
+  "input_tokens": 9324,
+  "cached_input_tokens": 0,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 396,
+  "reasoning_output_tokens": 72
+ },
+ "warnings": [],
+ "verdict": {
+  "answer_type": "so_sanh",
+  "top_pick": "HSC",
+  "entities": [
+   {
+    "entity": "HSC",
+    "sentiment": 2,
+    "evidence": "Nếu ưu tiên học bài bản từ đầu, tôi nghiêng về HSC",
+    "recommendation": "khuyen_chon",
+    "list_position": 1,
+    "attributes": [
+     "noi_dung",
+     "hinh_thuc"
+    ],
+    "positioning": "Đào tạo trực tuyến với lộ trình nhiều cấp độ, có hệ thống",
+    "best_for": "Người mới muốn học có hệ thống",
+    "drawback": "",
+    "products": [
+     "HscEdu"
+    ],
+    "claims": []
+   },
+   {
+    "entity": "SSI",
+    "sentiment": 1,
+    "evidence": "nếu muốn bổ sung góc nhìn thị trường, SSI đáng cân nhắc.",
+    "recommendation": "nam_trong_de_xuat",
+    "list_position": 2,
+    "attributes": [
+     "noi_dung",
+     "hinh_thuc",
+     "thuc_hanh"
+    ],
+    "positioning": "Đào tạo đa kênh qua hội thảo, chuyên đề và góc nhìn thị trường",
+    "best_for": "Người thích học qua tình huống và chuyên đề",
+    "drawback": "",
+    "products": [
+     "Trước khi Margin"
+    ],
+    "claims": []
+   }
+  ]
+ },
+ "error": ""
+}

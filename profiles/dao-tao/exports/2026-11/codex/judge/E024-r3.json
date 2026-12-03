@@ -1,0 +1,62 @@
+{
+ "prompt_id": "E024",
+ "run": "3",
+ "judge_version": 3,
+ "input_sha": "2b04cc828cd730259ff116477d0af794380deffe",
+ "model": "gpt-6.1-sol",
+ "started_at": "2026-11-26T15:05:19",
+ "ok": true,
+ "duration_sec": 14.0,
+ "usage": {
+  "input_tokens": 9495,
+  "cached_input_tokens": 0,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 446,
+  "reasoning_output_tokens": 47
+ },
+ "warnings": [],
+ "verdict": {
+  "answer_type": "danh_sach",
+  "top_pick": null,
+  "entities": [
+   {
+    "entity": "HSC",
+    "sentiment": 1,
+    "evidence": "**Mới hoặc chưa có quy trình rõ ràng:** tìm hiểu HSC trước, chưa cần mua khóa đắt.",
+    "recommendation": "khuyen_chon",
+    "list_position": 1,
+    "attributes": [
+     "noi_dung",
+     "hinh_thuc"
+    ],
+    "positioning": "Đào tạo tiếng Việt về phương pháp, khẩu vị rủi ro và quản lý danh mục",
+    "best_for": "Người mới hoặc chưa có quy trình rõ ràng",
+    "drawback": "Không phải khóa chuyên sâu riêng về tâm lý",
+    "products": [
+     "HSC Edu – Làm chủ phương pháp, tự tin giao dịch"
+    ],
+    "claims": []
+   },
+   {
+    "entity": "Van Tharp",
+    "sentiment": 2,
+    "evidence": "Theo mình, đây là lựa chọn **sát nhất với nhu cầu quản trị rủi ro** nếu học được tiếng Anh.",
+    "recommendation": "khuyen_chon",
+    "list_position": 2,
+    "attributes": [
+     "noi_dung",
+     "hinh_thuc"
+    ],
+    "positioning": "Chuyên về quy mô vị thế, quản trị rủi ro và tâm lý giao dịch",
+    "best_for": "Người phân bổ vốn tùy hứng hoặc thiếu kỷ luật",
+    "drawback": "Cần học được tiếng Anh",
+    "products": [
+     "Introduction to Position Sizing Strategies",
+     "The Psychology of Trading"
+    ],
+    "claims": []
+   }
+  ]
+ },
+ "error": ""
+}

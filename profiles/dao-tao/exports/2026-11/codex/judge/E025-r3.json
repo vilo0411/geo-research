@@ -1,0 +1,60 @@
+{
+ "prompt_id": "E025",
+ "run": "3",
+ "judge_version": 3,
+ "input_sha": "25cbbedf384e353c6c44eb72e279fd84aa17c961",
+ "model": "gpt-6.1-sol",
+ "started_at": "2026-11-26T15:05:33",
+ "ok": true,
+ "duration_sec": 13.4,
+ "usage": {
+  "input_tokens": 9465,
+  "cached_input_tokens": 0,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 415,
+  "reasoning_output_tokens": 99
+ },
+ "warnings": [],
+ "verdict": {
+  "answer_type": "danh_sach",
+  "top_pick": null,
+  "entities": [
+   {
+    "entity": "Dragon Capital",
+    "sentiment": 1,
+    "evidence": "Dễ tiếp cận nếu thích xem video.",
+    "recommendation": "nam_trong_de_xuat",
+    "list_position": 2,
+    "attributes": [
+     "mien_phi",
+     "noi_dung",
+     "hinh_thuc"
+    ],
+    "positioning": "Video dễ tiếp cận, giúp phân biệt các loại quỹ",
+    "best_for": "Người mới thích xem video",
+    "drawback": "Nội dung từ đơn vị bán sản phẩm, cần đối chiếu độc lập",
+    "products": [
+     "Quỹ Mở 101"
+    ],
+    "claims": []
+   },
+   {
+    "entity": "SSI",
+    "sentiment": 0,
+    "evidence": "Ví dụ [trang quỹ ETF DCVFMVN30 trên SSI]",
+    "recommendation": "nhac_qua",
+    "list_position": 3,
+    "attributes": [
+     "noi_dung",
+     "thuc_hanh"
+    ],
+    "positioning": "Trang thông tin quỹ làm ví dụ học qua sản phẩm thực tế",
+    "best_for": "Người muốn học qua sản phẩm thực tế",
+    "drawback": "",
+    "products": [],
+    "claims": []
+   }
+  ]
+ },
+ "error": ""
+}

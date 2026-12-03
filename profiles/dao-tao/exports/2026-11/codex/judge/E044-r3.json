@@ -1,0 +1,79 @@
+{
+ "prompt_id": "E044",
+ "run": "3",
+ "judge_version": 3,
+ "input_sha": "99e689bb465a04f1a4685d22840a5dd63afc8ba9",
+ "model": "gpt-6.1-sol",
+ "started_at": "2026-11-26T15:09:03",
+ "ok": true,
+ "duration_sec": 17.0,
+ "usage": {
+  "input_tokens": 9086,
+  "cached_input_tokens": 0,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 468,
+  "reasoning_output_tokens": 0
+ },
+ "warnings": [],
+ "verdict": {
+  "answer_type": "mot_ctck",
+  "top_pick": null,
+  "entities": [
+   {
+    "entity": "Chứng khoán DSC",
+    "sentiment": 1,
+    "evidence": "cung cấp kiến thức đầu tư từ cơ bản đến chuyên sâu.",
+    "recommendation": "nam_trong_de_xuat",
+    "list_position": null,
+    "attributes": [
+     "mien_phi",
+     "noi_dung",
+     "thuc_hanh",
+     "hinh_thuc",
+     "hoc_phi"
+    ],
+    "positioning": "Đào tạo trực tuyến từ cơ bản đến chuyên sâu, có thực hành tài khoản ảo",
+    "best_for": "người mới",
+    "drawback": "",
+    "products": [
+     "DSC E-Learn",
+     "Chứng khoán Tân thủ",
+     "Kỹ thuật thực chiến"
+    ],
+    "claims": [
+     {
+      "attribute": "hinh_thuc",
+      "claim": "Có nền tảng đào tạo trực tuyến DSC E-Learn.",
+      "quote": "Chứng khoán DSC có nền tảng đào tạo trực tuyến **[DSC E-Learn](https://elearn.dsc.com.vn/)**"
+     },
+     {
+      "attribute": "noi_dung",
+      "claim": "Cung cấp kiến thức đầu tư từ cơ bản đến chuyên sâu.",
+      "quote": "cung cấp kiến thức đầu tư từ cơ bản đến chuyên sâu."
+     },
+     {
+      "attribute": "mien_phi",
+      "claim": "Khóa Chứng khoán Tân thủ miễn phí, dành cho người mới.",
+      "quote": "**[Chứng khoán Tân thủ](https://www.dsc.com.vn/kien-thuc/khoa-hoc-chung-khoan-tan-thu):** miễn phí, dành cho người mới"
+     },
+     {
+      "attribute": "noi_dung",
+      "claim": "Khóa Chứng khoán Tân thủ hướng dẫn cách thị trường vận hành, đọc cổ phiếu và lập kế hoạch giao dịch.",
+      "quote": "hướng dẫn cách thị trường vận hành, đọc cổ phiếu, lập kế hoạch giao dịch"
+     },
+     {
+      "attribute": "thuc_hanh",
+      "claim": "Khóa Chứng khoán Tân thủ có thực hành trên tài khoản ảo.",
+      "quote": "thực hành trên tài khoản ảo."
+     },
+     {
+      "attribute": "noi_dung",
+      "claim": "Khóa Kỹ thuật thực chiến đào sâu phân tích kỹ thuật và quản lý vốn.",
+      "quote": "đào sâu phân tích kỹ thuật như RSI, đường xu hướng, mẫu hình giá và quản lý vốn."
+     }
+    ]
+   }
+  ]
+ },
+ "error": ""
+}

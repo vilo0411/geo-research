@@ -1,0 +1,64 @@
+{
+ "prompt_id": "E013",
+ "run": "5",
+ "judge_version": 3,
+ "input_sha": "34af5518288cb3b3778446f504570de76b67b745",
+ "model": "gpt-6.1-sol",
+ "started_at": "2026-11-26T15:01:56",
+ "ok": true,
+ "duration_sec": 13.0,
+ "usage": {
+  "input_tokens": 9347,
+  "cached_input_tokens": 0,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 376,
+  "reasoning_output_tokens": 0
+ },
+ "warnings": [],
+ "verdict": {
+  "answer_type": "danh_sach",
+  "top_pick": "HSC",
+  "entities": [
+   {
+    "entity": "HSC",
+    "sentiment": 2,
+    "evidence": "Mình nghiêng về việc xem các bài công khai của HscEdu trước",
+    "recommendation": "khuyen_chon",
+    "list_position": 1,
+    "attributes": [
+     "mien_phi",
+     "noi_dung",
+     "hinh_thuc",
+     "gan_mo_tai_khoan"
+    ],
+    "positioning": "Học có lộ trình, có video công khai để học thử",
+    "best_for": "Người mới, muốn học có lộ trình",
+    "drawback": "Chương trình đầy đủ miễn phí cho khách hàng có tài khoản HSC",
+    "products": [
+     "HscEdu"
+    ],
+    "claims": []
+   },
+   {
+    "entity": "VNDIRECT",
+    "sentiment": 1,
+    "evidence": "Trang chính thức giới thiệu chương trình hoàn toàn miễn phí",
+    "recommendation": "nam_trong_de_xuat",
+    "list_position": 3,
+    "attributes": [
+     "mien_phi",
+     "noi_dung",
+     "hinh_thuc"
+    ],
+    "positioning": "Học miễn phí theo buổi, từ cơ bản đến chuyên sâu",
+    "best_for": "Người thích học theo buổi",
+    "drawback": "Thông tin cũ, cần hỏi lại lịch và điều kiện hiện tại",
+    "products": [
+     "Đi học 0 đồng"
+    ],
+    "claims": []
+   }
+  ]
+ },
+ "error": ""
+}

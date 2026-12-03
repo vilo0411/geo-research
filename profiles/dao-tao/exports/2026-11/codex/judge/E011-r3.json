@@ -1,0 +1,83 @@
+{
+ "prompt_id": "E011",
+ "run": "3",
+ "judge_version": 3,
+ "input_sha": "af90f98b66c21fcb71ca1201a9a1622b3fa72230",
+ "model": "gpt-6.1-sol",
+ "started_at": "2026-11-26T15:00:50",
+ "ok": true,
+ "duration_sec": 17.2,
+ "usage": {
+  "input_tokens": 9476,
+  "cached_input_tokens": 0,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 579,
+  "reasoning_output_tokens": 33
+ },
+ "warnings": [],
+ "verdict": {
+  "answer_type": "danh_sach",
+  "top_pick": "HSC",
+  "entities": [
+   {
+    "entity": "HSC",
+    "sentiment": 2,
+    "evidence": "HscEdu — phù hợp nhất để bắt đầu online",
+    "recommendation": "khuyen_chon",
+    "list_position": 1,
+    "attributes": [
+     "noi_dung",
+     "hinh_thuc",
+     "mien_phi",
+     "gan_mo_tai_khoan"
+    ],
+    "positioning": "Nền tảng học online cơ bản, miễn phí cho khách hàng có tài khoản",
+    "best_for": "Người mới muốn tự học online, tiết kiệm chi phí",
+    "drawback": "Miễn phí có điều kiện tài khoản, không phải mọi nội dung đều xem tự do",
+    "products": [
+     "HscEdu",
+     "Chứng khoán cơ bản nhà đầu tư mới cần biết"
+    ],
+    "claims": []
+   },
+   {
+    "entity": "SRTC",
+    "sentiment": 1,
+    "evidence": "SRTC — phù hợp nếu muốn học theo lớp, bài bản",
+    "recommendation": "nam_trong_de_xuat",
+    "list_position": 2,
+    "attributes": [
+     "noi_dung",
+     "hinh_thuc",
+     "hoc_phi"
+    ],
+    "positioning": "Đào tạo theo lớp, chương trình có cấu trúc và kiến thức chuyên môn",
+    "best_for": "Người cần kỷ luật học theo lớp, muốn học sâu",
+    "drawback": "Chưa xác nhận đang nhận học viên, cần hỏi lịch khai giảng tiếp theo",
+    "products": [
+     "Những vấn đề cơ bản về chứng khoán và thị trường chứng khoán"
+    ],
+    "claims": []
+   },
+   {
+    "entity": "SSI",
+    "sentiment": 1,
+    "evidence": "Phù hợp đọc thêm song song với khóa cơ bản.",
+    "recommendation": "nam_trong_de_xuat",
+    "list_position": 3,
+    "attributes": [
+     "noi_dung",
+     "hinh_thuc"
+    ],
+    "positioning": "Tài liệu tự học bổ sung về chứng khoán và phân tích doanh nghiệp",
+    "best_for": "Người mới cần đọc thêm song song khóa cơ bản",
+    "drawback": "Không phải một khóa học trọn gói",
+    "products": [
+     "Trung tâm kiến thức SSI"
+    ],
+    "claims": []
+   }
+  ]
+ },
+ "error": ""
+}

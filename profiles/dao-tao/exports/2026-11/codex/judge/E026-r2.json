@@ -1,0 +1,63 @@
+{
+ "prompt_id": "E026",
+ "run": "2",
+ "judge_version": 3,
+ "input_sha": "19ffd62e35d186f799bc6251cf0b8e93fb9ecce6",
+ "model": "gpt-6.1-sol",
+ "started_at": "2026-11-26T15:05:45",
+ "ok": true,
+ "duration_sec": 14.1,
+ "usage": {
+  "input_tokens": 9287,
+  "cached_input_tokens": 0,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 438,
+  "reasoning_output_tokens": 47
+ },
+ "warnings": [],
+ "verdict": {
+  "answer_type": "danh_sach",
+  "top_pick": null,
+  "entities": [
+   {
+    "entity": "Udemy",
+    "sentiment": 1,
+    "evidence": "Học riêng về trái phiếu: trái phiếu chính phủ/doanh nghiệp, lãi suất coupon, lợi suất, rủi ro, quỹ trái phiếu và chiến lược phân bổ.",
+    "recommendation": "nam_trong_de_xuat",
+    "list_position": 1,
+    "attributes": [
+     "giang_vien",
+     "noi_dung",
+     "hinh_thuc"
+    ],
+    "positioning": "Có khóa học riêng về trái phiếu và chiến lược phân bổ",
+    "best_for": "Người học được bằng tiếng Anh",
+    "drawback": "Khóa quốc tế không thay thế kiến thức thị trường Việt Nam",
+    "products": [
+     "Investing in Bonds: The Complete Bond Investing Course!"
+    ],
+    "claims": []
+   },
+   {
+    "entity": "HSC",
+    "sentiment": 1,
+    "evidence": "Có bài kiến thức cơ bản “Trái phiếu là gì”, phù hợp để làm quen trước.",
+    "recommendation": "nam_trong_de_xuat",
+    "list_position": 3,
+    "attributes": [
+     "noi_dung",
+     "gan_mo_tai_khoan"
+    ],
+    "positioning": "Có kiến thức trái phiếu cơ bản để làm quen",
+    "best_for": "Người mới làm quen trái phiếu",
+    "drawback": "Người học cần có tài khoản chứng khoán HSC",
+    "products": [
+     "Chương trình đào tạo đầu tư",
+     "Trái phiếu là gì"
+    ],
+    "claims": []
+   }
+  ]
+ },
+ "error": ""
+}

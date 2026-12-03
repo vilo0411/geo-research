@@ -1,0 +1,88 @@
+{
+ "prompt_id": "E042",
+ "run": "1",
+ "judge_version": 3,
+ "input_sha": "34392cb0647158243c60dcedfdb9bcf2b24554cc",
+ "model": "gpt-6.1-sol",
+ "started_at": "2026-11-26T15:08:13",
+ "ok": true,
+ "duration_sec": 17.6,
+ "usage": {
+  "input_tokens": 9376,
+  "cached_input_tokens": 0,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 630,
+  "reasoning_output_tokens": 74
+ },
+ "warnings": [],
+ "verdict": {
+  "answer_type": "danh_sach",
+  "top_pick": null,
+  "entities": [
+   {
+    "entity": "HSC",
+    "sentiment": 1,
+    "evidence": "mình nghiêng về việc tìm hiểu lộ trình học ở **HSC hoặc VNDIRECT**, rồi dùng livestream để bổ trợ.",
+    "recommendation": "khuyen_chon",
+    "list_position": 1,
+    "attributes": [
+     "noi_dung",
+     "giang_vien",
+     "hinh_thuc"
+    ],
+    "positioning": "Kết hợp kiến thức nền tảng và livestream chuyên gia nhiều buổi mỗi tuần",
+    "best_for": "Người mới bắt đầu",
+    "drawback": "",
+    "products": [
+     "HSC Edu",
+     "YouTube Chứng khoán HSC",
+     "Trưa nay ăn gì?"
+    ],
+    "claims": []
+   },
+   {
+    "entity": "VNDIRECT",
+    "sentiment": 1,
+    "evidence": "mình nghiêng về việc tìm hiểu lộ trình học ở **HSC hoặc VNDIRECT**, rồi dùng livestream để bổ trợ.",
+    "recommendation": "khuyen_chon",
+    "list_position": 2,
+    "attributes": [
+     "noi_dung",
+     "giang_vien",
+     "hinh_thuc",
+     "cong_dong_ho_tro"
+    ],
+    "positioning": "Có khóa học, hội thảo và livestream cập nhật thị trường, hỏi đáp chuyên gia",
+    "best_for": "Người mới bắt đầu",
+    "drawback": "",
+    "products": [
+     "DGO Academy",
+     "DStock Compass",
+     "Nhịp đập thị trường"
+    ],
+    "claims": []
+   },
+   {
+    "entity": "SSI",
+    "sentiment": 1,
+    "evidence": "Phù hợp nếu muốn mỗi tuần nghe chuyên gia tổng kết thị trường, thảo luận chiến lược tuần tới và hỏi đáp trực tiếp.",
+    "recommendation": "nam_trong_de_xuat",
+    "list_position": 3,
+    "attributes": [
+     "noi_dung",
+     "giang_vien",
+     "hinh_thuc",
+     "cong_dong_ho_tro"
+    ],
+    "positioning": "Livestream hàng tuần tổng kết thị trường, thảo luận chiến lược và hỏi đáp",
+    "best_for": "Người muốn nghe chuyên gia tổng kết thị trường hằng tuần",
+    "drawback": "",
+    "products": [
+     "Đóng bảng cuối tuần"
+    ],
+    "claims": []
+   }
+  ]
+ },
+ "error": ""
+}

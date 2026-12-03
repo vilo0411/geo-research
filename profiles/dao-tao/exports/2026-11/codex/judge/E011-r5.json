@@ -1,0 +1,49 @@
+{
+ "prompt_id": "E011",
+ "run": "5",
+ "judge_version": 3,
+ "input_sha": "844fce4971b6adf2561de9d9d3c909168ddf6357",
+ "model": "gpt-6.1-sol",
+ "started_at": "2026-11-26T15:01:06",
+ "ok": true,
+ "duration_sec": 9.3,
+ "usage": {
+  "input_tokens": 9261,
+  "cached_input_tokens": 0,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 199,
+  "reasoning_output_tokens": 0
+ },
+ "warnings": [],
+ "verdict": {
+  "answer_type": "danh_sach",
+  "top_pick": null,
+  "entities": [
+   {
+    "entity": "VNDIRECT",
+    "sentiment": 1,
+    "evidence": "Nguyên lý vận hành thị trường và kiến thức nền tảng về giao dịch cổ phiếu.",
+    "recommendation": "nam_trong_de_xuat",
+    "list_position": 2,
+    "attributes": [
+     "noi_dung"
+    ],
+    "positioning": "Đào tạo nền tảng về thị trường và giao dịch cổ phiếu",
+    "best_for": "Người tìm hiểu giao dịch cổ phiếu có phù hợp",
+    "drawback": "",
+    "products": [
+     "DGO Academy",
+     "Kiến thức giao dịch"
+    ],
+    "claims": [
+     {
+      "attribute": "noi_dung",
+      "claim": "Chương trình Kiến thức giao dịch cung cấp nguyên lý vận hành thị trường và kiến thức nền tảng về giao dịch cổ phiếu.",
+      "quote": "Nguyên lý vận hành thị trường và kiến thức nền tảng về giao dịch cổ phiếu."
+     }
+    ]
+   }
+  ]
+ },
+ "error": ""
+}

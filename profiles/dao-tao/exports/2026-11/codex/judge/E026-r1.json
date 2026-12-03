@@ -1,0 +1,61 @@
+{
+ "prompt_id": "E026",
+ "run": "1",
+ "judge_version": 3,
+ "input_sha": "5b51639d0b6316cebd7659b20d877c29c6626bc7",
+ "model": "gpt-6.1-sol",
+ "started_at": "2026-11-26T15:05:41",
+ "ok": true,
+ "duration_sec": 14.1,
+ "usage": {
+  "input_tokens": 9332,
+  "cached_input_tokens": 0,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 439,
+  "reasoning_output_tokens": 92
+ },
+ "warnings": [],
+ "verdict": {
+  "answer_type": "danh_sach",
+  "top_pick": null,
+  "entities": [
+   {
+    "entity": "SAPP Academy",
+    "sentiment": 1,
+    "evidence": "Phù hợp học thử kiến thức nền",
+    "recommendation": "nam_trong_de_xuat",
+    "list_position": 1,
+    "attributes": [
+     "mien_phi",
+     "noi_dung",
+     "hinh_thuc"
+    ],
+    "positioning": "Video miễn phí cung cấp kiến thức nền về trái phiếu trong chương trình CFA",
+    "best_for": "Người muốn học thử kiến thức nền trái phiếu",
+    "drawback": "Không phải khóa riêng hướng dẫn đầu tư cá nhân",
+    "products": [
+     "video học thử Fixed Income"
+    ],
+    "claims": []
+   },
+   {
+    "entity": "VNDIRECT",
+    "sentiment": 1,
+    "evidence": "Phù hợp người mới",
+    "recommendation": "nam_trong_de_xuat",
+    "list_position": 3,
+    "attributes": [
+     "noi_dung",
+     "hoc_phi",
+     "hinh_thuc"
+    ],
+    "positioning": "Đào tạo tài chính cá nhân, phân bổ tài sản và quản trị rủi ro",
+    "best_for": "Người mới",
+    "drawback": "Chưa xác nhận khóa trái phiếu độc lập; cần hỏi thêm thông tin",
+    "products": [],
+    "claims": []
+   }
+  ]
+ },
+ "error": ""
+}

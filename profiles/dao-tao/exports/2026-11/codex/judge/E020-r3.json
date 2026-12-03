@@ -1,0 +1,79 @@
+{
+ "prompt_id": "E020",
+ "run": "3",
+ "judge_version": 3,
+ "input_sha": "2a6e6584961baa36bfc70ace44593a2db8a05b9c",
+ "model": "gpt-6.1-sol",
+ "started_at": "2026-11-26T15:04:34",
+ "ok": true,
+ "duration_sec": 17.2,
+ "usage": {
+  "input_tokens": 9403,
+  "cached_input_tokens": 0,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 567,
+  "reasoning_output_tokens": 77
+ },
+ "warnings": [],
+ "verdict": {
+  "answer_type": "danh_sach",
+  "top_pick": null,
+  "entities": [
+   {
+    "entity": "FTMS",
+    "sentiment": 1,
+    "evidence": "Có hình thức online; nội dung kết hợp kiến thức CFA và thực tiễn phân tích báo cáo tài chính.",
+    "recommendation": "nam_trong_de_xuat",
+    "list_position": 1,
+    "attributes": [
+     "noi_dung",
+     "hinh_thuc"
+    ],
+    "positioning": "Khóa riêng phân tích báo cáo tài chính, kết hợp CFA và thực tiễn",
+    "best_for": "Người muốn học riêng từ cơ bản đến ứng dụng",
+    "drawback": "",
+    "products": [
+     "Financial Statement Analysis"
+    ],
+    "claims": []
+   },
+   {
+    "entity": "SRTC",
+    "sentiment": 1,
+    "evidence": "Có chương trình chuyên môn **“Phân tích báo cáo tài chính doanh nghiệp”**.",
+    "recommendation": "nam_trong_de_xuat",
+    "list_position": 2,
+    "attributes": [
+     "noi_dung",
+     "nghe_nghiep"
+    ],
+    "positioning": "Chương trình chuyên môn phân tích báo cáo tài chính doanh nghiệp",
+    "best_for": "Người đầu tư hoặc định hướng nghề chứng khoán",
+    "drawback": "",
+    "products": [
+     "Phân tích báo cáo tài chính doanh nghiệp"
+    ],
+    "claims": []
+   },
+   {
+    "entity": "SAPP Academy",
+    "sentiment": 1,
+    "evidence": "Người muốn theo đuổi phân tích tài chính, đầu tư bài bản và dài hạn",
+    "recommendation": "nam_trong_de_xuat",
+    "list_position": 3,
+    "attributes": [
+     "noi_dung"
+    ],
+    "positioning": "Đào tạo CFA cho hướng phân tích tài chính, đầu tư dài hạn",
+    "best_for": "Người học phân tích tài chính bài bản, dài hạn",
+    "drawback": "Cần hỏi khả năng học riêng môn nếu chỉ cần đọc hiểu báo cáo",
+    "products": [
+     "CFA",
+     "Financial Statement Analysis"
+    ],
+    "claims": []
+   }
+  ]
+ },
+ "error": ""
+}

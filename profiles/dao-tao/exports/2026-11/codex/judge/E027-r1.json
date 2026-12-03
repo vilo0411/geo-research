@@ -1,0 +1,57 @@
+{
+ "prompt_id": "E027",
+ "run": "1",
+ "judge_version": 3,
+ "input_sha": "989211e2402e2331660bd4dd99f624a87b32de04",
+ "model": "gpt-6.1-sol",
+ "started_at": "2026-11-26T15:05:55",
+ "ok": true,
+ "duration_sec": 14.3,
+ "usage": {
+  "input_tokens": 9474,
+  "cached_input_tokens": 0,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 469,
+  "reasoning_output_tokens": 90
+ },
+ "warnings": [],
+ "verdict": {
+  "answer_type": "danh_sach",
+  "top_pick": null,
+  "entities": [
+   {
+    "entity": "SSI",
+    "sentiment": 1,
+    "evidence": "Bạn có thể **tự học chứng quyền có bảo đảm (CW) từ nguồn chính thống trước**, chưa cần mua khóa học:",
+    "recommendation": "nam_trong_de_xuat",
+    "list_position": 1,
+    "attributes": [
+     "noi_dung",
+     "thuc_hanh",
+     "hinh_thuc",
+     "uy_tin_quy_mo"
+    ],
+    "positioning": "Nguồn chính thống để học kiến thức và thực hành đọc thông số chứng quyền",
+    "best_for": "Người bắt đầu học chứng quyền có bảo đảm",
+    "drawback": "",
+    "products": [
+     "Kiến thức chứng quyền – SSI",
+     "So sánh chứng quyền – SSI"
+    ],
+    "claims": [
+     {
+      "attribute": "noi_dung",
+      "claim": "Nguồn Kiến thức chứng quyền của SSI giúp học khái niệm, thông số, cách thanh toán và vai trò tổ chức phát hành.",
+      "quote": "Bắt đầu với khái niệm, thông số chứng quyền, cách thanh toán và vai trò tổ chức phát hành."
+     },
+     {
+      "attribute": "thuc_hanh",
+      "claim": "Trang So sánh chứng quyền của SSI được đề xuất để thực hành đọc các thông số từng mã.",
+      "quote": "Thực hành đọc giá thực hiện, tỷ lệ thực hiện, ngày đáo hạn và giá lý thuyết của từng mã."
+     }
+    ]
+   }
+  ]
+ },
+ "error": ""
+}

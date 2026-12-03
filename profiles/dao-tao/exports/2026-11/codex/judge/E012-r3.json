@@ -1,0 +1,62 @@
+{
+ "prompt_id": "E012",
+ "run": "3",
+ "judge_version": 3,
+ "input_sha": "f98a6d5f32486e1883283bdd02c9b0cb22f9af92",
+ "model": "gpt-6.1-sol",
+ "started_at": "2026-11-26T15:01:15",
+ "ok": true,
+ "duration_sec": 15.3,
+ "usage": {
+  "input_tokens": 9418,
+  "cached_input_tokens": 0,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 476,
+  "reasoning_output_tokens": 109
+ },
+ "warnings": [],
+ "verdict": {
+  "answer_type": "danh_sach",
+  "top_pick": "HSC",
+  "entities": [
+   {
+    "entity": "HSC",
+    "sentiment": 2,
+    "evidence": "Nếu bạn mới bắt đầu đầu tư chứng khoán Việt Nam, mình ưu tiên HscEdu trước, chưa cần mua khóa đắt tiền.",
+    "recommendation": "khuyen_chon",
+    "list_position": 1,
+    "attributes": [
+     "mien_phi",
+     "noi_dung",
+     "hinh_thuc",
+     "gan_mo_tai_khoan"
+    ],
+    "positioning": "Nền tảng học miễn phí, kiến thức chứng khoán Việt Nam và quản trị vốn",
+    "best_for": "Người mới và người giao dịch cần quản trị vốn",
+    "drawback": "Cần kiểm tra điều kiện tài khoản để truy cập",
+    "products": [
+     "HscEdu",
+     "Chứng khoán cơ bản cho nhà đầu tư mới",
+     "Quản trị vốn: Mấu chốt thành công trong dài hạn"
+    ],
+    "claims": []
+   },
+   {
+    "entity": "Coursera",
+    "sentiment": 0,
+    "evidence": "Yale cung cấp đường dẫn học qua Coursera, Open Yale Courses và YouTube.",
+    "recommendation": "nhac_qua",
+    "list_position": null,
+    "attributes": [
+     "hinh_thuc"
+    ],
+    "positioning": "Một nền tảng để học khóa Financial Markets của Yale",
+    "best_for": "",
+    "drawback": "",
+    "products": [],
+    "claims": []
+   }
+  ]
+ },
+ "error": ""
+}

@@ -1,0 +1,62 @@
+{
+ "prompt_id": "E043",
+ "run": "1",
+ "judge_version": 3,
+ "input_sha": "b2c17c312ca4c4361cf1a625487b8ec7028e8199",
+ "model": "gpt-6.1-sol",
+ "started_at": "2026-11-26T15:08:30",
+ "ok": true,
+ "duration_sec": 15.2,
+ "usage": {
+  "input_tokens": 9069,
+  "cached_input_tokens": 0,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 484,
+  "reasoning_output_tokens": 79
+ },
+ "warnings": [],
+ "verdict": {
+  "answer_type": "mot_ctck",
+  "top_pick": null,
+  "entities": [
+   {
+    "entity": "Chứng khoán DSC",
+    "sentiment": 0,
+    "evidence": "“DSC Tài Chính Số” là tên gọi gắn với nội dung và dịch vụ tài chính–chứng khoán của DSC",
+    "recommendation": "chi_liet_ke",
+    "list_position": null,
+    "attributes": [
+     "noi_dung",
+     "khac"
+    ],
+    "positioning": "Cung cấp dịch vụ chứng khoán và nội dung kiến thức đầu tư",
+    "best_for": "",
+    "drawback": "",
+    "products": [],
+    "claims": [
+     {
+      "attribute": "khac",
+      "claim": "DSC Tài Chính Số là tên gọi gắn với nội dung và dịch vụ tài chính–chứng khoán của DSC.",
+      "quote": "“DSC Tài Chính Số” là tên gọi gắn với nội dung và dịch vụ tài chính–chứng khoán của DSC"
+     },
+     {
+      "attribute": "khac",
+      "claim": "DSC hỗ trợ mở tài khoản và giao dịch chứng khoán trực tuyến.",
+      "quote": "Mở tài khoản và giao dịch chứng khoán trực tuyến."
+     },
+     {
+      "attribute": "khac",
+      "claim": "DSC cung cấp thông tin, báo cáo phân tích và tư vấn đầu tư.",
+      "quote": "Xem thông tin, báo cáo phân tích và nhận tư vấn đầu tư."
+     },
+     {
+      "attribute": "noi_dung",
+      "claim": "DSC hỗ trợ tìm hiểu kiến thức chứng khoán.",
+      "quote": "Tìm hiểu kiến thức về chứng khoán."
+     }
+    ]
+   }
+  ]
+ },
+ "error": ""
+}

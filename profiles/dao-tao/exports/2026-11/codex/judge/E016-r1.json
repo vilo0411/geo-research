@@ -1,0 +1,62 @@
+{
+ "prompt_id": "E016",
+ "run": "1",
+ "judge_version": 3,
+ "input_sha": "5096d1aec82d58a91d3e69b7245237856059becf",
+ "model": "gpt-6.1-sol",
+ "started_at": "2026-11-26T15:02:50",
+ "ok": true,
+ "duration_sec": 15.2,
+ "usage": {
+  "input_tokens": 9324,
+  "cached_input_tokens": 0,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 498,
+  "reasoning_output_tokens": 124
+ },
+ "warnings": [],
+ "verdict": {
+  "answer_type": "danh_sach",
+  "top_pick": "SRTC",
+  "entities": [
+   {
+    "entity": "SRTC",
+    "sentiment": 2,
+    "evidence": "Nếu muốn học trực tiếp, bài bản ở TP.HCM, mình ưu tiên bạn tìm hiểu SRTC",
+    "recommendation": "khuyen_chon",
+    "list_position": 1,
+    "attributes": [
+     "noi_dung",
+     "hinh_thuc",
+     "chung_nhan",
+     "nghe_nghiep"
+    ],
+    "positioning": "Đào tạo bài bản, có hệ thống, định hướng nghề chứng khoán tại TP.HCM",
+    "best_for": "Người muốn học bài bản hoặc làm nghề chứng khoán",
+    "drawback": "",
+    "products": [],
+    "claims": []
+   },
+   {
+    "entity": "HSC",
+    "sentiment": 2,
+    "evidence": "nếu mới bắt đầu và chưa muốn tốn học phí, hãy thử HSCEdu trước.",
+    "recommendation": "khuyen_chon",
+    "list_position": 2,
+    "attributes": [
+     "mien_phi",
+     "noi_dung",
+     "hinh_thuc"
+    ],
+    "positioning": "Nền tảng học online miễn phí, nội dung từ căn bản đến chuyên sâu",
+    "best_for": "Người mới, người đi làm cần học linh hoạt",
+    "drawback": "Không thay thế lớp trực tiếp nếu cần tương tác tại lớp",
+    "products": [
+     "HSCEdu"
+    ],
+    "claims": []
+   }
+  ]
+ },
+ "error": ""
+}

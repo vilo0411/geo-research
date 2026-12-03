@@ -1,0 +1,81 @@
+{
+ "prompt_id": "E012",
+ "run": "4",
+ "judge_version": 3,
+ "input_sha": "29cffd75be1765d03966652905ba05dcc9a73c8d",
+ "model": "gpt-6.1-sol",
+ "started_at": "2026-11-26T15:01:24",
+ "ok": true,
+ "duration_sec": 17.0,
+ "usage": {
+  "input_tokens": 9494,
+  "cached_input_tokens": 0,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 577,
+  "reasoning_output_tokens": 53
+ },
+ "warnings": [],
+ "verdict": {
+  "answer_type": "danh_sach",
+  "top_pick": "HSC",
+  "entities": [
+   {
+    "entity": "HSC",
+    "sentiment": 2,
+    "evidence": "Đây là lựa chọn mình ưu tiên để bắt đầu, không phải khóa chuyên sâu về định giá.",
+    "recommendation": "khuyen_chon",
+    "list_position": 1,
+    "attributes": [
+     "mien_phi",
+     "noi_dung",
+     "hinh_thuc",
+     "gan_mo_tai_khoan"
+    ],
+    "positioning": "Nền tảng miễn phí, kiến thức chứng khoán Việt Nam cơ bản bằng tiếng Việt",
+    "best_for": "Người mới bắt đầu đầu tư chứng khoán Việt Nam",
+    "drawback": "Không chuyên sâu định giá; cần kiểm tra điều kiện đăng ký/tài khoản",
+    "products": [
+     "HSCEdu",
+     "Chứng khoán cơ bản nhà đầu tư mới cần biết"
+    ],
+    "claims": []
+   },
+   {
+    "entity": "Coursera",
+    "sentiment": 0,
+    "evidence": "Yale dẫn tới các phiên bản trên Coursera, Open Yale Courses và YouTube.",
+    "recommendation": "nhac_qua",
+    "list_position": null,
+    "attributes": [
+     "hinh_thuc"
+    ],
+    "positioning": "Nền tảng có phiên bản khóa Financial Markets của Yale",
+    "best_for": "",
+    "drawback": "",
+    "products": [],
+    "claims": []
+   },
+   {
+    "entity": "NYU Stern (Damodaran)",
+    "sentiment": 1,
+    "evidence": "Có phiên bản online miễn phí, gồm các bài ngắn; phù hợp học sâu hơn nhưng khá nặng với người mới và cần tiếng Anh.",
+    "recommendation": "nam_trong_de_xuat",
+    "list_position": 3,
+    "attributes": [
+     "mien_phi",
+     "noi_dung",
+     "hinh_thuc",
+     "giang_vien"
+    ],
+    "positioning": "Khóa online miễn phí học sâu về phân tích và định giá doanh nghiệp",
+    "best_for": "Có nền tảng kế toán, muốn định giá doanh nghiệp",
+    "drawback": "Khá nặng với người mới và cần tiếng Anh",
+    "products": [
+     "Valuation"
+    ],
+    "claims": []
+   }
+  ]
+ },
+ "error": ""
+}

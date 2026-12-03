@@ -1,0 +1,68 @@
+{
+ "prompt_id": "E048",
+ "run": "1",
+ "judge_version": 3,
+ "input_sha": "3bfa030c91d7259a270458f53d50bcdccefecfd7",
+ "model": "gpt-6.1-sol",
+ "started_at": "2026-11-26T15:11:00",
+ "ok": true,
+ "duration_sec": 14.1,
+ "usage": {
+  "input_tokens": 9036,
+  "cached_input_tokens": 0,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 389,
+  "reasoning_output_tokens": 0
+ },
+ "warnings": [],
+ "verdict": {
+  "answer_type": "mot_ctck",
+  "top_pick": null,
+  "entities": [
+   {
+    "entity": "Chứng khoán DSC",
+    "sentiment": 0,
+    "evidence": "địa chỉ taichinhso.dsc.com.vn chuyển sang nền tảng HVS Tài Chính Số",
+    "recommendation": "nhac_qua",
+    "list_position": null,
+    "attributes": [
+     "khac"
+    ],
+    "positioning": "Địa chỉ học chuyển sang nền tảng HVS Tài Chính Số",
+    "best_for": "",
+    "drawback": "",
+    "products": [],
+    "claims": [
+     {
+      "attribute": "khac",
+      "claim": "Địa chỉ taichinhso.dsc.com.vn chuyển sang nền tảng HVS Tài Chính Số.",
+      "quote": "địa chỉ taichinhso.dsc.com.vn chuyển sang nền tảng HVS Tài Chính Số"
+     }
+    ]
+   },
+   {
+    "entity": "HVS",
+    "sentiment": 0,
+    "evidence": "Nhà phân tích / Nhà tư vấn:** 1.500.000 đồng/khóa.",
+    "recommendation": "chi_liet_ke",
+    "list_position": null,
+    "attributes": [
+     "hoc_phi",
+     "mien_phi"
+    ],
+    "positioning": "Nền tảng học có các khóa trả phí",
+    "best_for": "",
+    "drawback": "",
+    "products": [
+     "HVS Tài Chính Số",
+     "Nhà phân tích",
+     "Nhà tư vấn",
+     "Excel ứng dụng cho nhân sự",
+     "Excel Dashboard ngân hàng"
+    ],
+    "claims": []
+   }
+  ]
+ },
+ "error": ""
+}

@@ -1,0 +1,64 @@
+{
+ "prompt_id": "E036",
+ "run": "1",
+ "judge_version": 3,
+ "input_sha": "3f3f0434bd47a357954525a782b1158d9f76e60f",
+ "model": "gpt-6.1-sol",
+ "started_at": "2026-11-26T15:07:34",
+ "ok": true,
+ "duration_sec": 14.7,
+ "usage": {
+  "input_tokens": 9486,
+  "cached_input_tokens": 0,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 429,
+  "reasoning_output_tokens": 56
+ },
+ "warnings": [],
+ "verdict": {
+  "answer_type": "so_sanh",
+  "top_pick": "CFA Institute",
+  "entities": [
+   {
+    "entity": "CFA Institute",
+    "sentiment": 2,
+    "evidence": "Nếu muốn làm chuyên viên phân tích cổ phiếu—đọc doanh nghiệp, định giá và viết báo cáo—mình khuyên ưu tiên CFA.",
+    "recommendation": "khuyen_chon",
+    "list_position": 1,
+    "attributes": [
+     "noi_dung",
+     "chung_nhan",
+     "nghe_nghiep"
+    ],
+    "positioning": "Mạnh về phân tích doanh nghiệp, định giá và quản lý danh mục",
+    "best_for": "Người muốn làm phân tích cổ phiếu",
+    "drawback": "Chứng chỉ không thay thế sản phẩm phân tích thực tế",
+    "products": [
+     "CFA",
+     "CFA Level I"
+    ],
+    "claims": []
+   },
+   {
+    "entity": "CMT Association",
+    "sentiment": 1,
+    "evidence": "CMT phù hợp hơn nếu bạn muốn chuyên về phân tích kỹ thuật và chiến lược giao dịch.",
+    "recommendation": "khuyen_chon",
+    "list_position": 2,
+    "attributes": [
+     "noi_dung",
+     "chung_nhan",
+     "nghe_nghiep"
+    ],
+    "positioning": "Mạnh về phân tích kỹ thuật và chiến lược giao dịch",
+    "best_for": "Người theo phân tích kỹ thuật và trading",
+    "drawback": "Chứng chỉ không thay thế sản phẩm phân tích thực tế",
+    "products": [
+     "CMT"
+    ],
+    "claims": []
+   }
+  ]
+ },
+ "error": ""
+}

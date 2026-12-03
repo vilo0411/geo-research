@@ -1,0 +1,92 @@
+{
+ "prompt_id": "E045",
+ "run": "5",
+ "judge_version": 3,
+ "input_sha": "49b5b930c65e922fbe63ae84b0e0055e5aba084f",
+ "model": "gpt-6.1-sol",
+ "started_at": "2026-11-26T15:09:55",
+ "ok": true,
+ "duration_sec": 19.3,
+ "usage": {
+  "input_tokens": 9355,
+  "cached_input_tokens": 0,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 717,
+  "reasoning_output_tokens": 0
+ },
+ "warnings": [],
+ "verdict": {
+  "answer_type": "mot_ctck",
+  "top_pick": null,
+  "entities": [
+   {
+    "entity": "Chứng khoán DSC",
+    "sentiment": 1,
+    "evidence": "khóa học DSC đáng cân nhắc cho người mới, nhưng chưa đủ cơ sở để khẳng định chất lượng giảng dạy tốt chỉ từ thông tin quảng bá.",
+    "recommendation": "nam_trong_de_xuat",
+    "list_position": null,
+    "attributes": [
+     "hoc_phi",
+     "mien_phi",
+     "giang_vien",
+     "noi_dung",
+     "thuc_hanh",
+     "hinh_thuc",
+     "cong_dong_ho_tro",
+     "gan_mo_tai_khoan",
+     "uy_tin_quy_mo"
+    ],
+    "positioning": "Khóa học đáng cân nhắc, có quản trị rủi ro và thực hành",
+    "best_for": "Người mới hoặc muốn học phân tích kỹ thuật",
+    "drawback": "Khóa ngắn, thiếu đánh giá độc lập; lịch Zoom phụ thuộc số học viên",
+    "products": [
+     "Tân thủ",
+     "Kỹ thuật thực chiến"
+    ],
+    "claims": [
+     {
+      "attribute": "mien_phi",
+      "claim": "Khóa Tân thủ miễn phí.",
+      "quote": "Tân thủ – miễn phí"
+     },
+     {
+      "attribute": "hinh_thuc",
+      "claim": "Theo DSC, khóa Tân thủ gồm 4 buổi livestream.",
+      "quote": "Theo DSC, khóa gồm 4 buổi livestream"
+     },
+     {
+      "attribute": "noi_dung",
+      "claim": "Khóa Tân thủ có kiến thức giao dịch, phân tích cơ bản, kỹ thuật và quản trị rủi ro.",
+      "quote": "có kiến thức giao dịch, phân tích cơ bản, kỹ thuật và quản trị rủi ro"
+     },
+     {
+      "attribute": "thuc_hanh",
+      "claim": "Khóa Tân thủ có thực hành trên tài khoản ảo.",
+      "quote": "thực hành trên tài khoản ảo"
+     },
+     {
+      "attribute": "hoc_phi",
+      "claim": "Khóa Kỹ thuật thực chiến có giá niêm yết 390.000 đồng.",
+      "quote": "Kỹ thuật thực chiến – niêm yết 390.000 đồng"
+     },
+     {
+      "attribute": "hinh_thuc",
+      "claim": "DSC công bố khóa Kỹ thuật thực chiến có 4 buổi video và 2 buổi Zoom hỏi đáp/chữa bài.",
+      "quote": "DSC công bố 4 buổi video, 2 buổi Zoom hỏi đáp/chữa bài"
+     },
+     {
+      "attribute": "hoc_phi",
+      "claim": "Khóa Kỹ thuật thực chiến có 2 khóa tặng kèm.",
+      "quote": "và 2 khóa tặng kèm"
+     },
+     {
+      "attribute": "hinh_thuc",
+      "claim": "Lịch Zoom phụ thuộc số lượng học viên.",
+      "quote": "lịch Zoom phụ thuộc số lượng học viên"
+     }
+    ]
+   }
+  ]
+ },
+ "error": ""
+}

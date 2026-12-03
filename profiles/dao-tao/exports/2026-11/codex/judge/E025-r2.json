@@ -1,0 +1,73 @@
+{
+ "prompt_id": "E025",
+ "run": "2",
+ "judge_version": 3,
+ "input_sha": "c029d6d1a9660a6e3d4dc79b40652aa98625178a",
+ "model": "gpt-6.1-sol",
+ "started_at": "2026-11-26T15:05:32",
+ "ok": true,
+ "duration_sec": 12.7,
+ "usage": {
+  "input_tokens": 9396,
+  "cached_input_tokens": 0,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 407,
+  "reasoning_output_tokens": 0
+ },
+ "warnings": [],
+ "verdict": {
+  "answer_type": "danh_sach",
+  "top_pick": null,
+  "entities": [
+   {
+    "entity": "Dragon Capital",
+    "sentiment": 1,
+    "evidence": "Người muốn học theo trình tự; tài liệu được chia thành các chuỗi dành cho người mới.",
+    "recommendation": "nam_trong_de_xuat",
+    "list_position": 1,
+    "attributes": [
+     "mien_phi",
+     "noi_dung",
+     "hinh_thuc"
+    ],
+    "positioning": "Tài liệu miễn phí, video và lộ trình học quỹ cho người mới",
+    "best_for": "Người mới, thích video hoặc học theo trình tự",
+    "drawback": "Cũng bán sản phẩm đầu tư; cần đối chiếu nhiều bên",
+    "products": [
+     "Video kiến thức đầu tư",
+     "Quỹ Mở 101",
+     "ETF 101",
+     "Cẩm nang quỹ mở"
+    ],
+    "claims": [
+     {
+      "attribute": "mien_phi",
+      "claim": "Có tài liệu học đầu tư miễn phí được đề xuất cho người mới.",
+      "quote": "học từ tài liệu miễn phí của các công ty quản lý quỹ trước, chưa cần mua khóa học"
+     },
+     {
+      "attribute": "hinh_thuc",
+      "claim": "Có nguồn học dưới dạng video.",
+      "quote": "Dragon Capital – Video kiến thức đầu tư"
+     },
+     {
+      "attribute": "noi_dung",
+      "claim": "Có chuỗi Quỹ Mở 101 và ETF 101, hướng dẫn chọn quỹ, đọc báo cáo và hiểu chỉ số.",
+      "quote": "Có chuỗi **Quỹ Mở 101, ETF 101**, hướng dẫn chọn quỹ, đọc báo cáo và hiểu các chỉ số."
+     },
+     {
+      "attribute": "noi_dung",
+      "claim": "Cẩm nang quỹ mở có tài liệu chia thành chuỗi cho người mới học theo trình tự.",
+      "quote": "Người muốn học theo trình tự; tài liệu được chia thành các chuỗi dành cho người mới."
+     },
+     {
+      "attribute": "khac",
+      "claim": "Là đơn vị cũng bán sản phẩm đầu tư.",
+      "quote": "Đây cũng là các đơn vị bán sản phẩm đầu tư."
+     }
+    ]
+   }
+  ]
+ },
+ "error": ""
+}

@@ -1,0 +1,77 @@
+{
+ "prompt_id": "E015",
+ "run": "3",
+ "judge_version": 3,
+ "input_sha": "ed9a4980ddde98ec4176e00b99387614c20121e8",
+ "model": "gpt-6.1-sol",
+ "started_at": "2026-11-26T15:02:32",
+ "ok": true,
+ "duration_sec": 17.5,
+ "usage": {
+  "input_tokens": 9436,
+  "cached_input_tokens": 0,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 590,
+  "reasoning_output_tokens": 73
+ },
+ "warnings": [],
+ "verdict": {
+  "answer_type": "danh_sach",
+  "top_pick": "SRTC",
+  "entities": [
+   {
+    "entity": "SRTC",
+    "sentiment": 2,
+    "evidence": "Nếu muốn học trực tiếp, bài bản ở Hà Nội, mình nghiêng về SRTC để bạn tìm hiểu đầu tiên.",
+    "recommendation": "khuyen_chon",
+    "list_position": 1,
+    "attributes": [
+     "noi_dung",
+     "hinh_thuc",
+     "nghe_nghiep"
+    ],
+    "positioning": "Đào tạo trực tiếp, bài bản, có hệ thống và kiến thức chuyên môn",
+    "best_for": "Người mới hoặc muốn làm nghề chứng khoán",
+    "drawback": "",
+    "products": [],
+    "claims": []
+   },
+   {
+    "entity": "VNDIRECT",
+    "sentiment": 1,
+    "evidence": "Chỉ muốn tự đầu tư tiền cá nhân:** thử nội dung nhập môn của VNDIRECT/SSI trước, rồi mới quyết định đóng tiền học sâu.",
+    "recommendation": "nam_trong_de_xuat",
+    "list_position": 2,
+    "attributes": [
+     "noi_dung",
+     "hinh_thuc",
+     "hoc_phi"
+    ],
+    "positioning": "Khóa học tự đầu tư, quản lý tài chính và phương pháp đầu tư",
+    "best_for": "Người tự đầu tư tiền cá nhân",
+    "drawback": "Cần hỏi rõ tuyển sinh, hình thức học và học phí",
+    "products": [
+     "DGO Academy"
+    ],
+    "claims": []
+   },
+   {
+    "entity": "SSI",
+    "sentiment": 1,
+    "evidence": "Chỉ muốn tự đầu tư tiền cá nhân:** thử nội dung nhập môn của VNDIRECT/SSI trước, rồi mới quyết định đóng tiền học sâu.",
+    "recommendation": "nam_trong_de_xuat",
+    "list_position": 3,
+    "attributes": [
+     "noi_dung",
+     "hinh_thuc"
+    ],
+    "positioning": "Lựa chọn bổ sung qua hội thảo và nội dung trực tuyến",
+    "best_for": "Người muốn học thử trước khóa dài",
+    "drawback": "Không nên mặc định có lớp trực tiếp cố định",
+    "products": [],
+    "claims": []
+   }
+  ]
+ },
+ "error": ""
+}

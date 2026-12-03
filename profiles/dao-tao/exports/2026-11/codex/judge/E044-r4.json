@@ -1,0 +1,79 @@
+{
+ "prompt_id": "E044",
+ "run": "4",
+ "judge_version": 3,
+ "input_sha": "18dd2aa3666fa25d97d8f7a62ea1ec1ff56c2f3b",
+ "model": "gpt-6.1-sol",
+ "started_at": "2026-11-26T15:09:18",
+ "ok": true,
+ "duration_sec": 18.5,
+ "usage": {
+  "input_tokens": 9133,
+  "cached_input_tokens": 0,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 486,
+  "reasoning_output_tokens": 0
+ },
+ "warnings": [],
+ "verdict": {
+  "answer_type": "mot_ctck",
+  "top_pick": "Chứng khoán DSC",
+  "entities": [
+   {
+    "entity": "Chứng khoán DSC",
+    "sentiment": 2,
+    "evidence": "Nếu bạn mới bắt đầu, có thể tham khảo khóa **Tân thủ miễn phí** trước.",
+    "recommendation": "khuyen_chon",
+    "list_position": null,
+    "attributes": [
+     "mien_phi",
+     "hoc_phi",
+     "noi_dung",
+     "hinh_thuc",
+     "cong_dong_ho_tro"
+    ],
+    "positioning": "Đào tạo từ cơ bản đến nâng cao, có khóa miễn phí và trực tuyến",
+    "best_for": "Người mới và người đã có kiến thức cơ bản",
+    "drawback": "",
+    "products": [
+     "Khóa học Chứng khoán Tân thủ",
+     "Khóa học Kỹ thuật thực chiến",
+     "DSC eLearn"
+    ],
+    "claims": [
+     {
+      "attribute": "noi_dung",
+      "claim": "Có các khóa đào tạo nhà đầu tư từ cơ bản đến nâng cao.",
+      "quote": "Chứng khoán DSC có các khóa đào tạo nhà đầu tư từ cơ bản đến nâng cao"
+     },
+     {
+      "attribute": "mien_phi",
+      "claim": "Khóa học Chứng khoán Tân thủ miễn phí, dành cho người mới.",
+      "quote": "**Khóa học Chứng khoán Tân thủ:** miễn phí, dành cho người mới"
+     },
+     {
+      "attribute": "noi_dung",
+      "claim": "Khóa Tân thủ hướng dẫn kiến thức thị trường, đọc cổ phiếu và lập kế hoạch giao dịch.",
+      "quote": "hướng dẫn kiến thức thị trường, đọc cổ phiếu và lập kế hoạch giao dịch."
+     },
+     {
+      "attribute": "hinh_thuc",
+      "claim": "Khóa Kỹ thuật thực chiến gồm 4 buổi video và 2 buổi Zoom hỏi đáp.",
+      "quote": "gồm 4 buổi video và 2 buổi Zoom hỏi đáp."
+     },
+     {
+      "attribute": "noi_dung",
+      "claim": "DSC eLearn có khóa trực tuyến về phân tích cơ bản, phân tích kỹ thuật, chiến lược đầu tư và quản trị rủi ro.",
+      "quote": "**Nền tảng DSC eLearn:** có các khóa trực tuyến về phân tích cơ bản, phân tích kỹ thuật, chiến lược đầu tư và quản trị rủi ro"
+     },
+     {
+      "attribute": "hoc_phi",
+      "claim": "DSC eLearn có cả khóa miễn phí và có phí.",
+      "quote": "có cả khóa miễn phí và có phí."
+     }
+    ]
+   }
+  ]
+ },
+ "error": ""
+}

@@ -1,0 +1,74 @@
+{
+ "prompt_id": "E032",
+ "run": "3",
+ "judge_version": 3,
+ "input_sha": "3d9ed480c8a1f7e97e62b1d948aa4e9150e4e6ac",
+ "model": "gpt-6.1-sol",
+ "started_at": "2026-11-26T15:07:04",
+ "ok": true,
+ "duration_sec": 21.7,
+ "usage": {
+  "input_tokens": 9257,
+  "cached_input_tokens": 0,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 806,
+  "reasoning_output_tokens": 123
+ },
+ "warnings": [],
+ "verdict": {
+  "answer_type": "mot_ctck",
+  "top_pick": "SRTC",
+  "entities": [
+   {
+    "entity": "SRTC",
+    "sentiment": 1,
+    "evidence": "bạn có thể **đăng ký học tại Trung tâm Nghiên cứu khoa học và Đào tạo chứng khoán (SRTC), thuộc Ủy ban Chứng khoán Nhà nước**",
+    "recommendation": "khuyen_chon",
+    "list_position": null,
+    "attributes": [
+     "uy_tin_quy_mo",
+     "noi_dung",
+     "hinh_thuc",
+     "chung_nhan"
+    ],
+    "positioning": "Đào tạo chứng chỉ chuyên môn và tổ chức sát hạch hành nghề chứng khoán",
+    "best_for": "Người muốn lấy chứng chỉ hành nghề chứng khoán",
+    "drawback": "",
+    "products": [],
+    "claims": [
+     {
+      "attribute": "uy_tin_quy_mo",
+      "claim": "SRTC thuộc Ủy ban Chứng khoán Nhà nước.",
+      "quote": "Trung tâm Nghiên cứu khoa học và Đào tạo chứng khoán (SRTC), thuộc Ủy ban Chứng khoán Nhà nước"
+     },
+     {
+      "attribute": "noi_dung",
+      "claim": "Các môn học phù hợp với ba loại chứng chỉ hành nghề: môi giới, phân tích tài chính và quản lý quỹ.",
+      "quote": "Bạn học các môn phù hợp với loại chứng chỉ hành nghề muốn lấy: **môi giới chứng khoán, phân tích tài chính hoặc quản lý quỹ**."
+     },
+     {
+      "attribute": "chung_nhan",
+      "claim": "Hoàn thành khóa học và đạt bài thi chuyên môn chưa đồng nghĩa có chứng chỉ hành nghề.",
+      "quote": "Hoàn thành khóa học và đạt bài thi chuyên môn **chưa đồng nghĩa đã có chứng chỉ hành nghề**."
+     },
+     {
+      "attribute": "hinh_thuc",
+      "claim": "Địa chỉ SRTC tại Hà Nội được nêu là 234 Lương Thế Vinh, phường Thanh Xuân.",
+      "quote": "**Hà Nội:** SRTC, số **234 Lương Thế Vinh, phường Thanh Xuân, Hà Nội**."
+     },
+     {
+      "attribute": "hinh_thuc",
+      "claim": "Địa điểm lớp học tại TP.HCM được thông báo theo từng đợt.",
+      "quote": "**TP.HCM:** theo dõi thông báo lớp học và địa điểm cụ thể từng đợt của SRTC."
+     },
+     {
+      "attribute": "chung_nhan",
+      "claim": "SRTC công bố kế hoạch, nhận hồ sơ và thông báo địa điểm thi sát hạch theo từng đợt; UBCKNN cấp chứng chỉ hành nghề.",
+      "quote": "SRTC công bố kế hoạch, nhận hồ sơ và thông báo địa điểm thi theo từng đợt; chứng chỉ hành nghề do **Ủy ban Chứng khoán Nhà nước** cấp."
+     }
+    ]
+   }
+  ]
+ },
+ "error": ""
+}

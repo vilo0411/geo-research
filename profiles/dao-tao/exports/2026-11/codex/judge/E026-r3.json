@@ -1,0 +1,84 @@
+{
+ "prompt_id": "E026",
+ "run": "3",
+ "judge_version": 3,
+ "input_sha": "0e9f9e6b01aee0512681b82d60a64a68e84d2b17",
+ "model": "gpt-6.1-sol",
+ "started_at": "2026-11-26T15:05:47",
+ "ok": true,
+ "duration_sec": 18.7,
+ "usage": {
+  "input_tokens": 9376,
+  "cached_input_tokens": 0,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 640,
+  "reasoning_output_tokens": 120
+ },
+ "warnings": [],
+ "verdict": {
+  "answer_type": "danh_sach",
+  "top_pick": null,
+  "entities": [
+   {
+    "entity": "Udemy",
+    "sentiment": 1,
+    "evidence": "Phù hợp để tìm hiểu đầu tư cá nhân; nội dung tiếng Anh.",
+    "recommendation": "nam_trong_de_xuat",
+    "list_position": 1,
+    "attributes": [
+     "noi_dung",
+     "giang_vien",
+     "hoc_phi",
+     "khac"
+    ],
+    "positioning": "Khóa chuyên về trái phiếu, phù hợp tìm hiểu đầu tư cá nhân",
+    "best_for": "Người tìm hiểu đầu tư trái phiếu cá nhân",
+    "drawback": "Nội dung tiếng Anh; học phí và quyền truy cập có thể thay đổi",
+    "products": [
+     "Investing in Bonds"
+    ],
+    "claims": []
+   },
+   {
+    "entity": "Coursera",
+    "sentiment": 1,
+    "evidence": "Học về trái phiếu doanh nghiệp, trái phiếu chính quyền địa phương, cách giao dịch và nhận diện rủi ro.",
+    "recommendation": "nam_trong_de_xuat",
+    "list_position": 2,
+    "attributes": [
+     "noi_dung",
+     "giang_vien",
+     "hoc_phi"
+    ],
+    "positioning": "Dạy kiến thức và giao dịch trái phiếu, thiên về thị trường Mỹ",
+    "best_for": "",
+    "drawback": "Thiên về thị trường Mỹ, không thay thế kiến thức pháp lý Việt Nam",
+    "products": [
+     "U.S. Bond Investing Basics"
+    ],
+    "claims": []
+   },
+   {
+    "entity": "SAPP Academy",
+    "sentiment": 1,
+    "evidence": "Hợp để thử học sâu",
+    "recommendation": "nam_trong_de_xuat",
+    "list_position": 3,
+    "attributes": [
+     "mien_phi",
+     "noi_dung",
+     "hinh_thuc"
+    ],
+    "positioning": "Video học thử miễn phí về trái phiếu thuộc chương trình CFA Level I",
+    "best_for": "Người muốn thử học sâu về trái phiếu",
+    "drawback": "Không phải khóa riêng về thực hành đầu tư cá nhân",
+    "products": [
+     "Video học thử Fixed Income",
+     "CFA Level I"
+    ],
+    "claims": []
+   }
+  ]
+ },
+ "error": ""
+}

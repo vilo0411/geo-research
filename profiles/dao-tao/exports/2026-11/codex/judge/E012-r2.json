@@ -1,0 +1,92 @@
+{
+ "prompt_id": "E012",
+ "run": "2",
+ "judge_version": 3,
+ "input_sha": "fdfce3cd3b9e3a59d2daf6dbc2dd20a4ffac38c8",
+ "model": "gpt-6.1-sol",
+ "started_at": "2026-11-26T15:01:07",
+ "ok": true,
+ "duration_sec": 18.1,
+ "usage": {
+  "input_tokens": 9410,
+  "cached_input_tokens": 0,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 654,
+  "reasoning_output_tokens": 0
+ },
+ "warnings": [],
+ "verdict": {
+  "answer_type": "danh_sach",
+  "top_pick": null,
+  "entities": [
+   {
+    "entity": "HSC",
+    "sentiment": 1,
+    "evidence": "**Chưa biết gì, muốn học linh hoạt:** chọn HscEdu.",
+    "recommendation": "khuyen_chon",
+    "list_position": 1,
+    "attributes": [
+     "mien_phi",
+     "noi_dung",
+     "hinh_thuc",
+     "gan_mo_tai_khoan"
+    ],
+    "positioning": "Đào tạo kiến thức nền tảng, tự học linh hoạt, miễn phí cho khách hàng",
+    "best_for": "Người mới muốn tự học linh hoạt",
+    "drawback": "Cần tài khoản HSC để học miễn phí; phần lớn bài cần đăng nhập",
+    "products": [
+     "HscEdu",
+     "Chứng khoán cơ bản nhà đầu tư mới cần biết"
+    ],
+    "claims": []
+   },
+   {
+    "entity": "Chứng khoán DSC",
+    "sentiment": 1,
+    "evidence": "**Muốn có lịch học và thực hành:** cân nhắc DSC.",
+    "recommendation": "nam_trong_de_xuat",
+    "list_position": 2,
+    "attributes": [
+     "mien_phi",
+     "noi_dung",
+     "thuc_hanh",
+     "hinh_thuc"
+    ],
+    "positioning": "Khóa nhập môn miễn phí qua livestream, có thực hành trên tài khoản ảo",
+    "best_for": "Người muốn học theo lịch và thực hành",
+    "drawback": "Cần hỏi lịch khai giảng; chưa đủ để phân tích doanh nghiệp chuyên sâu",
+    "products": [
+     "Khóa học tân thủ chứng khoán"
+    ],
+    "claims": [
+     {
+      "attribute": "mien_phi",
+      "claim": "Khóa học miễn phí.",
+      "quote": "Miễn phí, 4 buổi livestream"
+     },
+     {
+      "attribute": "hinh_thuc",
+      "claim": "Khóa học gồm 4 buổi livestream.",
+      "quote": "Miễn phí, 4 buổi livestream"
+     },
+     {
+      "attribute": "noi_dung",
+      "claim": "Nội dung gồm giao dịch, định giá P/E–P/B, biểu đồ và quản lý danh mục.",
+      "quote": "có nội dung về giao dịch, định giá P/E–P/B, biểu đồ và quản lý danh mục"
+     },
+     {
+      "attribute": "thuc_hanh",
+      "claim": "Học viên thực hành trên tài khoản ảo.",
+      "quote": "thực hành trên tài khoản ảo."
+     },
+     {
+      "attribute": "noi_dung",
+      "claim": "Bốn buổi học chỉ ở mức nhập môn, chưa đủ để phân tích doanh nghiệp chuyên sâu.",
+      "quote": "4 buổi chỉ nên xem là nhập môn, chưa đủ để phân tích doanh nghiệp chuyên sâu."
+     }
+    ]
+   }
+  ]
+ },
+ "error": ""
+}

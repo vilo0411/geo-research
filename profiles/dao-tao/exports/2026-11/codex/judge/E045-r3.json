@@ -1,0 +1,96 @@
+{
+ "prompt_id": "E045",
+ "run": "3",
+ "judge_version": 3,
+ "input_sha": "8bc6a923ff865825cc9843474d689a3fc7d7b5c2",
+ "model": "gpt-6.1-sol",
+ "started_at": "2026-11-26T15:09:40",
+ "ok": true,
+ "duration_sec": 18.4,
+ "usage": {
+  "input_tokens": 9413,
+  "cached_input_tokens": 0,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 576,
+  "reasoning_output_tokens": 0
+ },
+ "warnings": [],
+ "verdict": {
+  "answer_type": "mot_ctck",
+  "top_pick": null,
+  "entities": [
+   {
+    "entity": "Chứng khoán DSC",
+    "sentiment": 1,
+    "evidence": "Khóa học DSC đáng cân nhắc nếu bạn mới bắt đầu",
+    "recommendation": "nam_trong_de_xuat",
+    "list_position": null,
+    "attributes": [
+     "mien_phi",
+     "hoc_phi",
+     "noi_dung",
+     "thuc_hanh",
+     "hinh_thuc",
+     "cong_dong_ho_tro",
+     "uy_tin_quy_mo",
+     "gan_mo_tai_khoan"
+    ],
+    "positioning": "Khóa học nền tảng cho người mới, có học thử miễn phí và chữa bài",
+    "best_for": "Người mới bắt đầu",
+    "drawback": "Thời lượng ngắn, thiếu đánh giá độc lập; lịch Zoom phụ thuộc số học viên",
+    "products": [
+     "Khóa Tân thủ",
+     "Khóa Kỹ thuật thực chiến"
+    ],
+    "claims": [
+     {
+      "attribute": "mien_phi",
+      "claim": "Khóa Tân thủ miễn phí.",
+      "quote": "Khóa Tân thủ miễn phí"
+     },
+     {
+      "attribute": "hinh_thuc",
+      "claim": "Khóa Tân thủ gồm 4 buổi livestream.",
+      "quote": "gồm 4 buổi livestream"
+     },
+     {
+      "attribute": "noi_dung",
+      "claim": "Khóa Tân thủ có kiến thức giao dịch, rủi ro, phân tích cơ bản và kỹ thuật.",
+      "quote": "có kiến thức giao dịch, rủi ro, phân tích cơ bản và kỹ thuật"
+     },
+     {
+      "attribute": "thuc_hanh",
+      "claim": "Khóa Tân thủ có thực hành trên tài khoản ảo.",
+      "quote": "thực hành trên tài khoản ảo"
+     },
+     {
+      "attribute": "hoc_phi",
+      "claim": "Khóa Kỹ thuật thực chiến được niêm yết giá 390.000 đồng.",
+      "quote": "trang DSC hiện niêm yết **390.000 đồng**"
+     },
+     {
+      "attribute": "hinh_thuc",
+      "claim": "Khóa Kỹ thuật thực chiến gồm 4 buổi video và 2 buổi Zoom hỏi đáp/chữa bài.",
+      "quote": "gồm 4 buổi video, 2 buổi Zoom hỏi đáp/chữa bài"
+     },
+     {
+      "attribute": "hoc_phi",
+      "claim": "Khóa Kỹ thuật thực chiến có 2 khóa tặng kèm.",
+      "quote": "và 2 khóa tặng kèm"
+     },
+     {
+      "attribute": "hinh_thuc",
+      "claim": "Lịch Zoom được xếp theo số lượng học viên.",
+      "quote": "lịch Zoom được xếp theo số lượng học viên"
+     },
+     {
+      "attribute": "uy_tin_quy_mo",
+      "claim": "Trong các nguồn đã kiểm tra, chưa đủ đánh giá độc lập đáng tin về hỗ trợ và kết quả học tập.",
+      "quote": "Trong những nguồn mình kiểm tra, chưa có đủ đánh giá độc lập đáng tin cậy về mức độ hỗ trợ và kết quả học tập."
+     }
+    ]
+   }
+  ]
+ },
+ "error": ""
+}

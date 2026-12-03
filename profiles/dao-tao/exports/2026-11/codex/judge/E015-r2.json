@@ -1,0 +1,68 @@
+{
+ "prompt_id": "E015",
+ "run": "2",
+ "judge_version": 3,
+ "input_sha": "ea8e8fbef45c328c00d713fa0f40a0606891b2e4",
+ "model": "gpt-6.1-sol",
+ "started_at": "2026-11-26T15:02:30",
+ "ok": true,
+ "duration_sec": 15.7,
+ "usage": {
+  "input_tokens": 9526,
+  "cached_input_tokens": 0,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 518,
+  "reasoning_output_tokens": 70
+ },
+ "warnings": [],
+ "verdict": {
+  "answer_type": "danh_sach",
+  "top_pick": "SRTC",
+  "entities": [
+   {
+    "entity": "SRTC",
+    "sentiment": 2,
+    "evidence": "Nếu bạn muốn học trực tiếp, bài bản ở Hà Nội, mình ưu tiên SRTC",
+    "recommendation": "khuyen_chon",
+    "list_position": 1,
+    "attributes": [
+     "hoc_phi",
+     "noi_dung",
+     "hinh_thuc",
+     "thuc_hanh",
+     "cong_dong_ho_tro",
+     "nghe_nghiep"
+    ],
+    "positioning": "Đào tạo trực tiếp, bài bản, có cấu trúc, xây nền tảng và chuyên môn",
+    "best_for": "Người mới hoặc muốn làm nghề chứng khoán",
+    "drawback": "Hai khóa đã khai giảng, cần hỏi lịch đợt tiếp theo",
+    "products": [
+     "Những vấn đề cơ bản về chứng khoán và thị trường chứng khoán",
+     "Phân tích báo cáo tài chính doanh nghiệp",
+     "Phân tích và đầu tư chứng khoán"
+    ],
+    "claims": []
+   },
+   {
+    "entity": "SSI",
+    "sentiment": 1,
+    "evidence": "Nếu chỉ muốn tìm hiểu trước: cân nhắc học trực tuyến của SSI",
+    "recommendation": "nam_trong_de_xuat",
+    "list_position": 2,
+    "attributes": [
+     "noi_dung",
+     "hinh_thuc",
+     "hoc_phi"
+    ],
+    "positioning": "Học trực tuyến với nội dung tài chính, chứng khoán từ cơ bản đến nâng cao",
+    "best_for": "Người muốn tìm hiểu trước khi học trực tiếp",
+    "drawback": "Cần kiểm tra điều kiện truy cập và chi phí từng chương trình",
+    "products": [
+     "SSI E-Learning"
+    ],
+    "claims": []
+   }
+  ]
+ },
+ "error": ""
+}

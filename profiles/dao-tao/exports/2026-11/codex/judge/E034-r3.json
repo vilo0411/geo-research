@@ -1,0 +1,41 @@
+{
+ "prompt_id": "E034",
+ "run": "3",
+ "judge_version": 3,
+ "input_sha": "a482a2bcc50186c15aec7095781ebe068b34887b",
+ "model": "gpt-6.1-sol",
+ "started_at": "2026-11-26T15:07:26",
+ "ok": true,
+ "duration_sec": 7.9,
+ "usage": {
+  "input_tokens": 9555,
+  "cached_input_tokens": 0,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 117,
+  "reasoning_output_tokens": 0
+ },
+ "warnings": [],
+ "verdict": {
+  "answer_type": "kien_thuc",
+  "top_pick": null,
+  "entities": [
+   {
+    "entity": "BSC",
+    "sentiment": 0,
+    "evidence": "tin tuyển dụng tư vấn đầu tư của BSC ưu tiên ứng viên có chứng chỉ hành nghề.",
+    "recommendation": "nhac_qua",
+    "list_position": null,
+    "attributes": [
+     "chung_nhan",
+     "nghe_nghiep"
+    ],
+    "positioning": "Ưu tiên ứng viên tư vấn đầu tư có chứng chỉ hành nghề",
+    "best_for": "",
+    "drawback": "",
+    "products": [],
+    "claims": []
+   }
+  ]
+ },
+ "error": ""
+}

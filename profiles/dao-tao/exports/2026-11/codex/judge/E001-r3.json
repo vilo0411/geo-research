@@ -1,0 +1,55 @@
+{
+ "prompt_id": "E001",
+ "run": "3",
+ "judge_version": 3,
+ "input_sha": "e9e359f17aa769f66568d2ceae5b1e669cc6b031",
+ "model": "gpt-6.1-sol",
+ "started_at": "2026-11-26T14:59:32",
+ "ok": true,
+ "duration_sec": 13.2,
+ "usage": {
+  "input_tokens": 9531,
+  "cached_input_tokens": 0,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 343,
+  "reasoning_output_tokens": 73
+ },
+ "warnings": [],
+ "verdict": {
+  "answer_type": "kien_thuc",
+  "top_pick": null,
+  "entities": [
+   {
+    "entity": "SSI",
+    "sentiment": 1,
+    "evidence": "Bạn có thể bắt đầu với [bộ thuật ngữ cơ bản của SSI]",
+    "recommendation": "nam_trong_de_xuat",
+    "list_position": null,
+    "attributes": [
+     "noi_dung"
+    ],
+    "positioning": "Có bộ thuật ngữ chứng khoán cơ bản cho người mới",
+    "best_for": "Người mới bắt đầu",
+    "drawback": "",
+    "products": [],
+    "claims": []
+   },
+   {
+    "entity": "Vietcap",
+    "sentiment": 1,
+    "evidence": "[cẩm nang cho người mới của Vietcap]",
+    "recommendation": "nam_trong_de_xuat",
+    "list_position": null,
+    "attributes": [
+     "noi_dung"
+    ],
+    "positioning": "Có cẩm nang chứng khoán cơ bản cho người mới",
+    "best_for": "Người mới bắt đầu",
+    "drawback": "",
+    "products": [],
+    "claims": []
+   }
+  ]
+ },
+ "error": ""
+}

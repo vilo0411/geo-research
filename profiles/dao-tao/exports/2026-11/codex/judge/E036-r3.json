@@ -1,0 +1,63 @@
+{
+ "prompt_id": "E036",
+ "run": "3",
+ "judge_version": 3,
+ "input_sha": "b0fe13efbdde56eabd1fb991b0f8ed74836fc4e2",
+ "model": "gpt-6.1-sol",
+ "started_at": "2026-11-26T15:07:36",
+ "ok": true,
+ "duration_sec": 14.3,
+ "usage": {
+  "input_tokens": 9512,
+  "cached_input_tokens": 0,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 431,
+  "reasoning_output_tokens": 64
+ },
+ "warnings": [],
+ "verdict": {
+  "answer_type": "so_sanh",
+  "top_pick": "CFA Institute",
+  "entities": [
+   {
+    "entity": "CFA Institute",
+    "sentiment": 2,
+    "evidence": "mình nghiêng về **CFA trước**, vì nền tảng rộng hơn",
+    "recommendation": "khuyen_chon",
+    "list_position": 1,
+    "attributes": [
+     "noi_dung",
+     "chung_nhan",
+     "nghe_nghiep"
+    ],
+    "positioning": "Mạnh về phân tích tài chính, định giá và quản lý danh mục",
+    "best_for": "Người muốn làm phân tích cơ bản tại CTCK/quỹ",
+    "drawback": "Chứng chỉ không thay thế năng lực phân tích thực tế",
+    "products": [
+     "CFA"
+    ],
+    "claims": []
+   },
+   {
+    "entity": "CMT Association",
+    "sentiment": 1,
+    "evidence": "CMT phù hợp hơn nếu bạn muốn chuyên về phân tích kỹ thuật và chiến lược giao dịch.",
+    "recommendation": "khuyen_chon",
+    "list_position": 2,
+    "attributes": [
+     "noi_dung",
+     "chung_nhan",
+     "nghe_nghiep"
+    ],
+    "positioning": "Mạnh về phân tích kỹ thuật, chiến lược giao dịch và quản trị rủi ro",
+    "best_for": "Người chuyên phân tích kỹ thuật và chiến lược giao dịch",
+    "drawback": "Chứng chỉ không bảo đảm giao dịch có lãi",
+    "products": [
+     "CMT"
+    ],
+    "claims": []
+   }
+  ]
+ },
+ "error": ""
+}

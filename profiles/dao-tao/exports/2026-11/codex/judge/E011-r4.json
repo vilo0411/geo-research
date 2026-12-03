@@ -1,0 +1,66 @@
+{
+ "prompt_id": "E011",
+ "run": "4",
+ "judge_version": 3,
+ "input_sha": "0de928833d50ef40de4beab36b0a0a345673bbbd",
+ "model": "gpt-6.1-sol",
+ "started_at": "2026-11-26T15:00:52",
+ "ok": true,
+ "duration_sec": 14.1,
+ "usage": {
+  "input_tokens": 9291,
+  "cached_input_tokens": 7424,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 441,
+  "reasoning_output_tokens": 44
+ },
+ "warnings": [],
+ "verdict": {
+  "answer_type": "so_sanh",
+  "top_pick": "HSC",
+  "entities": [
+   {
+    "entity": "HSC",
+    "sentiment": 2,
+    "evidence": "Nếu mới bắt đầu, mình nghiêng về HSC Edu để học thử trước",
+    "recommendation": "khuyen_chon",
+    "list_position": 1,
+    "attributes": [
+     "hoc_phi",
+     "noi_dung",
+     "thuc_hanh",
+     "hinh_thuc"
+    ],
+    "positioning": "Tự học online từ nhập môn đến chuyên sâu, có ví dụ thực tế",
+    "best_for": "Người mới, người đi làm muốn tự học online",
+    "drawback": "Cần kiểm tra phí và điều kiện truy cập trước khi đăng ký",
+    "products": [
+     "HSC Edu"
+    ],
+    "claims": []
+   },
+   {
+    "entity": "SRTC",
+    "sentiment": 1,
+    "evidence": "Muốn học nghiêm túc theo chương trình và thi chứng chỉ:** cân nhắc SRTC.",
+    "recommendation": "nam_trong_de_xuat",
+    "list_position": 2,
+    "attributes": [
+     "hoc_phi",
+     "noi_dung",
+     "hinh_thuc",
+     "chung_nhan",
+     "nghe_nghiep"
+    ],
+    "positioning": "Học theo lớp có hệ thống, nền tảng bài bản và thi chứng chỉ",
+    "best_for": "Người muốn nền tảng hoặc định hướng làm trong ngành",
+    "drawback": "Cần kiểm tra lịch lớp; chứng chỉ không đảm bảo đầu tư có lãi",
+    "products": [
+     "Những vấn đề cơ bản về chứng khoán và thị trường chứng khoán"
+    ],
+    "claims": []
+   }
+  ]
+ },
+ "error": ""
+}

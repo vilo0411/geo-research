@@ -1,0 +1,68 @@
+{
+ "prompt_id": "E043",
+ "run": "4",
+ "judge_version": 3,
+ "input_sha": "ee9138e30eaf38ccc0798a2ec38979b1c9e43a92",
+ "model": "gpt-6.1-sol",
+ "started_at": "2026-11-26T15:08:46",
+ "ok": true,
+ "duration_sec": 15.2,
+ "usage": {
+  "input_tokens": 9077,
+  "cached_input_tokens": 0,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 372,
+  "reasoning_output_tokens": 0
+ },
+ "warnings": [],
+ "verdict": {
+  "answer_type": "mot_ctck",
+  "top_pick": null,
+  "entities": [
+   {
+    "entity": "Chứng khoán DSC",
+    "sentiment": 0,
+    "evidence": "Nói đơn giản, DSC là **công ty chứng khoán**, cung cấp:",
+    "recommendation": "chi_liet_ke",
+    "list_position": null,
+    "attributes": [
+     "noi_dung",
+     "hinh_thuc",
+     "khac"
+    ],
+    "positioning": "Công ty chứng khoán cung cấp dịch vụ trực tuyến và kiến thức đầu tư",
+    "best_for": "người mới",
+    "drawback": "",
+    "products": [],
+    "claims": [
+     {
+      "attribute": "khac",
+      "claim": "DSC Tài Chính Số là tên gọi gắn với nội dung và dịch vụ đầu tư trực tuyến của Chứng khoán DSC.",
+      "quote": "**DSC Tài Chính Số** là tên gọi gắn với các nội dung và dịch vụ đầu tư trực tuyến của **Công ty Cổ phần Chứng khoán DSC**."
+     },
+     {
+      "attribute": "noi_dung",
+      "claim": "Tên DSC Tài Chính Số xuất hiện trên nội dung đào tạo chứng khoán của DSC.",
+      "quote": "Tên này cũng xuất hiện trên nội dung đào tạo chứng khoán của DSC."
+     },
+     {
+      "attribute": "hinh_thuc",
+      "claim": "DSC cung cấp mở tài khoản và giao dịch chứng khoán qua ứng dụng, website.",
+      "quote": "Mở tài khoản và giao dịch chứng khoán qua ứng dụng, website."
+     },
+     {
+      "attribute": "khac",
+      "claim": "DSC cung cấp tư vấn đầu tư và báo cáo phân tích thị trường.",
+      "quote": "Tư vấn đầu tư, báo cáo phân tích thị trường."
+     },
+     {
+      "attribute": "noi_dung",
+      "claim": "DSC cung cấp kiến thức đầu tư cho người mới.",
+      "quote": "Kiến thức đầu tư cho người mới."
+     }
+    ]
+   }
+  ]
+ },
+ "error": ""
+}

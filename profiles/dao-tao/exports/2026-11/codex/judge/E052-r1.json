@@ -1,0 +1,40 @@
+{
+ "prompt_id": "E052",
+ "run": "1",
+ "judge_version": 3,
+ "input_sha": "c31fd2330235ab02c30b1e581829bc2264b8a737",
+ "model": "gpt-6.1-sol",
+ "started_at": "2026-11-26T15:11:45",
+ "ok": true,
+ "duration_sec": 7.3,
+ "usage": {
+  "input_tokens": 9440,
+  "cached_input_tokens": 0,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 119,
+  "reasoning_output_tokens": 0
+ },
+ "warnings": [],
+ "verdict": {
+  "answer_type": "kien_thuc",
+  "top_pick": null,
+  "entities": [
+   {
+    "entity": "SSI",
+    "sentiment": 0,
+    "evidence": "SSI cũng cảnh báo việc mạo danh chuyên gia để mở khóa học, nhóm khuyến nghị có thu tiền.",
+    "recommendation": "nhac_qua",
+    "list_position": null,
+    "attributes": [
+     "rui_ro_lua_dao"
+    ],
+    "positioning": "Cảnh báo mạo danh chuyên gia mở khóa học, nhóm khuyến nghị thu tiền",
+    "best_for": "",
+    "drawback": "",
+    "products": [],
+    "claims": []
+   }
+  ]
+ },
+ "error": ""
+}

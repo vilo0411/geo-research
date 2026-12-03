@@ -1,0 +1,44 @@
+{
+ "prompt_id": "E021",
+ "run": "1",
+ "judge_version": 3,
+ "input_sha": "552e5ee8b22d800bf71ec731066155ca08fb2960",
+ "model": "gpt-6.1-sol",
+ "started_at": "2026-11-26T15:04:39",
+ "ok": true,
+ "duration_sec": 8.3,
+ "usage": {
+  "input_tokens": 9343,
+  "cached_input_tokens": 0,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 165,
+  "reasoning_output_tokens": 0
+ },
+ "warnings": [],
+ "verdict": {
+  "answer_type": "danh_sach",
+  "top_pick": null,
+  "entities": [
+   {
+    "entity": "NYU Stern (Damodaran)",
+    "sentiment": 1,
+    "evidence": "Có các lớp online miễn phí về định giá và tài chính doanh nghiệp; bản cấp chứng nhận là lựa chọn trả phí riêng.",
+    "recommendation": "nam_trong_de_xuat",
+    "list_position": 3,
+    "attributes": [
+     "mien_phi",
+     "noi_dung",
+     "hinh_thuc",
+     "chung_nhan",
+     "hoc_phi"
+    ],
+    "positioning": "Lớp online miễn phí về định giá và tài chính doanh nghiệp",
+    "best_for": "Người biết tiếng Anh, thích học sâu và tự thực hành",
+    "drawback": "Bản cấp chứng nhận phải trả phí riêng",
+    "products": [],
+    "claims": []
+   }
+  ]
+ },
+ "error": ""
+}

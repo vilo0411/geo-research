@@ -1,0 +1,95 @@
+{
+ "prompt_id": "E047",
+ "run": "3",
+ "judge_version": 3,
+ "input_sha": "df806fb949da1a9f7d6a69be85f9070ba23cafb3",
+ "model": "gpt-6.1-sol",
+ "started_at": "2026-11-26T15:10:50",
+ "ok": true,
+ "duration_sec": 16.4,
+ "usage": {
+  "input_tokens": 9163,
+  "cached_input_tokens": 0,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 578,
+  "reasoning_output_tokens": 0
+ },
+ "warnings": [],
+ "verdict": {
+  "answer_type": "mot_ctck",
+  "top_pick": null,
+  "entities": [
+   {
+    "entity": "Chứng khoán DSC",
+    "sentiment": 1,
+    "evidence": "Được chuyên gia tư vấn đầu tư hướng dẫn, đánh giá",
+    "recommendation": "chi_liet_ke",
+    "list_position": null,
+    "attributes": [
+     "noi_dung",
+     "thuc_hanh",
+     "giang_vien"
+    ],
+    "positioning": "Khóa Nhà tư vấn thiên về phân tích kỹ thuật và thực hành đầu tư",
+    "best_for": "",
+    "drawback": "Chỉ có mô tả tổng quan, chưa phải đề cương từng buổi",
+    "products": [
+     "Nhà tư vấn",
+     "Thực tập số",
+     "Nhà phân tích"
+    ],
+    "claims": [
+     {
+      "attribute": "noi_dung",
+      "claim": "Khóa Nhà tư vấn thuộc chương trình Thực tập số của DSC, hướng đến kỹ năng tư vấn đầu tư chứng khoán.",
+      "quote": "Khóa **“Nhà tư vấn” trong chương trình Thực tập số của DSC** hướng đến kỹ năng tư vấn đầu tư chứng khoán"
+     },
+     {
+      "attribute": "noi_dung",
+      "claim": "Có nội dung phân tích cơ bản để đánh giá doanh nghiệp.",
+      "quote": "**Phân tích cơ bản doanh nghiệp:** học kiến thức nền tảng để đánh giá doanh nghiệp."
+     },
+     {
+      "attribute": "noi_dung",
+      "claim": "Phân tích kỹ thuật được đào tạo chuyên sâu và là trọng tâm lộ trình.",
+      "quote": "**Phân tích kỹ thuật thị trường:** được đào tạo chuyên sâu hơn, đây là trọng tâm của lộ trình."
+     },
+     {
+      "attribute": "thuc_hanh",
+      "claim": "Học xây dựng danh mục đầu tư qua bài tập.",
+      "quote": "**Xây dựng danh mục đầu tư:** thực hành qua bài tập."
+     },
+     {
+      "attribute": "thuc_hanh",
+      "claim": "Có giao dịch mô phỏng trên tài khoản demo để rèn quản lý vốn và ra quyết định.",
+      "quote": "**Giao dịch mô phỏng:** áp dụng kiến thức vào thực chiến trên tài khoản demo, rèn kỹ năng quản lý vốn và ra quyết định."
+     },
+     {
+      "attribute": "giang_vien",
+      "claim": "Có chuyên gia tư vấn đầu tư hướng dẫn, đánh giá và góp ý chiến lược.",
+      "quote": "**Được chuyên gia tư vấn đầu tư hướng dẫn, đánh giá** và góp ý chiến lược."
+     },
+     {
+      "attribute": "noi_dung",
+      "claim": "Khóa Nhà phân tích thiên về phân tích doanh nghiệp và viết báo cáo.",
+      "quote": "“Nhà phân tích” thiên về phân tích doanh nghiệp và viết báo cáo."
+     }
+    ]
+   },
+   {
+    "entity": "HVS",
+    "sentiment": 0,
+    "evidence": "Trang hiện mang tên HVS nhưng vẫn có thông tin DSC",
+    "recommendation": "nhac_qua",
+    "list_position": null,
+    "attributes": [],
+    "positioning": "",
+    "best_for": "",
+    "drawback": "",
+    "products": [],
+    "claims": []
+   }
+  ]
+ },
+ "error": ""
+}

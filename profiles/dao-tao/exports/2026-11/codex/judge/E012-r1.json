@@ -1,0 +1,83 @@
+{
+ "prompt_id": "E012",
+ "run": "1",
+ "judge_version": 3,
+ "input_sha": "c0b400a9c51e356f04709a845b7af64c21737b3a",
+ "model": "gpt-6.1-sol",
+ "started_at": "2026-11-26T15:01:06",
+ "ok": true,
+ "duration_sec": 17.8,
+ "usage": {
+  "input_tokens": 9487,
+  "cached_input_tokens": 0,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 610,
+  "reasoning_output_tokens": 62
+ },
+ "warnings": [],
+ "verdict": {
+  "answer_type": "danh_sach",
+  "top_pick": "HSC",
+  "entities": [
+   {
+    "entity": "HSC",
+    "sentiment": 2,
+    "evidence": "Đây là lựa chọn mình ưu tiên cho người mới tại Việt Nam.",
+    "recommendation": "khuyen_chon",
+    "list_position": 1,
+    "attributes": [
+     "mien_phi",
+     "noi_dung",
+     "hinh_thuc"
+    ],
+    "positioning": "Học miễn phí kiến thức chứng khoán cơ bản bằng tiếng Việt",
+    "best_for": "Người mới đầu tư chứng khoán Việt Nam",
+    "drawback": "Một số nội dung cần đăng nhập, nên kiểm tra điều kiện truy cập",
+    "products": [
+     "HscEdu",
+     "Chứng khoán cơ bản nhà đầu tư mới cần biết"
+    ],
+    "claims": []
+   },
+   {
+    "entity": "Coursera",
+    "sentiment": 0,
+    "evidence": "Yale cung cấp các đường dẫn học qua Coursera, Open Yale Courses và YouTube; kiểm tra riêng phí nếu muốn chứng chỉ.",
+    "recommendation": "nhac_qua",
+    "list_position": 2,
+    "attributes": [
+     "noi_dung",
+     "hinh_thuc",
+     "hoc_phi",
+     "chung_nhan"
+    ],
+    "positioning": "Kênh học Financial Markets của Yale về nền tảng thị trường tài chính",
+    "best_for": "Người biết tiếng Anh, muốn hiểu bản chất thị trường",
+    "drawback": "Không hướng dẫn chọn cổ phiếu Việt Nam; cần kiểm tra phí chứng chỉ",
+    "products": [],
+    "claims": []
+   },
+   {
+    "entity": "NYU Stern (Damodaran)",
+    "sentiment": 2,
+    "evidence": "Mình ưu tiên khóa này để học định giá",
+    "recommendation": "khuyen_chon",
+    "list_position": 3,
+    "attributes": [
+     "noi_dung",
+     "hinh_thuc",
+     "thuc_hanh",
+     "giang_vien"
+    ],
+    "positioning": "Khóa học định giá doanh nghiệp với bài giảng ngắn và bài kiểm tra",
+    "best_for": "Người biết đọc báo cáo tài chính, đầu tư giá trị",
+    "drawback": "Khá nặng với người hoàn toàn mới và học bằng tiếng Anh",
+    "products": [
+     "Valuation Online"
+    ],
+    "claims": []
+   }
+  ]
+ },
+ "error": ""
+}

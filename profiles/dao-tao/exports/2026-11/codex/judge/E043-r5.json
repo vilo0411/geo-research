@@ -1,0 +1,64 @@
+{
+ "prompt_id": "E043",
+ "run": "5",
+ "judge_version": 3,
+ "input_sha": "92628f91d60494190f4d2e041031880709b79666",
+ "model": "gpt-6.1-sol",
+ "started_at": "2026-11-26T15:08:47",
+ "ok": true,
+ "duration_sec": 15.6,
+ "usage": {
+  "input_tokens": 9093,
+  "cached_input_tokens": 0,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 503,
+  "reasoning_output_tokens": 67
+ },
+ "warnings": [],
+ "verdict": {
+  "answer_type": "mot_ctck",
+  "top_pick": null,
+  "entities": [
+   {
+    "entity": "Chứng khoán DSC",
+    "sentiment": 0,
+    "evidence": "Chia sẻ kiến thức, đào tạo về đầu tư chứng khoán.",
+    "recommendation": "chi_liet_ke",
+    "list_position": null,
+    "attributes": [
+     "noi_dung",
+     "khac"
+    ],
+    "positioning": "Cung cấp nội dung, đào tạo và dịch vụ chứng khoán trên nền tảng số",
+    "best_for": "",
+    "drawback": "",
+    "products": [
+     "DSC Tài Chính Số"
+    ],
+    "claims": [
+     {
+      "attribute": "khac",
+      "claim": "DSC Tài Chính Số là tên gọi gắn với nội dung và dịch vụ tài chính–chứng khoán số của DSC.",
+      "quote": "**DSC Tài Chính Số** là tên gọi gắn với các nội dung và dịch vụ tài chính–chứng khoán trên nền tảng số của **Công ty Cổ phần Chứng khoán DSC**"
+     },
+     {
+      "attribute": "noi_dung",
+      "claim": "Các hoạt động liên quan gồm chia sẻ kiến thức và đào tạo đầu tư chứng khoán.",
+      "quote": "Chia sẻ kiến thức, đào tạo về đầu tư chứng khoán."
+     },
+     {
+      "attribute": "khac",
+      "claim": "Hỗ trợ mở tài khoản và giao dịch chứng khoán trực tuyến.",
+      "quote": "Hỗ trợ mở tài khoản và giao dịch chứng khoán trực tuyến."
+     },
+     {
+      "attribute": "khac",
+      "claim": "Cung cấp phân tích thị trường, tư vấn và công cụ hỗ trợ đầu tư.",
+      "quote": "Cung cấp phân tích thị trường, tư vấn và công cụ hỗ trợ đầu tư."
+     }
+    ]
+   }
+  ]
+ },
+ "error": ""
+}

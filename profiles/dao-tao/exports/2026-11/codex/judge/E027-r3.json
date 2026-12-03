@@ -1,0 +1,59 @@
+{
+ "prompt_id": "E027",
+ "run": "3",
+ "judge_version": 3,
+ "input_sha": "c70bae8c21762f06dbf3b7cc2d4e96ce077bd32d",
+ "model": "gpt-6.1-sol",
+ "started_at": "2026-11-26T15:06:05",
+ "ok": true,
+ "duration_sec": 13.6,
+ "usage": {
+  "input_tokens": 9353,
+  "cached_input_tokens": 0,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 319,
+  "reasoning_output_tokens": 73
+ },
+ "warnings": [],
+ "verdict": {
+  "answer_type": "danh_sach",
+  "top_pick": null,
+  "entities": [
+   {
+    "entity": "SSI",
+    "sentiment": 1,
+    "evidence": "Bạn có thể **bắt đầu học miễn phí từ các nguồn chính thống**, chưa cần mua khóa học:",
+    "recommendation": "nam_trong_de_xuat",
+    "list_position": 1,
+    "attributes": [
+     "mien_phi",
+     "noi_dung",
+     "uy_tin_quy_mo"
+    ],
+    "positioning": "Nguồn chính thống, miễn phí để học kiến thức chứng quyền cơ bản",
+    "best_for": "Người bắt đầu học chứng quyền",
+    "drawback": "",
+    "products": [],
+    "claims": []
+   },
+   {
+    "entity": "KIS",
+    "sentiment": 1,
+    "evidence": "Bạn có thể **bắt đầu học miễn phí từ các nguồn chính thống**, chưa cần mua khóa học:",
+    "recommendation": "nam_trong_de_xuat",
+    "list_position": 3,
+    "attributes": [
+     "mien_phi",
+     "noi_dung",
+     "uy_tin_quy_mo"
+    ],
+    "positioning": "Nguồn học miễn phí về chứng quyền qua ví dụ sản phẩm",
+    "best_for": "Người học chứng quyền qua ví dụ sản phẩm",
+    "drawback": "",
+    "products": [],
+    "claims": []
+   }
+  ]
+ },
+ "error": ""
+}

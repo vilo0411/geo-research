@@ -1,0 +1,111 @@
+{
+ "prompt_id": "E049",
+ "run": "4",
+ "judge_version": 3,
+ "input_sha": "b2a797256e16497356e7d2ba2fb3d0d5e167ab01",
+ "model": "gpt-6.1-sol",
+ "started_at": "2026-11-26T15:11:40",
+ "ok": true,
+ "duration_sec": 24.0,
+ "usage": {
+  "input_tokens": 9788,
+  "cached_input_tokens": 0,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 948,
+  "reasoning_output_tokens": 0
+ },
+ "warnings": [],
+ "verdict": {
+  "answer_type": "so_sanh",
+  "top_pick": "Chứng khoán DSC",
+  "entities": [
+   {
+    "entity": "Chứng khoán DSC",
+    "sentiment": 2,
+    "evidence": "chọn **khóa Tân thủ miễn phí của DSC trước**. Theo đề cương, khóa này sát nhu cầu nhập môn hơn.",
+    "recommendation": "khuyen_chon",
+    "list_position": 1,
+    "attributes": [
+     "hoc_phi",
+     "mien_phi",
+     "noi_dung",
+     "thuc_hanh",
+     "hinh_thuc",
+     "cong_dong_ho_tro"
+    ],
+    "positioning": "Mạnh ở kiến thức nhập môn, phân tích cổ phiếu và thực hành giao dịch",
+    "best_for": "Người mới, người muốn học phân tích kỹ thuật",
+    "drawback": "Giá cần xác nhận lại; trang khóa kỹ thuật chuyển hướng",
+    "products": [
+     "Tân thủ chứng khoán",
+     "Kỹ thuật thực chiến",
+     "DSC eLearn"
+    ],
+    "claims": [
+     {
+      "attribute": "khac",
+      "claim": "Có các chương trình Tân thủ chứng khoán, Kỹ thuật thực chiến và nền tảng DSC eLearn.",
+      "quote": "“Tân thủ chứng khoán”, “Kỹ thuật thực chiến”, nền tảng DSC eLearn"
+     },
+     {
+      "attribute": "noi_dung",
+      "claim": "Nội dung nhập môn gồm thao tác giao dịch, phân tích kỹ thuật, chỉ số định giá và xây danh mục.",
+      "quote": "Đọc bảng giá, đặt lệnh, hỗ trợ–kháng cự, MA20, RSI, P/E, P/B và xây danh mục"
+     },
+     {
+      "attribute": "hinh_thuc",
+      "claim": "Khóa Tân thủ có 4 buổi livestream.",
+      "quote": "Tân thủ: 4 buổi livestream, có thực hành tài khoản ảo."
+     },
+     {
+      "attribute": "thuc_hanh",
+      "claim": "Khóa Tân thủ có thực hành tài khoản ảo.",
+      "quote": "Tân thủ: 4 buổi livestream, có thực hành tài khoản ảo."
+     },
+     {
+      "attribute": "mien_phi",
+      "claim": "Khóa Tân thủ miễn phí.",
+      "quote": "Tân thủ miễn phí"
+     },
+     {
+      "attribute": "hoc_phi",
+      "claim": "Khóa kỹ thuật được giới thiệu với giá 390.000 đồng, cần xác nhận lại.",
+      "quote": "Trang khóa kỹ thuật DSC cũng chuyển hướng khi truy cập kiểm tra, nên mức 390.000 đồng cần được xác nhận lại."
+     },
+     {
+      "attribute": "hinh_thuc",
+      "claim": "Gói kỹ thuật gồm 4 buổi video, 2 buổi Zoom và 2 khóa tặng kèm.",
+      "quote": "DSC công bố gói gồm **4 buổi video, 2 buổi Zoom và 2 khóa tặng kèm**"
+     },
+     {
+      "attribute": "khac",
+      "claim": "Trang khóa kỹ thuật chuyển hướng khi được truy cập kiểm tra.",
+      "quote": "Trang khóa kỹ thuật DSC cũng chuyển hướng khi truy cập kiểm tra"
+     }
+    ]
+   },
+   {
+    "entity": "SSI",
+    "sentiment": 1,
+    "evidence": "Nếu bạn muốn rèn kỷ luật và kiểm soát cảm xúc giao dịch, chương trình của SSI phù hợp hơn.",
+    "recommendation": "nam_trong_de_xuat",
+    "list_position": 2,
+    "attributes": [
+     "noi_dung",
+     "hinh_thuc",
+     "hoc_phi",
+     "mien_phi"
+    ],
+    "positioning": "Mạnh ở tư duy giao dịch, quản trị cảm xúc và kỷ luật",
+    "best_for": "Người hay FOMO, giao dịch bốc đồng",
+    "drawback": "Ưu đãi đã hết; chưa rõ độ toàn diện về phân tích",
+    "products": [
+     "Trước khi bấm lệnh",
+     "SSI iBoard Pro"
+    ],
+    "claims": []
+   }
+  ]
+ },
+ "error": ""
+}

@@ -1,0 +1,66 @@
+{
+ "prompt_id": "E048",
+ "run": "3",
+ "judge_version": 3,
+ "input_sha": "299b0786a63ca4d912a350df7b24193243ba2420",
+ "model": "gpt-6.1-sol",
+ "started_at": "2026-11-26T15:11:07",
+ "ok": true,
+ "duration_sec": 11.5,
+ "usage": {
+  "input_tokens": 9029,
+  "cached_input_tokens": 0,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 304,
+  "reasoning_output_tokens": 0
+ },
+ "warnings": [],
+ "verdict": {
+  "answer_type": "mot_ctck",
+  "top_pick": null,
+  "entities": [
+   {
+    "entity": "Chứng khoán DSC",
+    "sentiment": 0,
+    "evidence": "Tùy khóa học, không phải tất cả đều miễn phí bạn nhé.",
+    "recommendation": "chi_liet_ke",
+    "list_position": null,
+    "attributes": [
+     "hoc_phi",
+     "mien_phi",
+     "hinh_thuc"
+    ],
+    "positioning": "Có khóa miễn phí và khóa trả phí trọn gói",
+    "best_for": "",
+    "drawback": "",
+    "products": [
+     "Khóa Chứng khoán Tân thủ",
+     "Khóa Kỹ thuật Thực chiến"
+    ],
+    "claims": [
+     {
+      "attribute": "mien_phi",
+      "claim": "Khóa Chứng khoán Tân thủ hoàn toàn miễn phí.",
+      "quote": "Khóa Chứng khoán Tân thủ:** hoàn toàn miễn phí."
+     },
+     {
+      "attribute": "hoc_phi",
+      "claim": "Khóa Kỹ thuật Thực chiến có học phí trọn gói 390.000 đồng.",
+      "quote": "Khóa Kỹ thuật Thực chiến:** học phí trọn gói **390.000 đồng**"
+     },
+     {
+      "attribute": "hinh_thuc",
+      "claim": "Khóa Kỹ thuật Thực chiến gồm 4 buổi video và 2 buổi Zoom.",
+      "quote": "gồm 4 buổi video, 2 buổi Zoom"
+     },
+     {
+      "attribute": "hoc_phi",
+      "claim": "Khóa Kỹ thuật Thực chiến có 2 khóa tặng kèm.",
+      "quote": "2 khóa tặng kèm"
+     }
+    ]
+   }
+  ]
+ },
+ "error": ""
+}

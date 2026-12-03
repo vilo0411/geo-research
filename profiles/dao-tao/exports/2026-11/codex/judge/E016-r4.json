@@ -1,0 +1,61 @@
+{
+ "prompt_id": "E016",
+ "run": "4",
+ "judge_version": 3,
+ "input_sha": "2c5f81cd1e64bbba00e89618d6c24ba970b36eea",
+ "model": "gpt-6.1-sol",
+ "started_at": "2026-11-26T15:03:05",
+ "ok": true,
+ "duration_sec": 14.0,
+ "usage": {
+  "input_tokens": 9468,
+  "cached_input_tokens": 0,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 354,
+  "reasoning_output_tokens": 0
+ },
+ "warnings": [],
+ "verdict": {
+  "answer_type": "danh_sach",
+  "top_pick": "SRTC",
+  "entities": [
+   {
+    "entity": "SRTC",
+    "sentiment": 2,
+    "evidence": "Nếu chưa có tiêu chí cụ thể, mình ưu tiên SRTC tại TP.HCM",
+    "recommendation": "khuyen_chon",
+    "list_position": 1,
+    "attributes": [
+     "noi_dung",
+     "nghe_nghiep",
+     "uy_tin_quy_mo"
+    ],
+    "positioning": "Mạnh ở đào tạo nền tảng bài bản và định hướng làm nghề",
+    "best_for": "Người học nền tảng hoặc định hướng làm nghề",
+    "drawback": "Lộ trình nghiệp vụ có thể không cần thiết cho người tự đầu tư",
+    "products": [],
+    "claims": []
+   },
+   {
+    "entity": "SSI",
+    "sentiment": 1,
+    "evidence": "là lựa chọn bổ sung để làm quen",
+    "recommendation": "nam_trong_de_xuat",
+    "list_position": 3,
+    "attributes": [
+     "noi_dung",
+     "gan_mo_tai_khoan",
+     "khac"
+    ],
+    "positioning": "Đào tạo kiến thức nhập môn, bổ sung trước khi mua khóa dài",
+    "best_for": "Nhà đầu tư mới",
+    "drawback": "Không phải trung tâm độc lập; cần kiểm tra điều kiện, thời hạn chương trình",
+    "products": [
+     "Trước khi bấm lệnh"
+    ],
+    "claims": []
+   }
+  ]
+ },
+ "error": ""
+}

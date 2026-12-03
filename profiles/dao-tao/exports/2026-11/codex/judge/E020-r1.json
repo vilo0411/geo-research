@@ -1,0 +1,64 @@
+{
+ "prompt_id": "E020",
+ "run": "1",
+ "judge_version": 3,
+ "input_sha": "0dce1071bc3114ea3a33165af418e37594378b80",
+ "model": "gpt-6.1-sol",
+ "started_at": "2026-11-26T15:04:24",
+ "ok": true,
+ "duration_sec": 14.3,
+ "usage": {
+  "input_tokens": 9314,
+  "cached_input_tokens": 0,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 459,
+  "reasoning_output_tokens": 83
+ },
+ "warnings": [],
+ "verdict": {
+  "answer_type": "danh_sach",
+  "top_pick": null,
+  "entities": [
+   {
+    "entity": "Coursera",
+    "sentiment": 1,
+    "evidence": "Học ba báo cáo tài chính, phân tích tỷ số, xu hướng và thực hành Excel; dành cho người ít nền tảng kế toán.",
+    "recommendation": "nam_trong_de_xuat",
+    "list_position": 1,
+    "attributes": [
+     "noi_dung",
+     "thuc_hanh",
+     "hinh_thuc"
+    ],
+    "positioning": "Khóa online tiếng Anh về nền tảng kế toán và phân tích báo cáo tài chính",
+    "best_for": "Người mới, ít nền tảng kế toán",
+    "drawback": "",
+    "products": [
+     "Fundamentals of Financial Statement Analysis",
+     "Financial Reporting"
+    ],
+    "claims": []
+   },
+   {
+    "entity": "SAPP Academy",
+    "sentiment": 1,
+    "evidence": "Hướng đến nghề phân tích đầu tư, muốn học tại đơn vị Việt Nam",
+    "recommendation": "nam_trong_de_xuat",
+    "list_position": 3,
+    "attributes": [
+     "noi_dung",
+     "nghe_nghiep",
+     "hoc_phi"
+    ],
+    "positioning": "Đơn vị Việt Nam đào tạo CFA có nội dung phân tích báo cáo tài chính",
+    "best_for": "Người hướng đến nghề phân tích đầu tư",
+    "drawback": "Chưa cần học cả CFA nếu chỉ đọc báo cáo để đầu tư hoặc quản lý",
+    "products": [
+     "chương trình CFA"
+    ],
+    "claims": []
+   }
+  ]
+ },
+ "error": ""
+}

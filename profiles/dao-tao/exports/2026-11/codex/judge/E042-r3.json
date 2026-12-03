@@ -1,0 +1,87 @@
+{
+ "prompt_id": "E042",
+ "run": "3",
+ "judge_version": 3,
+ "input_sha": "1cadfd4fbb2cefe736d4be9a29be62e1638d036d",
+ "model": "gpt-6.1-sol",
+ "started_at": "2026-11-26T15:08:25",
+ "ok": true,
+ "duration_sec": 19.6,
+ "usage": {
+  "input_tokens": 9358,
+  "cached_input_tokens": 0,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 649,
+  "reasoning_output_tokens": 91
+ },
+ "warnings": [],
+ "verdict": {
+  "answer_type": "danh_sach",
+  "top_pick": null,
+  "entities": [
+   {
+    "entity": "HSC",
+    "sentiment": 1,
+    "evidence": "Nếu mới bắt đầu**, bạn có thể xem thử HSC hoặc VPS trước.",
+    "recommendation": "nam_trong_de_xuat",
+    "list_position": 1,
+    "attributes": [
+     "noi_dung",
+     "hinh_thuc",
+     "giang_vien"
+    ],
+    "positioning": "Kết hợp bài học có hệ thống với livestream phân tích cùng chuyên gia",
+    "best_for": "Người mới bắt đầu",
+    "drawback": "Lịch đã công bố có thể thay đổi",
+    "products": [
+     "HscEdu",
+     "YouTube Chứng khoán HSC",
+     "Trưa nay ăn gì?"
+    ],
+    "claims": []
+   },
+   {
+    "entity": "VPS",
+    "sentiment": 1,
+    "evidence": "Nếu mới bắt đầu**, bạn có thể xem thử HSC hoặc VPS trước.",
+    "recommendation": "nam_trong_de_xuat",
+    "list_position": 2,
+    "attributes": [
+     "noi_dung",
+     "hinh_thuc",
+     "giang_vien",
+     "cong_dong_ho_tro"
+    ],
+    "positioning": "Kiến thức cơ bản đến nâng cao, hướng dẫn giao dịch và hỏi đáp chuyên gia",
+    "best_for": "Người mới bắt đầu",
+    "drawback": "Lịch đã công bố có thể thay đổi",
+    "products": [
+     "Đầu tư – Từ đâu?",
+     "Đầu tư Chứng khoán cùng VPS"
+    ],
+    "claims": []
+   },
+   {
+    "entity": "SSI",
+    "sentiment": 1,
+    "evidence": "Tổng kết thị trường, thảo luận chiến lược tuần tới và đặt câu hỏi cho chuyên gia",
+    "recommendation": "nam_trong_de_xuat",
+    "list_position": 3,
+    "attributes": [
+     "noi_dung",
+     "hinh_thuc",
+     "giang_vien",
+     "cong_dong_ho_tro"
+    ],
+    "positioning": "Livestream tổng kết thị trường và thảo luận chiến lược tuần tới cùng chuyên gia",
+    "best_for": "Người muốn theo dõi thực tế thị trường",
+    "drawback": "Thiên về thực tế thị trường hơn khóa học nền tảng",
+    "products": [
+     "Đóng bảng cuối tuần"
+    ],
+    "claims": []
+   }
+  ]
+ },
+ "error": ""
+}

@@ -1,0 +1,98 @@
+{
+ "prompt_id": "E046",
+ "run": "2",
+ "judge_version": 3,
+ "input_sha": "85577e0464aac3604df2b112e6544186c87fbd11",
+ "model": "gpt-6.1-sol",
+ "started_at": "2026-11-26T15:10:03",
+ "ok": true,
+ "duration_sec": 22.3,
+ "usage": {
+  "input_tokens": 9823,
+  "cached_input_tokens": 0,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 848,
+  "reasoning_output_tokens": 63
+ },
+ "warnings": [],
+ "verdict": {
+  "answer_type": "mot_ctck",
+  "top_pick": null,
+  "entities": [
+   {
+    "entity": "Chứng khoán DSC",
+    "sentiment": 1,
+    "evidence": "đáng cân nhắc để nhập môn nghề phân tích chứng khoán",
+    "recommendation": "nam_trong_de_xuat",
+    "list_position": null,
+    "attributes": [
+     "hoc_phi",
+     "giang_vien",
+     "noi_dung",
+     "thuc_hanh",
+     "hinh_thuc",
+     "chung_nhan",
+     "nghe_nghiep",
+     "uy_tin_quy_mo"
+    ],
+    "positioning": "Khóa nhập môn nghề phân tích, chú trọng thực hành viết và sửa báo cáo",
+    "best_for": "Sinh viên, người mới thử sức nghề phân tích",
+    "drawback": "Chưa rõ độ sâu định giá, chất lượng sửa bài và đơn vị đào tạo",
+    "products": [
+     "Nhà phân tích"
+    ],
+    "claims": [
+     {
+      "attribute": "noi_dung",
+      "claim": "Chương trình giới thiệu phân tích cơ bản doanh nghiệp và kiến thức nền phân tích kỹ thuật.",
+      "quote": "chương trình giới thiệu nội dung phân tích cơ bản doanh nghiệp, kiến thức nền về phân tích kỹ thuật"
+     },
+     {
+      "attribute": "thuc_hanh",
+      "claim": "Chương trình có thực hành viết báo cáo doanh nghiệp và cập nhật kết quả kinh doanh.",
+      "quote": "thực hành viết báo cáo doanh nghiệp và cập nhật kết quả kinh doanh"
+     },
+     {
+      "attribute": "giang_vien",
+      "claim": "Chương trình giới thiệu có chuyên gia hướng dẫn và đánh giá.",
+      "quote": "có chuyên gia hướng dẫn và đánh giá"
+     },
+     {
+      "attribute": "hoc_phi",
+      "claim": "Trang hiện mang thương hiệu HVS hiển thị khóa Nhà phân tích giá 1,5 triệu đồng, bên cạnh giá gạch 3 triệu đồng.",
+      "quote": "trang hiện mang thương hiệu HVS đang hiển thị khóa “Nhà phân tích” ở mức **1,5 triệu đồng**, bên cạnh giá gạch 3 triệu đồng."
+     },
+     {
+      "attribute": "uy_tin_quy_mo",
+      "claim": "Video giới thiệu năm 2025 dùng tên DSC nhưng trang hiện tại dùng HVS.",
+      "quote": "Video giới thiệu năm 2025 dùng tên DSC, trong khi trang hiện tại dùng HVS"
+     },
+     {
+      "attribute": "chung_nhan",
+      "claim": "Trang giới thiệu vẫn có chỗ nhắc chứng nhận DSC.",
+      "quote": "trang giới thiệu vẫn có chỗ nhắc chứng nhận DSC"
+     }
+    ]
+   },
+   {
+    "entity": "HVS",
+    "sentiment": 0,
+    "evidence": "Video giới thiệu năm 2025 dùng tên DSC, trong khi trang hiện tại dùng HVS",
+    "recommendation": "nhac_qua",
+    "list_position": null,
+    "attributes": [
+     "hoc_phi",
+     "uy_tin_quy_mo"
+    ],
+    "positioning": "Thương hiệu trên trang hiện tại của khóa Nhà phân tích",
+    "best_for": "",
+    "drawback": "Thông tin thương hiệu chưa đồng nhất, cần xác nhận đơn vị đào tạo",
+    "products": [
+     "Nhà phân tích"
+    ],
+    "claims": []
+   }
+  ]
+ },
+ "error": ""
+}

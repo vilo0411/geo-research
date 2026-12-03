@@ -1,0 +1,105 @@
+{
+ "prompt_id": "E010",
+ "run": "2",
+ "judge_version": 3,
+ "input_sha": "44a8a56c790b4dc8a7494f417b358eb80476d6c1",
+ "model": "gpt-6.1-sol",
+ "started_at": "2026-11-26T15:00:11",
+ "ok": true,
+ "duration_sec": 22.7,
+ "usage": {
+  "input_tokens": 9735,
+  "cached_input_tokens": 0,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 830,
+  "reasoning_output_tokens": 107
+ },
+ "warnings": [],
+ "verdict": {
+  "answer_type": "danh_sach",
+  "top_pick": "HSC",
+  "entities": [
+   {
+    "entity": "HSC",
+    "sentiment": 2,
+    "evidence": "Nếu bạn mới bắt đầu, tôi ưu tiên HSC Edu",
+    "recommendation": "khuyen_chon",
+    "list_position": 1,
+    "attributes": [
+     "noi_dung",
+     "hinh_thuc",
+     "gan_mo_tai_khoan"
+    ],
+    "positioning": "Đào tạo kiến thức cơ bản và phương pháp lựa chọn cổ phiếu",
+    "best_for": "Người mới và người đã biết cơ bản",
+    "drawback": "Kích hoạt tài khoản học dành cho khách hàng HSC",
+    "products": [
+     "HSC Edu",
+     "Chứng khoán cơ bản nhà đầu tư mới cần biết",
+     "Làm chủ phương pháp, tự tin giao dịch"
+    ],
+    "claims": []
+   },
+   {
+    "entity": "SRTC",
+    "sentiment": 1,
+    "evidence": "Muốn học bài bản và có ngân sách khoảng 4 triệu:** cân nhắc SRTC.",
+    "recommendation": "nam_trong_de_xuat",
+    "list_position": 2,
+    "attributes": [
+     "hoc_phi",
+     "noi_dung",
+     "hinh_thuc",
+     "chung_nhan"
+    ],
+    "positioning": "Đào tạo có hệ thống, lớp trực tiếp thuộc chương trình chứng chỉ chuyên môn",
+    "best_for": "Người muốn học bài bản, thích lớp trực tiếp",
+    "drawback": "Cần cân nhắc nếu chỉ cần kiến thức giao dịch cơ bản",
+    "products": [
+     "Phân tích và đầu tư chứng khoán"
+    ],
+    "claims": []
+   },
+   {
+    "entity": "DNSE",
+    "sentiment": 1,
+    "evidence": "Trang chính thức công bố **học online miễn phí**, có nội dung chứng khoán cơ sở và phái sinh.",
+    "recommendation": "nam_trong_de_xuat",
+    "list_position": 3,
+    "attributes": [
+     "mien_phi",
+     "noi_dung",
+     "hinh_thuc"
+    ],
+    "positioning": "ENTRADE cung cấp lớp online miễn phí về chứng khoán cơ sở và phái sinh",
+    "best_for": "Người muốn thử học trước khi trả phí",
+    "drawback": "",
+    "products": [
+     "ENTRADE",
+     "Lớp học đầu tư chứng khoán online"
+    ],
+    "claims": []
+   },
+   {
+    "entity": "SAPP Academy",
+    "sentiment": 1,
+    "evidence": "Người hướng tới nghề phân tích đầu tư hoặc tài chính chuyên nghiệp",
+    "recommendation": "nam_trong_de_xuat",
+    "list_position": 5,
+    "attributes": [
+     "noi_dung",
+     "hinh_thuc",
+     "nghe_nghiep"
+    ],
+    "positioning": "Đào tạo CFA hướng tới nghề phân tích đầu tư và tài chính chuyên nghiệp",
+    "best_for": "Người hướng tới nghề phân tích đầu tư",
+    "drawback": "Không phải lựa chọn đầu tiên cho đầu tư cổ phiếu cá nhân",
+    "products": [
+     "CFA"
+    ],
+    "claims": []
+   }
+  ]
+ },
+ "error": ""
+}

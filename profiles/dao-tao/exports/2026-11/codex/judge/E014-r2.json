@@ -1,0 +1,81 @@
+{
+ "prompt_id": "E014",
+ "run": "2",
+ "judge_version": 3,
+ "input_sha": "c82925f0a89c59811c54d6859b9ebe9517594fb5",
+ "model": "gpt-6.1-sol",
+ "started_at": "2026-11-26T15:02:01",
+ "ok": true,
+ "duration_sec": 13.9,
+ "usage": {
+  "input_tokens": 9404,
+  "cached_input_tokens": 0,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 408,
+  "reasoning_output_tokens": 0
+ },
+ "warnings": [],
+ "verdict": {
+  "answer_type": "danh_sach",
+  "top_pick": "HSC",
+  "entities": [
+   {
+    "entity": "HSC",
+    "sentiment": 2,
+    "evidence": "Nếu bạn mới bắt đầu, tôi nghiêng về HSC để tìm hiểu trước",
+    "recommendation": "khuyen_chon",
+    "list_position": 1,
+    "attributes": [
+     "noi_dung",
+     "hinh_thuc",
+     "mien_phi",
+     "gan_mo_tai_khoan"
+    ],
+    "positioning": "Lộ trình rõ ràng, học trực tuyến miễn phí cho khách hàng có tài khoản",
+    "best_for": "Người mới muốn học theo lộ trình",
+    "drawback": "Cần có tài khoản để học miễn phí",
+    "products": [
+     "HscEdu"
+    ],
+    "claims": []
+   },
+   {
+    "entity": "VNDIRECT",
+    "sentiment": 1,
+    "evidence": "Có khóa học, hội thảo và nội dung chuyên sâu về cổ phiếu, trái phiếu, quản lý danh mục.",
+    "recommendation": "nam_trong_de_xuat",
+    "list_position": 2,
+    "attributes": [
+     "noi_dung",
+     "hinh_thuc",
+     "khac"
+    ],
+    "positioning": "Đào tạo đầu tư kết hợp quản lý tài chính cá nhân",
+    "best_for": "Người muốn kết hợp đầu tư với quản lý tài chính",
+    "drawback": "Một số chương trình gắn với gói dịch vụ",
+    "products": [
+     "DGO Academy"
+    ],
+    "claims": []
+   },
+   {
+    "entity": "SSI",
+    "sentiment": 1,
+    "evidence": "Có các hình thức chia sẻ như talkshow, hội thảo, workshop và nội dung trực tuyến.",
+    "recommendation": "nam_trong_de_xuat",
+    "list_position": 3,
+    "attributes": [
+     "noi_dung",
+     "hinh_thuc",
+     "khac"
+    ],
+    "positioning": "Học qua tọa đàm, phân tích thị trường và doanh nghiệp",
+    "best_for": "Người thích tọa đàm, phân tích thị trường, doanh nghiệp",
+    "drawback": "Nguồn năm 2022, cần kiểm tra lịch chương trình đang mở",
+    "products": [],
+    "claims": []
+   }
+  ]
+ },
+ "error": ""
+}

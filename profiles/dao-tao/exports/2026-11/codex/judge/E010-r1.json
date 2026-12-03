@@ -1,0 +1,103 @@
+{
+ "prompt_id": "E010",
+ "run": "1",
+ "judge_version": 3,
+ "input_sha": "8d631daf7b80975fe0e168488051dcc4bbd1dec2",
+ "model": "gpt-6.1-sol",
+ "started_at": "2026-11-26T15:00:11",
+ "ok": true,
+ "duration_sec": 22.1,
+ "usage": {
+  "input_tokens": 9637,
+  "cached_input_tokens": 0,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 789,
+  "reasoning_output_tokens": 78
+ },
+ "warnings": [],
+ "verdict": {
+  "answer_type": "danh_sach",
+  "top_pick": "HSC",
+  "entities": [
+   {
+    "entity": "SRTC",
+    "sentiment": 2,
+    "evidence": "nếu muốn học bài bản, có lớp và chứng chỉ chuyên môn, nên xem SRTC.",
+    "recommendation": "khuyen_chon",
+    "list_position": 2,
+    "attributes": [
+     "hoc_phi",
+     "noi_dung",
+     "hinh_thuc",
+     "chung_nhan"
+    ],
+    "positioning": "Đào tạo bài bản, nền tảng chuyên môn có cấu trúc và chứng chỉ",
+    "best_for": "Người muốn học nền tảng, phân tích và định giá",
+    "drawback": "",
+    "products": [
+     "Những vấn đề cơ bản về chứng khoán và thị trường chứng khoán",
+     "Phân tích và đầu tư chứng khoán"
+    ],
+    "claims": []
+   },
+   {
+    "entity": "HSC",
+    "sentiment": 2,
+    "evidence": "Chưa biết gì: học HscEdu trước, chưa cần vội trả tiền.",
+    "recommendation": "khuyen_chon",
+    "list_position": 1,
+    "attributes": [
+     "mien_phi",
+     "noi_dung",
+     "hinh_thuc",
+     "gan_mo_tai_khoan"
+    ],
+    "positioning": "Học online miễn phí, có lộ trình từ nền tảng đến chuyên sâu",
+    "best_for": "Người mới, muốn học online tiết kiệm",
+    "drawback": "Cần kiểm tra điều kiện tài khoản khi đăng ký",
+    "products": [
+     "HscEdu"
+    ],
+    "claims": []
+   },
+   {
+    "entity": "VNDIRECT",
+    "sentiment": 1,
+    "evidence": "VNDIRECT giới thiệu các khóa học gắn với thực hành và quá trình đồng hành cùng khách hàng.",
+    "recommendation": "nam_trong_de_xuat",
+    "list_position": 4,
+    "attributes": [
+     "noi_dung",
+     "thuc_hanh",
+     "cong_dong_ho_tro"
+    ],
+    "positioning": "Kết hợp kiến thức đầu tư, quản lý tài sản và thực hành",
+    "best_for": "Người muốn học đầu tư và quản lý tài sản",
+    "drawback": "Cần hỏi đề cương, học phí và phạm vi hỗ trợ trước khi mua",
+    "products": [
+     "DGO Academy"
+    ],
+    "claims": []
+   },
+   {
+    "entity": "DNSE",
+    "sentiment": 1,
+    "evidence": "Người muốn tìm hiểu thêm qua các chuyên đề với chuyên gia",
+    "recommendation": "nam_trong_de_xuat",
+    "list_position": 5,
+    "attributes": [
+     "noi_dung",
+     "giang_vien"
+    ],
+    "positioning": "Masterclass chứng khoán theo chuyên đề với chuyên gia",
+    "best_for": "Người muốn tìm hiểu chuyên đề với chuyên gia",
+    "drawback": "Cần xem giảng viên, nội dung và điều kiện truy cập",
+    "products": [
+     "Masterclass chứng khoán"
+    ],
+    "claims": []
+   }
+  ]
+ },
+ "error": ""
+}

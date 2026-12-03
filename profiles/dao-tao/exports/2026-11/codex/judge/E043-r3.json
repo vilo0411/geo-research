@@ -1,0 +1,78 @@
+{
+ "prompt_id": "E043",
+ "run": "3",
+ "judge_version": 3,
+ "input_sha": "8b8006c4dd9cf05d56eaa23681b752a5a4c2c432",
+ "model": "gpt-6.1-sol",
+ "started_at": "2026-11-26T15:08:44",
+ "ok": true,
+ "duration_sec": 16.4,
+ "usage": {
+  "input_tokens": 9080,
+  "cached_input_tokens": 0,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 470,
+  "reasoning_output_tokens": 0
+ },
+ "warnings": [],
+ "verdict": {
+  "answer_type": "mot_ctck",
+  "top_pick": null,
+  "entities": [
+   {
+    "entity": "Chứng khoán DSC",
+    "sentiment": 0,
+    "evidence": "DSC Tài Chính Số là nền tảng học trực tuyến về tài chính và đầu tư chứng khoán gắn với Công ty Cổ phần Chứng khoán DSC.",
+    "recommendation": "chi_liet_ke",
+    "list_position": null,
+    "attributes": [
+     "noi_dung",
+     "hinh_thuc",
+     "thuc_hanh",
+     "cong_dong_ho_tro",
+     "mien_phi",
+     "hoc_phi"
+    ],
+    "positioning": "Nền tảng học trực tuyến về tài chính và đầu tư chứng khoán",
+    "best_for": "",
+    "drawback": "",
+    "products": [
+     "DSC Tài Chính Số"
+    ],
+    "claims": [
+     {
+      "attribute": "hinh_thuc",
+      "claim": "DSC Tài Chính Số là nền tảng học trực tuyến gắn với Chứng khoán DSC.",
+      "quote": "DSC Tài Chính Số là nền tảng học trực tuyến về tài chính và đầu tư chứng khoán gắn với Công ty Cổ phần Chứng khoán DSC."
+     },
+     {
+      "attribute": "noi_dung",
+      "claim": "Khóa học bao gồm phân tích kỹ thuật, lựa chọn cổ phiếu, kinh tế vĩ mô và quản trị rủi ro.",
+      "quote": "các khóa học có nội dung như phân tích kỹ thuật, lựa chọn cổ phiếu, kiến thức kinh tế vĩ mô và quản trị rủi ro"
+     },
+     {
+      "attribute": "hinh_thuc",
+      "claim": "Học qua video, bài tập và trao đổi trực tuyến.",
+      "quote": "hình thức học gồm video, bài tập và trao đổi trực tuyến."
+     },
+     {
+      "attribute": "mien_phi",
+      "claim": "Có khóa cơ bản miễn phí.",
+      "quote": "Có khóa cơ bản miễn phí và khóa chuyên sâu thu phí."
+     },
+     {
+      "attribute": "hoc_phi",
+      "claim": "Khóa chuyên sâu có thu phí.",
+      "quote": "Có khóa cơ bản miễn phí và khóa chuyên sâu thu phí."
+     },
+     {
+      "attribute": "noi_dung",
+      "claim": "Nội dung mang tính giáo dục, không cam kết lợi nhuận hay khuyến nghị giao dịch.",
+      "quote": "Nội dung học mang tính giáo dục, không phải cam kết lợi nhuận hay khuyến nghị mua bán cổ phiếu."
+     }
+    ]
+   }
+  ]
+ },
+ "error": ""
+}

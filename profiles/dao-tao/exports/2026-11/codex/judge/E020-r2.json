@@ -1,0 +1,62 @@
+{
+ "prompt_id": "E020",
+ "run": "2",
+ "judge_version": 3,
+ "input_sha": "806a62d13f0fbeddbcde1a555bbf52532d75dce6",
+ "model": "gpt-6.1-sol",
+ "started_at": "2026-11-26T15:04:32",
+ "ok": true,
+ "duration_sec": 13.9,
+ "usage": {
+  "input_tokens": 9321,
+  "cached_input_tokens": 0,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 415,
+  "reasoning_output_tokens": 84
+ },
+ "warnings": [],
+ "verdict": {
+  "answer_type": "danh_sach",
+  "top_pick": null,
+  "entities": [
+   {
+    "entity": "FTMS",
+    "sentiment": 1,
+    "evidence": "Đây là lựa chọn nên tìm hiểu nếu bạn muốn học một khóa chuyên biệt.",
+    "recommendation": "nam_trong_de_xuat",
+    "list_position": 1,
+    "attributes": [
+     "noi_dung",
+     "hinh_thuc"
+    ],
+    "positioning": "Khóa online chuyên biệt về phân tích báo cáo tài chính",
+    "best_for": "Người mới học đọc và phân tích báo cáo",
+    "drawback": "",
+    "products": [
+     "Financial Statement Analysis – Phân tích báo cáo tài chính từ cơ bản đến thực tiễn"
+    ],
+    "claims": []
+   },
+   {
+    "entity": "SAPP Academy",
+    "sentiment": 1,
+    "evidence": "Có hai lựa chọn đáng tham khảo:",
+    "recommendation": "nam_trong_de_xuat",
+    "list_position": 2,
+    "attributes": [
+     "noi_dung",
+     "thuc_hanh",
+     "nghe_nghiep"
+    ],
+    "positioning": "Đào tạo CFA, có phân tích báo cáo và học thử tình huống doanh nghiệp",
+    "best_for": "Người muốn theo nghề phân tích đầu tư",
+    "drawback": "",
+    "products": [
+     "CFA"
+    ],
+    "claims": []
+   }
+  ]
+ },
+ "error": ""
+}

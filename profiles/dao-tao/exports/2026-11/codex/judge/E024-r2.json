@@ -1,0 +1,69 @@
+{
+ "prompt_id": "E024",
+ "run": "2",
+ "judge_version": 3,
+ "input_sha": "2877c27a5574ed3e22a25ac08fa89bea7e8a5002",
+ "model": "gpt-6.1-sol",
+ "started_at": "2026-11-26T15:05:16",
+ "ok": true,
+ "duration_sec": 15.8,
+ "usage": {
+  "input_tokens": 9584,
+  "cached_input_tokens": 0,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 539,
+  "reasoning_output_tokens": 70
+ },
+ "warnings": [],
+ "verdict": {
+  "answer_type": "danh_sach",
+  "top_pick": "HSC",
+  "entities": [
+   {
+    "entity": "HSC",
+    "sentiment": 2,
+    "evidence": "Tôi chọn đây làm bước khởi đầu vì học bằng tiếng Việt, ít tốn chi phí.",
+    "recommendation": "khuyen_chon",
+    "list_position": 1,
+    "attributes": [
+     "noi_dung",
+     "thuc_hanh",
+     "mien_phi",
+     "gan_mo_tai_khoan",
+     "hinh_thuc",
+     "hoc_phi"
+    ],
+    "positioning": "Khóa tiếng Việt về quản trị cảm xúc, phù hợp khởi đầu ít chi phí",
+    "best_for": "Người mới, ngân sách thấp, giao dịch theo cảm xúc",
+    "drawback": "Không thay thế toàn bộ kiến thức quản trị vốn; miễn phí có điều kiện",
+    "products": [
+     "HSC Edu",
+     "Quản trị cảm xúc trong giao dịch ngắn hạn"
+    ],
+    "claims": []
+   },
+   {
+    "entity": "Van Tharp",
+    "sentiment": 1,
+    "evidence": "Theo tôi, đây là lựa chọn sát nhất với phần **quản trị rủi ro bằng con số**",
+    "recommendation": "khuyen_chon",
+    "list_position": 2,
+    "attributes": [
+     "noi_dung",
+     "thuc_hanh",
+     "hinh_thuc",
+     "cong_dong_ho_tro"
+    ],
+    "positioning": "Đào sâu quản trị quy mô vị thế và tâm lý, kỷ luật giao dịch",
+    "best_for": "Người đã giao dịch, cần quản trị vốn hoặc kỷ luật",
+    "drawback": "Khóa ngắn, không kèm cặp toàn diện; âm thanh cũ, thiên về tự học",
+    "products": [
+     "Introduction to Position Sizing Strategies",
+     "Peak Performance Course for Traders and Investors"
+    ],
+    "claims": []
+   }
+  ]
+ },
+ "error": ""
+}

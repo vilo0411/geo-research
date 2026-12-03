@@ -1,0 +1,84 @@
+{
+ "prompt_id": "E028",
+ "run": "2",
+ "judge_version": 3,
+ "input_sha": "4a3a33d1556a60338741424d387097ff7e1e6bbc",
+ "model": "gpt-6.1-sol",
+ "started_at": "2026-11-26T15:06:13",
+ "ok": true,
+ "duration_sec": 16.7,
+ "usage": {
+  "input_tokens": 9481,
+  "cached_input_tokens": 0,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 568,
+  "reasoning_output_tokens": 38
+ },
+ "warnings": [],
+ "verdict": {
+  "answer_type": "danh_sach",
+  "top_pick": "CFI",
+  "entities": [
+   {
+    "entity": "CFI",
+    "sentiment": 2,
+    "evidence": "**Tiếng Anh ổn, muốn học sâu:** ưu tiên CFI.",
+    "recommendation": "khuyen_chon",
+    "list_position": 1,
+    "attributes": [
+     "noi_dung",
+     "thuc_hanh",
+     "hinh_thuc",
+     "nghe_nghiep",
+     "mien_phi"
+    ],
+    "positioning": "Đào tạo bài bản mô hình tài chính và định giá trên Excel",
+    "best_for": "Người tự phân tích hoặc theo nghề phân tích tài chính",
+    "drawback": "Học bằng tiếng Anh",
+    "products": [
+     "FMVA",
+     "bài thực hành mô hình 3 báo cáo miễn phí của CFI"
+    ],
+    "claims": []
+   },
+   {
+    "entity": "SRTC",
+    "sentiment": 1,
+    "evidence": "**Cần tiếng Việt và người hướng dẫn:** tìm hiểu SRTC.",
+    "recommendation": "nam_trong_de_xuat",
+    "list_position": 2,
+    "attributes": [
+     "noi_dung",
+     "thuc_hanh",
+     "hinh_thuc",
+     "cong_dong_ho_tro"
+    ],
+    "positioning": "Học tiếng Việt, thực hành mô hình và định giá cổ phiếu Việt Nam",
+    "best_for": "Người cần tiếng Việt và người hướng dẫn",
+    "drawback": "Cần hỏi lại lịch lớp sắp tới",
+    "products": [
+     "Xây dựng mô hình tài chính và định giá doanh nghiệp"
+    ],
+    "claims": []
+   },
+   {
+    "entity": "Coursera",
+    "sentiment": 1,
+    "evidence": "Người mới muốn xây nền tảng mô hình hóa",
+    "recommendation": "nam_trong_de_xuat",
+    "list_position": 3,
+    "attributes": [
+     "noi_dung"
+    ],
+    "positioning": "Xây nền tảng mô hình hóa kinh doanh bằng bảng tính",
+    "best_for": "Người mới muốn xây nền tảng mô hình hóa",
+    "drawback": "Thiên về nền tảng kinh doanh hơn chuyên sâu định giá cổ phiếu",
+    "products": [
+     "Business and Financial Modeling"
+    ],
+    "claims": []
+   }
+  ]
+ },
+ "error": ""
+}

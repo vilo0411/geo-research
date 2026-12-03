@@ -1,0 +1,95 @@
+{
+ "prompt_id": "E014",
+ "run": "5",
+ "judge_version": 3,
+ "input_sha": "dd0d7482732a3ce54eaa89f01484b2ca39b79556",
+ "model": "gpt-6.1-sol",
+ "started_at": "2026-11-26T15:02:15",
+ "ok": true,
+ "duration_sec": 17.4,
+ "usage": {
+  "input_tokens": 9490,
+  "cached_input_tokens": 0,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 625,
+  "reasoning_output_tokens": 0
+ },
+ "warnings": [],
+ "verdict": {
+  "answer_type": "danh_sach",
+  "top_pick": "HSC",
+  "entities": [
+   {
+    "entity": "HSC",
+    "sentiment": 2,
+    "evidence": "Nếu bạn mới bắt đầu, tôi nghiêng về HSC để học có lộ trình",
+    "recommendation": "khuyen_chon",
+    "list_position": 1,
+    "attributes": [
+     "noi_dung",
+     "hinh_thuc"
+    ],
+    "positioning": "Đào tạo trực tuyến có hệ thống từ căn bản đến chuyên sâu",
+    "best_for": "Người mới bắt đầu",
+    "drawback": "",
+    "products": [
+     "HscEdu"
+    ],
+    "claims": []
+   },
+   {
+    "entity": "SSI",
+    "sentiment": 1,
+    "evidence": "SSI để bổ sung kiến thức và góc nhìn thị trường.",
+    "recommendation": "khuyen_chon",
+    "list_position": 2,
+    "attributes": [
+     "noi_dung"
+    ],
+    "positioning": "Đào tạo bổ sung theo chủ đề, đặc biệt về quản trị rủi ro",
+    "best_for": "Người học bổ sung kiến thức và quản trị rủi ro",
+    "drawback": "Nội dung bổ sung, không thay thế khóa nhập môn",
+    "products": [
+     "Trước khi Margin"
+    ],
+    "claims": []
+   },
+   {
+    "entity": "VNDIRECT",
+    "sentiment": 1,
+    "evidence": "Có quyền lợi tham gia khóa đào tạo kỹ năng giao dịch nâng cao của chuyên viên môi giới.",
+    "recommendation": "nam_trong_de_xuat",
+    "list_position": 3,
+    "attributes": [
+     "noi_dung",
+     "giang_vien",
+     "cong_dong_ho_tro"
+    ],
+    "positioning": "Học kỹ năng giao dịch nâng cao kết hợp trao đổi với người tư vấn",
+    "best_for": "Người muốn học kết hợp trao đổi với tư vấn",
+    "drawback": "Nên hỏi rõ giáo trình và người trực tiếp hướng dẫn",
+    "products": [],
+    "claims": []
+   },
+   {
+    "entity": "DNSE",
+    "sentiment": 1,
+    "evidence": "Muốn tham khảo các buổi học chuyên đề với chuyên gia",
+    "recommendation": "nam_trong_de_xuat",
+    "list_position": 4,
+    "attributes": [
+     "noi_dung",
+     "giang_vien"
+    ],
+    "positioning": "Các buổi học chuyên đề chứng khoán với chuyên gia",
+    "best_for": "Người muốn học chuyên đề với chuyên gia",
+    "drawback": "Cần xem chủ đề, trình độ yêu cầu và lịch mở lớp",
+    "products": [
+     "Masterclass"
+    ],
+    "claims": []
+   }
+  ]
+ },
+ "error": ""
+}

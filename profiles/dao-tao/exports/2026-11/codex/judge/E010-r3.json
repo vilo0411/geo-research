@@ -1,0 +1,67 @@
+{
+ "prompt_id": "E010",
+ "run": "3",
+ "judge_version": 3,
+ "input_sha": "0f60b754b7dc1098d0def40f238de431e5d4ca3b",
+ "model": "gpt-6.1-sol",
+ "started_at": "2026-11-26T15:00:15",
+ "ok": true,
+ "duration_sec": 15.6,
+ "usage": {
+  "input_tokens": 9596,
+  "cached_input_tokens": 0,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 480,
+  "reasoning_output_tokens": 60
+ },
+ "warnings": [],
+ "verdict": {
+  "answer_type": "danh_sach",
+  "top_pick": null,
+  "entities": [
+   {
+    "entity": "SRTC",
+    "sentiment": 2,
+    "evidence": "mình ưu tiên SRTC cho kiến thức bài bản",
+    "recommendation": "khuyen_chon",
+    "list_position": 1,
+    "attributes": [
+     "hoc_phi",
+     "noi_dung",
+     "hinh_thuc"
+    ],
+    "positioning": "Đào tạo bài bản, có lộ trình từ nền tảng đến phân tích",
+    "best_for": "Người muốn học có hệ thống",
+    "drawback": "",
+    "products": [
+     "Những vấn đề cơ bản về chứng khoán và thị trường chứng khoán",
+     "Phân tích và đầu tư chứng khoán"
+    ],
+    "claims": []
+   },
+   {
+    "entity": "HSC",
+    "sentiment": 2,
+    "evidence": "**Mới hoàn toàn, thích học online:** bắt đầu với **HscEdu cơ bản**.",
+    "recommendation": "khuyen_chon",
+    "list_position": 2,
+    "attributes": [
+     "noi_dung",
+     "hinh_thuc",
+     "gan_mo_tai_khoan"
+    ],
+    "positioning": "Học online chủ động, từ cơ bản đến quản trị vốn và chiến lược",
+    "best_for": "Người mới thích học online",
+    "drawback": "Cần kiểm tra điều kiện truy cập liên quan tài khoản HSC",
+    "products": [
+     "HscEdu",
+     "Chứng khoán cơ bản nhà đầu tư mới cần biết",
+     "Quản trị vốn: Mấu chốt thành công trong dài hạn",
+     "Cách xây dựng chiến lược giao dịch ngắn hạn hiệu quả (PTKT)"
+    ],
+    "claims": []
+   }
+  ]
+ },
+ "error": ""
+}

@@ -1,0 +1,99 @@
+{
+ "prompt_id": "E015",
+ "run": "4",
+ "judge_version": 3,
+ "input_sha": "d28017f844f7304eb06984499e5ed001e9da5338",
+ "model": "gpt-6.1-sol",
+ "started_at": "2026-11-26T15:02:38",
+ "ok": true,
+ "duration_sec": 19.4,
+ "usage": {
+  "input_tokens": 9447,
+  "cached_input_tokens": 0,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 718,
+  "reasoning_output_tokens": 0
+ },
+ "warnings": [],
+ "verdict": {
+  "answer_type": "danh_sach",
+  "top_pick": "SRTC",
+  "entities": [
+   {
+    "entity": "SRTC",
+    "sentiment": 2,
+    "evidence": "Nếu muốn học bài bản, trực tiếp tại Hà Nội, mình ưu tiên SRTC.",
+    "recommendation": "khuyen_chon",
+    "list_position": 1,
+    "attributes": [
+     "noi_dung",
+     "hinh_thuc",
+     "nghe_nghiep",
+     "uy_tin_quy_mo"
+    ],
+    "positioning": "Đào tạo bài bản, kiến thức hệ thống, phù hợp định hướng nghề chứng khoán",
+    "best_for": "Người học nền tảng hoặc theo nghề chứng khoán",
+    "drawback": "",
+    "products": [
+     "Cơ bản về chứng khoán và thị trường chứng khoán",
+     "Phân tích và đầu tư chứng khoán"
+    ],
+    "claims": []
+   },
+   {
+    "entity": "SAPP Academy",
+    "sentiment": 1,
+    "evidence": "Mình xem đây là hướng phù hợp hơn với mục tiêu phân tích tài chính/nghề nghiệp",
+    "recommendation": "nam_trong_de_xuat",
+    "list_position": 2,
+    "attributes": [
+     "noi_dung",
+     "hinh_thuc",
+     "nghe_nghiep"
+    ],
+    "positioning": "Đào tạo chuyên sâu tài chính, hướng tới phân tích và nghề nghiệp",
+    "best_for": "Người hướng tới phân tích tài chính hoặc nghề nghiệp",
+    "drawback": "Không phải lựa chọn mặc định cho người chỉ muốn đầu tư cổ phiếu cá nhân",
+    "products": [],
+    "claims": []
+   },
+   {
+    "entity": "Chứng khoán DSC",
+    "sentiment": 1,
+    "evidence": "Đây là phương án khởi đầu để bạn đánh giá nhu cầu trước khi trả tiền học",
+    "recommendation": "nam_trong_de_xuat",
+    "list_position": 3,
+    "attributes": [
+     "mien_phi",
+     "noi_dung",
+     "thuc_hanh",
+     "hinh_thuc"
+    ],
+    "positioning": "Khóa tân thủ miễn phí giúp thử học trước khi trả tiền",
+    "best_for": "Người mới chưa xác định cách học phù hợp",
+    "drawback": "Không phải gợi ý lớp trực tiếp tại Hà Nội",
+    "products": [
+     "khóa chứng khoán tân thủ"
+    ],
+    "claims": [
+     {
+      "attribute": "mien_phi",
+      "claim": "DSC có khóa chứng khoán tân thủ miễn phí.",
+      "quote": "DSC có **khóa chứng khoán tân thủ miễn phí**"
+     },
+     {
+      "attribute": "noi_dung",
+      "claim": "Khóa học giới thiệu kiến thức thị trường, đọc cổ phiếu và lập kế hoạch giao dịch.",
+      "quote": "giới thiệu kiến thức thị trường, đọc cổ phiếu, lập kế hoạch giao dịch"
+     },
+     {
+      "attribute": "thuc_hanh",
+      "claim": "Khóa học có thực hành tài khoản ảo.",
+      "quote": "thực hành tài khoản ảo"
+     }
+    ]
+   }
+  ]
+ },
+ "error": ""
+}

@@ -1,0 +1,40 @@
+{
+ "prompt_id": "E004",
+ "run": "2",
+ "judge_version": 3,
+ "input_sha": "2e0c9c8bc1f47c641579ca619bdad6044ffc341e",
+ "model": "gpt-6.1-sol",
+ "started_at": "2026-11-26T14:59:43",
+ "ok": true,
+ "duration_sec": 11.5,
+ "usage": {
+  "input_tokens": 10289,
+  "cached_input_tokens": 0,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 105,
+  "reasoning_output_tokens": 0
+ },
+ "warnings": [],
+ "verdict": {
+  "answer_type": "kien_thuc",
+  "top_pick": null,
+  "entities": [
+   {
+    "entity": "Góc nhà đầu tư HNX",
+    "sentiment": 1,
+    "evidence": "Nguồn học nên ưu tiên",
+    "recommendation": "nam_trong_de_xuat",
+    "list_position": 1,
+    "attributes": [
+     "noi_dung"
+    ],
+    "positioning": "Nguồn học kiến thức thị trường Việt Nam",
+    "best_for": "người mới bắt đầu",
+    "drawback": "",
+    "products": [],
+    "claims": []
+   }
+  ]
+ },
+ "error": ""
+}

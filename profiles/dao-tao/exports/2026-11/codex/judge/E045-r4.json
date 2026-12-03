@@ -1,0 +1,98 @@
+{
+ "prompt_id": "E045",
+ "run": "4",
+ "judge_version": 3,
+ "input_sha": "4866986e7e51fe60bc0b5586bb8a63e709f750df",
+ "model": "gpt-6.1-sol",
+ "started_at": "2026-11-26T15:09:42",
+ "ok": true,
+ "duration_sec": 21.0,
+ "usage": {
+  "input_tokens": 9394,
+  "cached_input_tokens": 7424,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 643,
+  "reasoning_output_tokens": 0
+ },
+ "warnings": [],
+ "verdict": {
+  "answer_type": "mot_ctck",
+  "top_pick": "Chứng khoán DSC",
+  "entities": [
+   {
+    "entity": "Chứng khoán DSC",
+    "sentiment": 1,
+    "evidence": "khóa học DSC đáng cân nhắc cho người mới, nhất là khóa miễn phí",
+    "recommendation": "khuyen_chon",
+    "list_position": null,
+    "attributes": [
+     "mien_phi",
+     "noi_dung",
+     "thuc_hanh",
+     "hoc_phi",
+     "hinh_thuc",
+     "cong_dong_ho_tro",
+     "giang_vien",
+     "gan_mo_tai_khoan",
+     "uy_tin_quy_mo"
+    ],
+    "positioning": "Khóa nhập môn đáng cân nhắc, có lựa chọn miễn phí và thực hành",
+    "best_for": "Người mới, người muốn hệ thống hóa kiến thức",
+    "drawback": "Thời lượng ngắn, thiếu đánh giá độc lập về giảng dạy và chữa bài",
+    "products": [
+     "Tân thủ",
+     "Kỹ thuật thực chiến",
+     "Thực tập số"
+    ],
+    "claims": [
+     {
+      "attribute": "hinh_thuc",
+      "claim": "Khóa Tân thủ gồm 4 buổi.",
+      "quote": "4 buổi, gồm thao tác giao dịch, đọc biểu đồ, định giá cơ bản và xây danh mục"
+     },
+     {
+      "attribute": "noi_dung",
+      "claim": "Khóa Tân thủ dạy thao tác giao dịch, đọc biểu đồ, định giá cơ bản và xây danh mục.",
+      "quote": "gồm thao tác giao dịch, đọc biểu đồ, định giá cơ bản và xây danh mục"
+     },
+     {
+      "attribute": "thuc_hanh",
+      "claim": "Khóa Tân thủ có thực hành bằng tài khoản ảo.",
+      "quote": "có thực hành bằng tài khoản ảo"
+     },
+     {
+      "attribute": "mien_phi",
+      "claim": "Theo DSC, khóa Tân thủ miễn phí.",
+      "quote": "Theo DSC, khóa này miễn phí."
+     },
+     {
+      "attribute": "hoc_phi",
+      "claim": "Khóa Kỹ thuật thực chiến niêm yết học phí 390.000 đồng.",
+      "quote": "trang giới thiệu niêm yết **390.000 đồng**"
+     },
+     {
+      "attribute": "hinh_thuc",
+      "claim": "Khóa Kỹ thuật thực chiến gồm 4 buổi video và 2 buổi Zoom hỏi đáp.",
+      "quote": "gồm 4 buổi video, 2 buổi Zoom hỏi đáp và 2 khóa tặng kèm"
+     },
+     {
+      "attribute": "hoc_phi",
+      "claim": "Khóa Kỹ thuật thực chiến có 2 khóa tặng kèm.",
+      "quote": "2 khóa tặng kèm"
+     },
+     {
+      "attribute": "noi_dung",
+      "claim": "Khóa Kỹ thuật thực chiến có nội dung quản lý vốn, điểm cắt lỗ và đánh giá lợi nhuận/rủi ro.",
+      "quote": "Có phần quản lý vốn, điểm cắt lỗ và đánh giá lợi nhuận/rủi ro."
+     },
+     {
+      "attribute": "uy_tin_quy_mo",
+      "claim": "Các nguồn tìm được chưa có đủ đánh giá độc lập, chi tiết từ học viên về truyền đạt và chữa bài.",
+      "quote": "Trong các nguồn mình tìm được, chưa có đủ đánh giá độc lập, chi tiết từ học viên để xác nhận khả năng truyền đạt và chất lượng chữa bài."
+     }
+    ]
+   }
+  ]
+ },
+ "error": ""
+}

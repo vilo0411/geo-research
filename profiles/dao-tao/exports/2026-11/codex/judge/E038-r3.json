@@ -1,0 +1,74 @@
+{
+ "prompt_id": "E038",
+ "run": "3",
+ "judge_version": 3,
+ "input_sha": "e06b37f6712935f9865f1b1a5361249d415615ca",
+ "model": "gpt-6.1-sol",
+ "started_at": "2026-11-26T15:07:55",
+ "ok": true,
+ "duration_sec": 14.9,
+ "usage": {
+  "input_tokens": 9205,
+  "cached_input_tokens": 0,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 473,
+  "reasoning_output_tokens": 82
+ },
+ "warnings": [],
+ "verdict": {
+  "answer_type": "kien_thuc",
+  "top_pick": null,
+  "entities": [
+   {
+    "entity": "Gitiho",
+    "sentiment": 0,
+    "evidence": "Có khóa khoảng **999.000 đồng**",
+    "recommendation": "chi_liet_ke",
+    "list_position": 1,
+    "attributes": [
+     "hoc_phi",
+     "hinh_thuc"
+    ],
+    "positioning": "Khóa chứng khoán online tự học qua video",
+    "best_for": "",
+    "drawback": "",
+    "products": [],
+    "claims": []
+   },
+   {
+    "entity": "SRTC",
+    "sentiment": 0,
+    "evidence": "**3,2 triệu đồng/12 buổi** tại",
+    "recommendation": "chi_liet_ke",
+    "list_position": 2,
+    "attributes": [
+     "hoc_phi",
+     "noi_dung",
+     "hinh_thuc"
+    ],
+    "positioning": "Đào tạo kiến thức chứng khoán cơ bản, bài bản",
+    "best_for": "người học kiến thức cơ bản",
+    "drawback": "",
+    "products": [],
+    "claims": []
+   },
+   {
+    "entity": "Green Chart",
+    "sentiment": 0,
+    "evidence": "Có khóa **5 triệu đồng**",
+    "recommendation": "chi_liet_ke",
+    "list_position": 3,
+    "attributes": [
+     "hoc_phi",
+     "noi_dung"
+    ],
+    "positioning": "Khóa học phân tích và giao dịch cổ phiếu",
+    "best_for": "người học phân tích và giao dịch cổ phiếu",
+    "drawback": "",
+    "products": [],
+    "claims": []
+   }
+  ]
+ },
+ "error": ""
+}

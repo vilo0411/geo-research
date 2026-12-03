@@ -1,0 +1,66 @@
+{
+ "prompt_id": "E031",
+ "run": "4",
+ "judge_version": 3,
+ "input_sha": "d0ae38a7f3ebf276c6c966dd40e9f47dff7589c6",
+ "model": "gpt-6.1-sol",
+ "started_at": "2026-11-26T15:06:44",
+ "ok": true,
+ "duration_sec": 14.9,
+ "usage": {
+  "input_tokens": 9545,
+  "cached_input_tokens": 0,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 468,
+  "reasoning_output_tokens": 60
+ },
+ "warnings": [],
+ "verdict": {
+  "answer_type": "danh_sach",
+  "top_pick": "CFI",
+  "entities": [
+   {
+    "entity": "SAPP Academy",
+    "sentiment": 1,
+    "evidence": "Làm tài chính nội bộ doanh nghiệp, lập ngân sách, dự báo và giải thích chênh lệch: **cân nhắc SAPP FP&A trước**.",
+    "recommendation": "khuyen_chon",
+    "list_position": 1,
+    "attributes": [
+     "noi_dung",
+     "hinh_thuc",
+     "nghe_nghiep",
+     "thuc_hanh",
+     "giang_vien"
+    ],
+    "positioning": "Đào tạo hoạch định và phân tích tài chính doanh nghiệp bằng tiếng Việt",
+    "best_for": "Người muốn làm phân tích tài chính trong doanh nghiệp",
+    "drawback": "",
+    "products": [
+     "FP&A Online"
+    ],
+    "claims": []
+   },
+   {
+    "entity": "CFI",
+    "sentiment": 2,
+    "evidence": "Đây là lựa chọn mình nghiêng về nếu bạn muốn nền tảng kỹ thuật tương đối rộng.",
+    "recommendation": "khuyen_chon",
+    "list_position": 2,
+    "attributes": [
+     "noi_dung",
+     "thuc_hanh",
+     "hinh_thuc",
+     "nghe_nghiep"
+    ],
+    "positioning": "Rèn Excel, mô hình tài chính và định giá với nền tảng kỹ thuật rộng",
+    "best_for": "Người tự học tốt, đọc hiểu tiếng Anh",
+    "drawback": "Cần đọc hiểu tiếng Anh tốt và khả năng tự học",
+    "products": [
+     "FMVA"
+    ],
+    "claims": []
+   }
+  ]
+ },
+ "error": ""
+}

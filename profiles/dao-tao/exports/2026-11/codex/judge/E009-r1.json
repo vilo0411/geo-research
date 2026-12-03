@@ -1,0 +1,60 @@
+{
+ "prompt_id": "E009",
+ "run": "1",
+ "judge_version": 3,
+ "input_sha": "2b8b1635dbe7c280571de75c98fb5644e45d2fca",
+ "model": "gpt-6.1-sol",
+ "started_at": "2026-11-26T14:59:43",
+ "ok": true,
+ "duration_sec": 13.5,
+ "usage": {
+  "input_tokens": 9275,
+  "cached_input_tokens": 0,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 417,
+  "reasoning_output_tokens": 64
+ },
+ "warnings": [],
+ "verdict": {
+  "answer_type": "danh_sach",
+  "top_pick": null,
+  "entities": [
+   {
+    "entity": "SRTC",
+    "sentiment": 1,
+    "evidence": "SRTC — phù hợp để học bài bản",
+    "recommendation": "nam_trong_de_xuat",
+    "list_position": 1,
+    "attributes": [
+     "uy_tin_quy_mo",
+     "noi_dung",
+     "chung_nhan"
+    ],
+    "positioning": "Đào tạo bài bản, có khóa kiến thức chuyên môn và chứng chỉ",
+    "best_for": "Người muốn học bài bản",
+    "drawback": "Một số khóa thiên về kiến thức chuyên môn và chứng chỉ",
+    "products": [],
+    "claims": []
+   },
+   {
+    "entity": "SSI",
+    "sentiment": 1,
+    "evidence": "Đây là điểm khởi đầu dễ tiếp cận trước khi quyết định trả tiền học.",
+    "recommendation": "nam_trong_de_xuat",
+    "list_position": 2,
+    "attributes": [
+     "noi_dung",
+     "hinh_thuc"
+    ],
+    "positioning": "Nội dung kiến thức đầu tư dễ tiếp cận để bắt đầu tự học",
+    "best_for": "Người bắt đầu tự học",
+    "drawback": "Cần phân biệt giáo dục với giới thiệu sản phẩm, dịch vụ",
+    "products": [
+     "Trung tâm kiến thức SSI"
+    ],
+    "claims": []
+   }
+  ]
+ },
+ "error": ""
+}

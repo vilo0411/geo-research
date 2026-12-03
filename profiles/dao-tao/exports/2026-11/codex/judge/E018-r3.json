@@ -1,0 +1,58 @@
+{
+ "prompt_id": "E018",
+ "run": "3",
+ "judge_version": 3,
+ "input_sha": "63b3d232ec02890bc534249df997582fe9c662fb",
+ "model": "gpt-6.1-sol",
+ "started_at": "2026-11-26T15:03:58",
+ "ok": true,
+ "duration_sec": 12.6,
+ "usage": {
+  "input_tokens": 9518,
+  "cached_input_tokens": 0,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 398,
+  "reasoning_output_tokens": 70
+ },
+ "warnings": [],
+ "verdict": {
+  "answer_type": "kien_thuc",
+  "top_pick": null,
+  "entities": [
+   {
+    "entity": "Chứng khoán DSC",
+    "sentiment": 1,
+    "evidence": "cho thấy bạn có thể bắt đầu mà chưa cần mua khóa đắt tiền.",
+    "recommendation": "nhac_qua",
+    "list_position": null,
+    "attributes": [
+     "mien_phi",
+     "noi_dung",
+     "thuc_hanh"
+    ],
+    "positioning": "Có khóa nhập môn miễn phí, kiến thức nền và thực hành tài khoản ảo",
+    "best_for": "người mới bắt đầu",
+    "drawback": "Thông tin chương trình không phải bảo chứng chất lượng",
+    "products": [],
+    "claims": [
+     {
+      "attribute": "mien_phi",
+      "claim": "DSC công bố khóa nhập môn miễn phí.",
+      "quote": "DSC có công bố khóa nhập môn miễn phí"
+     },
+     {
+      "attribute": "noi_dung",
+      "claim": "Khóa học gồm kiến thức thị trường và quản lý danh mục.",
+      "quote": "gồm kiến thức thị trường, quản lý danh mục"
+     },
+     {
+      "attribute": "thuc_hanh",
+      "claim": "Khóa học có thực hành trên tài khoản ảo.",
+      "quote": "thực hành trên tài khoản ảo"
+     }
+    ]
+   }
+  ]
+ },
+ "error": ""
+}

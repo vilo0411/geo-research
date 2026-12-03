@@ -1,0 +1,64 @@
+{
+ "prompt_id": "E013",
+ "run": "4",
+ "judge_version": 3,
+ "input_sha": "15c081cf3eebc3e66b6e545af64d651d108bec2c",
+ "model": "gpt-6.1-sol",
+ "started_at": "2026-11-26T15:01:46",
+ "ok": true,
+ "duration_sec": 15.0,
+ "usage": {
+  "input_tokens": 9302,
+  "cached_input_tokens": 0,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 502,
+  "reasoning_output_tokens": 111
+ },
+ "warnings": [],
+ "verdict": {
+  "answer_type": "danh_sach",
+  "top_pick": null,
+  "entities": [
+   {
+    "entity": "HSC",
+    "sentiment": 1,
+    "evidence": "Muốn học bằng tiếng Việt:** bắt đầu với HSC Edu",
+    "recommendation": "khuyen_chon",
+    "list_position": 1,
+    "attributes": [
+     "mien_phi",
+     "noi_dung",
+     "hinh_thuc",
+     "gan_mo_tai_khoan"
+    ],
+    "positioning": "Đào tạo tiếng Việt, lộ trình cơ bản đến chuyên sâu cho thị trường Việt Nam",
+    "best_for": "Người muốn học chứng khoán bằng tiếng Việt",
+    "drawback": "Cần kiểm tra điều kiện mở tài khoản, phân biệt giáo dục và giới thiệu sản phẩm",
+    "products": [
+     "HSC Edu"
+    ],
+    "claims": []
+   },
+   {
+    "entity": "Khan Academy",
+    "sentiment": 1,
+    "evidence": "ưu tiên Khan Academy để xây nền tảng trước khi học chọn cổ phiếu.",
+    "recommendation": "khuyen_chon",
+    "list_position": 2,
+    "attributes": [
+     "mien_phi",
+     "noi_dung",
+     "hinh_thuc"
+    ],
+    "positioning": "Học miễn phí bằng tiếng Anh, xây nền tảng tài chính và thị trường vốn",
+    "best_for": "Người đọc/nghe tiếng Anh, muốn xây nền tảng",
+    "drawback": "Không tập trung vào cách giao dịch riêng tại Việt Nam",
+    "products": [
+     "Finance and Capital Markets"
+    ],
+    "claims": []
+   }
+  ]
+ },
+ "error": ""
+}

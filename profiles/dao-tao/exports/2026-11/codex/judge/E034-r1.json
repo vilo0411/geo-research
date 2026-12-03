@@ -1,0 +1,56 @@
+{
+ "prompt_id": "E034",
+ "run": "1",
+ "judge_version": 3,
+ "input_sha": "b27da0c04d7b4649dc94daefb6280f70b2a203fd",
+ "model": "gpt-6.1-sol",
+ "started_at": "2026-11-26T15:07:22",
+ "ok": true,
+ "duration_sec": 11.3,
+ "usage": {
+  "input_tokens": 9648,
+  "cached_input_tokens": 0,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 308,
+  "reasoning_output_tokens": 33
+ },
+ "warnings": [],
+ "verdict": {
+  "answer_type": "kien_thuc",
+  "top_pick": null,
+  "entities": [
+   {
+    "entity": "SSI",
+    "sentiment": 0,
+    "evidence": "có các nhóm việc như tư vấn chứng khoán, tác nghiệp sau giao dịch và phân tích dữ liệu.",
+    "recommendation": "nhac_qua",
+    "list_position": null,
+    "attributes": [
+     "nghe_nghiep"
+    ],
+    "positioning": "Có nhiều nhóm việc từ tư vấn đến vận hành và phân tích dữ liệu",
+    "best_for": "",
+    "drawback": "",
+    "products": [],
+    "claims": []
+   },
+   {
+    "entity": "Haseco",
+    "sentiment": 0,
+    "evidence": "Haseco ưu tiên ứng viên có chứng chỉ hành nghề",
+    "recommendation": "nhac_qua",
+    "list_position": null,
+    "attributes": [
+     "chung_nhan",
+     "nghe_nghiep"
+    ],
+    "positioning": "Ưu tiên ứng viên môi giới có chứng chỉ hành nghề",
+    "best_for": "",
+    "drawback": "",
+    "products": [],
+    "claims": []
+   }
+  ]
+ },
+ "error": ""
+}

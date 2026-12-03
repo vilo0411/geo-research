@@ -1,0 +1,82 @@
+{
+ "prompt_id": "E031",
+ "run": "1",
+ "judge_version": 3,
+ "input_sha": "e5104cc3a1f1d4d632162b221e6525bef28e3344",
+ "model": "gpt-6.1-sol",
+ "started_at": "2026-11-26T15:06:28",
+ "ok": true,
+ "duration_sec": 16.1,
+ "usage": {
+  "input_tokens": 9442,
+  "cached_input_tokens": 0,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 513,
+  "reasoning_output_tokens": 0
+ },
+ "warnings": [],
+ "verdict": {
+  "answer_type": "so_sanh",
+  "top_pick": "CFI",
+  "entities": [
+   {
+    "entity": "CFI",
+    "sentiment": 2,
+    "evidence": "Mình ưu tiên lựa chọn này nếu bạn tự học tốt.",
+    "recommendation": "khuyen_chon",
+    "list_position": 1,
+    "attributes": [
+     "noi_dung",
+     "thuc_hanh"
+    ],
+    "positioning": "Mạnh về mô hình tài chính trên Excel, dự báo và định giá",
+    "best_for": "Người tự học tốt, đọc hiểu tiếng Anh tốt",
+    "drawback": "Cần chủ động luyện tập",
+    "products": [
+     "FMVA"
+    ],
+    "claims": []
+   },
+   {
+    "entity": "FTMS",
+    "sentiment": 1,
+    "evidence": "Đáng tìm hiểu nếu nền tảng còn yếu.",
+    "recommendation": "nam_trong_de_xuat",
+    "list_position": 2,
+    "attributes": [
+     "noi_dung",
+     "hinh_thuc",
+     "thuc_hanh"
+    ],
+    "positioning": "Đào tạo phân tích báo cáo tài chính bằng tiếng Việt",
+    "best_for": "Người nền tảng yếu, muốn học bằng tiếng Việt",
+    "drawback": "Phân tích báo cáo tài chính chưa bao quát toàn bộ công việc",
+    "products": [
+     "Financial Statement Analysis"
+    ],
+    "claims": []
+   },
+   {
+    "entity": "SAPP Academy",
+    "sentiment": 0,
+    "evidence": "Phù hợp hơn với hướng đầu tư; nếu cần đi làm sớm, mình không chọn khóa luyện CFA làm phương án duy nhất để học thực hành.",
+    "recommendation": "nam_trong_de_xuat",
+    "list_position": 3,
+    "attributes": [
+     "noi_dung",
+     "thuc_hanh",
+     "chung_nhan",
+     "nghe_nghiep"
+    ],
+    "positioning": "Học CFA bài bản, phù hợp hướng phân tích đầu tư và chứng khoán",
+    "best_for": "Người hướng tới phân tích đầu tư, chứng khoán",
+    "drawback": "Không nên chỉ học luyện CFA nếu cần đi làm sớm",
+    "products": [
+     "CFA"
+    ],
+    "claims": []
+   }
+  ]
+ },
+ "error": ""
+}

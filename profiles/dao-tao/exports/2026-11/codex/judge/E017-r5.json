@@ -1,0 +1,124 @@
+{
+ "prompt_id": "E017",
+ "run": "5",
+ "judge_version": 3,
+ "input_sha": "7097f322dc83b48c1a6fb8fb9a1f237386627fe1",
+ "model": "gpt-6.1-sol",
+ "started_at": "2026-11-26T15:03:43",
+ "ok": true,
+ "duration_sec": 24.2,
+ "usage": {
+  "input_tokens": 9661,
+  "cached_input_tokens": 0,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 915,
+  "reasoning_output_tokens": 70
+ },
+ "warnings": [],
+ "verdict": {
+  "answer_type": "danh_sach",
+  "top_pick": "HSC",
+  "entities": [
+   {
+    "entity": "SAPP Academy",
+    "sentiment": 1,
+    "evidence": "Nếu muốn học chuyên sâu để làm nghề tài chính, hãy cân nhắc SAPP hoặc FTMS.",
+    "recommendation": "nam_trong_de_xuat",
+    "list_position": 3,
+    "attributes": [
+     "noi_dung",
+     "hinh_thuc",
+     "thuc_hanh",
+     "nghe_nghiep",
+     "khac"
+    ],
+    "positioning": "Mạnh ở CFA online, hướng tới nghề phân tích đầu tư",
+    "best_for": "Người hướng tới CFA hoặc nghề phân tích đầu tư",
+    "drawback": "Thời hạn truy cập tùy gói; chỉ ưu tiên khi mục tiêu chuyên môn rõ",
+    "products": [
+     "CFA online"
+    ],
+    "claims": []
+   },
+   {
+    "entity": "FTMS",
+    "sentiment": 1,
+    "evidence": "Nếu muốn học chuyên sâu để làm nghề tài chính, hãy cân nhắc SAPP hoặc FTMS.",
+    "recommendation": "nam_trong_de_xuat",
+    "list_position": 4,
+    "attributes": [
+     "noi_dung",
+     "hinh_thuc",
+     "giang_vien",
+     "cong_dong_ho_tro",
+     "hoc_phi",
+     "nghe_nghiep"
+    ],
+    "positioning": "Có lớp CFA trực tuyến để so sánh với SAPP",
+    "best_for": "Người tìm lớp CFA online",
+    "drawback": "",
+    "products": [
+     "CFA online"
+    ],
+    "claims": []
+   },
+   {
+    "entity": "HSC",
+    "sentiment": 2,
+    "evidence": "Lựa chọn khởi đầu mình ưu tiên.",
+    "recommendation": "khuyen_chon",
+    "list_position": 1,
+    "attributes": [
+     "noi_dung",
+     "mien_phi",
+     "hinh_thuc",
+     "gan_mo_tai_khoan"
+    ],
+    "positioning": "Nền tảng học miễn phí, ưu tiên cho người mới học chứng khoán Việt Nam",
+    "best_for": "Người mới, ngân sách thấp, muốn học tiếng Việt",
+    "drawback": "Cần kiểm tra điều kiện đăng ký hoặc tài khoản để truy cập",
+    "products": [
+     "HscEdu"
+    ],
+    "claims": []
+   },
+   {
+    "entity": "Vietcap",
+    "sentiment": 1,
+    "evidence": "Phù hợp để tham khảo thêm góc nhìn",
+    "recommendation": "nam_trong_de_xuat",
+    "list_position": 2,
+    "attributes": [
+     "noi_dung",
+     "hinh_thuc"
+    ],
+    "positioning": "Bổ sung kiến thức thị trường Việt Nam qua kiến thức cơ bản và webinar",
+    "best_for": "Người muốn bổ sung kiến thức thị trường Việt Nam",
+    "drawback": "Nên xem đề cương và điều kiện tham gia từng chương trình",
+    "products": [
+     "Vietcap Academy"
+    ],
+    "claims": []
+   },
+   {
+    "entity": "Coursera",
+    "sentiment": 1,
+    "evidence": "Đáng cân nhắc để xây nền tảng",
+    "recommendation": "nam_trong_de_xuat",
+    "list_position": 5,
+    "attributes": [
+     "noi_dung",
+     "hinh_thuc"
+    ],
+    "positioning": "Xây nền tảng tài chính qua khóa Financial Markets của Yale",
+    "best_for": "Người học được tiếng Anh, muốn hiểu nền tảng tài chính",
+    "drawback": "Không thay thế kiến thức về giao dịch và quy định tại Việt Nam",
+    "products": [
+     "Financial Markets"
+    ],
+    "claims": []
+   }
+  ]
+ },
+ "error": ""
+}

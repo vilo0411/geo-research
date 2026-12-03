@@ -1,0 +1,46 @@
+{
+ "prompt_id": "E001",
+ "run": "1",
+ "judge_version": 3,
+ "input_sha": "18841ddf5572359c53ae7a09bf8f00bb9db25ba9",
+ "model": "gpt-6.1-sol",
+ "started_at": "2026-11-26T14:59:32",
+ "ok": true,
+ "duration_sec": 11.0,
+ "usage": {
+  "input_tokens": 9576,
+  "cached_input_tokens": 0,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 204,
+  "reasoning_output_tokens": 36
+ },
+ "warnings": [],
+ "verdict": {
+  "answer_type": "kien_thuc",
+  "top_pick": null,
+  "entities": [
+   {
+    "entity": "Góc nhà đầu tư HNX",
+    "sentiment": 1,
+    "evidence": "Nguồn khởi đầu: [Góc nhà đầu tư của HNX]",
+    "recommendation": "nam_trong_de_xuat",
+    "list_position": null,
+    "attributes": [
+     "noi_dung"
+    ],
+    "positioning": "Nguồn kiến thức chứng khoán khởi đầu cho nhà đầu tư",
+    "best_for": "người mới bắt đầu",
+    "drawback": "",
+    "products": [],
+    "claims": [
+     {
+      "attribute": "noi_dung",
+      "claim": "Được xây dựng để phổ biến kiến thức chứng khoán cho nhà đầu tư.",
+      "quote": "được xây dựng để phổ biến kiến thức chứng khoán cho nhà đầu tư."
+     }
+    ]
+   }
+  ]
+ },
+ "error": ""
+}

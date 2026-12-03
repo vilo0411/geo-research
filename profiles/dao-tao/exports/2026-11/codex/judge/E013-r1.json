@@ -1,0 +1,63 @@
+{
+ "prompt_id": "E013",
+ "run": "1",
+ "judge_version": 3,
+ "input_sha": "e8779ddd1d39b8db7a4bc65365eabd1dafc4dc99",
+ "model": "gpt-6.1-sol",
+ "started_at": "2026-11-26T15:01:31",
+ "ok": true,
+ "duration_sec": 15.3,
+ "usage": {
+  "input_tokens": 9322,
+  "cached_input_tokens": 0,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 448,
+  "reasoning_output_tokens": 90
+ },
+ "warnings": [],
+ "verdict": {
+  "answer_type": "danh_sach",
+  "top_pick": null,
+  "entities": [
+   {
+    "entity": "HSC",
+    "sentiment": 2,
+    "evidence": "**Mới hoàn toàn, thích tiếng Việt:** bắt đầu với HSC Edu",
+    "recommendation": "khuyen_chon",
+    "list_position": 1,
+    "attributes": [
+     "mien_phi",
+     "noi_dung",
+     "gan_mo_tai_khoan"
+    ],
+    "positioning": "Đào tạo tiếng Việt, kiến thức sát thị trường Việt Nam từ cơ bản",
+    "best_for": "Người mới hoàn toàn, thích tiếng Việt",
+    "drawback": "Cần có tài khoản HSC để được khởi tạo tài khoản học",
+    "products": [
+     "HSC Edu"
+    ],
+    "claims": []
+   },
+   {
+    "entity": "Khan Academy",
+    "sentiment": 2,
+    "evidence": "**Đọc/nghe được tiếng Anh:** ưu tiên Khan Academy để xây nền tảng",
+    "recommendation": "khuyen_chon",
+    "list_position": 2,
+    "attributes": [
+     "mien_phi",
+     "noi_dung",
+     "hinh_thuc"
+    ],
+    "positioning": "Học miễn phí bằng tiếng Anh, xây nền tảng tài chính và đầu tư",
+    "best_for": "Người đọc/nghe được tiếng Anh, muốn xây nền tảng",
+    "drawback": "Không tập trung vào quy định giao dịch Việt Nam",
+    "products": [
+     "Finance and Capital Markets"
+    ],
+    "claims": []
+   }
+  ]
+ },
+ "error": ""
+}

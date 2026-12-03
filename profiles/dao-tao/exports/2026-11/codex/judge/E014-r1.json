@@ -1,0 +1,77 @@
+{
+ "prompt_id": "E014",
+ "run": "1",
+ "judge_version": 3,
+ "input_sha": "d1e53803fd6844beb57fc4dcb8cf1ebc57a9e71b",
+ "model": "gpt-6.1-sol",
+ "started_at": "2026-11-26T15:01:58",
+ "ok": true,
+ "duration_sec": 15.9,
+ "usage": {
+  "input_tokens": 9365,
+  "cached_input_tokens": 0,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 504,
+  "reasoning_output_tokens": 14
+ },
+ "warnings": [],
+ "verdict": {
+  "answer_type": "danh_sach",
+  "top_pick": "HSC",
+  "entities": [
+   {
+    "entity": "HSC",
+    "sentiment": 2,
+    "evidence": "tôi nghiêng về HSC cho người mới muốn học bài bản",
+    "recommendation": "khuyen_chon",
+    "list_position": 1,
+    "attributes": [
+     "noi_dung",
+     "hinh_thuc"
+    ],
+    "positioning": "Mạnh ở đào tạo trực tuyến theo lộ trình từ nền tảng đến chuyên sâu",
+    "best_for": "Người mới muốn học bài bản, chủ động thời gian",
+    "drawback": "",
+    "products": [
+     "HscEdu"
+    ],
+    "claims": []
+   },
+   {
+    "entity": "SSI",
+    "sentiment": 1,
+    "evidence": "còn SSI và VNDIRECT đáng cân nhắc tùy cách học.",
+    "recommendation": "nam_trong_de_xuat",
+    "list_position": 2,
+    "attributes": [
+     "noi_dung",
+     "thuc_hanh",
+     "giang_vien"
+    ],
+    "positioning": "Phổ biến kiến thức đầu tư, phân tích và trao đổi thị trường",
+    "best_for": "Người thích tình huống thực tế, góc nhìn chuyên gia",
+    "drawback": "Cần kiểm tra lịch chương trình đang mở",
+    "products": [],
+    "claims": []
+   },
+   {
+    "entity": "VNDIRECT",
+    "sentiment": 1,
+    "evidence": "còn SSI và VNDIRECT đáng cân nhắc tùy cách học.",
+    "recommendation": "nam_trong_de_xuat",
+    "list_position": 3,
+    "attributes": [
+     "noi_dung",
+     "giang_vien",
+     "cong_dong_ho_tro"
+    ],
+    "positioning": "Kết hợp đào tạo kỹ năng giao dịch nâng cao với hỗ trợ giao dịch",
+    "best_for": "Người muốn kết hợp học với hỗ trợ giao dịch",
+    "drawback": "Nên hỏi rõ nội dung và điều kiện tham gia",
+    "products": [],
+    "claims": []
+   }
+  ]
+ },
+ "error": ""
+}

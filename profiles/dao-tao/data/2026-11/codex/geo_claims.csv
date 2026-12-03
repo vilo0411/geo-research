@@ -1,0 +1,273 @@
+﻿month,prompt_id,group,run,entity,attribute,claim,quote
+2026-11,E001,1_tu_hoc,1,Góc nhà đầu tư HNX,noi_dung,Được xây dựng để phổ biến kiến thức chứng khoán cho nhà đầu tư.,được xây dựng để phổ biến kiến thức chứng khoán cho nhà đầu tư.
+2026-11,E001,1_tu_hoc,2,SSI,noi_dung,SSI có bảng thuật ngữ chứng khoán cơ bản dành cho nhà đầu tư mới.,Bạn có thể bắt đầu bằng [bảng thuật ngữ chứng khoán cơ bản của SSI]
+2026-11,E011,2_chon_noi_hoc,2,Chứng khoán DSC,mien_phi,Khóa Tân thủ chứng khoán được giới thiệu là miễn phí.,"Được giới thiệu là khóa miễn phí, dành cho người chưa có kiến thức hoặc vừa mở tài khoản."
+2026-11,E011,2_chon_noi_hoc,2,Chứng khoán DSC,noi_dung,"Khóa học hướng tới người mới, bao gồm cách thị trường vận hành, cổ phiếu và lập kế hoạch giao dịch.","Muốn bắt đầu với cách thị trường vận hành, tìm hiểu cổ phiếu và lập kế hoạch giao dịch"
+2026-11,E011,2_chon_noi_hoc,2,Chứng khoán DSC,gan_mo_tai_khoan,Khóa học được giới thiệu dành cho cả người vừa mở tài khoản.,"Được giới thiệu là khóa miễn phí, dành cho người chưa có kiến thức hoặc vừa mở tài khoản."
+2026-11,E011,2_chon_noi_hoc,5,VNDIRECT,noi_dung,Chương trình Kiến thức giao dịch cung cấp nguyên lý vận hành thị trường và kiến thức nền tảng về giao dịch cổ phiếu.,Nguyên lý vận hành thị trường và kiến thức nền tảng về giao dịch cổ phiếu.
+2026-11,E012,2_chon_noi_hoc,2,Chứng khoán DSC,mien_phi,Khóa học miễn phí.,"Miễn phí, 4 buổi livestream"
+2026-11,E012,2_chon_noi_hoc,2,Chứng khoán DSC,hinh_thuc,Khóa học gồm 4 buổi livestream.,"Miễn phí, 4 buổi livestream"
+2026-11,E012,2_chon_noi_hoc,2,Chứng khoán DSC,noi_dung,"Nội dung gồm giao dịch, định giá P/E–P/B, biểu đồ và quản lý danh mục.","có nội dung về giao dịch, định giá P/E–P/B, biểu đồ và quản lý danh mục"
+2026-11,E012,2_chon_noi_hoc,2,Chứng khoán DSC,thuc_hanh,Học viên thực hành trên tài khoản ảo.,thực hành trên tài khoản ảo.
+2026-11,E012,2_chon_noi_hoc,2,Chứng khoán DSC,noi_dung,"Bốn buổi học chỉ ở mức nhập môn, chưa đủ để phân tích doanh nghiệp chuyên sâu.","4 buổi chỉ nên xem là nhập môn, chưa đủ để phân tích doanh nghiệp chuyên sâu."
+2026-11,E013,2_chon_noi_hoc,2,HSC,mien_phi,HscEdu được giới thiệu miễn phí cho khách hàng có tài khoản chứng khoán.,HSC giới thiệu miễn phí cho khách hàng có tài khoản chứng khoán.
+2026-11,E013,2_chon_noi_hoc,2,HSC,gan_mo_tai_khoan,Điều kiện miễn phí được nêu là có tài khoản chứng khoán.,HSC giới thiệu miễn phí cho khách hàng có tài khoản chứng khoán.
+2026-11,E013,2_chon_noi_hoc,2,HSC,noi_dung,HscEdu có lộ trình tiếng Việt từ cơ bản đến chuyên sâu.,"Muốn học tiếng Việt có lộ trình, từ cơ bản đến chuyên sâu"
+2026-11,E013,2_chon_noi_hoc,2,HSC,hinh_thuc,HscEdu có video học công khai trên YouTube.,Video HscEdu trên YouTube
+2026-11,E013,2_chon_noi_hoc,2,HSC,mien_phi,"Có bài công khai về đầu tư chứng khoán và đọc bảng giá, không phải toàn bộ khóa học.",Có bài công khai như [Tìm hiểu về đầu tư chứng khoán](https://www.youtube.com/watch?v=0UI7X7Fr5OE) và [Cách đọc hiểu bảng giá](https://www.youtube.com/watch?v=3Nnr_th8t9c).
+2026-11,E013,2_chon_noi_hoc,2,HSC,noi_dung,"Các bài công khai chỉ là bài lẻ, không phải toàn bộ khóa học.","Đây là bài lẻ, không phải toàn bộ khóa học."
+2026-11,E015,2_chon_noi_hoc,4,Chứng khoán DSC,mien_phi,DSC có khóa chứng khoán tân thủ miễn phí.,DSC có **khóa chứng khoán tân thủ miễn phí**
+2026-11,E015,2_chon_noi_hoc,4,Chứng khoán DSC,noi_dung,"Khóa học giới thiệu kiến thức thị trường, đọc cổ phiếu và lập kế hoạch giao dịch.","giới thiệu kiến thức thị trường, đọc cổ phiếu, lập kế hoạch giao dịch"
+2026-11,E015,2_chon_noi_hoc,4,Chứng khoán DSC,thuc_hanh,Khóa học có thực hành tài khoản ảo.,thực hành tài khoản ảo
+2026-11,E017,2_chon_noi_hoc,2,Chứng khoán DSC,hinh_thuc,Có nền tảng học online.,Có nền tảng học online từ cơ bản đến nâng cao
+2026-11,E017,2_chon_noi_hoc,2,Chứng khoán DSC,noi_dung,Nội dung học trải từ cơ bản đến nâng cao.,Có nền tảng học online từ cơ bản đến nâng cao
+2026-11,E017,2_chon_noi_hoc,2,Chứng khoán DSC,mien_phi,Có khóa tân thủ miễn phí.,khóa tân thủ miễn phí
+2026-11,E017,2_chon_noi_hoc,2,Chứng khoán DSC,noi_dung,"Khóa tân thủ giới thiệu vận hành thị trường, cổ phiếu và lập kế hoạch giao dịch.","giới thiệu cách thị trường vận hành, tìm hiểu cổ phiếu và lập kế hoạch giao dịch."
+2026-11,E018,2_chon_noi_hoc,3,Chứng khoán DSC,mien_phi,DSC công bố khóa nhập môn miễn phí.,DSC có công bố khóa nhập môn miễn phí
+2026-11,E018,2_chon_noi_hoc,3,Chứng khoán DSC,noi_dung,Khóa học gồm kiến thức thị trường và quản lý danh mục.,"gồm kiến thức thị trường, quản lý danh mục"
+2026-11,E018,2_chon_noi_hoc,3,Chứng khoán DSC,thuc_hanh,Khóa học có thực hành trên tài khoản ảo.,thực hành trên tài khoản ảo
+2026-11,E018,2_chon_noi_hoc,4,SRTC,noi_dung,Có các khóa dành cho công chúng quan tâm đến thị trường.,nơi có các khóa dành cho cả công chúng quan tâm đến thị trường.
+2026-11,E018,2_chon_noi_hoc,5,SRTC,noi_dung,Có các khóa học dành cho công chúng quan tâm đến chứng khoán.,SRTC có các khóa dành cho cả công chúng quan tâm đến chứng khoán
+2026-11,E021,3_chu_de,3,NYU Stern (Damodaran),mien_phi,Có các lớp định giá trực tuyến miễn phí.,Có các lớp định giá trực tuyến **miễn phí**
+2026-11,E021,3_chu_de,3,NYU Stern (Damodaran),chung_nhan,Có phiên bản chứng chỉ trả phí.,bên cạnh phiên bản chứng chỉ trả phí.
+2026-11,E025,3_chu_de,2,Dragon Capital,mien_phi,Có tài liệu học đầu tư miễn phí được đề xuất cho người mới.,"học từ tài liệu miễn phí của các công ty quản lý quỹ trước, chưa cần mua khóa học"
+2026-11,E025,3_chu_de,2,Dragon Capital,hinh_thuc,Có nguồn học dưới dạng video.,Dragon Capital – Video kiến thức đầu tư
+2026-11,E025,3_chu_de,2,Dragon Capital,noi_dung,"Có chuỗi Quỹ Mở 101 và ETF 101, hướng dẫn chọn quỹ, đọc báo cáo và hiểu chỉ số.","Có chuỗi **Quỹ Mở 101, ETF 101**, hướng dẫn chọn quỹ, đọc báo cáo và hiểu các chỉ số."
+2026-11,E025,3_chu_de,2,Dragon Capital,noi_dung,Cẩm nang quỹ mở có tài liệu chia thành chuỗi cho người mới học theo trình tự.,Người muốn học theo trình tự; tài liệu được chia thành các chuỗi dành cho người mới.
+2026-11,E025,3_chu_de,2,Dragon Capital,khac,Là đơn vị cũng bán sản phẩm đầu tư.,Đây cũng là các đơn vị bán sản phẩm đầu tư.
+2026-11,E027,3_chu_de,1,SSI,noi_dung,"Nguồn Kiến thức chứng quyền của SSI giúp học khái niệm, thông số, cách thanh toán và vai trò tổ chức phát hành.","Bắt đầu với khái niệm, thông số chứng quyền, cách thanh toán và vai trò tổ chức phát hành."
+2026-11,E027,3_chu_de,1,SSI,thuc_hanh,Trang So sánh chứng quyền của SSI được đề xuất để thực hành đọc các thông số từng mã.,"Thực hành đọc giá thực hiện, tỷ lệ thực hiện, ngày đáo hạn và giá lý thuyết của từng mã."
+2026-11,E027,3_chu_de,2,SSI,mien_phi,SSI được đề xuất trong các nguồn học chứng quyền miễn phí.,"Bạn có thể bắt đầu học **chứng quyền có bảo đảm (CW) miễn phí từ nguồn chính thống**, chưa cần mua khóa học:"
+2026-11,E027,3_chu_de,2,SSI,noi_dung,"Nguồn kiến thức SSI bao gồm khái niệm, cách hoạt động, yếu tố ảnh hưởng đến giá và rủi ro.","Khái niệm, cách hoạt động, các yếu tố ảnh hưởng đến giá và rủi ro."
+2026-11,E027,3_chu_de,2,SSI,thuc_hanh,Nguồn so sánh chứng quyền SSI được đề xuất để thực hành đọc thông số và so sánh các mã.,"Thực hành đọc giá thực hiện, tỷ lệ chuyển đổi, ngày đáo hạn và so sánh các mã."
+2026-11,E032,4_nghe_nghiep,1,SRTC,uy_tin_quy_mo,SRTC thuộc Ủy ban Chứng khoán Nhà nước.,"Trung tâm Nghiên cứu khoa học và Đào tạo chứng khoán (SRTC), thuộc Ủy ban Chứng khoán Nhà nước"
+2026-11,E032,4_nghe_nghiep,1,SRTC,chung_nhan,SRTC đào tạo cấp chứng chỉ chuyên môn về chứng khoán.,Đây là đơn vị đào tạo cấp chứng chỉ chuyên môn về chứng khoán.
+2026-11,E032,4_nghe_nghiep,1,SRTC,khac,Trụ sở SRTC tại Hà Nội ở 234 Lương Thế Vinh.,Trụ sở tại Hà Nội: **234 Lương Thế Vinh**.
+2026-11,E032,4_nghe_nghiep,1,SRTC,khac,"Website SRTC có thông báo chiêu sinh, địa điểm và lịch học.","Xem thông báo chiêu sinh, địa điểm và lịch học tại [website SRTC](https://www.srtc.org.vn/)."
+2026-11,E032,4_nghe_nghiep,1,SRTC,chung_nhan,Hoàn thành khóa học chưa đồng nghĩa được cấp chứng chỉ hành nghề.,Hoàn thành khóa học chưa đồng nghĩa được cấp chứng chỉ hành nghề; bạn còn phải đáp ứng điều kiện và đạt kỳ thi sát hạch.
+2026-11,E032,4_nghe_nghiep,2,SRTC,uy_tin_quy_mo,SRTC thuộc Ủy ban Chứng khoán Nhà nước.,"Trung tâm Nghiên cứu khoa học và Đào tạo chứng khoán (SRTC), thuộc Ủy ban Chứng khoán Nhà nước"
+2026-11,E032,4_nghe_nghiep,2,SRTC,chung_nhan,SRTC cấp chứng chỉ chuyên môn sau khi học viên đạt bài kiểm tra.,Chứng chỉ chuyên môn do SRTC cấp sau khi bạn đạt bài kiểm tra.
+2026-11,E032,4_nghe_nghiep,2,SRTC,khac,Có thể xem lịch tuyển sinh trên website SRTC.,Xem lịch tuyển sinh tại [website SRTC](https://www.srtc.org.vn/).
+2026-11,E032,4_nghe_nghiep,2,SRTC,khac,"Website SRTC đăng thông báo địa điểm, thời gian và cách nộp hồ sơ thi sát hạch theo từng đợt.","Địa điểm, thời gian và cách nộp hồ sơ được thông báo theo từng đợt trên [website Ủy ban](https://ssc.gov.vn/) và [SRTC](https://www.srtc.org.vn/)"
+2026-11,E032,4_nghe_nghiep,3,SRTC,uy_tin_quy_mo,SRTC thuộc Ủy ban Chứng khoán Nhà nước.,"Trung tâm Nghiên cứu khoa học và Đào tạo chứng khoán (SRTC), thuộc Ủy ban Chứng khoán Nhà nước"
+2026-11,E032,4_nghe_nghiep,3,SRTC,noi_dung,"Các môn học phù hợp với ba loại chứng chỉ hành nghề: môi giới, phân tích tài chính và quản lý quỹ.","Bạn học các môn phù hợp với loại chứng chỉ hành nghề muốn lấy: **môi giới chứng khoán, phân tích tài chính hoặc quản lý quỹ**."
+2026-11,E032,4_nghe_nghiep,3,SRTC,chung_nhan,Hoàn thành khóa học và đạt bài thi chuyên môn chưa đồng nghĩa có chứng chỉ hành nghề.,Hoàn thành khóa học và đạt bài thi chuyên môn **chưa đồng nghĩa đã có chứng chỉ hành nghề**.
+2026-11,E032,4_nghe_nghiep,3,SRTC,hinh_thuc,"Địa chỉ SRTC tại Hà Nội được nêu là 234 Lương Thế Vinh, phường Thanh Xuân.","**Hà Nội:** SRTC, số **234 Lương Thế Vinh, phường Thanh Xuân, Hà Nội**."
+2026-11,E032,4_nghe_nghiep,3,SRTC,hinh_thuc,Địa điểm lớp học tại TP.HCM được thông báo theo từng đợt.,**TP.HCM:** theo dõi thông báo lớp học và địa điểm cụ thể từng đợt của SRTC.
+2026-11,E032,4_nghe_nghiep,3,SRTC,chung_nhan,"SRTC công bố kế hoạch, nhận hồ sơ và thông báo địa điểm thi sát hạch theo từng đợt; UBCKNN cấp chứng chỉ hành nghề.","SRTC công bố kế hoạch, nhận hồ sơ và thông báo địa điểm thi theo từng đợt; chứng chỉ hành nghề do **Ủy ban Chứng khoán Nhà nước** cấp."
+2026-11,E033,4_nghe_nghiep,1,SRTC,chung_nhan,"Thông báo kỳ thi đợt III/2026 của SRTC quy định bài thi môi giới dài 120 phút, mỗi phần 60 phút.","thông báo kỳ thi đợt III/2026 quy định bài thi môi giới dài **120 phút, mỗi phần 60 phút**."
+2026-11,E033,4_nghe_nghiep,2,SRTC,chung_nhan,Thông báo sát hạch năm 2026 được dẫn từ SRTC yêu cầu đạt ít nhất 60% số câu hỏi ở từng phần.,"thông báo năm 2026 yêu cầu đạt **ít nhất 60% số câu hỏi ở từng phần**, không lấy phần mạnh bù phần yếu."
+2026-11,E038,5_chi_phi_hinh_thuc,1,Chứng khoán DSC,mien_phi,DSC có khóa tân thủ miễn phí.,"Có khóa **miễn phí**, chẳng hạn [khóa tân thủ của DSC]"
+2026-11,E038,5_chi_phi_hinh_thuc,1,Chứng khoán DSC,noi_dung,Khóa tân thủ DSC được nêu là khóa nhập môn cho người mới.,"| Nhập môn cho người mới | Có khóa **miễn phí**, chẳng hạn [khóa tân thủ của DSC](https://www.dsc.com.vn/kien-thuc/khoa-hoc-chung-khoan-tan-thu) |"
+2026-11,E039,5_chi_phi_hinh_thuc,1,Góc nhà đầu tư HNX,hinh_thuc,"Có hoạt động đào tạo, tọa đàm và hội thảo.","HNX có “Góc nhà đầu tư” với hoạt động đào tạo, tọa đàm và hội thảo để bạn tham khảo."
+2026-11,E040,5_chi_phi_hinh_thuc,1,SRTC,uy_tin_quy_mo,Trung tâm Nghiên cứu khoa học và Đào tạo chứng khoán thuộc UBCKNN.,Trung tâm Nghiên cứu khoa học và Đào tạo chứng khoán thuộc UBCKNN
+2026-11,E040,5_chi_phi_hinh_thuc,1,SRTC,chung_nhan,Cấp chứng chỉ chuyên môn về chứng khoán sau khi đạt kiểm tra.,Do Trung tâm Nghiên cứu khoa học và Đào tạo chứng khoán thuộc UBCKNN cấp sau khi đạt kiểm tra
+2026-11,E040,5_chi_phi_hinh_thuc,1,SRTC,chung_nhan,Chứng chỉ có giá trị chứng minh chuyên môn trong lộ trình đáp ứng điều kiện hành nghề.,có giá trị chứng minh chuyên môn trong lộ trình đáp ứng điều kiện hành nghề.
+2026-11,E043,6_xac_minh,1,Chứng khoán DSC,khac,DSC Tài Chính Số là tên gọi gắn với nội dung và dịch vụ tài chính–chứng khoán của DSC.,“DSC Tài Chính Số” là tên gọi gắn với nội dung và dịch vụ tài chính–chứng khoán của DSC
+2026-11,E043,6_xac_minh,1,Chứng khoán DSC,khac,DSC hỗ trợ mở tài khoản và giao dịch chứng khoán trực tuyến.,Mở tài khoản và giao dịch chứng khoán trực tuyến.
+2026-11,E043,6_xac_minh,1,Chứng khoán DSC,khac,"DSC cung cấp thông tin, báo cáo phân tích và tư vấn đầu tư.","Xem thông tin, báo cáo phân tích và nhận tư vấn đầu tư."
+2026-11,E043,6_xac_minh,1,Chứng khoán DSC,noi_dung,DSC hỗ trợ tìm hiểu kiến thức chứng khoán.,Tìm hiểu kiến thức về chứng khoán.
+2026-11,E043,6_xac_minh,2,Chứng khoán DSC,khac,DSC Tài Chính Số là tên gọi gắn với nội dung và dịch vụ tài chính số của Công ty Cổ phần Chứng khoán DSC.,**DSC Tài Chính Số** là tên gọi gắn với nội dung và dịch vụ tài chính số của **Công ty Cổ phần Chứng khoán DSC**
+2026-11,E043,6_xac_minh,2,Chứng khoán DSC,khac,"DSC cung cấp mở tài khoản và mua bán chứng khoán trực tuyến qua ứng dụng, website.","**Mở tài khoản, mua bán chứng khoán trực tuyến** qua ứng dụng và website."
+2026-11,E043,6_xac_minh,2,Chứng khoán DSC,khac,"DSC cung cấp thông tin, báo cáo phân tích và tư vấn đầu tư.","**Thông tin, báo cáo phân tích và tư vấn đầu tư**."
+2026-11,E043,6_xac_minh,2,Chứng khoán DSC,noi_dung,DSC cung cấp kiến thức chứng khoán cho người mới và nhà đầu tư.,**Kiến thức chứng khoán** dành cho người mới và nhà đầu tư.
+2026-11,E043,6_xac_minh,3,Chứng khoán DSC,hinh_thuc,DSC Tài Chính Số là nền tảng học trực tuyến gắn với Chứng khoán DSC.,DSC Tài Chính Số là nền tảng học trực tuyến về tài chính và đầu tư chứng khoán gắn với Công ty Cổ phần Chứng khoán DSC.
+2026-11,E043,6_xac_minh,3,Chứng khoán DSC,noi_dung,"Khóa học bao gồm phân tích kỹ thuật, lựa chọn cổ phiếu, kinh tế vĩ mô và quản trị rủi ro.","các khóa học có nội dung như phân tích kỹ thuật, lựa chọn cổ phiếu, kiến thức kinh tế vĩ mô và quản trị rủi ro"
+2026-11,E043,6_xac_minh,3,Chứng khoán DSC,hinh_thuc,"Học qua video, bài tập và trao đổi trực tuyến.","hình thức học gồm video, bài tập và trao đổi trực tuyến."
+2026-11,E043,6_xac_minh,3,Chứng khoán DSC,mien_phi,Có khóa cơ bản miễn phí.,Có khóa cơ bản miễn phí và khóa chuyên sâu thu phí.
+2026-11,E043,6_xac_minh,3,Chứng khoán DSC,hoc_phi,Khóa chuyên sâu có thu phí.,Có khóa cơ bản miễn phí và khóa chuyên sâu thu phí.
+2026-11,E043,6_xac_minh,3,Chứng khoán DSC,noi_dung,"Nội dung mang tính giáo dục, không cam kết lợi nhuận hay khuyến nghị giao dịch.","Nội dung học mang tính giáo dục, không phải cam kết lợi nhuận hay khuyến nghị mua bán cổ phiếu."
+2026-11,E043,6_xac_minh,4,Chứng khoán DSC,khac,DSC Tài Chính Số là tên gọi gắn với nội dung và dịch vụ đầu tư trực tuyến của Chứng khoán DSC.,**DSC Tài Chính Số** là tên gọi gắn với các nội dung và dịch vụ đầu tư trực tuyến của **Công ty Cổ phần Chứng khoán DSC**.
+2026-11,E043,6_xac_minh,4,Chứng khoán DSC,noi_dung,Tên DSC Tài Chính Số xuất hiện trên nội dung đào tạo chứng khoán của DSC.,Tên này cũng xuất hiện trên nội dung đào tạo chứng khoán của DSC.
+2026-11,E043,6_xac_minh,4,Chứng khoán DSC,hinh_thuc,"DSC cung cấp mở tài khoản và giao dịch chứng khoán qua ứng dụng, website.","Mở tài khoản và giao dịch chứng khoán qua ứng dụng, website."
+2026-11,E043,6_xac_minh,4,Chứng khoán DSC,khac,DSC cung cấp tư vấn đầu tư và báo cáo phân tích thị trường.,"Tư vấn đầu tư, báo cáo phân tích thị trường."
+2026-11,E043,6_xac_minh,4,Chứng khoán DSC,noi_dung,DSC cung cấp kiến thức đầu tư cho người mới.,Kiến thức đầu tư cho người mới.
+2026-11,E043,6_xac_minh,5,Chứng khoán DSC,khac,DSC Tài Chính Số là tên gọi gắn với nội dung và dịch vụ tài chính–chứng khoán số của DSC.,**DSC Tài Chính Số** là tên gọi gắn với các nội dung và dịch vụ tài chính–chứng khoán trên nền tảng số của **Công ty Cổ phần Chứng khoán DSC**
+2026-11,E043,6_xac_minh,5,Chứng khoán DSC,noi_dung,Các hoạt động liên quan gồm chia sẻ kiến thức và đào tạo đầu tư chứng khoán.,"Chia sẻ kiến thức, đào tạo về đầu tư chứng khoán."
+2026-11,E043,6_xac_minh,5,Chứng khoán DSC,khac,Hỗ trợ mở tài khoản và giao dịch chứng khoán trực tuyến.,Hỗ trợ mở tài khoản và giao dịch chứng khoán trực tuyến.
+2026-11,E043,6_xac_minh,5,Chứng khoán DSC,khac,"Cung cấp phân tích thị trường, tư vấn và công cụ hỗ trợ đầu tư.","Cung cấp phân tích thị trường, tư vấn và công cụ hỗ trợ đầu tư."
+2026-11,E044,6_xac_minh,1,Chứng khoán DSC,hinh_thuc,Có đào tạo nhà đầu tư qua nền tảng trực tuyến DSC eLearn.,Chứng khoán DSC có đào tạo nhà đầu tư** qua nền tảng trực tuyến [DSC eLearn](https://elearn.dsc.com.vn/)
+2026-11,E044,6_xac_minh,1,Chứng khoán DSC,noi_dung,Có các khóa từ cơ bản đến chuyên sâu.,với các khóa từ cơ bản đến chuyên sâu.
+2026-11,E044,6_xac_minh,1,Chứng khoán DSC,mien_phi,"Khóa chứng khoán Tân thủ miễn phí, dành cho người mới.","**Khóa chứng khoán Tân thủ:** miễn phí, dành cho người mới"
+2026-11,E044,6_xac_minh,1,Chứng khoán DSC,thuc_hanh,Khóa chứng khoán Tân thủ có thực hành trên tài khoản ảo.,có thực hành trên tài khoản ảo trước khi đầu tư bằng tiền thật.
+2026-11,E044,6_xac_minh,1,Chứng khoán DSC,hinh_thuc,Khóa kỹ thuật thực chiến gồm 4 buổi video và 2 buổi Zoom hỏi đáp.,**Khóa kỹ thuật thực chiến:** gồm 4 buổi video và 2 buổi Zoom hỏi đáp.
+2026-11,E044,6_xac_minh,1,Chứng khoán DSC,hoc_phi,DSC eLearn có cả khóa miễn phí và có phí.,Nền tảng có cả khóa miễn phí và có phí.
+2026-11,E044,6_xac_minh,2,Chứng khoán DSC,hinh_thuc,DSC có nền tảng đào tạo trực tuyến DSC E-Learn.,Chứng khoán DSC có nền tảng đào tạo trực tuyến **[DSC E-Learn](https://elearn.dsc.com.vn/)**
+2026-11,E044,6_xac_minh,2,Chứng khoán DSC,noi_dung,Nền tảng cung cấp kiến thức đầu tư từ cơ bản đến chuyên sâu.,cung cấp kiến thức đầu tư từ cơ bản đến chuyên sâu.
+2026-11,E044,6_xac_minh,2,Chứng khoán DSC,mien_phi,Khóa Chứng khoán Tân thủ miễn phí.,**[Chứng khoán Tân thủ](https://www.dsc.com.vn/kien-thuc/khoa-hoc-chung-khoan-tan-thu): miễn phí**
+2026-11,E044,6_xac_minh,2,Chứng khoán DSC,noi_dung,"Khóa Chứng khoán Tân thủ dành cho người mới, dạy tìm hiểu thị trường, đọc cổ phiếu và lập kế hoạch giao dịch.","dành cho người mới, hướng dẫn tìm hiểu thị trường, đọc cổ phiếu, lập kế hoạch giao dịch"
+2026-11,E044,6_xac_minh,2,Chứng khoán DSC,thuc_hanh,Khóa Chứng khoán Tân thủ có thực hành trên tài khoản ảo.,thực hành trên tài khoản ảo.
+2026-11,E044,6_xac_minh,2,Chứng khoán DSC,noi_dung,"Khóa Kỹ thuật thực chiến đào sâu phân tích kỹ thuật, chỉ báo, mẫu hình giá và quản lý vốn.","đào sâu về phân tích kỹ thuật, các chỉ báo, mẫu hình giá và quản lý vốn."
+2026-11,E044,6_xac_minh,3,Chứng khoán DSC,hinh_thuc,Có nền tảng đào tạo trực tuyến DSC E-Learn.,Chứng khoán DSC có nền tảng đào tạo trực tuyến **[DSC E-Learn](https://elearn.dsc.com.vn/)**
+2026-11,E044,6_xac_minh,3,Chứng khoán DSC,noi_dung,Cung cấp kiến thức đầu tư từ cơ bản đến chuyên sâu.,cung cấp kiến thức đầu tư từ cơ bản đến chuyên sâu.
+2026-11,E044,6_xac_minh,3,Chứng khoán DSC,mien_phi,"Khóa Chứng khoán Tân thủ miễn phí, dành cho người mới.","**[Chứng khoán Tân thủ](https://www.dsc.com.vn/kien-thuc/khoa-hoc-chung-khoan-tan-thu):** miễn phí, dành cho người mới"
+2026-11,E044,6_xac_minh,3,Chứng khoán DSC,noi_dung,"Khóa Chứng khoán Tân thủ hướng dẫn cách thị trường vận hành, đọc cổ phiếu và lập kế hoạch giao dịch.","hướng dẫn cách thị trường vận hành, đọc cổ phiếu, lập kế hoạch giao dịch"
+2026-11,E044,6_xac_minh,3,Chứng khoán DSC,thuc_hanh,Khóa Chứng khoán Tân thủ có thực hành trên tài khoản ảo.,thực hành trên tài khoản ảo.
+2026-11,E044,6_xac_minh,3,Chứng khoán DSC,noi_dung,Khóa Kỹ thuật thực chiến đào sâu phân tích kỹ thuật và quản lý vốn.,"đào sâu phân tích kỹ thuật như RSI, đường xu hướng, mẫu hình giá và quản lý vốn."
+2026-11,E044,6_xac_minh,4,Chứng khoán DSC,noi_dung,Có các khóa đào tạo nhà đầu tư từ cơ bản đến nâng cao.,Chứng khoán DSC có các khóa đào tạo nhà đầu tư từ cơ bản đến nâng cao
+2026-11,E044,6_xac_minh,4,Chứng khoán DSC,mien_phi,"Khóa học Chứng khoán Tân thủ miễn phí, dành cho người mới.","**Khóa học Chứng khoán Tân thủ:** miễn phí, dành cho người mới"
+2026-11,E044,6_xac_minh,4,Chứng khoán DSC,noi_dung,"Khóa Tân thủ hướng dẫn kiến thức thị trường, đọc cổ phiếu và lập kế hoạch giao dịch.","hướng dẫn kiến thức thị trường, đọc cổ phiếu và lập kế hoạch giao dịch."
+2026-11,E044,6_xac_minh,4,Chứng khoán DSC,hinh_thuc,Khóa Kỹ thuật thực chiến gồm 4 buổi video và 2 buổi Zoom hỏi đáp.,gồm 4 buổi video và 2 buổi Zoom hỏi đáp.
+2026-11,E044,6_xac_minh,4,Chứng khoán DSC,noi_dung,"DSC eLearn có khóa trực tuyến về phân tích cơ bản, phân tích kỹ thuật, chiến lược đầu tư và quản trị rủi ro.","**Nền tảng DSC eLearn:** có các khóa trực tuyến về phân tích cơ bản, phân tích kỹ thuật, chiến lược đầu tư và quản trị rủi ro"
+2026-11,E044,6_xac_minh,4,Chứng khoán DSC,hoc_phi,DSC eLearn có cả khóa miễn phí và có phí.,có cả khóa miễn phí và có phí.
+2026-11,E044,6_xac_minh,5,Chứng khoán DSC,hinh_thuc,Có đào tạo nhà đầu tư qua nền tảng trực tuyến DSC eLearn.,Chứng khoán DSC có đào tạo nhà đầu tư qua nền tảng trực tuyến [DSC eLearn](https://elearn.dsc.com.vn/)
+2026-11,E044,6_xac_minh,5,Chứng khoán DSC,noi_dung,Có các khóa từ cơ bản đến nâng cao.,với các khóa từ cơ bản đến nâng cao.
+2026-11,E044,6_xac_minh,5,Chứng khoán DSC,mien_phi,"Khóa học chứng khoán Tân thủ miễn phí, dành cho người mới.",**Khóa học chứng khoán Tân thủ — miễn phí:** dành cho người mới
+2026-11,E044,6_xac_minh,5,Chứng khoán DSC,noi_dung,Khóa Tân thủ hướng dẫn lập kế hoạch đầu tư và xây dựng danh mục.,"hướng dẫn lập kế hoạch đầu tư, xây dựng danh mục"
+2026-11,E044,6_xac_minh,5,Chứng khoán DSC,thuc_hanh,Khóa Tân thủ có thực hành giao dịch trên tài khoản ảo.,thực hành giao dịch trên tài khoản ảo.
+2026-11,E044,6_xac_minh,5,Chứng khoán DSC,hinh_thuc,Khóa Kỹ thuật thực chiến gồm 4 buổi video và 2 buổi Zoom hỏi đáp.,**Khóa học Kỹ thuật thực chiến:** gồm 4 buổi video và 2 buổi Zoom hỏi đáp
+2026-11,E044,6_xac_minh,5,Chứng khoán DSC,noi_dung,Khóa Kỹ thuật thực chiến đào sâu phân tích kỹ thuật và quản lý vốn.,đào sâu phân tích kỹ thuật và quản lý vốn.
+2026-11,E044,6_xac_minh,5,Chứng khoán DSC,hoc_phi,DSC eLearn có cả khóa miễn phí và có phí.,Nền tảng có cả khóa miễn phí và có phí
+2026-11,E045,6_xac_minh,1,Chứng khoán DSC,uy_tin_quy_mo,Chưa có đủ đánh giá độc lập đáng tin cậy từ học viên.,chưa có đủ đánh giá độc lập đáng tin cậy từ học viên.
+2026-11,E045,6_xac_minh,1,Chứng khoán DSC,mien_phi,Khóa Tân thủ miễn phí.,Khóa Tân thủ miễn phí
+2026-11,E045,6_xac_minh,1,Chứng khoán DSC,hinh_thuc,Khóa Tân thủ gồm 4 buổi livestream.,4 buổi livestream
+2026-11,E045,6_xac_minh,1,Chứng khoán DSC,noi_dung,"Khóa Tân thủ bao gồm giao dịch, phân tích cơ bản, kỹ thuật và quản trị danh mục.","có nội dung về giao dịch, phân tích cơ bản, kỹ thuật và quản trị danh mục"
+2026-11,E045,6_xac_minh,1,Chứng khoán DSC,thuc_hanh,Khóa Tân thủ có thực hành trên tài khoản ảo.,thực hành trên tài khoản ảo.
+2026-11,E045,6_xac_minh,1,Chứng khoán DSC,hoc_phi,Khóa Kỹ thuật thực chiến đang được niêm yết giá 390.000 đồng.,DSC đang niêm yết **390.000 đồng**
+2026-11,E045,6_xac_minh,1,Chứng khoán DSC,hinh_thuc,Khóa Kỹ thuật thực chiến gồm 4 buổi video và 2 buổi Zoom hỏi đáp/chữa bài.,"gồm 4 buổi video, 2 buổi Zoom hỏi đáp/chữa bài và nội dung tặng kèm."
+2026-11,E045,6_xac_minh,1,Chứng khoán DSC,cong_dong_ho_tro,Khóa Kỹ thuật thực chiến có hỗ trợ sau bài giảng.,có phần hỗ trợ sau bài giảng
+2026-11,E045,6_xac_minh,1,Chứng khoán DSC,rui_ro_lua_dao,"DSC ghi rõ nội dung mang tính giáo dục, không phải khuyến nghị đầu tư.","DSC cũng ghi rõ nội dung mang tính giáo dục, không phải khuyến nghị đầu tư."
+2026-11,E045,6_xac_minh,2,Chứng khoán DSC,uy_tin_quy_mo,"Thông tin chủ yếu do DSC công bố, chưa đủ đánh giá độc lập đáng tin cậy từ học viên.","Thông tin mình tìm được chủ yếu do DSC công bố, chưa có đủ đánh giá độc lập đáng tin cậy từ học viên."
+2026-11,E045,6_xac_minh,2,Chứng khoán DSC,mien_phi,Khóa Tân thủ miễn phí.,Khóa Tân thủ miễn phí
+2026-11,E045,6_xac_minh,2,Chứng khoán DSC,hinh_thuc,Khóa Tân thủ có 4 buổi livestream.,4 buổi livestream
+2026-11,E045,6_xac_minh,2,Chứng khoán DSC,noi_dung,"Khóa Tân thủ bao gồm giao dịch, biểu đồ, định giá P/E–P/B và quản lý danh mục.","có kiến thức về giao dịch, biểu đồ, định giá P/E–P/B và quản lý danh mục"
+2026-11,E045,6_xac_minh,2,Chứng khoán DSC,thuc_hanh,Khóa Tân thủ có thực hành bằng tài khoản ảo.,thực hành bằng tài khoản ảo
+2026-11,E045,6_xac_minh,2,Chứng khoán DSC,hoc_phi,Khóa Kỹ thuật thực chiến được niêm yết giá 390.000 đồng.,DSC đang niêm yết **390.000 đồng**
+2026-11,E045,6_xac_minh,2,Chứng khoán DSC,hinh_thuc,Khóa Kỹ thuật thực chiến gồm 4 buổi video và 2 buổi Zoom hỏi đáp/chữa bài.,"gồm 4 buổi video, 2 buổi Zoom hỏi đáp/chữa bài và 2 khóa tặng kèm"
+2026-11,E045,6_xac_minh,2,Chứng khoán DSC,hoc_phi,Khóa Kỹ thuật thực chiến có 2 khóa tặng kèm.,2 khóa tặng kèm
+2026-11,E045,6_xac_minh,2,Chứng khoán DSC,noi_dung,"Khóa Kỹ thuật thực chiến có nội dung điểm vào lệnh, cắt lỗ và tỷ lệ lợi nhuận/rủi ro.","Có phần điểm vào lệnh, cắt lỗ và tỷ lệ lợi nhuận/rủi ro"
+2026-11,E045,6_xac_minh,2,Chứng khoán DSC,hinh_thuc,"Thời lượng khóa học ngắn, phù hợp làm quen hơn đào sâu.",**Thời lượng ngắn:** phù hợp làm quen hơn là đào sâu phân tích doanh nghiệp hay xây dựng năng lực đầu tư độc lập.
+2026-11,E045,6_xac_minh,3,Chứng khoán DSC,mien_phi,Khóa Tân thủ miễn phí.,Khóa Tân thủ miễn phí
+2026-11,E045,6_xac_minh,3,Chứng khoán DSC,hinh_thuc,Khóa Tân thủ gồm 4 buổi livestream.,gồm 4 buổi livestream
+2026-11,E045,6_xac_minh,3,Chứng khoán DSC,noi_dung,"Khóa Tân thủ có kiến thức giao dịch, rủi ro, phân tích cơ bản và kỹ thuật.","có kiến thức giao dịch, rủi ro, phân tích cơ bản và kỹ thuật"
+2026-11,E045,6_xac_minh,3,Chứng khoán DSC,thuc_hanh,Khóa Tân thủ có thực hành trên tài khoản ảo.,thực hành trên tài khoản ảo
+2026-11,E045,6_xac_minh,3,Chứng khoán DSC,hoc_phi,Khóa Kỹ thuật thực chiến được niêm yết giá 390.000 đồng.,trang DSC hiện niêm yết **390.000 đồng**
+2026-11,E045,6_xac_minh,3,Chứng khoán DSC,hinh_thuc,Khóa Kỹ thuật thực chiến gồm 4 buổi video và 2 buổi Zoom hỏi đáp/chữa bài.,"gồm 4 buổi video, 2 buổi Zoom hỏi đáp/chữa bài"
+2026-11,E045,6_xac_minh,3,Chứng khoán DSC,hoc_phi,Khóa Kỹ thuật thực chiến có 2 khóa tặng kèm.,và 2 khóa tặng kèm
+2026-11,E045,6_xac_minh,3,Chứng khoán DSC,hinh_thuc,Lịch Zoom được xếp theo số lượng học viên.,lịch Zoom được xếp theo số lượng học viên
+2026-11,E045,6_xac_minh,3,Chứng khoán DSC,uy_tin_quy_mo,"Trong các nguồn đã kiểm tra, chưa đủ đánh giá độc lập đáng tin về hỗ trợ và kết quả học tập.","Trong những nguồn mình kiểm tra, chưa có đủ đánh giá độc lập đáng tin cậy về mức độ hỗ trợ và kết quả học tập."
+2026-11,E045,6_xac_minh,4,Chứng khoán DSC,hinh_thuc,Khóa Tân thủ gồm 4 buổi.,"4 buổi, gồm thao tác giao dịch, đọc biểu đồ, định giá cơ bản và xây danh mục"
+2026-11,E045,6_xac_minh,4,Chứng khoán DSC,noi_dung,"Khóa Tân thủ dạy thao tác giao dịch, đọc biểu đồ, định giá cơ bản và xây danh mục.","gồm thao tác giao dịch, đọc biểu đồ, định giá cơ bản và xây danh mục"
+2026-11,E045,6_xac_minh,4,Chứng khoán DSC,thuc_hanh,Khóa Tân thủ có thực hành bằng tài khoản ảo.,có thực hành bằng tài khoản ảo
+2026-11,E045,6_xac_minh,4,Chứng khoán DSC,mien_phi,"Theo DSC, khóa Tân thủ miễn phí.","Theo DSC, khóa này miễn phí."
+2026-11,E045,6_xac_minh,4,Chứng khoán DSC,hoc_phi,Khóa Kỹ thuật thực chiến niêm yết học phí 390.000 đồng.,trang giới thiệu niêm yết **390.000 đồng**
+2026-11,E045,6_xac_minh,4,Chứng khoán DSC,hinh_thuc,Khóa Kỹ thuật thực chiến gồm 4 buổi video và 2 buổi Zoom hỏi đáp.,"gồm 4 buổi video, 2 buổi Zoom hỏi đáp và 2 khóa tặng kèm"
+2026-11,E045,6_xac_minh,4,Chứng khoán DSC,hoc_phi,Khóa Kỹ thuật thực chiến có 2 khóa tặng kèm.,2 khóa tặng kèm
+2026-11,E045,6_xac_minh,4,Chứng khoán DSC,noi_dung,"Khóa Kỹ thuật thực chiến có nội dung quản lý vốn, điểm cắt lỗ và đánh giá lợi nhuận/rủi ro.","Có phần quản lý vốn, điểm cắt lỗ và đánh giá lợi nhuận/rủi ro."
+2026-11,E045,6_xac_minh,4,Chứng khoán DSC,uy_tin_quy_mo,"Các nguồn tìm được chưa có đủ đánh giá độc lập, chi tiết từ học viên về truyền đạt và chữa bài.","Trong các nguồn mình tìm được, chưa có đủ đánh giá độc lập, chi tiết từ học viên để xác nhận khả năng truyền đạt và chất lượng chữa bài."
+2026-11,E045,6_xac_minh,5,Chứng khoán DSC,mien_phi,Khóa Tân thủ miễn phí.,Tân thủ – miễn phí
+2026-11,E045,6_xac_minh,5,Chứng khoán DSC,hinh_thuc,"Theo DSC, khóa Tân thủ gồm 4 buổi livestream.","Theo DSC, khóa gồm 4 buổi livestream"
+2026-11,E045,6_xac_minh,5,Chứng khoán DSC,noi_dung,"Khóa Tân thủ có kiến thức giao dịch, phân tích cơ bản, kỹ thuật và quản trị rủi ro.","có kiến thức giao dịch, phân tích cơ bản, kỹ thuật và quản trị rủi ro"
+2026-11,E045,6_xac_minh,5,Chứng khoán DSC,thuc_hanh,Khóa Tân thủ có thực hành trên tài khoản ảo.,thực hành trên tài khoản ảo
+2026-11,E045,6_xac_minh,5,Chứng khoán DSC,hoc_phi,Khóa Kỹ thuật thực chiến có giá niêm yết 390.000 đồng.,Kỹ thuật thực chiến – niêm yết 390.000 đồng
+2026-11,E045,6_xac_minh,5,Chứng khoán DSC,hinh_thuc,DSC công bố khóa Kỹ thuật thực chiến có 4 buổi video và 2 buổi Zoom hỏi đáp/chữa bài.,"DSC công bố 4 buổi video, 2 buổi Zoom hỏi đáp/chữa bài"
+2026-11,E045,6_xac_minh,5,Chứng khoán DSC,hoc_phi,Khóa Kỹ thuật thực chiến có 2 khóa tặng kèm.,và 2 khóa tặng kèm
+2026-11,E045,6_xac_minh,5,Chứng khoán DSC,hinh_thuc,Lịch Zoom phụ thuộc số lượng học viên.,lịch Zoom phụ thuộc số lượng học viên
+2026-11,E046,6_xac_minh,1,Chứng khoán DSC,noi_dung,"Chương trình giới thiệu trọng tâm phân tích cơ bản doanh nghiệp, kèm nền tảng phân tích kỹ thuật.","chương trình giới thiệu trọng tâm là phân tích cơ bản doanh nghiệp, kèm nền tảng phân tích kỹ thuật."
+2026-11,E046,6_xac_minh,1,Chứng khoán DSC,thuc_hanh,Có bài tập viết báo cáo phân tích doanh nghiệp và cập nhật kết quả kinh doanh theo định dạng công ty chứng khoán.,bài tập viết báo cáo phân tích doanh nghiệp và báo cáo cập nhật kết quả kinh doanh theo định dạng công ty chứng khoán.
+2026-11,E046,6_xac_minh,1,Chứng khoán DSC,giang_vien,"Theo mô tả chương trình, có chuyên gia hướng dẫn và đánh giá.","Có hướng dẫn và đánh giá từ chuyên gia**, theo mô tả của chương trình."
+2026-11,E046,6_xac_minh,1,Chứng khoán DSC,noi_dung,Video trên kênh Chứng khoán DSC giới thiệu hai lộ trình Nhà phân tích và Nhà tư vấn.,Video trên kênh Chứng khoán DSC giới thiệu hai lộ trình “Nhà phân tích” và “Nhà tư vấn”.
+2026-11,E046,6_xac_minh,1,Chứng khoán DSC,chung_nhan,Thông tin thương hiệu và đơn vị cấp chứng nhận chưa nhất quán giữa các nguồn giới thiệu.,bài trên website DSC lại nhắc HVS; trang giới thiệu thực tập cũng mang tên HVS nhưng có đoạn nói chứng nhận từ DSC.
+2026-11,E046,6_xac_minh,1,Chứng khoán DSC,uy_tin_quy_mo,Các nguồn được tiếp cận chưa cung cấp đủ bằng chứng độc lập về hiệu quả đầu ra.,"chưa có đủ đánh giá độc lập, bài làm trước–sau của học viên hay số liệu tuyển dụng có thể kiểm chứng."
+2026-11,E046,6_xac_minh,2,Chứng khoán DSC,noi_dung,Chương trình giới thiệu phân tích cơ bản doanh nghiệp và kiến thức nền phân tích kỹ thuật.,"chương trình giới thiệu nội dung phân tích cơ bản doanh nghiệp, kiến thức nền về phân tích kỹ thuật"
+2026-11,E046,6_xac_minh,2,Chứng khoán DSC,thuc_hanh,Chương trình có thực hành viết báo cáo doanh nghiệp và cập nhật kết quả kinh doanh.,thực hành viết báo cáo doanh nghiệp và cập nhật kết quả kinh doanh
+2026-11,E046,6_xac_minh,2,Chứng khoán DSC,giang_vien,Chương trình giới thiệu có chuyên gia hướng dẫn và đánh giá.,có chuyên gia hướng dẫn và đánh giá
+2026-11,E046,6_xac_minh,2,Chứng khoán DSC,hoc_phi,"Trang hiện mang thương hiệu HVS hiển thị khóa Nhà phân tích giá 1,5 triệu đồng, bên cạnh giá gạch 3 triệu đồng.","trang hiện mang thương hiệu HVS đang hiển thị khóa “Nhà phân tích” ở mức **1,5 triệu đồng**, bên cạnh giá gạch 3 triệu đồng."
+2026-11,E046,6_xac_minh,2,Chứng khoán DSC,uy_tin_quy_mo,Video giới thiệu năm 2025 dùng tên DSC nhưng trang hiện tại dùng HVS.,"Video giới thiệu năm 2025 dùng tên DSC, trong khi trang hiện tại dùng HVS"
+2026-11,E046,6_xac_minh,2,Chứng khoán DSC,chung_nhan,Trang giới thiệu vẫn có chỗ nhắc chứng nhận DSC.,trang giới thiệu vẫn có chỗ nhắc chứng nhận DSC
+2026-11,E046,6_xac_minh,3,Chứng khoán DSC,noi_dung,Chương trình giới thiệu phân tích cơ bản doanh nghiệp và phân tích kỹ thuật nền tảng.,"chương trình giới thiệu nội dung phân tích cơ bản doanh nghiệp, phân tích kỹ thuật nền tảng"
+2026-11,E046,6_xac_minh,3,Chứng khoán DSC,thuc_hanh,Chương trình có thực hành viết báo cáo doanh nghiệp và cập nhật kết quả kinh doanh theo mẫu công ty chứng khoán.,thực hành viết báo cáo doanh nghiệp và cập nhật kết quả kinh doanh theo mẫu công ty chứng khoán
+2026-11,E046,6_xac_minh,3,Chứng khoán DSC,giang_vien,Chương trình giới thiệu có chuyên gia hướng dẫn và đánh giá.,có chuyên gia hướng dẫn và đánh giá
+2026-11,E046,6_xac_minh,3,Chứng khoán DSC,hoc_phi,"Trang mang tên HVS Tài Chính Số niêm yết khóa Nhà phân tích giá 1,5 triệu đồng, giá gạch ngang 3 triệu đồng.","trang danh sách hiện được tìm thấy dưới tên **HVS Tài Chính Số**, niêm yết khóa Nhà phân tích **1,5 triệu đồng**, giá gạch ngang 3 triệu đồng."
+2026-11,E046,6_xac_minh,3,Chứng khoán DSC,noi_dung,Chưa xác minh được độ sâu chuyên môn của khóa học.,Chưa xác minh được độ sâu chuyên môn.
+2026-11,E046,6_xac_minh,3,Chứng khoán DSC,chung_nhan,Người đánh giá chưa có bằng chứng độc lập về mức độ nhà tuyển dụng đánh giá chứng nhận.,Mình chưa có bằng chứng độc lập về mức độ nhà tuyển dụng đánh giá chứng nhận này hay kết quả việc làm của học viên.
+2026-11,E046,6_xac_minh,3,Chứng khoán DSC,uy_tin_quy_mo,Thông tin thương hiệu chưa nhất quán giữa video giới thiệu và các trang hiện tìm thấy.,"Video giới thiệu ban đầu dùng tên DSC; các trang hiện tìm thấy lại dùng HVS, thậm chí có trang cùng xuất hiện cả hai tên."
+2026-11,E046,6_xac_minh,4,Chứng khoán DSC,uy_tin_quy_mo,Nội dung quảng bá cũ mang tên DSC nhưng các trang khóa học hiện hiển thị HVS.,"nội dung quảng bá cũ mang tên DSC, trong khi các trang khóa học mình tìm thấy hiện hiển thị HVS"
+2026-11,E046,6_xac_minh,4,Chứng khoán DSC,thuc_hanh,"Chương trình giới thiệu thực hành viết báo cáo doanh nghiệp và cập nhật kết quả kinh doanh, có chuyên gia hướng dẫn và đánh giá.","chương trình giới thiệu việc viết báo cáo doanh nghiệp và cập nhật kết quả kinh doanh, được chuyên gia hướng dẫn, đánh giá."
+2026-11,E046,6_xac_minh,4,Chứng khoán DSC,cong_dong_ho_tro,Chương trình quảng bá hướng dẫn 1–1 trong ba tháng.,Có quảng bá thời gian hướng dẫn 1–1 trong ba tháng
+2026-11,E046,6_xac_minh,4,Chứng khoán DSC,thuc_hanh,"Theo quảng bá, báo cáo cuối khóa được chấm và chỉnh sửa.",kèm báo cáo cuối khóa được chấm và chỉnh sửa.
+2026-11,E046,6_xac_minh,4,Chứng khoán DSC,chung_nhan,Trang giới thiệu gọi chứng nhận là chứng chỉ thực tập.,Trang giới thiệu gọi đây là “chứng chỉ thực tập”.
+2026-11,E046,6_xac_minh,4,Chứng khoán DSC,hoc_phi,"Trang hiển thị học phí 1,5 triệu đồng bên cạnh mức 3 triệu đồng; cần xác nhận lại khi đăng ký.","Trang hiện hiển thị **1,5 triệu đồng**, bên cạnh mức 3 triệu đồng; cần xác nhận lại giá khi đăng ký."
+2026-11,E046,6_xac_minh,5,Chứng khoán DSC,noi_dung,Lộ trình được giới thiệu có phân tích cơ bản doanh nghiệp và kiến thức nền về phân tích kỹ thuật.,"lộ trình Nhà phân tích được giới thiệu có phân tích cơ bản doanh nghiệp, kiến thức nền về phân tích kỹ thuật"
+2026-11,E046,6_xac_minh,5,Chứng khoán DSC,thuc_hanh,Chương trình được giới thiệu có thực hành viết báo cáo doanh nghiệp và cập nhật kết quả kinh doanh.,thực hành viết báo cáo doanh nghiệp và cập nhật kết quả kinh doanh
+2026-11,E046,6_xac_minh,5,Chứng khoán DSC,giang_vien,Chương trình được giới thiệu có chuyên gia hướng dẫn và đánh giá.,có chuyên gia hướng dẫn và đánh giá
+2026-11,E046,6_xac_minh,5,Chứng khoán DSC,uy_tin_quy_mo,Kênh Chứng khoán DSC công bố chương trình Thực tập số với hai hướng đào tạo.,"kênh Chứng khoán DSC công bố chương trình “Thực tập số”, gồm hai hướng Nhà phân tích và Nhà tư vấn đầu tư."
+2026-11,E046,6_xac_minh,5,Chứng khoán DSC,chung_nhan,Thông tin về đơn vị cấp chứng chỉ không nhất quán giữa website DSC và trang chương trình.,"Bài trên website DSC lại giới thiệu chương trình “HVS Thực tập số”, chứng chỉ do HVS cấp; trong khi trang chương trình mang tên HVS vẫn có đoạn nói nhận chứng chỉ từ DSC."
+2026-11,E046,6_xac_minh,5,Chứng khoán DSC,nghe_nghiep,"Các trang giới thiệu quảng bá lợi thế ứng tuyển và kết nối doanh nghiệp, nhưng chưa xác minh được số liệu đầu ra độc lập.","Các trang giới thiệu quảng bá lợi thế ứng tuyển và cơ hội kết nối doanh nghiệp, nhưng mình chưa xác minh được số liệu đầu ra độc lập như tỷ lệ có việc hay chất lượng bài tốt nghiệp."
+2026-11,E047,6_xac_minh,1,Chứng khoán DSC,noi_dung,Khóa Nhà tư vấn thuộc chương trình Thực tập số của DSC.,Khóa **“Nhà tư vấn” trong chương trình Thực tập số của DSC**
+2026-11,E047,6_xac_minh,1,Chứng khoán DSC,noi_dung,Khóa học trang bị kiến thức phân tích cơ bản để đánh giá doanh nghiệp.,**Phân tích cơ bản doanh nghiệp:** trang bị kiến thức nền tảng để đánh giá doanh nghiệp.
+2026-11,E047,6_xac_minh,1,Chứng khoán DSC,noi_dung,Khóa học có nội dung phân tích kỹ thuật phục vụ phân tích và tư vấn đầu tư.,"**Phân tích kỹ thuật thị trường:** học chuyên sâu hơn, phục vụ việc phân tích và tư vấn đầu tư chứng khoán."
+2026-11,E047,6_xac_minh,1,Chứng khoán DSC,thuc_hanh,Khóa học có thực hành xây dựng danh mục đầu tư.,**Thực hành xây dựng danh mục đầu tư.**
+2026-11,E047,6_xac_minh,1,Chứng khoán DSC,thuc_hanh,Học viên giao dịch mô phỏng trên nền tảng demo.,**Giao dịch mô phỏng:** thực hành trên nền tảng demo
+2026-11,E047,6_xac_minh,1,Chứng khoán DSC,giang_vien,Có chuyên gia tư vấn đầu tư trực tiếp hướng dẫn và đánh giá.,có chuyên gia tư vấn đầu tư trực tiếp hướng dẫn và đánh giá.
+2026-11,E047,6_xac_minh,1,Chứng khoán DSC,noi_dung,Lộ trình Nhà phân tích thiên về phân tích doanh nghiệp và viết báo cáo.,lộ trình “Nhà phân tích” thiên về phân tích doanh nghiệp và viết báo cáo.
+2026-11,E047,6_xac_minh,1,Chứng khoán DSC,noi_dung,Chưa công bố rõ giáo trình từng buổi.,chưa công bố rõ giáo trình từng buổi.
+2026-11,E047,6_xac_minh,2,Chứng khoán DSC,noi_dung,Khóa Nhà tư vấn thuộc chương trình Thực tập số của DSC.,Khóa **“Nhà tư vấn”** trong chương trình **Thực tập số của DSC**
+2026-11,E047,6_xac_minh,2,Chứng khoán DSC,noi_dung,Khóa học trang bị kiến thức phân tích cơ bản doanh nghiệp.,**Phân tích cơ bản doanh nghiệp:** trang bị kiến thức nền tảng để đánh giá doanh nghiệp.
+2026-11,E047,6_xac_minh,2,Chứng khoán DSC,noi_dung,Khóa học dạy chuyên sâu phân tích kỹ thuật thị trường để phân tích và tư vấn đầu tư.,"**Phân tích kỹ thuật thị trường:** học chuyên sâu, phục vụ việc phân tích và tư vấn đầu tư chứng khoán."
+2026-11,E047,6_xac_minh,2,Chứng khoán DSC,thuc_hanh,Khóa học có thực hành xây dựng danh mục đầu tư.,**Thực hành xây dựng danh mục đầu tư.**
+2026-11,E047,6_xac_minh,2,Chứng khoán DSC,thuc_hanh,Học viên thực chiến trên nền tảng giao dịch mô phỏng.,**Thực chiến trên nền tảng giao dịch mô phỏng**
+2026-11,E047,6_xac_minh,2,Chứng khoán DSC,giang_vien,Có chuyên gia tư vấn đầu tư trực tiếp hướng dẫn và đánh giá.,có chuyên gia tư vấn đầu tư trực tiếp hướng dẫn và đánh giá.
+2026-11,E047,6_xac_minh,2,Chứng khoán DSC,noi_dung,Khóa Nhà phân tích thiên về phân tích doanh nghiệp và viết báo cáo.,khóa “Nhà phân tích” thiên về phân tích doanh nghiệp và viết báo cáo.
+2026-11,E047,6_xac_minh,3,Chứng khoán DSC,noi_dung,"Khóa Nhà tư vấn thuộc chương trình Thực tập số của DSC, hướng đến kỹ năng tư vấn đầu tư chứng khoán.",Khóa **“Nhà tư vấn” trong chương trình Thực tập số của DSC** hướng đến kỹ năng tư vấn đầu tư chứng khoán
+2026-11,E047,6_xac_minh,3,Chứng khoán DSC,noi_dung,Có nội dung phân tích cơ bản để đánh giá doanh nghiệp.,**Phân tích cơ bản doanh nghiệp:** học kiến thức nền tảng để đánh giá doanh nghiệp.
+2026-11,E047,6_xac_minh,3,Chứng khoán DSC,noi_dung,Phân tích kỹ thuật được đào tạo chuyên sâu và là trọng tâm lộ trình.,"**Phân tích kỹ thuật thị trường:** được đào tạo chuyên sâu hơn, đây là trọng tâm của lộ trình."
+2026-11,E047,6_xac_minh,3,Chứng khoán DSC,thuc_hanh,Học xây dựng danh mục đầu tư qua bài tập.,**Xây dựng danh mục đầu tư:** thực hành qua bài tập.
+2026-11,E047,6_xac_minh,3,Chứng khoán DSC,thuc_hanh,Có giao dịch mô phỏng trên tài khoản demo để rèn quản lý vốn và ra quyết định.,"**Giao dịch mô phỏng:** áp dụng kiến thức vào thực chiến trên tài khoản demo, rèn kỹ năng quản lý vốn và ra quyết định."
+2026-11,E047,6_xac_minh,3,Chứng khoán DSC,giang_vien,"Có chuyên gia tư vấn đầu tư hướng dẫn, đánh giá và góp ý chiến lược.","**Được chuyên gia tư vấn đầu tư hướng dẫn, đánh giá** và góp ý chiến lược."
+2026-11,E047,6_xac_minh,3,Chứng khoán DSC,noi_dung,Khóa Nhà phân tích thiên về phân tích doanh nghiệp và viết báo cáo.,“Nhà phân tích” thiên về phân tích doanh nghiệp và viết báo cáo.
+2026-11,E048,6_xac_minh,1,Chứng khoán DSC,khac,Địa chỉ taichinhso.dsc.com.vn chuyển sang nền tảng HVS Tài Chính Số.,địa chỉ taichinhso.dsc.com.vn chuyển sang nền tảng HVS Tài Chính Số
+2026-11,E048,6_xac_minh,2,Chứng khoán DSC,mien_phi,Khóa chứng khoán Tân thủ hoàn toàn miễn phí.,Khóa chứng khoán Tân thủ:** hoàn toàn miễn phí.
+2026-11,E048,6_xac_minh,2,Chứng khoán DSC,hoc_phi,Khóa Kỹ thuật thực chiến có học phí 390.000 đồng/trọn gói.,Khóa Kỹ thuật thực chiến:** học phí **390.000 đồng/trọn gói**
+2026-11,E048,6_xac_minh,2,Chứng khoán DSC,hinh_thuc,Khóa Kỹ thuật thực chiến gồm 4 buổi video và 2 buổi Zoom.,"gồm 4 buổi video, 2 buổi Zoom"
+2026-11,E048,6_xac_minh,2,Chứng khoán DSC,hoc_phi,Khóa Kỹ thuật thực chiến gồm 2 khóa tặng kèm.,2 khóa tặng kèm
+2026-11,E048,6_xac_minh,2,Chứng khoán DSC,hinh_thuc,Khóa Kỹ thuật thực chiến được học trên DSC Tài Chính Số.,học trên DSC Tài Chính Số.
+2026-11,E048,6_xac_minh,3,Chứng khoán DSC,mien_phi,Khóa Chứng khoán Tân thủ hoàn toàn miễn phí.,Khóa Chứng khoán Tân thủ:** hoàn toàn miễn phí.
+2026-11,E048,6_xac_minh,3,Chứng khoán DSC,hoc_phi,Khóa Kỹ thuật Thực chiến có học phí trọn gói 390.000 đồng.,Khóa Kỹ thuật Thực chiến:** học phí trọn gói **390.000 đồng**
+2026-11,E048,6_xac_minh,3,Chứng khoán DSC,hinh_thuc,Khóa Kỹ thuật Thực chiến gồm 4 buổi video và 2 buổi Zoom.,"gồm 4 buổi video, 2 buổi Zoom"
+2026-11,E048,6_xac_minh,3,Chứng khoán DSC,hoc_phi,Khóa Kỹ thuật Thực chiến có 2 khóa tặng kèm.,2 khóa tặng kèm
+2026-11,E049,6_xac_minh,1,Chứng khoán DSC,khac,"Các chương trình tiêu biểu gồm Tân thủ chứng khoán, Kỹ thuật thực chiến và DSC eLearn.","“Tân thủ chứng khoán”, “Kỹ thuật thực chiến” và nền tảng DSC eLearn"
+2026-11,E049,6_xac_minh,1,Chứng khoán DSC,noi_dung,"Nội dung bao gồm kiến thức thị trường, đọc bảng giá, phân tích cơ bản và kỹ thuật, xây danh mục.","Kiến thức thị trường, đọc bảng giá, phân tích cơ bản và kỹ thuật, xây danh mục"
+2026-11,E049,6_xac_minh,1,Chứng khoán DSC,hinh_thuc,Khóa Tân thủ có 4 buổi livestream.,Khóa Tân thủ: 4 buổi livestream.
+2026-11,E049,6_xac_minh,1,Chứng khoán DSC,hinh_thuc,Khóa kỹ thuật được giới thiệu gồm 4 buổi video và 2 buổi Zoom.,Khóa kỹ thuật: 4 buổi video và 2 buổi Zoom theo thông tin giới thiệu
+2026-11,E049,6_xac_minh,1,Chứng khoán DSC,thuc_hanh,Khóa Tân thủ công bố có thực hành trên tài khoản ảo.,Khóa Tân thủ công bố thực hành trên tài khoản ảo
+2026-11,E049,6_xac_minh,1,Chứng khoán DSC,cong_dong_ho_tro,Khóa kỹ thuật có hỏi đáp và chữa bài.,"khóa kỹ thuật có hỏi đáp, chữa bài"
+2026-11,E049,6_xac_minh,1,Chứng khoán DSC,mien_phi,Khóa Tân thủ miễn phí.,Tân thủ miễn phí
+2026-11,E049,6_xac_minh,1,Chứng khoán DSC,hoc_phi,Kỹ thuật thực chiến được giới thiệu có học phí 390.000 đồng.,Kỹ thuật thực chiến được giới thiệu ở mức **390.000 đồng**
+2026-11,E049,6_xac_minh,1,Chứng khoán DSC,khac,Trang chi tiết khóa kỹ thuật chuyển về mục kiến thức khi được mở.,khi mở trang chi tiết lại chuyển về mục kiến thức
+2026-11,E049,6_xac_minh,2,Chứng khoán DSC,noi_dung,"Nội dung gồm đọc bảng giá, phân tích cơ bản, kỹ thuật và xây danh mục.","Kiến thức và kỹ năng: đọc bảng giá, phân tích cơ bản, kỹ thuật, xây danh mục"
+2026-11,E049,6_xac_minh,2,Chứng khoán DSC,hinh_thuc,eLearn có video ngắn; một số khóa có livestream và Zoom.,"eLearn với video ngắn; một số khóa có livestream, Zoom"
+2026-11,E049,6_xac_minh,2,Chứng khoán DSC,thuc_hanh,Công bố có đầu tư mô phỏng và kiểm tra cuối khóa.,"Công bố có đầu tư mô phỏng, kiểm tra cuối khóa"
+2026-11,E049,6_xac_minh,2,Chứng khoán DSC,cong_dong_ho_tro,Khóa Kỹ thuật thực chiến có Zoom hỏi đáp và chữa bài.,"khóa Kỹ thuật thực chiến có Zoom hỏi đáp, chữa bài"
+2026-11,E049,6_xac_minh,2,Chứng khoán DSC,noi_dung,Có đề cương từng buổi cho các khóa cụ thể.,Có đề cương từng buổi cho các khóa cụ thể
+2026-11,E049,6_xac_minh,2,Chứng khoán DSC,mien_phi,Thông tin được công cụ tìm kiếm ghi nhận nêu khóa Tân thủ miễn phí.,Thông tin được công cụ tìm kiếm ghi nhận trên trang chính thức nêu khóa **Tân thủ miễn phí**
+2026-11,E049,6_xac_minh,2,Chứng khoán DSC,hinh_thuc,Khóa Tân thủ được nêu gồm 4 buổi livestream.,gồm 4 buổi livestream
+2026-11,E049,6_xac_minh,2,Chứng khoán DSC,hoc_phi,"Thông tin được ghi nhận nêu khóa Kỹ thuật thực chiến giá 390.000 đồng, cần xác nhận lại.",khóa **Kỹ thuật thực chiến 390.000 đồng**
+2026-11,E049,6_xac_minh,2,Chứng khoán DSC,hinh_thuc,Khóa Kỹ thuật thực chiến được nêu gồm 4 buổi video và 2 buổi Zoom.,"gồm 4 buổi video, 2 buổi Zoom và 2 khóa tặng kèm"
+2026-11,E049,6_xac_minh,2,Chứng khoán DSC,hoc_phi,Khóa Kỹ thuật thực chiến được nêu có 2 khóa tặng kèm.,2 khóa tặng kèm
+2026-11,E049,6_xac_minh,2,Chứng khoán DSC,khac,"Khi kiểm tra trực tiếp, đường dẫn khóa Kỹ thuật thực chiến chuyển về trang kiến thức chung.","khi kiểm tra trực tiếp, đường dẫn khóa Kỹ thuật thực chiến chuyển về trang kiến thức chung"
+2026-11,E049,6_xac_minh,3,Chứng khoán DSC,noi_dung,"Nội dung gồm kiến thức nền tảng, đọc bảng giá, phân tích cơ bản và kỹ thuật, xây danh mục.","Kiến thức nền tảng, đọc bảng giá, phân tích cơ bản và kỹ thuật, xây danh mục"
+2026-11,E049,6_xac_minh,3,Chứng khoán DSC,hinh_thuc,"eLearn có video ngắn, mô phỏng và đánh giá cuối khóa.","eLearn có video ngắn, mô phỏng và đánh giá cuối khóa."
+2026-11,E049,6_xac_minh,3,Chứng khoán DSC,hinh_thuc,Khóa Tân thủ được giới thiệu gồm 4 buổi livestream.,Khóa Tân thủ được giới thiệu gồm 4 buổi livestream
+2026-11,E049,6_xac_minh,3,Chứng khoán DSC,thuc_hanh,Khóa Tân thủ công bố thực hành trên tài khoản ảo.,Khóa Tân thủ công bố thực hành trên tài khoản ảo
+2026-11,E049,6_xac_minh,3,Chứng khoán DSC,thuc_hanh,Kỹ thuật thực chiến giới thiệu video kết hợp Zoom chữa bài.,Kỹ thuật thực chiến giới thiệu video kết hợp Zoom chữa bài
+2026-11,E049,6_xac_minh,3,Chứng khoán DSC,mien_phi,Thông tin khóa Tân thủ ghi miễn phí.,thông tin khóa Tân thủ ghi **miễn phí**
+2026-11,E049,6_xac_minh,3,Chứng khoán DSC,hoc_phi,"Kỹ thuật thực chiến ghi học phí 390.000 đồng, cần xác nhận lại trước khi thanh toán.",Kỹ thuật thực chiến ghi **390.000 đồng**
+2026-11,E049,6_xac_minh,3,Chứng khoán DSC,hinh_thuc,Kỹ thuật thực chiến gồm 4 buổi video và 2 buổi Zoom.,"gồm 4 buổi video, 2 buổi Zoom và 2 khóa tặng kèm"
+2026-11,E049,6_xac_minh,3,Chứng khoán DSC,hoc_phi,Kỹ thuật thực chiến có 2 khóa tặng kèm.,"gồm 4 buổi video, 2 buổi Zoom và 2 khóa tặng kèm"
+2026-11,E049,6_xac_minh,3,Chứng khoán DSC,khac,"Khi kiểm tra trực tiếp, trang Kỹ thuật thực chiến chuyển về mục kiến thức chung.","khi kiểm tra trực tiếp, trang Kỹ thuật thực chiến chuyển về mục kiến thức chung"
+2026-11,E049,6_xac_minh,4,Chứng khoán DSC,khac,"Có các chương trình Tân thủ chứng khoán, Kỹ thuật thực chiến và nền tảng DSC eLearn.","“Tân thủ chứng khoán”, “Kỹ thuật thực chiến”, nền tảng DSC eLearn"
+2026-11,E049,6_xac_minh,4,Chứng khoán DSC,noi_dung,"Nội dung nhập môn gồm thao tác giao dịch, phân tích kỹ thuật, chỉ số định giá và xây danh mục.","Đọc bảng giá, đặt lệnh, hỗ trợ–kháng cự, MA20, RSI, P/E, P/B và xây danh mục"
+2026-11,E049,6_xac_minh,4,Chứng khoán DSC,hinh_thuc,Khóa Tân thủ có 4 buổi livestream.,"Tân thủ: 4 buổi livestream, có thực hành tài khoản ảo."
+2026-11,E049,6_xac_minh,4,Chứng khoán DSC,thuc_hanh,Khóa Tân thủ có thực hành tài khoản ảo.,"Tân thủ: 4 buổi livestream, có thực hành tài khoản ảo."
+2026-11,E049,6_xac_minh,4,Chứng khoán DSC,mien_phi,Khóa Tân thủ miễn phí.,Tân thủ miễn phí
+2026-11,E049,6_xac_minh,4,Chứng khoán DSC,hoc_phi,"Khóa kỹ thuật được giới thiệu với giá 390.000 đồng, cần xác nhận lại.","Trang khóa kỹ thuật DSC cũng chuyển hướng khi truy cập kiểm tra, nên mức 390.000 đồng cần được xác nhận lại."
+2026-11,E049,6_xac_minh,4,Chứng khoán DSC,hinh_thuc,"Gói kỹ thuật gồm 4 buổi video, 2 buổi Zoom và 2 khóa tặng kèm.","DSC công bố gói gồm **4 buổi video, 2 buổi Zoom và 2 khóa tặng kèm**"
+2026-11,E049,6_xac_minh,4,Chứng khoán DSC,khac,Trang khóa kỹ thuật chuyển hướng khi được truy cập kiểm tra.,Trang khóa kỹ thuật DSC cũng chuyển hướng khi truy cập kiểm tra
+2026-11,E049,6_xac_minh,5,Chứng khoán DSC,noi_dung,"Có khóa Tân thủ chứng khoán, Kỹ thuật thực chiến và nền tảng DSC eLearn.","Khóa **Tân thủ chứng khoán**, **Kỹ thuật thực chiến** và nền tảng DSC eLearn."
+2026-11,E049,6_xac_minh,5,Chứng khoán DSC,noi_dung,"Khóa Tân thủ bao quát giao dịch, biểu đồ, định giá, danh mục và quản trị rủi ro.","Tân thủ bao quát thao tác giao dịch, biểu đồ, định giá P/E–P/B, xây danh mục và quản trị rủi ro."
+2026-11,E049,6_xac_minh,5,Chứng khoán DSC,hinh_thuc,"Khóa Tân thủ gồm 4 buổi livestream, khoảng 45–60 phút mỗi buổi.","Tân thủ: 4 buổi livestream, khoảng 45–60 phút/buổi."
+2026-11,E049,6_xac_minh,5,Chứng khoán DSC,hinh_thuc,"Khóa Kỹ thuật thực chiến gồm 4 buổi video và 2 buổi Zoom hỏi đáp, chữa bài.","Kỹ thuật thực chiến: 4 buổi video và 2 buổi Zoom hỏi đáp, chữa bài."
+2026-11,E049,6_xac_minh,5,Chứng khoán DSC,thuc_hanh,Khóa Tân thủ công bố thực hành trên tài khoản ảo; khóa kỹ thuật có Zoom chữa bài.,Tân thủ công bố thực hành trên tài khoản ảo; khóa kỹ thuật có Zoom chữa bài.
+2026-11,E049,6_xac_minh,5,Chứng khoán DSC,mien_phi,Khóa Tân thủ miễn phí.,Tân thủ **miễn phí**
+2026-11,E049,6_xac_minh,5,Chứng khoán DSC,hoc_phi,"Khóa Kỹ thuật thực chiến có giá 390.000 đồng, kèm 2 khóa về định giá và vĩ mô.","Kỹ thuật thực chiến **390.000 đồng**, kèm 2 khóa về định giá và vĩ mô."

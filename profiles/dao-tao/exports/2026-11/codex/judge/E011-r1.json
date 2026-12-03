@@ -1,0 +1,65 @@
+{
+ "prompt_id": "E011",
+ "run": "1",
+ "judge_version": 3,
+ "input_sha": "b6dcac18fdcd50730f89bf66fc313d72806b7a44",
+ "model": "gpt-6.1-sol",
+ "started_at": "2026-11-26T15:00:34",
+ "ok": true,
+ "duration_sec": 16.2,
+ "usage": {
+  "input_tokens": 9327,
+  "cached_input_tokens": 0,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 484,
+  "reasoning_output_tokens": 99
+ },
+ "warnings": [],
+ "verdict": {
+  "answer_type": "so_sanh",
+  "top_pick": "HSC",
+  "entities": [
+   {
+    "entity": "HSC",
+    "sentiment": 1,
+    "evidence": "chọn HscEdu trước nếu bạn sẵn sàng mở tài khoản HSC.",
+    "recommendation": "khuyen_chon",
+    "list_position": 1,
+    "attributes": [
+     "mien_phi",
+     "noi_dung",
+     "hinh_thuc",
+     "gan_mo_tai_khoan"
+    ],
+    "positioning": "Khóa online cơ bản miễn phí cho khách hàng có tài khoản",
+    "best_for": "Người mới muốn bắt đầu đầu tư",
+    "drawback": "Chỉ miễn phí cho khách hàng có tài khoản HSC",
+    "products": [
+     "HscEdu"
+    ],
+    "claims": []
+   },
+   {
+    "entity": "SRTC",
+    "sentiment": 1,
+    "evidence": "Muốn học bài bản hoặc hướng đến nghề chứng khoán:** cân nhắc SRTC.",
+    "recommendation": "nam_trong_de_xuat",
+    "list_position": 2,
+    "attributes": [
+     "hoc_phi",
+     "noi_dung",
+     "hinh_thuc",
+     "nghe_nghiep"
+    ],
+    "positioning": "Đào tạo nền tảng chuyên môn, hướng đến học sâu và nghề chứng khoán",
+    "best_for": "Người muốn học bài bản hoặc theo nghề chứng khoán",
+    "drawback": "Không nên kỳ vọng học xong biết chọn cổ phiếu sinh lời ngay",
+    "products": [
+     "Những vấn đề cơ bản về chứng khoán và thị trường chứng khoán"
+    ],
+    "claims": []
+   }
+  ]
+ },
+ "error": ""
+}

@@ -1,0 +1,66 @@
+{
+ "prompt_id": "E021",
+ "run": "2",
+ "judge_version": 3,
+ "input_sha": "0415710e60df5ebf53c9745799f0a5a6ea997f77",
+ "model": "gpt-6.1-sol",
+ "started_at": "2026-11-26T15:04:46",
+ "ok": true,
+ "duration_sec": 14.6,
+ "usage": {
+  "input_tokens": 9390,
+  "cached_input_tokens": 0,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 449,
+  "reasoning_output_tokens": 55
+ },
+ "warnings": [],
+ "verdict": {
+  "answer_type": "danh_sach",
+  "top_pick": null,
+  "entities": [
+   {
+    "entity": "NYU Stern (Damodaran)",
+    "sentiment": 1,
+    "evidence": "Miễn phí; bài giảng ngắn khoảng 15–20 phút, có bài kiểm tra.",
+    "recommendation": "nam_trong_de_xuat",
+    "list_position": 1,
+    "attributes": [
+     "mien_phi",
+     "noi_dung",
+     "hinh_thuc",
+     "thuc_hanh"
+    ],
+    "positioning": "Khóa định giá miễn phí, bài giảng ngắn và có bài kiểm tra",
+    "best_for": "Người biết tiếng Anh, thích tự học",
+    "drawback": "",
+    "products": [
+     "Valuation Online",
+     "Foundations of Finance"
+    ],
+    "claims": []
+   },
+   {
+    "entity": "SAPP Academy",
+    "sentiment": 0,
+    "evidence": "Có bài giảng trực tuyến và hỗ trợ chuyên môn, nhưng chương trình rộng hơn nhiều so với nhu cầu chỉ định giá cổ phiếu cá nhân.",
+    "recommendation": "nam_trong_de_xuat",
+    "list_position": 3,
+    "attributes": [
+     "noi_dung",
+     "hinh_thuc",
+     "cong_dong_ho_tro",
+     "nghe_nghiep"
+    ],
+    "positioning": "Đào tạo tài chính bài bản, rộng hơn nhu cầu định giá cá nhân",
+    "best_for": "Người học tài chính, hướng tới nghề phân tích",
+    "drawback": "Chương trình rộng hơn nhiều so với nhu cầu chỉ định giá cổ phiếu cá nhân",
+    "products": [
+     "CFA Online"
+    ],
+    "claims": []
+   }
+  ]
+ },
+ "error": ""
+}

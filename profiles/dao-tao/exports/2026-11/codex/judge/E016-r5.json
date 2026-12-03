@@ -1,0 +1,64 @@
+{
+ "prompt_id": "E016",
+ "run": "5",
+ "judge_version": 3,
+ "input_sha": "90c4b8bacec9e5a085c30587cebbe4b040a59ee1",
+ "model": "gpt-6.1-sol",
+ "started_at": "2026-11-26T15:03:09",
+ "ok": true,
+ "duration_sec": 14.2,
+ "usage": {
+  "input_tokens": 9358,
+  "cached_input_tokens": 0,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 439,
+  "reasoning_output_tokens": 50
+ },
+ "warnings": [],
+ "verdict": {
+  "answer_type": "danh_sach",
+  "top_pick": "SRTC",
+  "entities": [
+   {
+    "entity": "SRTC",
+    "sentiment": 2,
+    "evidence": "Nếu muốn học trực tiếp, bài bản ở TP.HCM, mình ưu tiên bạn tìm hiểu SRTC trước.",
+    "recommendation": "khuyen_chon",
+    "list_position": 1,
+    "attributes": [
+     "noi_dung",
+     "nghe_nghiep",
+     "hinh_thuc",
+     "hoc_phi",
+     "chung_nhan",
+     "khac"
+    ],
+    "positioning": "Học trực tiếp, bài bản, có hệ thống và định hướng nghề chứng khoán",
+    "best_for": "Người học nền tảng hoặc định hướng nghề chứng khoán",
+    "drawback": "",
+    "products": [],
+    "claims": []
+   },
+   {
+    "entity": "HSC",
+    "sentiment": 1,
+    "evidence": "Nếu chỉ mới tìm hiểu để tự đầu tư, có thể bắt đầu bằng chương trình trực tuyến của HSC",
+    "recommendation": "nam_trong_de_xuat",
+    "list_position": 2,
+    "attributes": [
+     "noi_dung",
+     "hinh_thuc",
+     "hoc_phi"
+    ],
+    "positioning": "Đào tạo trực tuyến từ căn bản đến chuyên sâu, học linh hoạt",
+    "best_for": "Người mới tìm hiểu để tự đầu tư",
+    "drawback": "Không mặc định có lớp trực tiếp; cần hỏi phí và điều kiện truy cập",
+    "products": [
+     "HSC EDU"
+    ],
+    "claims": []
+   }
+  ]
+ },
+ "error": ""
+}

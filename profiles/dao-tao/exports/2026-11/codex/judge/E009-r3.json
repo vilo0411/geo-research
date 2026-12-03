@@ -1,0 +1,80 @@
+{
+ "prompt_id": "E009",
+ "run": "3",
+ "judge_version": 3,
+ "input_sha": "a8db87f6b6e99b1a872beb304bf7e482a74a44b3",
+ "model": "gpt-6.1-sol",
+ "started_at": "2026-11-26T14:59:55",
+ "ok": true,
+ "duration_sec": 16.4,
+ "usage": {
+  "input_tokens": 9356,
+  "cached_input_tokens": 0,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 567,
+  "reasoning_output_tokens": 86
+ },
+ "warnings": [],
+ "verdict": {
+  "answer_type": "danh_sach",
+  "top_pick": "SSI",
+  "entities": [
+   {
+    "entity": "SRTC",
+    "sentiment": 1,
+    "evidence": "nếu cần lộ trình và người hướng dẫn thì tìm khóa cơ bản tại SRTC.",
+    "recommendation": "khuyen_chon",
+    "list_position": 1,
+    "attributes": [
+     "hoc_phi",
+     "noi_dung",
+     "hinh_thuc",
+     "chung_nhan",
+     "cong_dong_ho_tro"
+    ],
+    "positioning": "Đào tạo bài bản, có lớp và chứng chỉ chuyên môn",
+    "best_for": "Người cần lộ trình và người hướng dẫn",
+    "drawback": "",
+    "products": [],
+    "claims": []
+   },
+   {
+    "entity": "HSC",
+    "sentiment": 1,
+    "evidence": "mình gợi ý **3 địa chỉ nên tìm hiểu**, tùy mục tiêu:",
+    "recommendation": "nam_trong_de_xuat",
+    "list_position": 2,
+    "attributes": [
+     "hinh_thuc",
+     "noi_dung",
+     "hoc_phi"
+    ],
+    "positioning": "Nền tảng học trực tuyến về đầu tư và phân tích cơ bản",
+    "best_for": "Người muốn học online, tìm hiểu phân tích doanh nghiệp",
+    "drawback": "Cần hỏi rõ điều kiện truy cập, học phí và chương trình",
+    "products": [
+     "HSC Edu"
+    ],
+    "claims": []
+   },
+   {
+    "entity": "SSI",
+    "sentiment": 2,
+    "evidence": "mình nghiêng về tự học kiến thức nền trên SSI trước",
+    "recommendation": "khuyen_chon",
+    "list_position": 3,
+    "attributes": [
+     "noi_dung"
+    ],
+    "positioning": "Kiến thức nền về thị trường và phân tích doanh nghiệp cho người mới",
+    "best_for": "Người mới muốn tự học trước khi mua khóa",
+    "drawback": "",
+    "products": [
+     "Trung tâm kiến thức SSI"
+    ],
+    "claims": []
+   }
+  ]
+ },
+ "error": ""
+}

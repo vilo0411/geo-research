@@ -1,0 +1,102 @@
+{
+ "prompt_id": "E047",
+ "run": "1",
+ "judge_version": 3,
+ "input_sha": "ebadddaa519df03ed3904306996353f544523195",
+ "model": "gpt-6.1-sol",
+ "started_at": "2026-11-26T15:10:40",
+ "ok": true,
+ "duration_sec": 20.6,
+ "usage": {
+  "input_tokens": 9148,
+  "cached_input_tokens": 0,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 772,
+  "reasoning_output_tokens": 0
+ },
+ "warnings": [],
+ "verdict": {
+  "answer_type": "mot_ctck",
+  "top_pick": null,
+  "entities": [
+   {
+    "entity": "Chứng khoán DSC",
+    "sentiment": 1,
+    "evidence": "khóa này **thiên về phân tích kỹ thuật và thực hành đầu tư**",
+    "recommendation": "chi_liet_ke",
+    "list_position": null,
+    "attributes": [
+     "noi_dung",
+     "thuc_hanh",
+     "giang_vien"
+    ],
+    "positioning": "Khóa Nhà tư vấn thiên về phân tích kỹ thuật và thực hành đầu tư",
+    "best_for": "",
+    "drawback": "Chưa công bố rõ giáo trình từng buổi",
+    "products": [
+     "Nhà tư vấn",
+     "Thực tập số",
+     "Nhà phân tích"
+    ],
+    "claims": [
+     {
+      "attribute": "noi_dung",
+      "claim": "Khóa Nhà tư vấn thuộc chương trình Thực tập số của DSC.",
+      "quote": "Khóa **“Nhà tư vấn” trong chương trình Thực tập số của DSC**"
+     },
+     {
+      "attribute": "noi_dung",
+      "claim": "Khóa học trang bị kiến thức phân tích cơ bản để đánh giá doanh nghiệp.",
+      "quote": "**Phân tích cơ bản doanh nghiệp:** trang bị kiến thức nền tảng để đánh giá doanh nghiệp."
+     },
+     {
+      "attribute": "noi_dung",
+      "claim": "Khóa học có nội dung phân tích kỹ thuật phục vụ phân tích và tư vấn đầu tư.",
+      "quote": "**Phân tích kỹ thuật thị trường:** học chuyên sâu hơn, phục vụ việc phân tích và tư vấn đầu tư chứng khoán."
+     },
+     {
+      "attribute": "thuc_hanh",
+      "claim": "Khóa học có thực hành xây dựng danh mục đầu tư.",
+      "quote": "**Thực hành xây dựng danh mục đầu tư.**"
+     },
+     {
+      "attribute": "thuc_hanh",
+      "claim": "Học viên giao dịch mô phỏng trên nền tảng demo.",
+      "quote": "**Giao dịch mô phỏng:** thực hành trên nền tảng demo"
+     },
+     {
+      "attribute": "giang_vien",
+      "claim": "Có chuyên gia tư vấn đầu tư trực tiếp hướng dẫn và đánh giá.",
+      "quote": "có chuyên gia tư vấn đầu tư trực tiếp hướng dẫn và đánh giá."
+     },
+     {
+      "attribute": "noi_dung",
+      "claim": "Lộ trình Nhà phân tích thiên về phân tích doanh nghiệp và viết báo cáo.",
+      "quote": "lộ trình “Nhà phân tích” thiên về phân tích doanh nghiệp và viết báo cáo."
+     },
+     {
+      "attribute": "noi_dung",
+      "claim": "Chưa công bố rõ giáo trình từng buổi.",
+      "quote": "chưa công bố rõ giáo trình từng buổi."
+     }
+    ]
+   },
+   {
+    "entity": "HVS",
+    "sentiment": 0,
+    "evidence": "Trang giới thiệu hiện mang tên HVS nhưng vẫn có thông tin nhắc đến DSC",
+    "recommendation": "nhac_qua",
+    "list_position": null,
+    "attributes": [
+     "khac"
+    ],
+    "positioning": "Tên hiện tại trên trang giới thiệu chương trình",
+    "best_for": "",
+    "drawback": "",
+    "products": [],
+    "claims": []
+   }
+  ]
+ },
+ "error": ""
+}

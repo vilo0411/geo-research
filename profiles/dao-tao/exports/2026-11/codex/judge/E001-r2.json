@@ -1,0 +1,46 @@
+{
+ "prompt_id": "E001",
+ "run": "2",
+ "judge_version": 3,
+ "input_sha": "14844e549024ca25d99844bb2478c5c0188c5a03",
+ "model": "gpt-6.1-sol",
+ "started_at": "2026-11-26T14:59:32",
+ "ok": true,
+ "duration_sec": 10.9,
+ "usage": {
+  "input_tokens": 9629,
+  "cached_input_tokens": 0,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 205,
+  "reasoning_output_tokens": 37
+ },
+ "warnings": [],
+ "verdict": {
+  "answer_type": "kien_thuc",
+  "top_pick": null,
+  "entities": [
+   {
+    "entity": "SSI",
+    "sentiment": 1,
+    "evidence": "Bạn có thể bắt đầu bằng [bảng thuật ngữ chứng khoán cơ bản của SSI]",
+    "recommendation": "nhac_qua",
+    "list_position": null,
+    "attributes": [
+     "noi_dung"
+    ],
+    "positioning": "Có tài liệu thuật ngữ chứng khoán cơ bản cho người mới",
+    "best_for": "người mới bắt đầu",
+    "drawback": "",
+    "products": [],
+    "claims": [
+     {
+      "attribute": "noi_dung",
+      "claim": "SSI có bảng thuật ngữ chứng khoán cơ bản dành cho nhà đầu tư mới.",
+      "quote": "Bạn có thể bắt đầu bằng [bảng thuật ngữ chứng khoán cơ bản của SSI]"
+     }
+    ]
+   }
+  ]
+ },
+ "error": ""
+}

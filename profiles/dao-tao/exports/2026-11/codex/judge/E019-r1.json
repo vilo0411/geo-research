@@ -1,0 +1,65 @@
+{
+ "prompt_id": "E019",
+ "run": "1",
+ "judge_version": 3,
+ "input_sha": "de9596dfde17014972b9a89a9637eb4ccf1e3b53",
+ "model": "gpt-6.1-sol",
+ "started_at": "2026-11-26T15:04:11",
+ "ok": true,
+ "duration_sec": 13.7,
+ "usage": {
+  "input_tokens": 9414,
+  "cached_input_tokens": 0,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 425,
+  "reasoning_output_tokens": 35
+ },
+ "warnings": [],
+ "verdict": {
+  "answer_type": "danh_sach",
+  "top_pick": "Vietstock",
+  "entities": [
+   {
+    "entity": "Vietstock",
+    "sentiment": 2,
+    "evidence": "mình nghiêng về khóa “Phân tích Kỹ thuật Ứng dụng” của Vietstock.",
+    "recommendation": "khuyen_chon",
+    "list_position": 1,
+    "attributes": [
+     "hoc_phi",
+     "giang_vien",
+     "noi_dung",
+     "thuc_hanh",
+     "hinh_thuc"
+    ],
+    "positioning": "Mạnh ở đào tạo phân tích kỹ thuật chuyên biệt để tự giao dịch",
+    "best_for": "Người học đọc biểu đồ để tự giao dịch",
+    "drawback": "Nội dung dày, chưa rõ thực hành; lịch chưa đồng nhất",
+    "products": [
+     "Phân tích Kỹ thuật Ứng dụng"
+    ],
+    "claims": []
+   },
+   {
+    "entity": "SRTC",
+    "sentiment": 1,
+    "evidence": "Nếu muốn nền tảng đầu tư rộng hơn, hãy cân nhắc SRTC.",
+    "recommendation": "nam_trong_de_xuat",
+    "list_position": 2,
+    "attributes": [
+     "hoc_phi",
+     "noi_dung",
+     "hinh_thuc"
+    ],
+    "positioning": "Mạnh ở nền tảng đầu tư bài bản, không chỉ biểu đồ",
+    "best_for": "Người muốn nền tảng đầu tư rộng",
+    "drawback": "Phân tích kỹ thuật chỉ chiếm 2 buổi, không ưu tiên học chuyên sâu",
+    "products": [
+     "Phân tích và đầu tư chứng khoán"
+    ],
+    "claims": []
+   }
+  ]
+ },
+ "error": ""
+}

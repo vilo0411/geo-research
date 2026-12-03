@@ -1,0 +1,82 @@
+{
+ "prompt_id": "E047",
+ "run": "2",
+ "judge_version": 3,
+ "input_sha": "a2a00a996e71ece39e83a4af5c7a963d94463773",
+ "model": "gpt-6.1-sol",
+ "started_at": "2026-11-26T15:10:46",
+ "ok": true,
+ "duration_sec": 15.2,
+ "usage": {
+  "input_tokens": 9074,
+  "cached_input_tokens": 0,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 468,
+  "reasoning_output_tokens": 0
+ },
+ "warnings": [],
+ "verdict": {
+  "answer_type": "mot_ctck",
+  "top_pick": null,
+  "entities": [
+   {
+    "entity": "Chứng khoán DSC",
+    "sentiment": 1,
+    "evidence": "Thực chiến trên nền tảng giao dịch mô phỏng**, có chuyên gia tư vấn đầu tư trực tiếp hướng dẫn và đánh giá.",
+    "recommendation": "chi_liet_ke",
+    "list_position": null,
+    "attributes": [
+     "noi_dung",
+     "thuc_hanh",
+     "giang_vien"
+    ],
+    "positioning": "Đào tạo thiên về phân tích kỹ thuật và thực hành đầu tư",
+    "best_for": "",
+    "drawback": "",
+    "products": [
+     "Nhà tư vấn",
+     "Thực tập số",
+     "Nhà phân tích"
+    ],
+    "claims": [
+     {
+      "attribute": "noi_dung",
+      "claim": "Khóa Nhà tư vấn thuộc chương trình Thực tập số của DSC.",
+      "quote": "Khóa **“Nhà tư vấn”** trong chương trình **Thực tập số của DSC**"
+     },
+     {
+      "attribute": "noi_dung",
+      "claim": "Khóa học trang bị kiến thức phân tích cơ bản doanh nghiệp.",
+      "quote": "**Phân tích cơ bản doanh nghiệp:** trang bị kiến thức nền tảng để đánh giá doanh nghiệp."
+     },
+     {
+      "attribute": "noi_dung",
+      "claim": "Khóa học dạy chuyên sâu phân tích kỹ thuật thị trường để phân tích và tư vấn đầu tư.",
+      "quote": "**Phân tích kỹ thuật thị trường:** học chuyên sâu, phục vụ việc phân tích và tư vấn đầu tư chứng khoán."
+     },
+     {
+      "attribute": "thuc_hanh",
+      "claim": "Khóa học có thực hành xây dựng danh mục đầu tư.",
+      "quote": "**Thực hành xây dựng danh mục đầu tư.**"
+     },
+     {
+      "attribute": "thuc_hanh",
+      "claim": "Học viên thực chiến trên nền tảng giao dịch mô phỏng.",
+      "quote": "**Thực chiến trên nền tảng giao dịch mô phỏng**"
+     },
+     {
+      "attribute": "giang_vien",
+      "claim": "Có chuyên gia tư vấn đầu tư trực tiếp hướng dẫn và đánh giá.",
+      "quote": "có chuyên gia tư vấn đầu tư trực tiếp hướng dẫn và đánh giá."
+     },
+     {
+      "attribute": "noi_dung",
+      "claim": "Khóa Nhà phân tích thiên về phân tích doanh nghiệp và viết báo cáo.",
+      "quote": "khóa “Nhà phân tích” thiên về phân tích doanh nghiệp và viết báo cáo."
+     }
+    ]
+   }
+  ]
+ },
+ "error": ""
+}

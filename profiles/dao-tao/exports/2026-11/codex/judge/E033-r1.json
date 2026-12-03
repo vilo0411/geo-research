@@ -1,0 +1,46 @@
+{
+ "prompt_id": "E033",
+ "run": "1",
+ "judge_version": 3,
+ "input_sha": "e4e4101ec73d8a4654e2db86df30b5716f1b3ad4",
+ "model": "gpt-6.1-sol",
+ "started_at": "2026-11-26T15:07:11",
+ "ok": true,
+ "duration_sec": 11.7,
+ "usage": {
+  "input_tokens": 9639,
+  "cached_input_tokens": 0,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 249,
+  "reasoning_output_tokens": 77
+ },
+ "warnings": [],
+ "verdict": {
+  "answer_type": "kien_thuc",
+  "top_pick": null,
+  "entities": [
+   {
+    "entity": "SRTC",
+    "sentiment": 0,
+    "evidence": "Thông báo của SRTC",
+    "recommendation": "nhac_qua",
+    "list_position": null,
+    "attributes": [
+     "chung_nhan"
+    ],
+    "positioning": "Nguồn thông báo kỳ thi sát hạch chứng chỉ hành nghề",
+    "best_for": "",
+    "drawback": "",
+    "products": [],
+    "claims": [
+     {
+      "attribute": "chung_nhan",
+      "claim": "Thông báo kỳ thi đợt III/2026 của SRTC quy định bài thi môi giới dài 120 phút, mỗi phần 60 phút.",
+      "quote": "thông báo kỳ thi đợt III/2026 quy định bài thi môi giới dài **120 phút, mỗi phần 60 phút**."
+     }
+    ]
+   }
+  ]
+ },
+ "error": ""
+}

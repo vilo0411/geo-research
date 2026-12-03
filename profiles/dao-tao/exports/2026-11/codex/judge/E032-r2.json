@@ -1,0 +1,62 @@
+{
+ "prompt_id": "E032",
+ "run": "2",
+ "judge_version": 3,
+ "input_sha": "f7b1859c43a102884447b2b04f5fb04966530e62",
+ "model": "gpt-6.1-sol",
+ "started_at": "2026-11-26T15:06:58",
+ "ok": true,
+ "duration_sec": 17.4,
+ "usage": {
+  "input_tokens": 9326,
+  "cached_input_tokens": 0,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 619,
+  "reasoning_output_tokens": 109
+ },
+ "warnings": [],
+ "verdict": {
+  "answer_type": "kien_thuc",
+  "top_pick": null,
+  "entities": [
+   {
+    "entity": "SRTC",
+    "sentiment": 1,
+    "evidence": "Bạn có thể đăng ký tại **Trung tâm Nghiên cứu khoa học và Đào tạo chứng khoán (SRTC), thuộc Ủy ban Chứng khoán Nhà nước**",
+    "recommendation": "nam_trong_de_xuat",
+    "list_position": null,
+    "attributes": [
+     "chung_nhan",
+     "uy_tin_quy_mo"
+    ],
+    "positioning": "Đào tạo và cấp chứng chỉ chuyên môn chứng khoán, thuộc Ủy ban Chứng khoán",
+    "best_for": "Người học lấy chứng chỉ chuyên môn chứng khoán",
+    "drawback": "Học xong không tự động được cấp chứng chỉ hành nghề",
+    "products": [],
+    "claims": [
+     {
+      "attribute": "uy_tin_quy_mo",
+      "claim": "SRTC thuộc Ủy ban Chứng khoán Nhà nước.",
+      "quote": "Trung tâm Nghiên cứu khoa học và Đào tạo chứng khoán (SRTC), thuộc Ủy ban Chứng khoán Nhà nước"
+     },
+     {
+      "attribute": "chung_nhan",
+      "claim": "SRTC cấp chứng chỉ chuyên môn sau khi học viên đạt bài kiểm tra.",
+      "quote": "Chứng chỉ chuyên môn do SRTC cấp sau khi bạn đạt bài kiểm tra."
+     },
+     {
+      "attribute": "khac",
+      "claim": "Có thể xem lịch tuyển sinh trên website SRTC.",
+      "quote": "Xem lịch tuyển sinh tại [website SRTC](https://www.srtc.org.vn/)."
+     },
+     {
+      "attribute": "khac",
+      "claim": "Website SRTC đăng thông báo địa điểm, thời gian và cách nộp hồ sơ thi sát hạch theo từng đợt.",
+      "quote": "Địa điểm, thời gian và cách nộp hồ sơ được thông báo theo từng đợt trên [website Ủy ban](https://ssc.gov.vn/) và [SRTC](https://www.srtc.org.vn/)"
+     }
+    ]
+   }
+  ]
+ },
+ "error": ""
+}
